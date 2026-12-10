@@ -1,0 +1,6 @@
+# Granny's Story. Crawlers read robots.txt only at the domain root
+# (https://buildtounderstand.dev/robots.txt); this copy documents the game's own policy and sitemap.
+User-agent: *
+Allow: /
+
+Sitemap: https://buildtounderstand.dev/grannysstory/sitemap.xml
