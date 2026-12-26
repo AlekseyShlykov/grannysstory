@@ -1,3 +1,4 @@
+import { climateLine } from "./climate";
 import type { BranchType, GameSessionState } from "../data/types";
 import { branchDefinition, branchOutcomeLockForHistory } from "./biography";
 
@@ -48,11 +49,11 @@ function selectedOutcomes(state: GameSessionState): Map<BranchType, "pathA" | "p
     .map((branch) => [branch.type, branch.outcome!.id] as const));
 }
 
-function outcomeCopy(type: BranchType, outcomeId: "pathA" | "pathB", selected: boolean, lockedReason: string | null) {
+function outcomeCopy(state: GameSessionState, type: BranchType, outcomeId: "pathA" | "pathB", selected: boolean, lockedReason: string | null) {
   const definition = branchDefinition(type);
   const title = outcomeId === "pathA" ? definition.titleA : definition.titleB;
   const question = outcomeId === "pathA" ? definition.questionA : definition.questionB;
-  const answer = outcomeId === "pathA" ? definition.answerA : definition.answerB;
+  const answer = climateLine(state, outcomeId === "pathA" ? definition.answerA : definition.answerB);
   const consequence = outcomeId === "pathA" ? definition.consequenceA : definition.consequenceB;
   return {
     label: title,
@@ -105,7 +106,7 @@ export function lifePathGraph(state: GameSessionState): LifePathGraph | null {
       const lockedReason = branchOutcomeLockForHistory(branch, outcomeId, history);
       const selected = selectedPrefix && actual.get(branch.type) === outcomeId;
       const status: LifePathStatus = selected ? "selected" : lockedReason ? "locked" : "alternative";
-      const copy = outcomeCopy(branch.type, outcomeId, selected, lockedReason);
+      const copy = outcomeCopy(state, branch.type, outcomeId, selected, lockedReason);
       const prefix = `${parent.id}/${branch.type}:${outcomeId}`;
       const node: DraftNode = {
         id: prefix,

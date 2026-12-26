@@ -358,7 +358,7 @@ export function chooseOption(state: GameSessionState, optionId: string): GameSes
 
   if (branchChoice && choosingBranch && choosingDefinition) {
     const branch = choosingDefinition;
-    const answer = optionId === "pathA" ? branch.answerA : branch.answerB;
+    const answer = climateLine(state, optionId === "pathA" ? branch.answerA : branch.answerB);
     const decision = next.biography.lifeEvents.find((event) => event.id === `life:${branch.type}:decision`);
     if (decision) next = addKnownEvent(next, decision, { pride: true, regret: true, gratitude: false, acceptance: false });
     // When the turning point decides her work, the concrete job follows the decision in the same answer.
@@ -376,7 +376,8 @@ export function chooseOption(state: GameSessionState, optionId: string): GameSes
   const mainAnswer = point.age === 0
     ? `${birthAnswer(next, angle)} ${fragment.detail}`
     : primaryAtlas ? atlasMemorySpeech(primaryAtlas, angle, state.selection.runSeed) : personalAnswer(fragment, angle);
-  const threadEcho = threadEchoFor(next, point.age, phaseAtAge(point.age));
+  const echo = threadEchoFor(next, point.age, phaseAtAge(point.age));
+  const threadEcho = echo && climateLine(next, echo);
   const linkedAnswer = threadEcho ? `${threadEcho} ${mainAnswer}` : mainAnswer;
 
   if (primaryAtlas) {

@@ -86,7 +86,8 @@ export function phaseAtAge(age: number): LifePhase {
 export function fragmentForPoint(state: GameSessionState, point: LifeTimelinePoint): LifeCourseFragment {
   const fragment = drawnFragment(state, point);
   const detail = climateLine(state, fragment.detail);
-  return detail === fragment.detail ? fragment : { ...fragment, detail };
+  const feeling = climateLine(state, fragment.feeling);
+  return detail === fragment.detail && feeling === fragment.feeling ? fragment : { ...fragment, detail, feeling };
 }
 
 function drawnFragment(state: GameSessionState, point: LifeTimelinePoint): LifeCourseFragment {

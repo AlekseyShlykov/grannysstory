@@ -16,7 +16,7 @@ import { checkMove } from "../src/engine/world/migration";
 import { branchCatalog } from "../content/scenes/branchCatalog";
 import { occupations } from "../content/scenes/occupations";
 import { countryContent } from "../content/scenes/countries";
-import { mildClimateLines, mildWinterCountries } from "../content/scenes/mildClimate";
+import { mildClimateLines, mildWinterCountries, tropicalCountries, tropicalLines } from "../content/scenes/mildClimate";
 import { translateText } from "../src/i18n";
 import { selection } from "./helpers";
 import { loadWholeWorld, packFor } from "./worldHelpers";
@@ -140,6 +140,12 @@ describe("shared lines where winters have no snow", () => {
       expect(translateText(cold, "en"), cold).not.toMatch(/[А-Яа-яЁё]/);
       expect(translateText(mild, "en"), mild).not.toMatch(/[А-Яа-яЁё]/);
     }
+    for (const [shared, tropical] of Object.entries(tropicalLines)) {
+      expect(translateText(shared, "en"), shared).not.toMatch(/[А-Яа-яЁё]/);
+      expect(translateText(tropical, "en"), tropical).not.toMatch(/[А-Яа-яЁё]/);
+      expect(tropical).not.toMatch(/осен|весн|зим|пальто|лето|шерст|яблок/i);
+    }
+    expect([...tropicalCountries].every((country) => mildWinterCountries.has(country))).toBe(true);
     expect(mildWinterCountries.has("RU")).toBe(false);
   });
 });

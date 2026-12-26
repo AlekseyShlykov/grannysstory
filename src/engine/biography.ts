@@ -28,6 +28,7 @@ import { unreviewedMigrationWindows } from "../../content/historical/migrationLi
 import { migrationCorridors } from "../../content/historical/migrationCorridors";
 import { annotatePartitions, placeAtYear, undecidedPartition } from "./world/partition";
 import { dividedCitySides } from "../../content/scenes/dividedCity";
+import { climateLine } from "./climate";
 import { planWork, workAfterProfessionChoice } from "./work";
 import { childhoodFamily, planCanon } from "./memory/lifeFacts";
 
@@ -488,7 +489,7 @@ export function commitBranch(state: GameSessionState, outcomeId: "pathA" | "path
     id: `life:${active.type}:decision`,
     year: active.year,
     title: outcomeId === "pathA" ? definition.titleA : definition.titleB,
-    text: outcomeId === "pathA" ? definition.answerA : definition.answerB,
+    text: climateLine(state, outcomeId === "pathA" ? definition.answerA : definition.answerB),
     placeId,
     peopleIds: ["grandmother"],
     provenance: "FICTIONAL_PERSONAL",
