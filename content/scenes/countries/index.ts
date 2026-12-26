@@ -12,6 +12,7 @@ import { content as jp } from "./jp";
 import { content as rs } from "./rs";
 import { content as si } from "./si";
 import { content as tr } from "./tr";
+import { content as za } from "./za";
 import type { CountryContent } from "./types";
 
-export const countryContent: readonly CountryContent[] = [it, de, cn, fi, tr, rs, hr, si, ba, me, gr, es, jp, au];
+export const countryContent: readonly CountryContent[] = [it, de, cn, fi, tr, rs, hr, si, ba, me, gr, es, jp, au, za];

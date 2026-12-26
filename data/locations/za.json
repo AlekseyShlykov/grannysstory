@@ -1,0 +1,739 @@
+{
+  "locations": [
+    {
+      "id": "za",
+      "type": "state",
+      "country": "ZA",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Union of South Africa",
+          "lang": "en",
+          "from": "1910-05-31",
+          "to": "1961-05-30"
+        },
+        {
+          "name": "Republic of South Africa",
+          "lang": "en",
+          "from": "1961-05-31",
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Южно-Африканский Союз",
+          "name_en": "Union of South Africa",
+          "locative": "в Южно-Африканском Союзе",
+          "from": "1910-05-31",
+          "to": "1961-05-30"
+        },
+        {
+          "name": "Южно-Африканская Республика",
+          "name_en": "Republic of South Africa",
+          "locative": "в Южно-Африканской Республике",
+          "from": "1961-05-31",
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "world",
+          "from": "1910-05-31",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "za_union",
+        "za_act09",
+        "za_act61",
+        "za_interim_constitution_1993",
+        "za_act96"
+      ],
+      "valid_from": "1910-05-31",
+      "valid_to": null,
+      "batch": "world-1.3",
+      "geography_review": "verified",
+      "geography_note": "Союз моделируется как единый государственный узел с даты объединения. Смена формы правления по ст. 1 Act 32 of 1961. Бантустаны не выделены как государства."
+    },
+    {
+      "id": "za-cape-colony",
+      "type": "colony",
+      "country": "ZA",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Cape Colony",
+          "lang": "en",
+          "from": null,
+          "to": "1910-05-30"
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Капская колония",
+          "name_en": "Cape Colony",
+          "locative": "в Капской колонии",
+          "from": null,
+          "to": "1910-05-30"
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "gb",
+          "from": null,
+          "to": "1910-05-30"
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "za_act09",
+        "za_union"
+      ],
+      "valid_from": null,
+      "valid_to": "1910-05-30",
+      "batch": "world-1.3",
+      "geography_review": "verified",
+      "geography_note": "Британская колония до объединения, South Africa Act §§4–6 и прокламация 02.12.1909."
+    },
+    {
+      "id": "state-za-transvaal",
+      "type": "state",
+      "country": "ZA",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "South African Republic",
+          "lang": "en",
+          "from": null,
+          "to": "1900-08-31"
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Южно-Африканская Республика (Трансвааль)",
+          "name_en": "South African Republic",
+          "locative": "в Трансваале",
+          "from": null,
+          "to": "1900-08-31"
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "world",
+          "from": null,
+          "to": "1900-08-31"
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "za_occupation",
+        "za_annex",
+        "za_peace"
+      ],
+      "valid_from": null,
+      "valid_to": "1900-08-31",
+      "batch": "world-1.3",
+      "geography_review": "verified",
+      "geography_note": "Бурская республика. Граница модели по британскому акту аннексии, сопротивление продолжалось."
+    },
+    {
+      "id": "za-transvaal-colony",
+      "type": "colony",
+      "country": "ZA",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Transvaal Colony",
+          "lang": "en",
+          "from": "1900-09-01",
+          "to": "1910-05-30"
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Колония Трансвааль",
+          "name_en": "Transvaal Colony",
+          "locative": "в колонии Трансвааль",
+          "from": "1900-09-01",
+          "to": "1910-05-30"
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "gb",
+          "from": "1900-09-01",
+          "to": "1910-05-30"
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "za_annex",
+        "za_peace",
+        "za_act09",
+        "za_union"
+      ],
+      "valid_from": "1900-09-01",
+      "valid_to": "1910-05-30",
+      "batch": "world-1.3",
+      "geography_review": "verified",
+      "geography_note": "Прокламация Робертса 01.09.1900, временное военное управление. Признание власти короля по мирному договору 31.05.1902."
+    },
+    {
+      "id": "za-johannesburg",
+      "type": "city",
+      "country": "ZA",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Johannesburg",
+          "lang": "en",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Йоханнесбург",
+          "name_en": "Johannesburg",
+          "locative": "в Йоханнесбурге",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": {
+        "lat": -26.202,
+        "lon": 28.044,
+        "source_id": "za_geonames"
+      },
+      "parents": [
+        {
+          "id": "state-za-transvaal",
+          "from": null,
+          "to": "1900-08-31"
+        },
+        {
+          "id": "za-transvaal-colony",
+          "from": "1900-09-01",
+          "to": "1910-05-30"
+        },
+        {
+          "id": "za-transvaal",
+          "from": "1910-05-31",
+          "to": "1994-04-26"
+        },
+        {
+          "id": "za-gauteng",
+          "from": "1994-04-27",
+          "to": null
+        }
+      ],
+      "occupations": [
+        {
+          "by_ru": "Британские войска",
+          "from": "1900-05-31",
+          "to": "1900-08-31",
+          "source_id": "za_occupation"
+        }
+      ],
+      "source_ids": [
+        "za_geonames",
+        "za_act09",
+        "za_union",
+        "za_interim_constitution_1993",
+        "za_act96",
+        "za_occupation",
+        "za_annex",
+        "za_pwv"
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "batch": "world-1.3",
+      "geography_review": "verified",
+      "geography_note": "Городская точка, современные муниципальные границы не переносятся в прошлое. Переходы по South Africa Act §6 и приложению 1 временной Конституции с поправками.",
+      "settlement_class": "large_city",
+      "coordinate_evidence_url": "https://www.geonames.org/za/largest-cities-in-south-africa.html",
+      "modern_admin_name": "Гаутенг",
+      "narrative_review": "verified",
+      "narrative_review_note": "Original RU/EN fiction reviewed by the implementing agent against PROJECT and AGENTS on 2026-12-26; sensitive prose uses provisional D-019. The narrator never names her recorded racial category. Human editorial approval remains OPEN."
+    },
+    {
+      "id": "za-cape-town",
+      "type": "city",
+      "country": "ZA",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Cape Town",
+          "lang": "en",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Кейптаун",
+          "name_en": "Cape Town",
+          "locative": "в Кейптауне",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": {
+        "lat": -33.926,
+        "lon": 18.423,
+        "source_id": "za_geonames"
+      },
+      "parents": [
+        {
+          "id": "za-cape-colony",
+          "from": null,
+          "to": "1910-05-30"
+        },
+        {
+          "id": "za-cape",
+          "from": "1910-05-31",
+          "to": "1994-04-26"
+        },
+        {
+          "id": "za-western-cape",
+          "from": "1994-04-27",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "za_geonames",
+        "za_act09",
+        "za_union",
+        "za_interim_constitution_1993",
+        "za_act96",
+        "za_act61"
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "batch": "world-1.3",
+      "geography_review": "verified",
+      "geography_note": "Городская точка, современные муниципальные границы не переносятся в прошлое. Переходы по South Africa Act §6 и приложению 1 временной Конституции с поправками.",
+      "settlement_class": "large_city",
+      "coordinate_evidence_url": "https://www.geonames.org/za/largest-cities-in-south-africa.html",
+      "modern_admin_name": "Западно-Капская провинция",
+      "narrative_review": "verified",
+      "narrative_review_note": "Original RU/EN fiction reviewed by the implementing agent against PROJECT and AGENTS on 2026-12-26; sensitive prose uses provisional D-019. The narrator never names her recorded racial category. Human editorial approval remains OPEN."
+    },
+    {
+      "id": "za-natal-colony",
+      "type": "colony",
+      "country": "ZA",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Colony of Natal",
+          "lang": "en",
+          "from": null,
+          "to": "1910-05-30"
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Колония Наталь",
+          "name_en": "Colony of Natal",
+          "locative": "в колонии Наталь",
+          "from": null,
+          "to": "1910-05-30"
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "gb",
+          "from": null,
+          "to": "1910-05-30"
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "za_act09",
+        "za_union"
+      ],
+      "valid_from": null,
+      "valid_to": "1910-05-30",
+      "batch": "world-1.3",
+      "geography_review": "verified",
+      "geography_note": "Британская колония до объединения, South Africa Act §§4–6 и прокламация 02.12.1909."
+    },
+    {
+      "id": "za-transvaal",
+      "type": "province",
+      "country": "ZA",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Transvaal",
+          "lang": "en",
+          "from": "1910-05-31",
+          "to": "1994-04-26"
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Трансвааль",
+          "name_en": "Transvaal",
+          "locative": "в Трансваале",
+          "from": "1910-05-31",
+          "to": "1994-04-26"
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "za",
+          "from": "1910-05-31",
+          "to": "1994-04-26"
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "za_act09",
+        "za_act61",
+        "za_interim_constitution_1993"
+      ],
+      "valid_from": "1910-05-31",
+      "valid_to": "1994-04-26",
+      "batch": "world-1.3",
+      "geography_review": "verified",
+      "geography_note": "Провинция по ст. 6 South Africa Act, сохранена ст. 1 Конституции 1961 года. С 27.04.1994 действует новая сетка провинций."
+    },
+    {
+      "id": "za-cape",
+      "type": "province",
+      "country": "ZA",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Cape of Good Hope",
+          "lang": "en",
+          "from": "1910-05-31",
+          "to": "1994-04-26"
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Капская провинция",
+          "name_en": "Cape of Good Hope",
+          "locative": "в Капской провинции",
+          "from": "1910-05-31",
+          "to": "1994-04-26"
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "za",
+          "from": "1910-05-31",
+          "to": "1994-04-26"
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "za_act09",
+        "za_act61",
+        "za_interim_constitution_1993"
+      ],
+      "valid_from": "1910-05-31",
+      "valid_to": "1994-04-26",
+      "batch": "world-1.3",
+      "geography_review": "verified",
+      "geography_note": "Провинция по ст. 6 South Africa Act, сохранена ст. 1 Конституции 1961 года. С 27.04.1994 действует новая сетка провинций."
+    },
+    {
+      "id": "za-natal",
+      "type": "province",
+      "country": "ZA",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Natal",
+          "lang": "en",
+          "from": "1910-05-31",
+          "to": "1994-04-26"
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Наталь",
+          "name_en": "Natal",
+          "locative": "в Натале",
+          "from": "1910-05-31",
+          "to": "1994-04-26"
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "za",
+          "from": "1910-05-31",
+          "to": "1994-04-26"
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "za_act09",
+        "za_act61",
+        "za_interim_constitution_1993"
+      ],
+      "valid_from": "1910-05-31",
+      "valid_to": "1994-04-26",
+      "batch": "world-1.3",
+      "geography_review": "verified",
+      "geography_note": "Провинция по ст. 6 South Africa Act, сохранена ст. 1 Конституции 1961 года. С 27.04.1994 действует новая сетка провинций."
+    },
+    {
+      "id": "za-western-cape",
+      "type": "province",
+      "country": "ZA",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Western Cape",
+          "lang": "en",
+          "from": "1994-04-27",
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Западно-Капская провинция",
+          "name_en": "Western Cape",
+          "locative": "в Западно-Капской провинции",
+          "from": "1994-04-27",
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "za",
+          "from": "1994-04-27",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "za_interim_constitution_1993",
+        "za_act96"
+      ],
+      "valid_from": "1994-04-27",
+      "valid_to": null,
+      "batch": "world-1.3",
+      "geography_review": "verified",
+      "geography_note": "Ст. 124 и приложение 1 временной Конституции, затем ст. 103 Конституции 1996 года."
+    },
+    {
+      "id": "za-gauteng",
+      "type": "province",
+      "country": "ZA",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Pretoria-Witwatersrand-Vereeniging",
+          "lang": "en",
+          "from": "1994-04-27",
+          "to": "1995-07-02"
+        },
+        {
+          "name": "Gauteng",
+          "lang": "en",
+          "from": "1995-07-03",
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Претория — Витватерсранд — Феринихинг",
+          "name_en": "Pretoria-Witwatersrand-Vereeniging",
+          "locative": "в провинции Претория — Витватерсранд — Феринихинг",
+          "from": "1994-04-27",
+          "to": "1995-07-02"
+        },
+        {
+          "name": "Гаутенг",
+          "name_en": "Gauteng",
+          "locative": "в Гаутенге",
+          "from": "1995-07-03",
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "za",
+          "from": "1994-04-27",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "za_interim_constitution_1993",
+        "za_pwv",
+        "za_act96"
+      ],
+      "valid_from": "1994-04-27",
+      "valid_to": null,
+      "batch": "world-1.3",
+      "geography_review": "verified",
+      "geography_note": "PWV, затем Gauteng по ст. 3 Act 20 of 1995 на дату публикации. Обратная сила касается только статей 1 и 2."
+    },
+    {
+      "id": "za-kwazulu-natal",
+      "type": "province",
+      "country": "ZA",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "KwaZulu/Natal",
+          "lang": "en",
+          "from": "1994-04-27",
+          "to": "1997-02-03"
+        },
+        {
+          "name": "KwaZulu-Natal",
+          "lang": "en",
+          "from": "1997-02-04",
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Квазулу-Натал",
+          "name_en": "KwaZulu/Natal",
+          "locative": "в Квазулу-Натале",
+          "from": "1994-04-27",
+          "to": "1997-02-03"
+        },
+        {
+          "name": "Квазулу-Натал",
+          "name_en": "KwaZulu-Natal",
+          "locative": "в Квазулу-Натале",
+          "from": "1997-02-04",
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "za",
+          "from": "1994-04-27",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "za_interim_constitution_1993",
+        "za_natal94",
+        "za_act96"
+      ],
+      "valid_from": "1994-04-27",
+      "valid_to": null,
+      "batch": "world-1.3",
+      "geography_review": "verified",
+      "geography_note": "Написание по Act 2 of 1994 §§1, 16 с даты учреждения провинции, затем по Конституции 1996 года, ст. 103."
+    },
+    {
+      "id": "za-durban",
+      "type": "city",
+      "country": "ZA",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Durban",
+          "lang": "en",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Дурбан",
+          "name_en": "Durban",
+          "locative": "в Дурбане",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": {
+        "lat": -29.858,
+        "lon": 31.029,
+        "source_id": "za_geonames"
+      },
+      "parents": [
+        {
+          "id": "za-natal-colony",
+          "from": null,
+          "to": "1910-05-30"
+        },
+        {
+          "id": "za-natal",
+          "from": "1910-05-31",
+          "to": "1994-04-26"
+        },
+        {
+          "id": "za-kwazulu-natal",
+          "from": "1994-04-27",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "za_geonames",
+        "za_act09",
+        "za_union",
+        "za_interim_constitution_1993",
+        "za_act96",
+        "za_natal94"
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "batch": "world-1.3",
+      "geography_review": "verified",
+      "geography_note": "Городская точка, современные муниципальные границы не переносятся в прошлое. Переходы по South Africa Act §6 и приложению 1 временной Конституции с поправками.",
+      "settlement_class": "large_city",
+      "coordinate_evidence_url": "https://www.geonames.org/za/largest-cities-in-south-africa.html",
+      "modern_admin_name": "Квазулу-Натал",
+      "narrative_review": "verified",
+      "narrative_review_note": "Original RU/EN fiction reviewed by the implementing agent against PROJECT and AGENTS on 2026-12-26; sensitive prose uses provisional D-019. The narrator never names her recorded racial category. Human editorial approval remains OPEN."
+    }
+  ]
+}

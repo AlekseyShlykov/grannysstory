@@ -22,6 +22,19 @@ export const namePalettes: Record<string, NamePalette> = {
     firstNames: ["Дороти", "Эдна", "Тельма", "Бетти", "Маргарет", "Кэтлин", "Айви", "Глэдис", "Элси", "Джин"],
     surnames: ["Макдональд", "Келли", "О’Брайен", "Харрис", "Уокер", "Митчелл", "Мёрфи", "Стюарт", "Уайт", "Робертсон"]
   },
+  // Naming traditions met in the three cities (examples in the research notes, not a ranking). Mission and church names
+  // were shared by every community, so a name alone does not tell the category the authorities wrote about a person.
+  ZA: {
+    firstNames: ["Альбертина", "Лилиан", "Энни", "Дора", "Грейс", "Йоханна", "Хестер", "Хендрина", "Элизабет", "Рут", "Сара", "Мэри", "Лакшми", "Кесави", "Фатима", "Амина"],
+    surnames: ["Дламини", "Нкоси", "Мокоэна", "Ндлову", "Мтембу", "Корнелиус", "Бота", "Фортёйн", "Ван Вик", "Уильямс", "Адамс", "Дэвидс", "Джейкобс", "Наиду", "Говендер", "Пиллай", "Абрахамс", "Салие", "Исмаил"],
+    groups: [
+      { firstNames: ["Альбертина", "Лилиан", "Энни", "Дора", "Грейс"], surnames: ["Дламини", "Нкоси", "Мокоэна", "Ндлову", "Мтембу"] },
+      { firstNames: ["Йоханна", "Хестер", "Хендрина"], surnames: ["Корнелиус", "Бота", "Фортёйн", "Ван Вик"] },
+      { firstNames: ["Элизабет", "Рут", "Сара", "Мэри"], surnames: ["Уильямс", "Адамс", "Дэвидс", "Джейкобс"] },
+      { firstNames: ["Лакшми", "Кесави"], surnames: ["Наиду", "Говендер", "Пиллай"] },
+      { firstNames: ["Фатима", "Амина"], surnames: ["Абрахамс", "Салие", "Исмаил"] }
+    ]
+  },
   // Fictional Japanese palette for the supported cohorts, not measured regional name frequencies.
   JP: {
     firstNames: ["Хару", "Фуми", "Ёси", "Сидзу", "Умэ", "Кику", "Сатико", "Тосико"],

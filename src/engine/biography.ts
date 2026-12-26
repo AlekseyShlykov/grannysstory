@@ -28,7 +28,7 @@ import { unreviewedMigrationWindows } from "../../content/historical/migrationLi
 import { migrationCorridors } from "../../content/historical/migrationCorridors";
 import { annotatePartitions, placeAtYear, undecidedPartition } from "./world/partition";
 import { dividedCitySides } from "../../content/scenes/dividedCity";
-import { planWork } from "./work";
+import { planWork, workAfterProfessionChoice } from "./work";
 import { childhoodFamily, planCanon } from "./memory/lifeFacts";
 
 const traits = ["отвечает не сразу", "любит точные бытовые подробности", "смеётся над собственными ошибками", "не любит говорить торжественно"] as const;
@@ -520,6 +520,7 @@ export function commitBranch(state: GameSessionState, outcomeId: "pathA" | "path
         { placeId, fromYear: active.year, toYear: state.selection.conversationYear }
       ], state.selection.runSeed)
     : state.biography.residenceHistory;
+  const work = active.type === "profession" ? workAfterProfessionChoice(state, placeId, active.year, outcomeId) : state.biography.work;
   const flags = [...state.biography.flags];
   if (active.type === "marriage") flags.push(outcomeId === "pathA" ? "married" : "chose_not_to_marry");
   return {
@@ -528,6 +529,7 @@ export function commitBranch(state: GameSessionState, outcomeId: "pathA" | "path
       ...state.biography,
       residenceHistory,
       flags,
+      ...(work ? { work } : {}),
       branches: state.biography.branches.map((branch) => branch.id === active.id
         ? { ...branch, ...(moves ? { destinationPlaceId: destination } : {}), resolved: true, outcome: { id: outcomeId, committedAtStep: state.dialogue.step } }
         : branch),

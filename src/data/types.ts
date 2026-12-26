@@ -319,6 +319,8 @@ export interface BranchDefinition {
   setup: string;
   /** The same moment when her mother is no longer alive. */
   setupWithoutMother?: string;
+  /** The setup says that her mother lives in the same town, so it is wrong once she has moved away. */
+  motherNearby?: boolean;
   questionA: string;
   questionB: string;
   answerA: string;

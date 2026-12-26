@@ -447,8 +447,10 @@ export function chooseOption(state: GameSessionState, optionId: string): GameSes
       const framing = narrateFraming(anchor.year - state.selection.birthYear, anchor.summary, state.selection.runSeed);
       if (framing) speech.push(framing);
     }
-    const motherGone = !motherAliveIn(next, nextUnresolvedBranch(next)?.year ?? point.year);
-    speech.push(motherGone && branch.setupWithoutMother ? branch.setupWithoutMother : branch.setup);
+    const setupYear = nextUnresolvedBranch(next)?.year ?? point.year;
+    const movedAway = residenceAt(next, setupYear) !== next.biography.residenceHistory[0]?.placeId;
+    const withoutMother = !motherAliveIn(next, setupYear) || (branch.motherNearby && movedAway);
+    speech.push(withoutMother && branch.setupWithoutMother ? branch.setupWithoutMother : branch.setup);
     next = revealBranchSetup(next);
     return withTurn(next, option.text, speech.filter(Boolean).join("\n\n"), false, false);
   }

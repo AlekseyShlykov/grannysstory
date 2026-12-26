@@ -9,11 +9,11 @@
 | ES | 87 | 66 | 75.86% | 33 | 16 | 60 |
 | JP | 79 | 47 | 59.49% | 44 | 1 | 39 |
 | BR | 0 | 0 | н/д | 0 | 0 | 0 |
-| ZA | 0 | 0 | н/д | 0 | 0 | 0 |
+| ZA | 218 | 188 | 86.24% | 71 | 20 | 81 |
 | CD | 0 | 0 | н/д | 0 | 0 | 0 |
 | EG | 0 | 0 | н/д | 0 | 0 | 0 |
 
-Совместно: 166 событий, 113 с первичными документами, 68.07%.
+Совместно: 384 событий, 301 с первичными документами, 78.39%.
 
 ## Города
 
@@ -30,8 +30,8 @@
 | br-sao-paulo | 0 | 0 | н/д | 0 | 0 | — | registered |
 | br-rio-de-janeiro | 0 | 0 | н/д | 0 | 0 | — | registered |
 | br-salvador | 0 | 0 | н/д | 0 | 0 | — | registered |
-| za-johannesburg | 0 | 0 | н/д | 0 | 0 | — | registered |
-| za-cape-town | 0 | 0 | н/д | 0 | 0 | — | registered |
+| za-johannesburg | 43 | 35 | 81.4% | 7 | 20 | 1900–1919, 1920–1939, 1940–1959, 1960–1979, 1980–1999, 2000–2009, 2010–2020 | supported |
+| za-cape-town | 39 | 33 | 84.62% | 6 | 19 | 1900–1919, 1920–1939, 1940–1959, 1960–1979, 1980–1999, 2000–2009, 2010–2020 | supported |
 | cd-kinshasa | 0 | 0 | н/д | 0 | 0 | — | registered |
 | cd-lubumbashi | 0 | 0 | н/д | 0 | 0 | — | registered |
 | eg-cairo | 0 | 0 | н/д | 0 | 0 | — | registered |
@@ -152,23 +152,23 @@
 
 ### za-johannesburg
 
-Не представлены местными событиями: 1900–1919, 1920–1939, 1940–1959, 1960–1979, 1980–1999, 2000–2009, 2010–2020. Историческая география: not_in_release. Интеграция: not_in_release.
+Не представлены местными событиями: нет. Историческая география: verified. Интеграция: enabled.
 
-Источники местных записей: .
+Источники местных записей: [za_brt](https://www.gov.za/news/speeches/speech-minister-transport-sibusiso-ndebele-official-launch-brt-rea-vaya-system), [za_business](https://www.justice.gov.za/TrC/media/1997/9711/s971111c.htm), [za_csm](https://www.csmonitor.com/1992/0319/19011.html), [za_eb_j](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Johannesburg), [za_hoa_debates](https://www.hansards.org.za/hoa), [za_j20](https://www.sanews.gov.za/node/31130), [za_j21](https://www.sanews.gov.za/south-africa/new-library-opens-sekwati-primary-school), [za_j22](https://www.sanews.gov.za/south-africa/sowetos-first-school-autistic-children-officially-opened), [za_j54](https://www.sanews.gov.za/node/49846), [za_jan57](https://sahistory.org.za/sites/default/files/archive-files3/nav3n1557.pdf), [za_jt](https://sahistory.org.za/article/johannesburg-timeline-1800-1991), [za_mandela_speeches](http://www.mandela.gov.za/mandela_speeches/), [za_moh_johannesburg](https://archive.org/details/b31487865), [za_municipal](https://sahistory.org.za/dated-event/johannesburg-municipal-workers-strike), [za_new_age](https://sahistory.org.za/sites/default/files/archive-files2/nav7n3361.pdf), [za_nov59](https://sahistory.org.za/sites/default/files/archive-files2/nav6n359.pdf), [za_occupation](https://sahistory.org.za/dated-event/lord-roberts-crosses-vaal-river-en-route-pretoria), [za_oct62](https://sahistory.org.za/sites/default/files/archive-files2/nav8n5262.pdf), [za_resettlement_report_1958_1959](https://sahistory.org.za/sites/default/files/archive-files3/rep19600126.037.011.001.pdf), [za_round_table](https://archive.org/details/pub_round-table), [za_sahistory_soweto](https://sahistory.org.za/place/soweto-johannesburg), [za_sep59](https://sahistory.org.za/sites/default/files/archive-files2/nav5n4659.pdf), [za_soweto](https://www.justice.gov.za/TrC/hrvtrans/soweto/montsisi.htm), [za_summit](https://dhs.mpg.gov.za/The_Johannesburg_Declaration.pdf), [za_usphr_1904](https://archive.org/details/jstor-4551816), [za_wits_history](https://www.wits.ac.za/about-wits/history-and-heritage/).
 
-Недоступные документы страны (не все относятся к этому городу): не зафиксированы.
+Недоступные документы страны (не все относятся к этому городу): za_joburg_report_2009_2010, za_statssa_cape_town_2011.
 
-Осталось: Историческая география, недостающие эпохи и местные документы. Повседневные контексты, авторские тексты и полные сравнительные биографии. Публикация страны на GitHub. Для источников без открытой лицензии экспортируется собственный пересказ фактов, без сканов и цитат.
+Осталось: Человеческая редактура чувствительных реплик по D-019 остаётся открытой. Публикация страны на GitHub. Для источников без открытой лицензии экспортируется собственный пересказ фактов, без сканов и цитат.
 
 ### za-cape-town
 
-Не представлены местными событиями: 1900–1919, 1920–1939, 1940–1959, 1960–1979, 1980–1999, 2000–2009, 2010–2020. Историческая география: not_in_release. Интеграция: not_in_release.
+Не представлены местными событиями: нет. Историческая география: verified. Интеграция: enabled.
 
-Источники местных записей: .
+Источники местных записей: [za_c12](https://www.sanews.gov.za/south-africa/dream-come-true-cape-residents), [za_c63](https://www.sanews.gov.za/south-africa/president-inspects-new-train-sets-improve-punctuality-safety), [za_cable](https://sahistory.org.za/dated-event/table-mountain-cableway-one-biggest-tourist-attractions-cape-town-inaugurated), [za_csm](https://www.csmonitor.com/1992/0319/19011.html), [za_ct](https://sahistory.org.za/article/cape-town-timeline-1300-1997), [za_dec57](https://sahistory.org.za/sites/default/files/archive-files3/nav4n957.pdf), [za_district_six_judgment_2019](https://legalbrief.co.za/media/filestore/2019/08/Case_No_LCC54.2018_DISTRICT_SIX_JUDGMENT.pdf), [za_eb_c](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Cape_Town), [za_front](https://sahistory.org.za/sites/default/files/united_democratic_front_national_launch_August_20_1983.pdf), [za_hoa_debates](https://www.hansards.org.za/hoa), [za_hope](https://www.gcis.gov.za/sites/default/files/docs/MDT%20Issue%2020.pdf), [za_khay](https://www.gov.za/news/media-statements/new-khayelitsha-hospital-officially-opened-17-apr-2012), [za_mandela_speeches](http://www.mandela.gov.za/mandela_speeches/), [za_mar62](https://sahistory.org.za/sites/default/files/archive-files2/nav8n2462.pdf), [za_moh_cape_town](https://archive.org/details/b31485649), [za_myciti](https://www.tourismupdate.com/article/myciti-bus-service-launch-applauded), [za_new_age](https://sahistory.org.za/sites/default/files/archive-files2/nav7n3361.pdf), [za_nic](https://sahistory.org.za/archive/68-passive-resistance-1946-1947), [za_nov59](https://sahistory.org.za/sites/default/files/archive-files2/nav6n359.pdf), [za_plague_c](https://hansard.parliament.uk/commons/1901-02-25/debates/0da53210-d910-4b87-92aa-ce37d66aa346/CommonsChamber), [za_round_table](https://archive.org/details/pub_round-table), [za_sep59](https://sahistory.org.za/sites/default/files/archive-files2/nav5n4659.pdf), [za_stadium](https://www.sanews.gov.za/south-africa/ct-2010-stadium-completed-just-time), [za_students](https://sahistory.org.za/dated-event/langa-nyanga-and-gugulethu-students-march-through-cape-town-cbd), [za_time_1967_transplant](https://time.com/archive/6631459/surgery-the-ultimate-operation/), [za_transport_report_2011_2012](https://dotevents.transport.gov.za/Test.TransportWeb/wp-content/uploads/2023/06/2rd_ConsolidatedQuarterReport_2012_13.pdf), [za_trc_c](https://www.justice.gov.za/trc/media/pr/1996/p960418a.htm), [za_water](https://www.sanews.gov.za/node/37579), [za_year10](https://www.gcis.gov.za/sites/default/files/docs/resourcecentre/yearbook/chapter23.pdf).
 
-Недоступные документы страны (не все относятся к этому городу): не зафиксированы.
+Недоступные документы страны (не все относятся к этому городу): za_joburg_report_2009_2010, za_statssa_cape_town_2011.
 
-Осталось: Историческая география, недостающие эпохи и местные документы. Повседневные контексты, авторские тексты и полные сравнительные биографии. Публикация страны на GitHub. Для источников без открытой лицензии экспортируется собственный пересказ фактов, без сканов и цитат.
+Осталось: Человеческая редактура чувствительных реплик по D-019 остаётся открытой. Публикация страны на GitHub. Для источников без открытой лицензии экспортируется собственный пересказ фактов, без сканов и цитат.
 
 ### cd-kinshasa
 
@@ -232,6 +232,8 @@
 - JP: [jp_peace_treaty_pdf_blocked](https://www.mofa.go.jp/mofaj/gaiko/treaty/pdfs/B-S38-P2-795_1.pdf), web no readable text; direct request 403; used modern NDL explanation as secondary
 - JP: [jp_kantei_2020_emergency_missing](https://japan.kantei.go.jp/ongoingtopics/_00018.html), 404; indexed search snippet not treated as read document
 - JP: [jp_soumu_2020_cash_unavailable](https://www.soumu.go.jp/main_content/000685956.pdf), unavailable; separately read contemporary Tokyo Institute of Technology administrative notice
+- ZA: [za_joburg_report_2009_2010](https://joburg.org.za/documents_/Documents/Annual%20Reports/20092010/performance_report.pdf), Вместо PDF пришёл HTML. Прежняя сверка 16.11.2026, здесь использованы другие документы.
+- ZA: [za_statssa_cape_town_2011](https://www.statssa.gov.za/?id=city-of-cape-town-municipality&page_id=1021), HTTP 403. Цифры из поисковой выдачи не импортированы.
 
 ## Сохранение прежних данных и проверки
 

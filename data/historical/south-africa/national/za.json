@@ -1,0 +1,4471 @@
+{
+  "records": [
+    {
+      "id": "za-1900-annexation",
+      "start_date": "1900-09-01",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "constituent",
+      "location_ids": [
+        "za-transvaal-colony"
+      ],
+      "category": "war_conflict",
+      "subcategory": null,
+      "historical_summary": "Британский командующий Робертс объявил о присоединении Южно-Африканской Республики к владениям короны под названием Трансвааль. Управление он временно принял на себя.",
+      "historical_summary_en": "British commander Roberts proclaimed the annexation of the South African Republic to the Crown under the name Transvaal. He assumed provisional control.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": true,
+      "title": "Прокламация об аннексии Трансвааля",
+      "title_en": "Proclamation annexing the Transvaal",
+      "source_ids": [
+        "za_annex"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_annex",
+          "repository": "AngloBoerWar.com, History of the War in South Africa, Appendix 9",
+          "url": "https://www.angloboerwar.com/images/pdf/maurice03-a9.pdf",
+          "title": "Annexation of South African Republic",
+          "record_identifier": "https://www.angloboerwar.com/images/pdf/maurice03-a9.pdf",
+          "document_date": "1900-09-01",
+          "language": "en",
+          "evidence_type": "government_document",
+          "supports": "Британский командующий Робертс объявил о присоединении Южно-Африканской Республики к владениям короны под названием Трансвааль. Управление он временно принял на себя.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "Appendix IX (b), PDF p. 2"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1902-peace",
+      "start_date": "1902-05-31",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "constituent",
+      "location_ids": [
+        "za-transvaal-colony"
+      ],
+      "category": "war_conflict",
+      "subcategory": null,
+      "historical_summary": "По условиям мира бурские силы должны были сложить оружие и признать власть британской короны.",
+      "historical_summary_en": "Under the peace terms the Boer forces were to lay down their arms and recognise British sovereignty.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": true,
+      "title": "Феринихингский мир",
+      "title_en": "Peace of Vereeniging",
+      "source_ids": [
+        "za_peace"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_peace",
+          "repository": "Transvaal Administration via Wikisource",
+          "url": "https://en.wikisource.org/wiki/Peace_of_Vereeniging",
+          "title": "Peace of Vereeniging",
+          "record_identifier": "https://en.wikisource.org/wiki/Peace_of_Vereeniging",
+          "document_date": "1902-05-31",
+          "language": "en",
+          "evidence_type": "legal_publication",
+          "supports": "По условиям мира бурские силы должны были сложить оружие и признать власть британской короны.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "Terms, §§1–4"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1903-customs",
+      "start_date": "1903-03",
+      "end_date": null,
+      "date_precision": "month",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "constituent",
+      "location_ids": [
+        "za-cape-colony",
+        "za-natal-colony",
+        "za-transvaal-colony"
+      ],
+      "category": "local_economy",
+      "subcategory": null,
+      "historical_summary": "В Блумфонтейне представители британских владений на юге Африки согласовали проект таможенной конвенции.",
+      "historical_summary_en": "Representatives of British territories in southern Africa agreed a draft customs convention at Bloemfontein.",
+      "affected_groups": [
+        "consumers"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Переговоры о таможенном союзе",
+      "title_en": "Customs union talks",
+      "source_ids": [
+        "za_customs"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_customs",
+          "repository": "UK Parliament, Hansard",
+          "url": "https://hansard.parliament.uk/lords/1903-06-11/debates/deaf576c-1261-4242-907b-f92ab7b0fc52/SouthAfrica",
+          "title": "South Africa",
+          "record_identifier": "https://hansard.parliament.uk/lords/1903-06-11/debates/deaf576c-1261-4242-907b-f92ab7b0fc52/SouthAfrica",
+          "document_date": "1903-06-11",
+          "language": "en",
+          "evidence_type": "government_document",
+          "supports": "В Блумфонтейне представители британских владений на юге Африки согласовали проект таможенной конвенции.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "House of Lords, South Africa, sole item"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1906-tariff",
+      "start_date": "1906-03",
+      "end_date": null,
+      "date_precision": "month",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "constituent",
+      "location_ids": [
+        "za-cape-colony",
+        "za-natal-colony",
+        "za-transvaal-colony"
+      ],
+      "category": "local_economy",
+      "subcategory": null,
+      "historical_summary": "На конференции в Питермарицбурге представители южноафриканских колоний предварительно согласовали условия таможенного союза.",
+      "historical_summary_en": "At a conference in Pietermaritzburg delegates from the South African colonies provisionally agreed terms for a customs union.",
+      "affected_groups": [
+        "consumers"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Новый проект таможенной конвенции",
+      "title_en": "New draft customs convention",
+      "source_ids": [
+        "za_tariff"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_tariff",
+          "repository": "UK Parliament, Hansard",
+          "url": "https://hansard.parliament.uk/Lords/1906-05-22/debates/b0beb433-0fbf-4727-91de-8188cb25c184/SouthAfrica",
+          "title": "South Africa",
+          "record_identifier": "https://hansard.parliament.uk/Lords/1906-05-22/debates/b0beb433-0fbf-4727-91de-8188cb25c184/SouthAfrica",
+          "document_date": "1906-05-22",
+          "language": "en",
+          "evidence_type": "government_document",
+          "supports": "На конференции в Питермарицбурге представители южноафриканских колоний предварительно согласовали условия таможенного союза.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "House of Lords, South Africa, sole item"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1909-south-africa-act",
+      "start_date": "1909-09-20",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "constituent",
+      "location_ids": [
+        "za-cape-colony",
+        "za-natal-colony",
+        "za-transvaal-colony"
+      ],
+      "category": "political_change",
+      "subcategory": null,
+      "historical_summary": "Британский парламент предусмотрел объединение четырёх колоний. По закону каждая из них должна была стать провинцией Союза.",
+      "historical_summary_en": "The British Parliament provided for the union of four colonies. Each was to become a province of the Union.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Закон об объединении колоний",
+      "title_en": "South Africa Act",
+      "source_ids": [
+        "za_act09"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_act09",
+          "repository": "UK Parliament via Wikisource",
+          "url": "https://en.wikisource.org/wiki/South_Africa_Act%2C_1909",
+          "title": "South Africa Act, 1909",
+          "record_identifier": "https://en.wikisource.org/wiki/South_Africa_Act%2C_1909",
+          "document_date": "1909-09-20",
+          "language": "en",
+          "evidence_type": "legal_publication",
+          "supports": "Британский парламент предусмотрел объединение четырёх колоний. По закону каждая из них должна была стать провинцией Союза.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "Preamble, §§4–6"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1910-union",
+      "start_date": "1910-05-31",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "political_change",
+      "subcategory": null,
+      "historical_summary": "Капская колония, Наталь, Трансвааль и Колония Оранжевой реки объединились под властью одного правительства.",
+      "historical_summary_en": "The Cape Colony, Natal, Transvaal and Orange River Colony were united under one government.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Образование Южно-Африканского Союза",
+      "title_en": "Union of South Africa formed",
+      "source_ids": [
+        "za_union"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_union",
+          "repository": "The London Gazette, No. 28314 via Wikisource",
+          "url": "https://en.wikisource.org/wiki/Proclamation_of_the_Union_of_South_Africa",
+          "title": "Proclamation of the Union of South Africa",
+          "record_identifier": "https://en.wikisource.org/wiki/Proclamation_of_the_Union_of_South_Africa",
+          "document_date": "1909-12-02",
+          "language": "en",
+          "evidence_type": "legal_publication",
+          "supports": "Капская колония, Наталь, Трансвааль и Колония Оранжевой реки объединились под властью одного правительства.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "Royal Proclamation, operative paragraph"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1912-congress",
+      "start_date": "1912",
+      "end_date": null,
+      "date_precision": "year",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "political_change",
+      "subcategory": null,
+      "historical_summary": "В ответ на отстранение чернокожих жителей от власти возникла организация, позднее получившая название Африканского национального конгресса.",
+      "historical_summary_en": "The organisation later known as the African National Congress was founded in response to Black people’s exclusion from power.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Объединение против политического бесправия",
+      "title_en": "Organising against political exclusion",
+      "source_ids": [
+        "za_history"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_history",
+          "repository": "South African Government",
+          "url": "https://www.gov.za/about-sa/history",
+          "title": "History",
+          "record_identifier": "https://www.gov.za/about-sa/history",
+          "document_date": "undated",
+          "language": "en",
+          "evidence_type": "institutional_history",
+          "supports": "В ответ на отстранение чернокожих жителей от власти возникла организация, позднее получившая название Африканского национального конгресса.",
+          "is_primary": false,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "1910 Union and ANC"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "medium",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1913-land",
+      "start_date": "1913-06-19",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "repression",
+      "subcategory": null,
+      "historical_summary": "Власти Союза ограничили сделки между людьми, которых закон разделял по расовому признаку. Вне отведённых территорий африканцам по общему правилу требовалось разрешение генерал-губернатора на покупку или аренду земли у представителей других групп.",
+      "historical_summary_en": "The Union restricted transactions between people it classified by race. Outside designated areas Africans generally needed the Governor-General’s approval to buy or lease land from members of other groups.",
+      "affected_groups": [
+        "agricultural_workers",
+        "rural_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": true,
+      "title": "Ограничения на покупку и аренду земли",
+      "title_en": "Restrictions on land purchases and leases",
+      "source_ids": [
+        "za_land"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_land",
+          "repository": "South African History Online",
+          "url": "https://sahistory.org.za/sites/default/files/leg19130619.028.020.027.pdf",
+          "title": "Natives Land Act, No. 27 of 1913",
+          "record_identifier": "https://sahistory.org.za/sites/default/files/leg19130619.028.020.027.pdf",
+          "document_date": "1913-06-16",
+          "language": "en",
+          "evidence_type": "legal_publication",
+          "supports": "Власти Союза ограничили сделки между людьми, которых закон разделял по расовому признаку. Вне отведённых территорий африканцам по общему правилу требовалось разрешение генерал-губернатора на покупку или аренду земли у представителей других групп.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "pp. 436, 438, §1"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1915-war",
+      "start_date": "1915-07-09",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "war_conflict",
+      "subcategory": null,
+      "historical_summary": "Во время Первой мировой войны германские войска в Юго-Западной Африке сдались войскам Южно-Африканского Союза.",
+      "historical_summary_en": "During the First World War German forces in South West Africa surrendered to Union troops.",
+      "affected_groups": [
+        "soldiers_families"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": true,
+      "title": "Кампания в Юго-Западной Африке",
+      "title_en": "Campaign in South West Africa",
+      "source_ids": [
+        "za_war1"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_war1",
+          "repository": "South African History Online",
+          "url": "https://sahistory.org.za/dated-event/imperial-german-forces-forced-unconditional-surrender-union-south-africa-forces-during",
+          "title": "Imperial German Forces forced to unconditional surrender by Union of South Africa Forces during World War I",
+          "record_identifier": "https://sahistory.org.za/dated-event/imperial-german-forces-forced-unconditional-surrender-union-south-africa-forces-during",
+          "document_date": "2019-08-22",
+          "language": "en",
+          "evidence_type": "institutional_history",
+          "supports": "Во время Первой мировой войны германские войска в Юго-Западной Африке сдались войскам Южно-Африканского Союза.",
+          "is_primary": false,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "9 July 1915, opening paragraph"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "medium",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1919-gold",
+      "start_date": "1919-10",
+      "end_date": null,
+      "date_precision": "month",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "local_economy",
+      "subcategory": null,
+      "historical_summary": "Из-за трудностей с обменом банкнот на золото банки обратились к правительству. В октябре созвали конференцию по этому вопросу.",
+      "historical_summary_en": "Banks approached the government over difficulties in redeeming notes for gold. A conference on the issue took place in October.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Обмен банкнот на золото",
+      "title_en": "Exchanging notes for gold",
+      "source_ids": [
+        "za_bank"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_bank",
+          "repository": "South African Reserve Bank",
+          "url": "https://www.resbank.co.za/en/home/about-us/history",
+          "title": "History",
+          "record_identifier": "https://www.resbank.co.za/en/home/about-us/history",
+          "document_date": "undated",
+          "language": "en",
+          "evidence_type": "institutional_history",
+          "supports": "Из-за трудностей с обменом банкнот на золото банки обратились к правительству. В октябре созвали конференцию по этому вопросу.",
+          "is_primary": false,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "1921, Gold Conference"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "medium",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1921-bank",
+      "start_date": "1921-06-30",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "local_economy",
+      "subcategory": null,
+      "historical_summary": "Южноафриканский резервный банк начал работу.",
+      "historical_summary_en": "The South African Reserve Bank opened for business.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Открытие Резервного банка",
+      "title_en": "Reserve Bank opens",
+      "source_ids": [
+        "za_bank"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_bank",
+          "repository": "South African Reserve Bank",
+          "url": "https://www.resbank.co.za/en/home/about-us/history",
+          "title": "History",
+          "record_identifier": "https://www.resbank.co.za/en/home/about-us/history",
+          "document_date": "undated",
+          "language": "en",
+          "evidence_type": "institutional_history",
+          "supports": "Южноафриканский резервный банк начал работу.",
+          "is_primary": false,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "History, opening"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "medium",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1922-notes",
+      "start_date": "1922-04-19",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "consumer_life",
+      "subcategory": null,
+      "historical_summary": "Резервный банк впервые выпустил в обращение собственные банкноты.",
+      "historical_summary_en": "The Reserve Bank issued its first banknotes to the public.",
+      "affected_groups": [
+        "consumers"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Банкноты Резервного банка",
+      "title_en": "Reserve Bank notes",
+      "source_ids": [
+        "za_bank"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_bank",
+          "repository": "South African Reserve Bank",
+          "url": "https://www.resbank.co.za/en/home/about-us/history",
+          "title": "History",
+          "record_identifier": "https://www.resbank.co.za/en/home/about-us/history",
+          "document_date": "undated",
+          "language": "en",
+          "evidence_type": "institutional_history",
+          "supports": "Резервный банк впервые выпустил в обращение собственные банкноты.",
+          "is_primary": false,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "History, first banknotes"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "medium",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1925-afrikaans",
+      "start_date": "1925-05-22",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "political_change",
+      "subcategory": null,
+      "historical_summary": "В утверждённом законе парламент разъяснил, что упоминания нидерландского языка в акте об образовании Союза включают и африкаанс.",
+      "historical_summary_en": "In the Act as assented to Parliament clarified that references to Dutch in the South Africa Act included Afrikaans.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Официальный статус африкаанс",
+      "title_en": "Official status of Afrikaans",
+      "source_ids": [
+        "za_language"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_language",
+          "repository": "Parliament of South Africa via Wikisource",
+          "url": "https://en.wikisource.org/wiki/Official_Languages_of_the_Union_Act",
+          "title": "Official Languages of the Union Act, 1925",
+          "record_identifier": "https://en.wikisource.org/wiki/Official_Languages_of_the_Union_Act",
+          "document_date": "1925-05-22",
+          "language": "en",
+          "evidence_type": "legal_publication",
+          "supports": "В утверждённом законе парламент разъяснил, что упоминания нидерландского языка в акте об образовании Союза включают и африкаанс.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "Assent, §1"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1928-pensions",
+      "start_date": "1928",
+      "end_date": null,
+      "date_precision": "year",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "social_policy",
+      "subcategory": null,
+      "historical_summary": "Власти ввели пенсии с проверкой нуждаемости только для тех, кого они относили к белым и «цветным». Африканцев и жителей индийского происхождения из этой схемы исключили.",
+      "historical_summary_en": "The authorities introduced means-tested pensions only for people they classified as white or ‘Coloured’. Africans and residents of Indian descent were excluded.",
+      "affected_groups": [
+        "elderly"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Первые социальные пенсии по старости",
+      "title_en": "First social old-age pensions",
+      "source_ids": [
+        "za_hoa_debates",
+        "za_social"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_hoa_debates",
+          "repository": "ZA HANSARDS (Wits and University of Johannesburg)",
+          "url": "https://www.hansards.org.za/hoa/debates/hoa-Vol11-1928-05-22.html",
+          "title": "House of Assembly Debates, 1928-05-22",
+          "record_identifier": "HOA Debates, vol. 11, 1928-05-22",
+          "document_date": "1928-05-22",
+          "language": "en",
+          "evidence_type": "government_document",
+          "supports": "Законопроект принят в третьем чтении; пожилым африканцам пенсии не предусматривались.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "col. 4433–4436, Old Age Pensions Bill, third reading"
+        },
+        {
+          "source_id": "za_social",
+          "repository": "Department of Social Development",
+          "url": "https://www.dsd.gov.za/index.php/documents?catid=73&id=372&m=0&task=download.send",
+          "title": "Social Security Review 2021",
+          "record_identifier": "https://www.dsd.gov.za/index.php/documents?catid=73&id=372&m=0&task=download.send",
+          "document_date": "2021",
+          "language": "en",
+          "evidence_type": "secondary_academic",
+          "supports": "Власти ввели пенсии с проверкой нуждаемости только для тех, кого они относили к белым и «цветным». Африканцев и жителей индийского происхождения из этой схемы исключили.",
+          "is_primary": false,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "PDF p. 14, means-tested pensions and note 1"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1930-votes",
+      "start_date": "1930",
+      "end_date": null,
+      "date_precision": "year",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "women_rights",
+      "subcategory": null,
+      "historical_summary": "Парламент предоставил право голосовать и баллотироваться женщинам с 21 года, которых власти относили к белым. На остальных женщин эта реформа не распространялась.",
+      "historical_summary_en": "Parliament granted women aged 21 and over whom the authorities classified as white the right to vote and stand for election. The reform excluded other women.",
+      "affected_groups": [
+        "women"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Избирательные права белых женщин",
+      "title_en": "White women gain the vote",
+      "source_ids": [
+        "za_hoa_debates",
+        "za_votes"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_hoa_debates",
+          "repository": "ZA HANSARDS (Wits and University of Johannesburg)",
+          "url": "https://www.hansards.org.za/hoa/debates/hoa-Vol14-1930-04-11.html",
+          "title": "House of Assembly Debates, 1930-04-11",
+          "record_identifier": "HOA Debates, vol. 14, 1930-04-11",
+          "document_date": "1930-04-11",
+          "language": "en",
+          "evidence_type": "government_document",
+          "supports": "Законопроект принят в третьем чтении; ограничение европейским происхождением и исключение остальных женщин обсуждается в прениях.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "col. 3054–3132, Women's Enfranchisement Bill, third reading"
+        },
+        {
+          "source_id": "za_votes",
+          "repository": "South African Government",
+          "url": "https://www.gov.za/news/speeches/speech-ms-susan-shabangu-mp-minister-presidency-responsible-women-conference-south",
+          "title": "Speech by Ms Susan Shabangu, MP, Minister in the Presidency responsible for Women, at the conference of the South African Chapter of the International Association of Women Judges: The University of Pretoria",
+          "record_identifier": "https://www.gov.za/news/speeches/speech-ms-susan-shabangu-mp-minister-presidency-responsible-women-conference-south",
+          "document_date": "2014-08-10",
+          "language": "en",
+          "evidence_type": "institutional_history",
+          "supports": "Парламент предоставил право голосовать и баллотироваться женщинам с 21 года, которых власти относили к белым. На остальных женщин эта реформа не распространялась.",
+          "is_primary": false,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "Women’s Enfranchisement Act, historical overview"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1932-sterling",
+      "start_date": "1932-12",
+      "end_date": null,
+      "date_precision": "month",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "local_economy",
+      "subcategory": null,
+      "historical_summary": "Союз отказался от золотого стандарта и привязал свою валюту к фунту стерлингов.",
+      "historical_summary_en": "The Union left the gold standard and linked its currency to sterling.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Отказ от золотого стандарта",
+      "title_en": "Leaving the gold standard",
+      "source_ids": [
+        "za_round_table",
+        "za_bank"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_round_table",
+          "repository": "Internet Archive, Serials in Microfilm",
+          "url": "https://archive.org/details/sim_round-table_1933-06_23_91/page/n212",
+          "title": "The Round Table, June 1933: South Africa",
+          "record_identifier": "Internet Archive sim_round-table_1933-06_23_91, leaf n212",
+          "document_date": "1933-06",
+          "language": "en",
+          "evidence_type": "contemporary_newspaper",
+          "supports": "Правительство внезапно и вынужденно отказалось от золотого стандарта под Рождество 1932 года.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "South Africa, обзор политического положения в январе 1933 года"
+        },
+        {
+          "source_id": "za_bank",
+          "repository": "South African Reserve Bank",
+          "url": "https://www.resbank.co.za/en/home/about-us/history",
+          "title": "History",
+          "record_identifier": "https://www.resbank.co.za/en/home/about-us/history",
+          "document_date": "undated",
+          "language": "en",
+          "evidence_type": "institutional_history",
+          "supports": "Союз отказался от золотого стандарта и привязал свою валюту к фунту стерлингов.",
+          "is_primary": false,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "1932"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1936-blind",
+      "start_date": "1936",
+      "end_date": null,
+      "date_precision": "year",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "social_policy",
+      "subcategory": null,
+      "historical_summary": "Закон предусмотрел материальную помощь незрячим и слабовидящим людям. Власти ограничили её теми, кого они относили к белым и «цветным».",
+      "historical_summary_en": "The law provided financial support for blind and partially sighted people. The authorities restricted it to people they classified as white or ‘Coloured’.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Пособия при утрате зрения",
+      "title_en": "Support for people with sight loss",
+      "source_ids": [
+        "za_social"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_social",
+          "repository": "Department of Social Development",
+          "url": "https://www.dsd.gov.za/index.php/documents?catid=73&id=372&m=0&task=download.send",
+          "title": "Social Security Review 2021",
+          "record_identifier": "https://www.dsd.gov.za/index.php/documents?catid=73&id=372&m=0&task=download.send",
+          "document_date": "2021",
+          "language": "en",
+          "evidence_type": "secondary_academic",
+          "supports": "Закон предусмотрел материальную помощь незрячим и слабовидящим людям. Власти ограничили её теми, кого они относили к белым и «цветным».",
+          "is_primary": false,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "PDF p. 15, Blind Persons Act"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "medium",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1939-war",
+      "start_date": "1939-09-06",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "war_conflict",
+      "subcategory": null,
+      "historical_summary": "Парламент отклонил предложение о нейтралитете. После смены кабинета Союз вступил в войну против Германии.",
+      "historical_summary_en": "Parliament rejected a proposal for neutrality. After a change of government the Union entered the war against Germany.",
+      "affected_groups": [
+        "soldiers_families"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": true,
+      "title": "Вступление во Вторую мировую войну",
+      "title_en": "Entry into the Second World War",
+      "source_ids": [
+        "za_round_table",
+        "za_war2"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_round_table",
+          "repository": "Internet Archive, Serials in Microfilm",
+          "url": "https://archive.org/details/sim_round-table_1939-12_30_117/page/n203",
+          "title": "The Round Table, December 1939, South Africa, Neutrality and National Unity",
+          "record_identifier": "Internet Archive sim_round-table_1939-12_30_117, leaf n203",
+          "document_date": "1939-12",
+          "language": "en",
+          "evidence_type": "contemporary_newspaper",
+          "supports": "Палата собрания 4 сентября 1939 года большинством в 13 голосов решила участвовать в войне против Германии.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "South Africa, I. Neutrality and National Unity"
+        },
+        {
+          "source_id": "za_war2",
+          "repository": "South African History Online",
+          "url": "https://sahistory.org.za/dated-event/sa-joins-world-war-ii",
+          "title": "SA joins World War II",
+          "record_identifier": "https://sahistory.org.za/dated-event/sa-joins-world-war-ii",
+          "document_date": "2019-08-22",
+          "language": "en",
+          "evidence_type": "institutional_history",
+          "supports": "Парламент отклонил предложение о нейтралитете. После смены кабинета Союз вступил в войну против Германии.",
+          "is_primary": false,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "6 September 1939, §§1–2"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1944-pensions",
+      "start_date": "1944",
+      "end_date": null,
+      "date_precision": "year",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "social_policy",
+      "subcategory": null,
+      "historical_summary": "Правительство распространило пенсии по старости на африканцев и жителей индийского происхождения. Для африканцев действовали более строгая проверка нуждаемости и более низкие ставки.",
+      "historical_summary_en": "The government extended old-age pensions to Africans and residents of Indian descent. Africans faced stricter means tests and lower rates.",
+      "affected_groups": [
+        "elderly"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Расширение круга получателей пенсий",
+      "title_en": "Extension of pension eligibility",
+      "source_ids": [
+        "za_hoa_debates",
+        "za_social"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_hoa_debates",
+          "repository": "ZA HANSARDS (Wits and University of Johannesburg)",
+          "url": "https://www.hansards.org.za/hoa/debates/hoa-Vol50-1944-05-29.html",
+          "title": "House of Assembly Debates, 1944-05-29",
+          "record_identifier": "HOA Debates, vol. 50, 1944-05-29",
+          "document_date": "1944-05-29",
+          "language": "en",
+          "evidence_type": "government_document",
+          "supports": "Обсуждение поправки, которая распространяла пенсии по старости на африканцев и жителей индийского происхождения; сельская ставка 10 шиллингов в месяц.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "col. 8445–8462, Pension Laws Amendment Bill, second reading"
+        },
+        {
+          "source_id": "za_social",
+          "repository": "Department of Social Development",
+          "url": "https://www.dsd.gov.za/index.php/documents?catid=73&id=372&m=0&task=download.send",
+          "title": "Social Security Review 2021",
+          "record_identifier": "https://www.dsd.gov.za/index.php/documents?catid=73&id=372&m=0&task=download.send",
+          "document_date": "2021",
+          "language": "en",
+          "evidence_type": "secondary_academic",
+          "supports": "Правительство распространило пенсии по старости на африканцев и жителей индийского происхождения. Для африканцев действовали более строгая проверка нуждаемости и более низкие ставки.",
+          "is_primary": false,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "PDF p. 15, extension of pensions"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1946-insurance",
+      "start_date": "1946",
+      "end_date": null,
+      "date_precision": "year",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "labor",
+      "subcategory": null,
+      "historical_summary": "Приняли новый закон о страховании от безработицы. Работники ряда отраслей по-прежнему оставались за пределами системы.",
+      "historical_summary_en": "A new Unemployment Insurance Act was passed. Workers in several sectors remained outside the scheme.",
+      "affected_groups": [
+        "unemployed"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Страхование от безработицы",
+      "title_en": "Unemployment insurance",
+      "source_ids": [
+        "za_social"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_social",
+          "repository": "Department of Social Development",
+          "url": "https://www.dsd.gov.za/index.php/documents?catid=73&id=372&m=0&task=download.send",
+          "title": "Social Security Review 2021",
+          "record_identifier": "https://www.dsd.gov.za/index.php/documents?catid=73&id=372&m=0&task=download.send",
+          "document_date": "2021",
+          "language": "en",
+          "evidence_type": "secondary_academic",
+          "supports": "Приняли новый закон о страховании от безработицы. Работники ряда отраслей по-прежнему оставались за пределами системы.",
+          "is_primary": false,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "PDF p. 15, Unemployment Insurance Act"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "medium",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1948-government",
+      "start_date": "1948",
+      "end_date": null,
+      "date_precision": "year",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "political_change",
+      "subcategory": null,
+      "historical_summary": "Национальная партия пришла к власти с программой апартеида. Правительство стало усиливать уже существовавшую расовую сегрегацию.",
+      "historical_summary_en": "The National Party came to power on a platform of apartheid. The government intensified existing racial segregation.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": true,
+      "title": "Приход к власти Национальной партии",
+      "title_en": "National Party comes to power",
+      "source_ids": [
+        "za_time_1948",
+        "za_history"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_time_1948",
+          "repository": "TIME",
+          "url": "https://time.com/archive/6791863/south-africa-these-things-happen/",
+          "title": "SOUTH AFRICA: These Things Happen",
+          "record_identifier": "https://time.com/archive/6791863/south-africa-these-things-happen/",
+          "document_date": "1948-06-07",
+          "language": "en",
+          "evidence_type": "contemporary_newspaper",
+          "supports": "Итоги выборов предыдущей недели: 70 мест у националистов, 65 у партии Смэтса; Малану предложили возглавить правительство.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "article, passages on the election result and the Governor General"
+        },
+        {
+          "source_id": "za_history",
+          "repository": "South African Government",
+          "url": "https://www.gov.za/about-sa/history",
+          "title": "History",
+          "record_identifier": "https://www.gov.za/about-sa/history",
+          "document_date": "undated",
+          "language": "en",
+          "evidence_type": "institutional_history",
+          "supports": "Национальная партия пришла к власти с программой апартеида. Правительство стало усиливать уже существовавшую расовую сегрегацию.",
+          "is_primary": false,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "1948, National Party"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1949-prohibition",
+      "start_date": "1949-07-01",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "repression",
+      "subcategory": null,
+      "historical_summary": "Парламент запретил заключать браки между людьми, одного из которых власти относили к «европейцам», а другого к «неевропейцам».",
+      "historical_summary_en": "Parliament prohibited the solemnisation of marriages between people whom the authorities classified respectively as ‘European’ and ‘non-European’.",
+      "affected_groups": [
+        "couples"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": true,
+      "title": "Расовый запрет на заключение брака",
+      "title_en": "Racial prohibition on marriage",
+      "source_ids": [
+        "za_ban"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_ban",
+          "repository": "Parliament of South Africa via Wikisource",
+          "url": "https://en.wikisource.org/wiki/Prohibition_of_Mixed_Marriages_Act%2C_1949",
+          "title": "Prohibition of Mixed Marriages Act, 1949",
+          "record_identifier": "https://en.wikisource.org/wiki/Prohibition_of_Mixed_Marriages_Act%2C_1949",
+          "document_date": "1949-07-01",
+          "language": "en",
+          "evidence_type": "legal_publication",
+          "supports": "Парламент запретил заключать браки между людьми, одного из которых власти относили к «европейцам», а другого к «неевропейцам».",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "Assent, §1(1)"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1950-population-registration-assent",
+      "title": "Закон о расовой регистрации населения",
+      "title_en": "Population Registration Act assented to",
+      "title_original": "Population Registration Act, 1950",
+      "start_date": "1950-06-22",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "repression",
+      "subcategory": null,
+      "historical_summary": "Закон обязал чиновников относить жителей к одной из трёх расовых категорий, обозначенных в исходном тексте как «white», «coloured» и «native». Для двух последних власти предусматривали дальнейшее деление на группы.",
+      "historical_summary_en": "The Act required officials to assign residents to one of three racial categories termed “white”, “coloured” and “native” in the original text. The authorities provided for further subdivisions of the latter two.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": true,
+      "source_ids": [
+        "za_population_registration_original_1950"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_population_registration_original_1950",
+          "url": "https://sahistory.org.za/sites/default/files/archive-files2/leg19500707.028.020.030.pdf",
+          "title": "Population Registration Act, 1950",
+          "record_identifier": "Act 30/1950",
+          "repository": "Parliament of the Union of South Africa; copy held by South African History Online",
+          "document_date": "1950-06-22",
+          "language": "en",
+          "evidence_type": "legal_publication",
+          "supports": "Закон обязал чиновников относить жителей к одной из трёх расовых категорий, обозначенных в исходном тексте как «white», «coloured» и «native». Для двух последних власти предусматривали дальнейшее деление на группы.",
+          "is_primary": true,
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Открытая лицензия не установлена. В игре только собственный пересказ фактов; сканы, фото, цитаты и персональные данные не воспроизводятся.",
+          "access_conditions": "Документ открыт и прочитан; без обхода ограничений. Способ доступа и прочитанные разделы указаны в реестре источников.",
+          "locator": "Statutes pp.275–289; sections 1,5,7,13",
+          "claim_coverage": "direct"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1950-group-areas-assent",
+      "title": "Закон о разделении районов по расовым категориям",
+      "title_en": "Group Areas Act assented to",
+      "title_original": "Group Areas Act, 1950",
+      "start_date": "1950-06-24",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "repression",
+      "subcategory": null,
+      "historical_summary": "Закон позволил властям выделять районы для проживания или владения недвижимостью по навязанной государством расовой классификации. Границы районов и сроки ограничений устанавливались отдельными прокламациями.",
+      "historical_summary_en": "The Act enabled the authorities to reserve areas for occupation or property ownership according to state-imposed racial classifications. Separate proclamations set the boundaries and dates of restrictions.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": true,
+      "source_ids": [
+        "za_group_areas_original_1950"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_group_areas_original_1950",
+          "url": "https://www.saha.org.za/downloadfile.php?path=virtex/tut_chp05_groupareasact_1950.pdf",
+          "title": "Group Areas Act, 1950",
+          "record_identifier": "SAHA D05.01.05 / TUT_Chp05_GroupAreasAct_1950; Act 41/1950",
+          "repository": "South African History Archive / Digital Innovation South Africa",
+          "document_date": "1950-06-24",
+          "language": "en",
+          "evidence_type": "legal_publication",
+          "supports": "Закон позволил властям выделять районы для проживания или владения недвижимостью по навязанной государством расовой классификации. Границы районов и сроки ограничений устанавливались отдельными прокламациями.",
+          "is_primary": true,
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Открытая лицензия не установлена. В игре только собственный пересказ фактов; сканы, фото, цитаты и персональные данные не воспроизводятся.",
+          "access_conditions": "Документ открыт и прочитан; без обхода ограничений. Способ доступа и прочитанные разделы указаны в реестре источников.",
+          "locator": "Printed pp.407–415; sections 1–3",
+          "claim_coverage": "direct"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1952-passes",
+      "start_date": "1952-06-28",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "repression",
+      "subcategory": null,
+      "historical_summary": "Несмотря на название закона об отмене пропусков, власти ввели учётные книжки. Министр мог через официальное извещение обязать указанные в нём группы чернокожих жителей с 16 лет в определённой местности явиться за книжкой.",
+      "historical_summary_en": "Despite the Act’s reference to abolishing passes, the authorities introduced reference books. By official notice the minister could require specified groups of Black residents aged 16 and over in a defined area to report for a book.",
+      "affected_groups": [
+        "black_africans_aged_16_and_over"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": true,
+      "title": "Новые документы для контроля передвижения",
+      "title_en": "New documents for movement controls",
+      "source_ids": [
+        "za_passes"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_passes",
+          "repository": "South African History Online",
+          "url": "https://sahistory.org.za/sites/default/files/archive-files/leg19520711.028.020.067.pdf",
+          "title": "Natives (Abolition of Passes and Co-ordination of Documents) Act, No. 67 of 1952",
+          "record_identifier": "https://sahistory.org.za/sites/default/files/archive-files/leg19520711.028.020.067.pdf",
+          "document_date": "1952-06-28",
+          "language": "en",
+          "evidence_type": "legal_publication",
+          "supports": "Несмотря на название закона об отмене пропусков, власти ввели учётные книжки. Министр мог через официальное извещение обязать указанные в нём группы чернокожих жителей с 16 лет в определённой местности явиться за книжкой.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "pp. 1013, 1017, §§1–2, 4–5"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1953-schools",
+      "start_date": "1953-10-05",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "repression",
+      "subcategory": null,
+      "historical_summary": "Закон предусматривал передачу правительству Союза контроля над образованием чернокожих африканцев, прежде находившимся в ведении провинций. Его определение образования исключало высшую школу.",
+      "historical_summary_en": "The Act provided for control of Black African education to pass from the provinces to the Union government. Its definition of education excluded higher education.",
+      "affected_groups": [
+        "school_pupils",
+        "teachers"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": true,
+      "title": "Школы под контролем правительства апартеида",
+      "title_en": "Schooling under apartheid government control",
+      "source_ids": [
+        "za_apartheid_school"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_apartheid_school",
+          "repository": "South African History Online",
+          "url": "https://sahistory.org.za/sites/default/files/archive-files2/leg19531009.028.020.047.pdf",
+          "title": "Bantu Education Act 47 of 1953",
+          "record_identifier": "https://sahistory.org.za/sites/default/files/archive-files2/leg19531009.028.020.047.pdf",
+          "document_date": "1953-10-05",
+          "language": "en",
+          "evidence_type": "legal_publication",
+          "supports": "Закон предусматривал передачу правительству Союза контроля над образованием чернокожих африканцев, прежде находившимся в ведении провинций. Его определение образования исключало высшую школу.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "p. 258, §§1–2"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1956-funds",
+      "start_date": "1956-05-11",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "social_policy",
+      "subcategory": null,
+      "historical_summary": "Опубликован закон о регистрации, работе и закрытии пенсионных фондов. В нём речь шла в том числе о фондах, связанных с профессией участников.",
+      "historical_summary_en": "An Act on registering, regulating and dissolving pension funds was published. It covered occupational funds among others.",
+      "affected_groups": [
+        "pensioners"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Регистрация пенсионных фондов",
+      "title_en": "Registration of pension funds",
+      "source_ids": [
+        "za_pension"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_pension",
+          "repository": "South African Government",
+          "url": "https://www.gov.za/sites/default/files/gcis_document/201505/act-24-1956_0.pdf",
+          "title": "Pension Funds Act 24 of 1956",
+          "record_identifier": "https://www.gov.za/sites/default/files/gcis_document/201505/act-24-1956_0.pdf",
+          "document_date": "1956-05-11",
+          "language": "en",
+          "evidence_type": "legal_publication",
+          "supports": "Опубликован закон о регистрации, работе и закрытии пенсионных фондов. В нём речь шла в том числе о фондах, связанных с профессией участников.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "Union Gazette p. 5, title and §1"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1959-potatoes",
+      "start_date": "1959-08-31",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "labor",
+      "subcategory": null,
+      "historical_summary": "Исполком Африканского национального конгресса объявил о завершении во всех провинциях бойкота картофеля. Покупатели отказывались от него в знак протеста против условий труда на фермах Трансвааля.",
+      "historical_summary_en": "The African National Congress executive announced the end of the potato boycott in all provinces. Shoppers had been refusing to buy potatoes in protest against labour conditions on Transvaal farms.",
+      "affected_groups": [
+        "consumers",
+        "farm_workers"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Завершение бойкота картофеля",
+      "title_en": "End of the potato boycott",
+      "source_ids": [
+        "za_sep59"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_sep59",
+          "repository": "New Age, South African History Online",
+          "url": "https://sahistory.org.za/sites/default/files/archive-files2/nav5n4659.pdf",
+          "title": "New Age, 3 September 1959",
+          "record_identifier": "https://sahistory.org.za/sites/default/files/archive-files2/nav5n4659.pdf",
+          "document_date": "1959-09-03",
+          "language": "en",
+          "evidence_type": "contemporary_newspaper",
+          "supports": "Исполком Африканского национального конгресса объявил о завершении во всех провинциях бойкота картофеля. Покупатели отказывались от него в знак протеста против условий труда на фермах Трансвааля.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "p. 1, Potato Boycott Is Over"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1961-rand",
+      "start_date": "1961-02-14",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "consumer_life",
+      "subcategory": null,
+      "historical_summary": "В Южно-Африканском Союзе ввели новую денежную единицу, ранд.",
+      "historical_summary_en": "The Union of South Africa introduced a new currency, the rand.",
+      "affected_groups": [
+        "consumers"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Введение ранда",
+      "title_en": "Introduction of the rand",
+      "source_ids": [
+        "za_hoa_debates",
+        "za_bank"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_hoa_debates",
+          "repository": "ZA HANSARDS (Wits and University of Johannesburg)",
+          "url": "https://www.hansards.org.za/hoa/debates/hoa-Vol106-1961-02-14.html",
+          "title": "House of Assembly Debates, 1961-02-14",
+          "record_identifier": "HOA Debates, vol. 106, 1961-02-14",
+          "document_date": "1961-02-14",
+          "language": "en",
+          "evidence_type": "government_document",
+          "supports": "14 февраля 1961 года названо первым днём десятичной системы; прежние деньги оставались в обращении.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "col. 1263–1264, 1269–1270, Explanation of Currency Change; Part Appropriation Bill"
+        },
+        {
+          "source_id": "za_bank",
+          "repository": "South African Reserve Bank",
+          "url": "https://www.resbank.co.za/en/home/about-us/history",
+          "title": "History",
+          "record_identifier": "https://www.resbank.co.za/en/home/about-us/history",
+          "document_date": "undated",
+          "language": "en",
+          "evidence_type": "institutional_history",
+          "supports": "В Южно-Африканском Союзе ввели новую денежную единицу, ранд.",
+          "is_primary": false,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "1961"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1961-republic",
+      "start_date": "1961-05-31",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "political_change",
+      "subcategory": null,
+      "historical_summary": "Южно-Африканский Союз стал Южно-Африканской Республикой. Четыре провинции сохранились.",
+      "historical_summary_en": "The Union of South Africa became the Republic of South Africa. The four provinces remained.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Провозглашение республики",
+      "title_en": "South Africa becomes a republic",
+      "source_ids": [
+        "za_act61"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_act61",
+          "repository": "Parliament of South Africa via Wikisource",
+          "url": "https://en.wikisource.org/wiki/Republic_of_South_Africa_Constitution_Act%2C_1961/Unamended",
+          "title": "Republic of South Africa Constitution Act, 1961",
+          "record_identifier": "https://en.wikisource.org/wiki/Republic_of_South_Africa_Constitution_Act%2C_1961/Unamended",
+          "document_date": "1961",
+          "language": "en",
+          "evidence_type": "legal_publication",
+          "supports": "Южно-Африканский Союз стал Южно-Африканской Республикой. Четыре провинции сохранились.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "§§1, 121"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1965-medicines",
+      "start_date": "1965-07-07",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "healthcare",
+      "subcategory": null,
+      "historical_summary": "Опубликован закон о регистрации лекарственных средств для людей и создании совета по контролю за ними.",
+      "historical_summary_en": "An Act providing for the registration of medicines for human use and establishing a control council was published.",
+      "affected_groups": [
+        "medical_workers",
+        "consumers"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Регистрация лекарств",
+      "title_en": "Registration of medicines",
+      "source_ids": [
+        "za_drugs"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_drugs",
+          "repository": "South African Government",
+          "url": "https://www.gov.za/sites/default/files/gcis_document/201505/act-101-1965.pdf",
+          "title": "Drugs Control Act, 1965",
+          "record_identifier": "https://www.gov.za/sites/default/files/gcis_document/201505/act-101-1965.pdf",
+          "document_date": "1965-07-07",
+          "language": "en",
+          "evidence_type": "legal_publication",
+          "supports": "Опубликован закон о регистрации лекарственных средств для людей и создании совета по контролю за ними.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "Gazette 1171, p. 68"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1974-professions",
+      "start_date": "1974-10-16",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "healthcare",
+      "subcategory": null,
+      "historical_summary": "Опубликован закон об обучении и регистрации врачей и стоматологов. Он также предусматривал надзор за подготовкой и регистрацией психологов.",
+      "historical_summary_en": "A law on training and registering doctors and dentists was published. It also provided for oversight of the training and registration of psychologists.",
+      "affected_groups": [
+        "medical_workers"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Подготовка медицинских работников",
+      "title_en": "Training of health professionals",
+      "source_ids": [
+        "za_medics"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_medics",
+          "repository": "South African Government",
+          "url": "https://www.gov.za/sites/default/files/gcis_document/201505/act-56-1974.pdf",
+          "title": "Medical, Dental and Supplementary Health Service Professions Act, 1974",
+          "record_identifier": "https://www.gov.za/sites/default/files/gcis_document/201505/act-56-1974.pdf",
+          "document_date": "1974-10-16",
+          "language": "en",
+          "evidence_type": "legal_publication",
+          "supports": "Опубликован закон об обучении и регистрации врачей и стоматологов. Он также предусматривал надзор за подготовкой и регистрацией психологов.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "Gazette 4445 p. 3, long title"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1976-television",
+      "start_date": "1976-01-05",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "media_communication",
+      "subcategory": null,
+      "historical_summary": "После пробных передач 1975 года SABC с 5 января 1976 года начала регулярное телевещание на одном канале. Передачи шли 37 часов в неделю на африкаанс и английском.",
+      "historical_summary_en": "After test broadcasts in 1975, SABC began a regular television service on one channel on 5 January 1976. Programmes ran for 37 hours a week in Afrikaans and English.",
+      "affected_groups": [
+        "television_owners"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Ежедневные телепередачи",
+      "title_en": "Daily television broadcasts",
+      "source_ids": [
+        "za_hoa_debates",
+        "za_tv"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_hoa_debates",
+          "repository": "ZA HANSARDS (Wits and University of Johannesburg)",
+          "url": "https://www.hansards.org.za/hoa/debates/hoa-Vol61-1976-03-30.html",
+          "title": "House of Assembly Debates, 1976-03-30",
+          "record_identifier": "HOA Debates, vol. 61, 1976-03-30",
+          "document_date": "1976-03-30",
+          "language": "en",
+          "evidence_type": "government_document",
+          "supports": "«5 января этого года» началось вещание на одном канале, 37 часов в неделю на африкаанс и английском.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "col. 4185–4188, Broadcasting Bill, the Minister of National Education"
+        },
+        {
+          "source_id": "za_tv",
+          "repository": "South African History Online",
+          "url": "https://sahistory.org.za/dated-event/start-daily-television-transmissions",
+          "title": "Start of daily television transmissions",
+          "record_identifier": "https://sahistory.org.za/dated-event/start-daily-television-transmissions",
+          "document_date": "2019-09-30",
+          "language": "en",
+          "evidence_type": "institutional_history",
+          "supports": "После пробных передач SABC начала ежедневное телевещание на одном канале.",
+          "is_primary": false,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "E-0012252, opening"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1979-divorce",
+      "start_date": "1979-06-08",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "family_law",
+      "subcategory": null,
+      "historical_summary": "Утверждённый закон о разводе предусмотрел, что суд может расторгнуть брак, если установит его непоправимый распад.",
+      "historical_summary_en": "The Divorce Act as assented to allowed a court to dissolve a marriage if it established irretrievable breakdown.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Основания для развода",
+      "title_en": "Grounds for divorce",
+      "source_ids": [
+        "za_divorce"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_divorce",
+          "repository": "South African Government",
+          "url": "https://www.gov.za/sites/default/files/gcis_document/201503/act-70-1979.pdf",
+          "title": "Divorce Act, 1979",
+          "record_identifier": "https://www.gov.za/sites/default/files/gcis_document/201503/act-70-1979.pdf",
+          "document_date": "1979-06-08",
+          "language": "en",
+          "evidence_type": "legal_publication",
+          "supports": "Утверждённый закон о разводе предусмотрел, что суд может расторгнуть брак, если установит его непоправимый распад.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "Assent, §§3–4"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1983-chambers",
+      "start_date": "1983",
+      "end_date": null,
+      "date_precision": "year",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "political_change",
+      "subcategory": null,
+      "historical_summary": "Конституция 1983 года предусмотрела отдельные палаты для тех, кого режим относил к белым, «цветным» и индийцам. Чернокожее африканское большинство осталось без представительства в этих палатах.",
+      "historical_summary_en": "The 1983 Constitution provided for separate houses for people the regime classified as white, ‘Coloured’ and Indian. The Black African majority had no representation in these houses.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": true,
+      "title": "Трёхпалатный парламент",
+      "title_en": "Tricameral parliament",
+      "source_ids": [
+        "za_tricameral"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_tricameral",
+          "repository": "Parliament of South Africa via Wikisource",
+          "url": "https://en.wikisource.org/wiki/Republic_of_South_Africa_Constitution_Act%2C_1983/Unamended",
+          "title": "Republic of South Africa Constitution Act, 1983",
+          "record_identifier": "https://en.wikisource.org/wiki/Republic_of_South_Africa_Constitution_Act%2C_1983/Unamended",
+          "document_date": "1983",
+          "language": "en",
+          "evidence_type": "legal_publication",
+          "supports": "Конституция 1983 года предусмотрела отдельные палаты для тех, кого режим относил к белым, «цветным» и индийцам. Чернокожее африканское большинство осталось без представительства в этих палатах.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "§§37, 41–43, definition of population group"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1984-property",
+      "start_date": "1984-07-25",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "family_law",
+      "subcategory": null,
+      "historical_summary": "Опубликован закон об участии супругов в приросте имущества друг друга. Для подпадающих под него новых браков с раздельной собственностью этот порядок можно было исключить брачным договором.",
+      "historical_summary_en": "An Act providing for spouses to share in the growth of each other’s estates was published. For new marriages out of community of property covered by the Act, couples could opt out by antenuptial contract.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Имущество супругов",
+      "title_en": "Spouses’ property",
+      "source_ids": [
+        "za_property"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_property",
+          "repository": "South African Government",
+          "url": "https://www.gov.za/sites/default/files/gcis_document/201503/act-88-1984.pdf",
+          "title": "Matrimonial Property Act, 1984",
+          "record_identifier": "https://www.gov.za/sites/default/files/gcis_document/201503/act-88-1984.pdf",
+          "document_date": "1984-07-25",
+          "language": "en",
+          "evidence_type": "legal_publication",
+          "supports": "Опубликован закон об участии супругов в приросте имущества друг друга. Для подпадающих под него новых браков с раздельной собственностью этот порядок можно было исключить брачным договором.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "Gazette 9322, p. 3, §§2–3"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1985-repeal",
+      "start_date": "1985",
+      "end_date": null,
+      "date_precision": "year",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "family_law",
+      "subcategory": null,
+      "historical_summary": "Парламент отменил закон 1949 года о запрете браков между людьми из разных предписанных им категорий. Для некоторых ранее не признанных браков предусмотрели процедуру обращения в ведомство внутренних дел.",
+      "historical_summary_en": "Parliament repealed the 1949 ban on marriages across the racial divide it had prescribed. For some previously unrecognised marriages the law provided a procedure for applying to Home Affairs.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Отмена расового запрета на брак",
+      "title_en": "Racial marriage ban repealed",
+      "source_ids": [
+        "za_revoke"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_revoke",
+          "repository": "Government Gazette via Wikisource",
+          "url": "https://en.wikisource.org/wiki/Page%3AImmorality_and_Prohibition_of_Mixed_Marriages_Amendment_Act_1985.djvu/3",
+          "title": "Immorality and Prohibition of Mixed Marriages Amendment Act, 1985",
+          "record_identifier": "https://en.wikisource.org/wiki/Page%3AImmorality_and_Prohibition_of_Mixed_Marriages_Amendment_Act_1985.djvu/3",
+          "document_date": "1985",
+          "language": "en",
+          "evidence_type": "legal_publication",
+          "supports": "Парламент отменил закон 1949 года о запрете браков между людьми из разных предписанных им категорий. Для некоторых ранее не признанных браков предусмотрели процедуру обращения в ведомство внутренних дел.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "Gazette scan p. 3, §7"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1986-influx",
+      "start_date": "1986-06-27",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "migration",
+      "subcategory": null,
+      "historical_summary": "Опубликован закон об отмене норм, которыми власти ограничивали переезд чернокожих жителей. В том же законе сохранились меры контроля за заселением земли без разрешения.",
+      "historical_summary_en": "An Act was published repealing laws that restricted the movement of Black residents. The Act also provided for controls on unauthorised settlement.",
+      "affected_groups": [
+        "migrants"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Отмена контроля за притоком населения",
+      "title_en": "Abolition of influx control",
+      "source_ids": [
+        "za_influx",
+        "za_csm"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_influx",
+          "repository": "South African Government",
+          "url": "https://www.gov.za/sites/default/files/gcis_document/201503/act-68-1986.pdf",
+          "title": "Abolition of Influx Control Act, 1986",
+          "record_identifier": "https://www.gov.za/sites/default/files/gcis_document/201503/act-68-1986.pdf",
+          "document_date": "1986-06-27",
+          "language": "en",
+          "evidence_type": "legal_publication",
+          "supports": "Опубликован закон об отмене норм, которыми власти ограничивали переезд чернокожих жителей. В том же законе сохранились меры контроля за заселением земли без разрешения.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "Gazette 10317, pp. 1, 3, long title"
+        },
+        {
+          "source_id": "za_csm",
+          "repository": "The Christian Science Monitor",
+          "url": "https://www.csmonitor.com/1986/0424/opass-f.html",
+          "title": "End to S. Africa `pass laws' tests climate for black-white dialogue",
+          "record_identifier": "https://www.csmonitor.com/1986/0424/opass-f.html",
+          "document_date": "1986-04-24",
+          "language": "en",
+          "evidence_type": "contemporary_newspaper",
+          "supports": "С 23 апреля 1986 года прекращены аресты за нарушение пропускных правил, книжку больше не нужно носить с собой.",
+          "is_primary": true,
+          "claim_coverage": "partial",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "whole article"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1990-unban",
+      "start_date": "1990-02-02",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "political_change",
+      "subcategory": null,
+      "historical_summary": "В парламенте президент объявил об отмене запрета на Африканский национальный конгресс, Панафриканский конгресс и Южно-Африканскую коммунистическую партию.",
+      "historical_summary_en": "In Parliament the president announced the lifting of the ban on the African National Congress, the Pan Africanist Congress and the South African Communist Party.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Снятие запрета на оппозиционные организации",
+      "title_en": "Ban on opposition organisations lifted",
+      "source_ids": [
+        "za_speech"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_speech",
+          "repository": "South African Government",
+          "url": "https://www.gov.za/news/address-state-president-mr-fw-de-klerk-dms-opening-second-session-ninth-parliament-republic",
+          "title": "ADDRESS BY THE STATE PRESIDENT, MR FW DE KLERK, DMS, AT THE OPENING OF THE SECOND SESSION OF THE NINTH PARLIAMENT OF THE REPUBLIC OF SOUTH AFRICA, CAPE TOWN, 2 FEBRUARY 1990",
+          "record_identifier": "https://www.gov.za/news/address-state-president-mr-fw-de-klerk-dms-opening-second-session-ninth-parliament-republic",
+          "document_date": "1990-02-02",
+          "language": "en",
+          "evidence_type": "government_document",
+          "supports": "В парламенте президент объявил об отмене запрета на Африканский национальный конгресс, Панафриканский конгресс и Южно-Африканскую коммунистическую партию.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "Announcement on the prohibition of political organisations"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1991-land",
+      "start_date": "1991-06-27",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "housing_urban",
+      "subcategory": null,
+      "historical_summary": "Утверждённый закон предусматривал отмену закона о раздельных районах 1966 года и поправок к нему. Ранее выселенным семьям это само по себе не возвращало жильё.",
+      "historical_summary_en": "The Act as assented to provided for repeal of the 1966 Group Areas Act and its amendments. This did not itself restore homes to displaced families.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Отмена закона о раздельных районах",
+      "title_en": "Group Areas Act repealed",
+      "source_ids": [
+        "za_repeal"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_repeal",
+          "repository": "South African Government",
+          "url": "https://www.gov.za/sites/default/files/gcis_document/201409/a108-1991ocr.pdf",
+          "title": "Abolition of Racially Based Land Measures Act, 1991",
+          "record_identifier": "https://www.gov.za/sites/default/files/gcis_document/201409/a108-1991ocr.pdf",
+          "document_date": "1991-06-27",
+          "language": "en",
+          "evidence_type": "legal_publication",
+          "supports": "Утверждённый закон предусматривал отмену закона о раздельных районах 1966 года и поправок к нему. Ранее выселенным семьям это само по себе не возвращало жильё.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "Assent, §48(1), PDF p. 13"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1991-registration-repeal",
+      "title": "Отмена закона о расовой регистрации",
+      "title_en": "Repeal of the Population Registration Act",
+      "title_original": "Population Registration Act Repeal Act, 1991",
+      "start_date": "1991-06-28",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "political_change",
+      "subcategory": null,
+      "historical_summary": "Опубликован закон об отмене расовой регистрации по закону 1950 года. Переходная оговорка временно сохраняла существовавший реестр населения.",
+      "historical_summary_en": "The repeal of the 1950 Population Registration Act was published. A transitional provision temporarily preserved the existing population register.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "source_ids": [
+        "za_registration_repeal_1991"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_registration_repeal_1991",
+          "url": "https://www.gov.za/sites/default/files/gcis_document/201505/act-114-1991.pdf",
+          "title": "Population Registration Act Repeal Act, 1991",
+          "record_identifier": "Act 114/1991; Gazette 13342",
+          "repository": "Government Gazette / Government of South Africa",
+          "document_date": "1991-06-27",
+          "language": "en",
+          "evidence_type": "legal_publication",
+          "supports": "Опубликован закон об отмене расовой регистрации по закону 1950 года. Переходная оговорка временно сохраняла существовавший реестр населения.",
+          "is_primary": true,
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Открытая лицензия не установлена. В игре только собственный пересказ фактов; сканы, фото, цитаты и персональные данные не воспроизводятся.",
+          "access_conditions": "Документ открыт и прочитан; без обхода ограничений. Способ доступа и прочитанные разделы указаны в реестре источников.",
+          "locator": "Gazette 28.06.1991, p.2 section 1; Schedule I",
+          "claim_coverage": "direct"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1994-elections",
+      "start_date": "1994-04",
+      "end_date": null,
+      "date_precision": "month",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "political_change",
+      "subcategory": null,
+      "historical_summary": "Впервые к демократическим выборам допустили граждан всех расовых групп. Большинство получил Африканский национальный конгресс, правительство национального единства возглавил Нельсон Мандела.",
+      "historical_summary_en": "For the first time citizens of all racial groups could participate in democratic elections. The African National Congress won a majority and Nelson Mandela headed a government of national unity.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Первые демократические выборы",
+      "title_en": "First democratic elections",
+      "source_ids": [
+        "za_csm",
+        "za_history",
+        "za_election"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_csm",
+          "repository": "The Christian Science Monitor",
+          "url": "https://www.csmonitor.com/1994/0428/28011.html",
+          "title": "South African Voters Overwhelm Polling Stations; Hours Extended",
+          "record_identifier": "https://www.csmonitor.com/1994/0428/28011.html",
+          "document_date": "1994-04-28",
+          "language": "en",
+          "evidence_type": "contemporary_newspaper",
+          "supports": "Голосование 27 апреля, выходной день, очереди избирателей разных групп, продление часов; около 16 миллионов чернокожих избирателей ожидались за дни голосования.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "paragraphs 1–5, 10, 14"
+        },
+        {
+          "source_id": "za_history",
+          "repository": "South African Government",
+          "url": "https://www.gov.za/about-sa/history",
+          "title": "History",
+          "record_identifier": "https://www.gov.za/about-sa/history",
+          "document_date": "undated",
+          "language": "en",
+          "evidence_type": "institutional_history",
+          "supports": "Впервые к демократическим выборам допустили граждан всех расовых групп. Большинство получил Африканский национальный конгресс, правительство национального единства возглавил Нельсон Мандела.",
+          "is_primary": false,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "Democratic government, first paragraph"
+        },
+        {
+          "source_id": "za_election",
+          "repository": "Department of Justice",
+          "url": "https://www.justice.gov.za/constitution/docs/30thAnniversary.html",
+          "title": "30th Anniversary of Freedom and Democracy, 2024",
+          "record_identifier": "https://www.justice.gov.za/constitution/docs/30thAnniversary.html",
+          "document_date": "2024",
+          "language": "en",
+          "evidence_type": "institutional_history",
+          "supports": "Первые демократические выборы в апреле 1994 года.",
+          "is_primary": false,
+          "claim_coverage": "partial",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "Opening paragraph"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1994-interim-constitution",
+      "title": "Временная Конституция демократического перехода",
+      "title_en": "The interim Constitution takes effect",
+      "title_original": "Constitution of the Republic of South Africa, Act 200 of 1993",
+      "start_date": "1994-04-27",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "political_change",
+      "subcategory": null,
+      "historical_summary": "Вступила в силу временная Конституция, закреплявшая равенство граждан и новую провинциальную структуру.",
+      "historical_summary_en": "The interim Constitution took effect with provisions for equality and a new provincial structure.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "source_ids": [
+        "za_interim_constitution_1993"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_interim_constitution_1993",
+          "url": "https://www.justice.gov.za/trc/legal/sacon93.htm",
+          "title": "Constitution of the Republic of South Africa, Act 200 of 1993",
+          "record_identifier": "https://www.justice.gov.za/trc/legal/sacon93.htm",
+          "document_date": "1994-01-25",
+          "language": "en",
+          "evidence_type": "legal_publication",
+          "supports": "Interim Constitution: equality provisions, nine provinces and commencement on 27 April 1994.",
+          "is_primary": true,
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Открытая лицензия не установлена. В игре только собственный пересказ фактов; сканы, фото, цитаты и персональные данные не воспроизводятся.",
+          "access_conditions": "Документ открыт и прочитан в веб-инструменте; без обхода ограничений.",
+          "locator": "Commencement note, §§8, 124, Schedule 1",
+          "repository": "Department of Justice and Constitutional Development, South Africa",
+          "claim_coverage": "direct"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1995-holidays",
+      "start_date": "1995-01-01",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "everyday_life",
+      "subcategory": null,
+      "historical_summary": "Вступил в силу новый календарь государственных праздников. В него вошли День свободы 27 апреля и День молодёжи 16 июня.",
+      "historical_summary_en": "A new public holiday calendar took effect. It included Freedom Day on 27 April and Youth Day on 16 June.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Новый календарь праздников",
+      "title_en": "New public holiday calendar",
+      "source_ids": [
+        "za_holidays"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_holidays",
+          "repository": "Government Gazette",
+          "url": "https://www.gov.za/sites/default/files/gcis_document/201409/act36of1994.pdf",
+          "title": "Public Holidays Act 36 of 1994",
+          "record_identifier": "https://www.gov.za/sites/default/files/gcis_document/201409/act36of1994.pdf",
+          "document_date": "1994-12-07",
+          "language": "en",
+          "evidence_type": "legal_publication",
+          "supports": "Вступил в силу новый календарь государственных праздников. В него вошли День свободы 27 апреля и День молодёжи 16 июня.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "§§2, 6, Schedule 1"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1996-schools",
+      "start_date": "1996",
+      "end_date": null,
+      "date_precision": "year",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "education",
+      "subcategory": null,
+      "historical_summary": "Закон о школах установил обязательное обучение с учебного года, когда ребёнку исполняется семь лет. Общий срок заканчивался в год пятнадцатилетия или в девятом классе, смотря что наступало раньше.",
+      "historical_summary_en": "The Schools Act provided for compulsory attendance from the school year in which a child turned seven. The general requirement ended in the year they turned fifteen or reached grade nine, whichever came first.",
+      "affected_groups": [
+        "school_pupils",
+        "parents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Обязательное школьное обучение",
+      "title_en": "Compulsory schooling",
+      "source_ids": [
+        "za_school"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_school",
+          "repository": "Department of Basic Education",
+          "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=aIolZ6UsZ5U%3D&tabid=185",
+          "title": "South African Schools Act 84 of 1996",
+          "record_identifier": "https://www.education.gov.za/LinkClick.aspx?fileticket=aIolZ6UsZ5U%3D&tabid=185",
+          "document_date": "1996",
+          "language": "en",
+          "evidence_type": "legal_publication",
+          "supports": "Закон о школах установил обязательное обучение с учебного года, когда ребёнку исполняется семь лет. Общий срок заканчивался в год пятнадцатилетия или в девятом классе, смотря что наступало раньше.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "Act 84 of 1996, §§3–4"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1997-constitution",
+      "start_date": "1997-02-04",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "political_change",
+      "subcategory": null,
+      "historical_summary": "Вступили в силу основные положения новой Конституции. Для отдельных статей установили другие сроки.",
+      "historical_summary_en": "The main provisions of the new Constitution came into force. Some sections had separate commencement dates.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Вступление в силу Конституции 1996 года",
+      "title_en": "The 1996 Constitution takes effect",
+      "source_ids": [
+        "za_act96"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_act96",
+          "repository": "Department of Justice",
+          "url": "https://www.justice.gov.za/legislation/acts/1996-108.pdf",
+          "title": "Constitution of the Republic of South Africa, 1996",
+          "record_identifier": "https://www.justice.gov.za/legislation/acts/1996-108.pdf",
+          "document_date": "1996-12-16",
+          "language": "en",
+          "evidence_type": "legal_publication",
+          "supports": "Вступили в силу основные положения новой Конституции. Для отдельных статей установили другие сроки.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "Commencement table, Proc R6"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1997-leave",
+      "start_date": "1997-11-26",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "labor",
+      "subcategory": null,
+      "historical_summary": "Утверждённый закон предусмотрел для охваченных им работников ежегодный оплачиваемый отпуск и отпуск по беременности и родам.",
+      "historical_summary_en": "The Act as assented to provided for paid annual leave and maternity leave for employees within its scope.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Отпуск по закону об условиях труда",
+      "title_en": "Leave under the employment standards law",
+      "source_ids": [
+        "za_leave"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_leave",
+          "repository": "South African Government",
+          "url": "https://www.gov.za/sites/default/files/gcis_document/201409/a75-97.pdf",
+          "title": "Basic Conditions of Employment Act, 1997",
+          "record_identifier": "https://www.gov.za/sites/default/files/gcis_document/201409/a75-97.pdf",
+          "document_date": "1997-11-26",
+          "language": "en",
+          "evidence_type": "legal_publication",
+          "supports": "Утверждённый закон предусмотрел для охваченных им работников ежегодный оплачиваемый отпуск и отпуск по беременности и родам.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "Assent, §§20, 25"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1998-equity",
+      "start_date": "1998-10-12",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "labor",
+      "subcategory": null,
+      "historical_summary": "Утверждённый закон обязал работодателей бороться с дискриминацией. Среди запрещённых оснований для неравного обращения указали расу, пол, беременность и семейные обязанности.",
+      "historical_summary_en": "The Act as assented to required employers to tackle unfair discrimination. It listed race, sex, pregnancy and family responsibilities among the prohibited grounds.",
+      "affected_groups": [
+        "employees"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Равенство на работе",
+      "title_en": "Employment equity",
+      "source_ids": [
+        "za_equity"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_equity",
+          "repository": "Parliament of South Africa",
+          "url": "https://www.parliament.gov.za/storage/app/media/Acts/1998/Act_55_of_1998_Employment_Equity_Act.pdf",
+          "title": "Employment Equity Act, 1998 (Act 55 of 1998)",
+          "record_identifier": "https://www.parliament.gov.za/storage/app/media/Acts/1998/Act_55_of_1998_Employment_Equity_Act.pdf",
+          "document_date": "1998-10-19",
+          "language": "en",
+          "evidence_type": "legal_publication",
+          "supports": "Утверждённый закон обязал работодателей бороться с дискриминацией. Среди запрещённых оснований для неравного обращения указали расу, пол, беременность и семейные обязанности.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "Gazette 19370, pp. 2, 14, §§4–6"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1999-maintenance",
+      "start_date": "1999-11-26",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "family_law",
+      "subcategory": null,
+      "historical_summary": "Вступил в силу закон об алиментах. Определяя размер выплат на ребёнка, суд должен был учитывать средства обоих родителей, независимо от того, родился ли ребёнок в браке.",
+      "historical_summary_en": "The Maintenance Act came into force. In setting child maintenance the court had to consider the means of both parents, whether or not the child was born in wedlock.",
+      "affected_groups": [
+        "parents",
+        "children"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Содержание детей",
+      "title_en": "Child maintenance",
+      "source_ids": [
+        "za_maintenance"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_maintenance",
+          "repository": "Department of Justice and Constitutional Development",
+          "url": "https://justice.gov.za/legislation/acts/1998-099.pdf",
+          "title": "Maintenance Act 99 of 1998",
+          "record_identifier": "https://justice.gov.za/legislation/acts/1998-099.pdf",
+          "document_date": "1998-11-19",
+          "language": "en",
+          "evidence_type": "legal_publication",
+          "supports": "Вступил в силу закон об алиментах. Определяя размер выплат на ребёнка, суд должен был учитывать средства обоих родителей, независимо от того, родился ли ребёнок в браке.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "PDF pp. 1, 6, commencement, §15(1)–(3)"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-2000-customary",
+      "start_date": "2000-11-15",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "family_law",
+      "subcategory": null,
+      "historical_summary": "Вступил в силу закон, признавший в том числе уже существовавшие браки, действительные по обычному праву.",
+      "historical_summary_en": "An Act came into force recognising, among others, existing marriages valid under customary law.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Признание браков по обычному праву",
+      "title_en": "Recognition of customary marriages",
+      "source_ids": [
+        "za_customary"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_customary",
+          "repository": "Department of Justice",
+          "url": "https://www.justice.gov.za/legislation/acts/1998-120.pdf",
+          "title": "Recognition of Customary Marriages Act 120 of 1998",
+          "record_identifier": "https://www.justice.gov.za/legislation/acts/1998-120.pdf",
+          "document_date": "1998-11-20",
+          "language": "en",
+          "evidence_type": "legal_publication",
+          "supports": "Вступил в силу закон, признавший в том числе уже существовавшие браки, действительные по обычному праву.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "Commencement table and §2"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-2002-insurance",
+      "start_date": "2002-01-13",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "social_policy",
+      "subcategory": null,
+      "historical_summary": "Президент утвердил закон о страховании от безработицы. Среди предусмотренных выплат было пособие для беременных участниц системы страхования.",
+      "historical_summary_en": "The President assented to the Unemployment Insurance Act. It provided for maternity benefits for pregnant contributors.",
+      "affected_groups": [
+        "women",
+        "employees"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Страховые выплаты в связи с материнством",
+      "title_en": "Maternity insurance benefits",
+      "source_ids": [
+        "za_uie"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_uie",
+          "repository": "Parliament of South Africa",
+          "url": "https://www.parliament.gov.za/storage/app/media/Acts/2001/Act_63_of_2001_Unemployment_Insurance_Act.pdf",
+          "title": "Unemployment Insurance Act, 2001 (Act 63 of 2001)",
+          "record_identifier": "https://www.parliament.gov.za/storage/app/media/Acts/2001/Act_63_of_2001_Unemployment_Insurance_Act.pdf",
+          "document_date": "2002-01-13",
+          "language": "en",
+          "evidence_type": "legal_publication",
+          "supports": "Президент утвердил закон о страховании от безработицы. Среди предусмотренных выплат было пособие для беременных участниц системы страхования.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "PDF pp. 2, 14, assent, Part D, §24(1)–(3)"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-2006-civil",
+      "start_date": "2006",
+      "end_date": null,
+      "date_precision": "year",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "family_law",
+      "subcategory": null,
+      "historical_summary": "Закон позволил двум совершеннолетним людям, в том числе однополым парам, оформить гражданский союз как брак или гражданское партнёрство.",
+      "historical_summary_en": "The Act enabled two adults, including same-sex couples, to register a civil union as a marriage or civil partnership.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Гражданские союзы",
+      "title_en": "Civil unions",
+      "source_ids": [
+        "za_civil"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_civil",
+          "repository": "South African Government",
+          "url": "https://www.gov.za/sites/default/files/gcis_document/201409/a17-061.pdf",
+          "title": "Civil Union Act 17 of 2006",
+          "record_identifier": "https://www.gov.za/sites/default/files/gcis_document/201409/a17-061.pdf",
+          "document_date": "2006",
+          "language": "en",
+          "evidence_type": "legal_publication",
+          "supports": "Закон позволил двум совершеннолетним людям, в том числе однополым парам, оформить гражданский союз как брак или гражданское партнёрство.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "Preamble, §§1–2"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-2008-grant",
+      "start_date": "2008-07-09",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "social_policy",
+      "subcategory": null,
+      "historical_summary": "Утверждённый закон предусмотрел поэтапное снижение возрастного порога для мужчин с 65 до 60 лет к 2010 году.",
+      "historical_summary_en": "The Act as assented to provided for a phased reduction of the qualifying age for men from 65 to 60 by 2010.",
+      "affected_groups": [
+        "elderly",
+        "men"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Возраст получения пособия по старости",
+      "title_en": "Old-age grant eligibility",
+      "source_ids": [
+        "za_age"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_age",
+          "repository": "South African Government",
+          "url": "https://www.gov.za/documents/social-assistance-amendment-act-0",
+          "title": "Social Assistance Amendment Act 6 of 2008",
+          "record_identifier": "https://www.gov.za/documents/social-assistance-amendment-act-0",
+          "document_date": "2008-07-09",
+          "language": "en",
+          "evidence_type": "legal_publication",
+          "supports": "Утверждённый закон предусмотрел поэтапное снижение возрастного порога для мужчин с 65 до 60 лет к 2010 году.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "Assent, amendment to §10(b)"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-2011-census",
+      "start_date": "2011-10-10",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "social_policy",
+      "subcategory": null,
+      "historical_summary": "В полночь началась третья общенациональная перепись с перехода к демократии.",
+      "historical_summary_en": "The third national census since the transition to democracy began at midnight.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Перепись населения",
+      "title_en": "Population census",
+      "source_ids": [
+        "za_z50"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_z50",
+          "repository": "SAnews",
+          "url": "https://www.sanews.gov.za/south-africa/excitement-census-gets-underway",
+          "title": "Excitement as census gets underway",
+          "record_identifier": "https://www.sanews.gov.za/south-africa/excitement-census-gets-underway",
+          "document_date": "2011-10-10",
+          "language": "en",
+          "evidence_type": "contemporary_newspaper",
+          "supports": "В полночь началась третья общенациональная перепись с перехода к демократии.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "Opening, Statistician General"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-2014-budget",
+      "start_date": "2014-02-26",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "social_policy",
+      "subcategory": null,
+      "historical_summary": "В бюджете объявили о повышении с апреля ежемесячного пособия по старости до 1350 рандов, а пособия на ребёнка до 310 рандов.",
+      "historical_summary_en": "The budget announced April increases in the monthly old-age grant to 1,350 rand and the child support grant to 310 rand.",
+      "affected_groups": [
+        "elderly",
+        "parents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Повышение социальных пособий",
+      "title_en": "Increase in social grants",
+      "source_ids": [
+        "za_grants"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_grants",
+          "repository": "South African Government",
+          "url": "https://www.gov.za/news/media-statements/minister-bathabile-dlamini-welcomes-increase-social-grants-outlined-national",
+          "title": "Minister Bathabile Dlamini welcomes increase in social grants as outlined in national budget",
+          "record_identifier": "https://www.gov.za/news/media-statements/minister-bathabile-dlamini-welcomes-increase-social-grants-outlined-national",
+          "document_date": "2014-02-26",
+          "language": "en",
+          "evidence_type": "government_document",
+          "supports": "В бюджете объявили о повышении с апреля ежемесячного пособия по старости до 1350 рандов, а пособия на ребёнка до 310 рандов.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "Budget statement, rates from April"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-2019-minimum",
+      "start_date": "2019-01-01",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "labor",
+      "subcategory": null,
+      "historical_summary": "Общий минимум оплаты труда установили в 20 рандов в час. Для домашних работников действовала ставка 15 рандов, для работников сельского и лесного хозяйства 18.",
+      "historical_summary_en": "The general wage floor was set at 20 rand an hour. The floor for domestic workers was 15 rand and for farm and forestry workers 18 rand.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Минимальная почасовая оплата",
+      "title_en": "Minimum hourly wage",
+      "source_ids": [
+        "za_wages"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_wages",
+          "repository": "South African Government",
+          "url": "https://www.gov.za/news/media-statements/labour-naming-and-shaming-employers-who-fail-comply-national-minimum-wage-30",
+          "title": "Labour on naming and shaming of employers who fail to comply with National Minimum Wage",
+          "record_identifier": "https://www.gov.za/news/media-statements/labour-naming-and-shaming-employers-who-fail-comply-national-minimum-wage-30",
+          "document_date": "2019-01-30",
+          "language": "en",
+          "evidence_type": "government_document",
+          "supports": "Общий минимум оплаты труда установили в 20 рандов в час. Для домашних работников действовала ставка 15 рандов, для работников сельского и лесного хозяйства 18.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "Department briefing, rates from 1 January"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-2020-lockdown",
+      "start_date": "2020-03-23",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "public_health",
+      "subcategory": null,
+      "historical_summary": "Президент объявил о предстоящем введении на 21 день общенациональных ограничений на выход из дома из-за распространения коронавируса.",
+      "historical_summary_en": "The president announced a forthcoming 21-day national lockdown to curb the spread of coronavirus.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Ограничения из-за COVID-19",
+      "title_en": "COVID-19 restrictions",
+      "source_ids": [
+        "za_lock"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_lock",
+          "repository": "SAnews",
+          "url": "https://www.sanews.gov.za/node/46961",
+          "title": "President Ramaphosa announces a nationwide lockdown",
+          "record_identifier": "https://www.sanews.gov.za/node/46961",
+          "document_date": "2020-03-23",
+          "language": "en",
+          "evidence_type": "contemporary_newspaper",
+          "supports": "Президент объявил о предстоящем введении на 21 день общенациональных ограничений на выход из дома из-за распространения коронавируса.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "Opening paragraphs"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1945-peace-europe",
+      "start_date": "1945-05-08",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "war_conflict",
+      "subcategory": null,
+      "historical_summary": "8 мая 1945 года исполняющий обязанности премьер-министра объявил в Палате собрания о капитуляции всех германских сил в Европе. Палата прервала заседания, депутаты говорили о благодарственных службах в церквах.",
+      "historical_summary_en": "On 8 May 1945 the Acting Prime Minister announced in the House of Assembly that all German forces in Europe had surrendered. The House adjourned, and members were invited to join thanksgiving services in the churches.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Война в Европе окончена",
+      "title_en": "War in Europe ends",
+      "source_ids": [
+        "za_hoa_debates"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_hoa_debates",
+          "repository": "ZA HANSARDS (Wits and University of Johannesburg)",
+          "url": "https://www.hansards.org.za/hoa/debates/hoa-Vol53-1945-05-08.html",
+          "title": "House of Assembly Debates, 1945-05-08",
+          "record_identifier": "HOA Debates, vol. 53, 1945-05-08",
+          "document_date": "1945-05-08",
+          "language": "en",
+          "evidence_type": "government_document",
+          "supports": "Объявление о капитуляции германских сил, перерыв заседаний и упоминание церковных служб.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "col. 6941–6944, Cessation of Hostilities in Europe"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1960-sharpeville-emergency",
+      "start_date": "1960-03-21",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "repression",
+      "subcategory": null,
+      "historical_summary": "21 марта 1960 года полиция открыла огонь по людям, которые собрались у полицейского участка в Шарпевиле в знак протеста против законов о пропусках, многие погибли. Вскоре в стране ввели чрезвычайное положение и начались массовые аресты.",
+      "historical_summary_en": "On 21 March 1960 police fired on people who had gathered at the police station in Sharpeville to protest against the pass laws, and many were killed. A state of emergency and mass arrests soon followed across the country.",
+      "affected_groups": [
+        "all_residents",
+        "ethnic_minorities"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": true,
+      "title": "Шарпевиль и чрезвычайное положение",
+      "title_en": "Sharpeville and the state of emergency",
+      "source_ids": [
+        "za_uk_hansard_1960",
+        "za_unsc_res_1960"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_uk_hansard_1960",
+          "repository": "UK Parliament, Historic Hansard",
+          "url": "https://api.parliament.uk/historic-hansard/commons/1960/apr/08/union-of-south-africa-racialist-policies",
+          "title": "Union of South Africa (Racialist Policies), HC Deb 8 April 1960",
+          "record_identifier": "HC Deb 08 April 1960 vol 621 cc774-843",
+          "document_date": "1960-04-08",
+          "language": "en",
+          "evidence_type": "government_document",
+          "supports": "21 марта 1960 года, собравшиеся у полицейского участка в Шарпевиле, стрельба, объявление чрезвычайного положения и аресты.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "HC Deb vol 621, cols 774–775"
+        },
+        {
+          "source_id": "za_unsc_res_1960",
+          "repository": "United Nations Digital Library",
+          "url": "https://digitallibrary.un.org/record/112105/files/S_RES_134%281960%29-EN.pdf",
+          "title": "Resolution 134 (1960) of 1 April 1960",
+          "record_identifier": "S/RES/134(1960)",
+          "document_date": "1960-04-01",
+          "language": "en",
+          "evidence_type": "government_document",
+          "supports": "Совет Безопасности сожалеет о гибели многих африканцев в ходе недавних событий в Союзе; день и город не названы.",
+          "is_primary": true,
+          "claim_coverage": "partial",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "S/RES/134 (1960), operative paragraphs 1–4"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1964-rivonia",
+      "start_date": "1964-06",
+      "end_date": null,
+      "date_precision": "month",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "repression",
+      "subcategory": null,
+      "historical_summary": "В июне 1964 года завершился Ривонийский процесс, Нельсон Мандела получил пожизненный срок. 16 июня премьер-министр обсуждал в парламенте отклики на приговор за границей, а министр подтвердил, что часть заседаний передавали по радио.",
+      "historical_summary_en": "The Rivonia trial ended in June 1964, and Nelson Mandela was sentenced to life imprisonment. On 16 June the Prime Minister discussed reactions abroad in Parliament, and a minister confirmed that some of the proceedings had been broadcast on radio.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": true,
+      "title": "Приговор по делу Ривонии",
+      "title_en": "Sentences in the Rivonia trial",
+      "source_ids": [
+        "za_hoa_debates"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_hoa_debates",
+          "repository": "ZA HANSARDS (Wits and University of Johannesburg)",
+          "url": "https://www.hansards.org.za/hoa/debates/hoa-Vol12-1964-06-16.html",
+          "title": "House of Assembly Debates, 1964-06-16",
+          "record_identifier": "HOA Debates, vol. 12, 1964-06-16",
+          "document_date": "1964-06-16",
+          "language": "en",
+          "evidence_type": "government_document",
+          "supports": "Премьер-министр обсуждает реакцию на дело Ривонии и пожизненный приговор Манделе; ответ о радиопередаче заседаний.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "col. 8231–8232, 8281–8286, Broadcasting of Proceedings of the Rivonia Trial; Appropriation Bill, the Prime Minister"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1966-verwoerd",
+      "start_date": "1966-09-06",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "political_change",
+      "subcategory": null,
+      "historical_summary": "6 сентября 1966 года премьер-министр Хендрик Фервурд погиб в Кейптауне после нападения в здании парламента. На следующий день Палата собрания приняла резолюцию с соболезнованиями семье.",
+      "historical_summary_en": "On 6 September 1966 Prime Minister Hendrik Verwoerd died in Cape Town after being attacked in the parliament building. The next day the House of Assembly adopted a motion of condolence to his family.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": true,
+      "title": "Гибель премьер-министра Фервурда",
+      "title_en": "Death of Prime Minister Verwoerd",
+      "source_ids": [
+        "za_hoa_debates"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_hoa_debates",
+          "repository": "ZA HANSARDS (Wits and University of Johannesburg)",
+          "url": "https://www.hansards.org.za/hoa/debates/hoa-Vol17-1966-09-07.html",
+          "title": "House of Assembly Debates, 1966-09-07",
+          "record_identifier": "HOA Debates, vol. 17, 1966-09-07",
+          "document_date": "1966-09-07",
+          "language": "en",
+          "evidence_type": "government_document",
+          "supports": "Гибель премьер-министра 6 сентября 1966 года и резолюция соболезнования.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "col. 2007–2008, Vacancy; Condolence, Late Dr. the Honourable H. F. Verwoerd"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1976-unrest-spreads",
+      "start_date": "1976-06",
+      "end_date": null,
+      "date_precision": "month",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "repression",
+      "subcategory": null,
+      "historical_summary": "После событий в Соуэто в июне 1976 года волнения быстро охватили другие районы страны, люди гибли и были арестованы. Расследование поручили комиссии судьи Силлье.",
+      "historical_summary_en": "After the events in Soweto in June 1976, unrest spread quickly to other parts of the country, and lives were lost. The Cillié Commission was appointed to investigate.",
+      "affected_groups": [
+        "all_residents",
+        "school_pupils"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": true,
+      "title": "Волнения выходят за пределы Соуэто",
+      "title_en": "Unrest spreads beyond Soweto",
+      "source_ids": [
+        "za_hoa_debates"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_hoa_debates",
+          "repository": "ZA HANSARDS (Wits and University of Johannesburg)",
+          "url": "https://www.hansards.org.za/hoa/debates/hoa-Vol66-1977-01-24.html",
+          "title": "House of Assembly Debates, 1977-01-24",
+          "record_identifier": "HOA Debates, vol. 66, 1977-01-24",
+          "document_date": "1977-01-24",
+          "language": "en",
+          "evidence_type": "government_document",
+          "supports": "В июне 1976 года волнения начались в Соуэто и быстро распространились по стране; погибшие; работа комиссии Силлье.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "col. 25–26, Motion of No Confidence, Sir De Villiers Graaff"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1986-emergency",
+      "start_date": "1986-06-12",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "repression",
+      "subcategory": null,
+      "historical_summary": "12 июня 1986 года правительство ввело чрезвычайное положение по всей стране. Полиция получила более широкие полномочия, а в парламенте в тот же день спорили, как это скажется на жителях.",
+      "historical_summary_en": "On 12 June 1986 the government imposed a state of emergency throughout the country. Police powers were widened, and Parliament debated the likely consequences the same day.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": true,
+      "title": "Общенациональное чрезвычайное положение",
+      "title_en": "Nationwide state of emergency",
+      "source_ids": [
+        "za_hoa_debates"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_hoa_debates",
+          "repository": "ZA HANSARDS (Wits and University of Johannesburg)",
+          "url": "https://www.hansards.org.za/hoa/debates/hoa-Vol10-1986-06-12.html",
+          "title": "House of Assembly Debates, 1986-06-12",
+          "record_identifier": "HOA Debates, vol. 10, 1986-06-12",
+          "document_date": "1986-06-12",
+          "language": "en",
+          "evidence_type": "government_document",
+          "supports": "Созыв совместного заседания для обращения президента и введение общего чрезвычайного положения с полуночи.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "col. 8071–8076, Calling of Joint Sitting; Public Safety Amendment Bill"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1992-referendum",
+      "start_date": "1992-03-17",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "political_change",
+      "subcategory": null,
+      "historical_summary": "В марте 1992 года белых избирателей спросили, продолжать ли переговоры о новой конституции. «Да» ответили 68,7 процента при явке 86 процентов. Жители, которых власти относили к другим группам, в референдуме не участвовали.",
+      "historical_summary_en": "In March 1992 white voters were asked whether talks on a new constitution should continue. With an 86 per cent turnout, 68.7 per cent voted yes. People classified in other groups had no vote in the referendum.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Референдум среди белых избирателей",
+      "title_en": "Referendum among white voters",
+      "source_ids": [
+        "za_csm"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_csm",
+          "repository": "The Christian Science Monitor",
+          "url": "https://www.csmonitor.com/1992/0319/19011.html",
+          "title": "S. Africa's Landslide Vote Boosts De Klerk's Hand In Talks on Powersharing",
+          "record_identifier": "https://www.csmonitor.com/1992/0319/19011.html",
+          "document_date": "1992-03-19",
+          "language": "en",
+          "evidence_type": "contemporary_newspaper",
+          "supports": "Итоги референдума среди белых избирателей: 68,7 процента «да», явка 86 процентов.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "paragraphs 1–6"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1996-truth-commission",
+      "start_date": "1996-04-15",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "political_change",
+      "subcategory": null,
+      "historical_summary": "15 апреля 1996 года в ратуше Ист-Лондона начались слушания Комиссии правды и примирения. Свидетели публично рассказывали о нарушениях прав человека в 1960–1993 годах.",
+      "historical_summary_en": "On 15 April 1996 the Truth and Reconciliation Commission opened its hearings in the East London city hall. Witnesses testified in public about human rights abuses between 1960 and 1993.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": true,
+      "title": "Первые слушания Комиссии правды и примирения",
+      "title_en": "First hearings of the Truth and Reconciliation Commission",
+      "source_ids": [
+        "za_trc_sapa_1996"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_trc_sapa_1996",
+          "repository": "Department of Justice, TRC archive",
+          "url": "https://www.justice.gov.za/trc/media/1996/9604/s960415e.htm",
+          "title": "First witness testifies before Truth Commission",
+          "record_identifier": "https://www.justice.gov.za/trc/media/1996/9604/s960415e.htm",
+          "document_date": "1996-04-15",
+          "language": "en",
+          "evidence_type": "contemporary_newspaper",
+          "supports": "Открытие слушаний в Ист-Лондоне 15 апреля 1996 года и расследуемый период 1960–1993 годов.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "SAPA report, paragraphs 1–9"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-2003-treatment-plan",
+      "start_date": "2003-11-19",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "public_health",
+      "subcategory": null,
+      "historical_summary": "19 ноября 2003 года правительство одобрило план лечения ВИЧ, включая антиретровирусную терапию в государственной системе здравоохранения. За год обещали открыть хотя бы один пункт помощи в каждом медицинском округе.",
+      "historical_summary_en": "On 19 November 2003 the Cabinet approved an HIV treatment plan that included antiretroviral therapy in the public health sector. It promised at least one service point in every health district within a year.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "План лечения ВИЧ в государственных клиниках",
+      "title_en": "HIV treatment plan for public clinics",
+      "source_ids": [
+        "za_gcis_2003_hiv"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_gcis_2003_hiv",
+          "repository": "Government Communication and Information System",
+          "url": "https://www.gcis.gov.za/cabinet-statement-on-treatplan-plan-for-hiv-and-aids",
+          "title": "Cabinet statement on treatment plan for HIV and AIDS",
+          "record_identifier": "https://www.gcis.gov.za/cabinet-statement-on-treatplan-plan-for-hiv-and-aids",
+          "document_date": "2003-11-19",
+          "language": "en",
+          "evidence_type": "government_document",
+          "supports": "Одобрение плана 19 ноября 2003 года, антиретровирусное лечение и пункты помощи в округах.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "statement, paragraphs 1–3"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-2008-power-emergency",
+      "start_date": "2008-01-25",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "infrastructure_transport",
+      "subcategory": null,
+      "historical_summary": "25 января 2008 года после двух недель отключений по всей стране правительство объявило нехватку электричества чрезвычайной ситуацией. Жителей и предприятия призвали экономить энергию.",
+      "historical_summary_en": "On 25 January 2008, after two weeks of load-shedding across the country, the government declared the power shortage a national electricity emergency. Households and businesses were urged to save electricity.",
+      "affected_groups": [
+        "all_residents",
+        "consumers"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Отключения электричества",
+      "title_en": "Electricity shortages",
+      "source_ids": [
+        "za_gcis_2008_power"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_gcis_2008_power",
+          "repository": "Government Communication and Information System",
+          "url": "https://www.gcis.gov.za/media-briefing-on-national-electricity-emergency-programme",
+          "title": "Media briefing on National Electricity Emergency Programme",
+          "record_identifier": "https://www.gcis.gov.za/media-briefing-on-national-electricity-emergency-programme",
+          "document_date": "2008-01-25",
+          "language": "en",
+          "evidence_type": "government_document",
+          "supports": "Объявление чрезвычайной ситуации с электричеством, отключения последних двух недель и призыв экономить.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "statement, paragraphs 1–9"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-2010-world-cup",
+      "start_date": "2010-06-11",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "sport",
+      "subcategory": null,
+      "historical_summary": "11 июня 2010 года на стадионе «Соккер-Сити» в Йоханнесбурге открылся чемпионат мира по футболу, первый на африканском континенте. Церемонию смотрели на стадионе и по телевидению.",
+      "historical_summary_en": "On 11 June 2010 the football World Cup, the first held on African soil, opened at Soccer City in Johannesburg. People watched the ceremony at the stadium and on television.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Чемпионат мира по футболу",
+      "title_en": "Football World Cup",
+      "source_ids": [
+        "za_sanews_2010_opening"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_sanews_2010_opening",
+          "repository": "SAnews",
+          "url": "https://www.sanews.gov.za/south-africa/opening-ceremony-gets-underway",
+          "title": "Opening Ceremony gets underway",
+          "record_identifier": "https://www.sanews.gov.za/south-africa/opening-ceremony-gets-underway",
+          "document_date": "2010-06-11",
+          "language": "en",
+          "evidence_type": "contemporary_newspaper",
+          "supports": "Открытие чемпионата 11 июня 2010 года на стадионе Соккер-Сити.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "paragraphs 1–2"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-2013-mandela",
+      "start_date": "2013-12-05",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "political_change",
+      "subcategory": null,
+      "historical_summary": "5 декабря 2013 года умер Нельсон Мандела, бывший президент страны. Объявили о государственных похоронах, флаги приспустили.",
+      "historical_summary_en": "Nelson Mandela, the former president, died on 5 December 2013. A state funeral was announced and flags were lowered to half-mast.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Смерть Нельсона Манделы",
+      "title_en": "Death of Nelson Mandela",
+      "source_ids": [
+        "za_presidency_2013_mandela"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_presidency_2013_mandela",
+          "repository": "The Presidency",
+          "url": "https://thepresidency.gov.za/address-nation-president-jacob-zuma-departure-former-president-nelson-mandela",
+          "title": "Address to the nation by President Jacob Zuma on the departure of former President Nelson Mandela",
+          "record_identifier": "https://thepresidency.gov.za/address-nation-president-jacob-zuma-departure-former-president-nelson-mandela",
+          "document_date": "2013-12-05",
+          "language": "en",
+          "evidence_type": "government_document",
+          "supports": "Дата смерти, государственные похороны и приспущенные с 6 декабря флаги.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "address, paragraphs on 5 December, State Funeral and flags"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1956-womens-march",
+      "start_date": "1956-08-09",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "women_rights",
+      "subcategory": null,
+      "historical_summary": "9 августа 1956 года около 20 тысяч женщин из разных городов собрались у здания правительства в Претории, чтобы выступить против пропусков для африканок. Они полчаса стояли молча, а затем пели.",
+      "historical_summary_en": "On 9 August 1956 about 20,000 women from different towns gathered at the Union Buildings in Pretoria to protest against passes for African women. They stood in silence for half an hour and sang.",
+      "affected_groups": [
+        "women"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Марш женщин в Преторию",
+      "title_en": "Women’s march to Pretoria",
+      "source_ids": [
+        "za_new_age_aug_1956"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_new_age_aug_1956",
+          "repository": "South African History Online",
+          "url": "https://sahistory.org.za/sites/default/files/archive-files3/nav2n4256.pdf",
+          "title": "New Age, vol. 2, no. 42: “Strijdom, You Have Struck a Rock”",
+          "record_identifier": "New Age, vol. 2, no. 42, 16 August 1956",
+          "document_date": "1956-08-16",
+          "language": "en",
+          "evidence_type": "contemporary_newspaper",
+          "supports": "Протест прошлого четверга в Претории, оценка в 20 тысяч женщин, полчаса молчания, песня и требование не вводить пропуска.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "p. 1, lead story and photograph captions"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1994-free-care",
+      "start_date": "1994-05-24",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "healthcare",
+      "subcategory": null,
+      "historical_summary": "24 мая 1994 года президент Мандела объявил, что беременные женщины и дети до шести лет будут бесплатно лечиться в государственных больницах и клиниках при наличии нужды. В нуждающихся начальных школах обещали ввести питание.",
+      "historical_summary_en": "On 24 May 1994 President Mandela announced free medical care in state hospitals and clinics, where needed, for pregnant women and children under six. Meals were also promised at primary schools in need.",
+      "affected_groups": [
+        "women",
+        "mothers",
+        "children"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Бесплатная помощь детям и беременным",
+      "title_en": "Free care for children and pregnant women",
+      "source_ids": [
+        "za_sona_1994"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_sona_1994",
+          "repository": "South African Government",
+          "url": "https://www.gov.za/news/speeches/president-nelson-mandela-1994-state-nation-address-24-may-1994",
+          "title": "President Nelson Mandela: 1994 State of the Nation Address",
+          "record_identifier": "https://www.gov.za/news/speeches/president-nelson-mandela-1994-state-nation-address-24-may-1994",
+          "document_date": "1994-05-24",
+          "language": "en",
+          "evidence_type": "government_document",
+          "supports": "Объявление о бесплатной помощи и школьном питании в течение ближайших ста дней.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "passage on projects within the next 100 days"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1918-influenza",
+      "start_date": "1918-10",
+      "end_date": null,
+      "date_precision": "month",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "public_health",
+      "subcategory": null,
+      "historical_summary": "В последние месяцы 1918 года по стране прошла тяжёлая эпидемия гриппа. По официальному отчёту Союза, за четыре месяца заболели более двух с половиной миллионов человек, умерли почти 140 тысяч, больше всего в Капской провинции.",
+      "historical_summary_en": "A severe influenza epidemic swept the country in late 1918. An official Union report recorded more than 2.6 million cases and almost 140,000 deaths in four months, with the highest death rate in the Cape Province.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": true,
+      "title": "Эпидемия гриппа",
+      "title_en": "Influenza epidemic",
+      "source_ids": [
+        "za_phr_1919",
+        "za_moh_johannesburg"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_phr_1919",
+          "repository": "Internet Archive, JSTOR Early Journal Content",
+          "url": "https://archive.org/details/jstor-4575115",
+          "title": "Influenza in South Africa",
+          "record_identifier": "Public Health Reports, vol. 34, no. 16, p. 775",
+          "document_date": "1919-04-18",
+          "language": "en",
+          "evidence_type": "administrative_report",
+          "supports": "Данные официального доклада Союза: число заболевших и умерших за четыре месяца, различия по провинциям.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "p. 775"
+        },
+        {
+          "source_id": "za_moh_johannesburg",
+          "repository": "Wellcome Collection / Internet Archive",
+          "url": "https://archive.org/details/b31487865/page/n8",
+          "title": "Report of the Medical Officer of Health, Johannesburg, 1916–1919",
+          "record_identifier": "Internet Archive b31487865, leaf n8",
+          "document_date": "1919",
+          "language": "en",
+          "evidence_type": "municipal_record",
+          "supports": "Дата: эпидемия гриппа в октябре 1918 года.",
+          "is_primary": true,
+          "claim_coverage": "partial",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "introduction, leaf n8"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1947-royal-tour",
+      "start_date": "1947",
+      "end_date": null,
+      "date_precision": "year",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "culture_leisure",
+      "subcategory": null,
+      "historical_summary": "В первые месяцы 1947 года король Георг VI с женой и дочерьми проехал по стране. О приёмах и встречах писали газеты, говорило радио, их показывали в кинохронике.",
+      "historical_summary_en": "In the early months of 1947 King George VI toured the country with his wife and daughters. The visit was covered in the press, on the radio and in newsreels.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Поездка королевской семьи",
+      "title_en": "Royal tour",
+      "source_ids": [
+        "za_uk_hansard_1947"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_uk_hansard_1947",
+          "repository": "UK Parliament, Historic Hansard",
+          "url": "https://api.parliament.uk/historic-hansard/commons/1947/may/12/his-majestys-return-from-south-africa",
+          "title": "His Majesty's Return from South Africa",
+          "record_identifier": "HC Deb 12 May 1947 vol 437 cc1096-9",
+          "document_date": "1947-05-12",
+          "language": "en",
+          "evidence_type": "government_document",
+          "supports": "Возвращение семьи 12 мая 1947 года, приём во всех частях страны, сообщения прессы, радио и кинохроники.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "HC Deb vol 437, cc 1096–1098"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1990-mandela-release",
+      "start_date": "1990-02-11",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "political_change",
+      "subcategory": null,
+      "historical_summary": "11 февраля 1990 года Нельсон Мандела вышел из тюрьмы после двадцати семи лет заключения. Первые его фотографии за эти годы появились на первых полосах воскресных газет.",
+      "historical_summary_en": "On 11 February 1990 Nelson Mandela walked out of prison after twenty-seven years. The first photographs of him in all that time filled the front pages of the Sunday papers.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Освобождение Нельсона Манделы",
+      "title_en": "Nelson Mandela freed",
+      "source_ids": [
+        "za_csm",
+        "za_mandela_speeches"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_csm",
+          "repository": "The Christian Science Monitor",
+          "url": "https://www.csmonitor.com/1990/0212/orele.html",
+          "title": "Mandela Release: Watershed for South Africa",
+          "record_identifier": "https://www.csmonitor.com/1990/0212/orele.html",
+          "document_date": "1990-02-12",
+          "language": "en",
+          "evidence_type": "contemporary_newspaper",
+          "supports": "Выход из тюрьмы Виктор-Ферстер накануне публикации, 27 лет заключения, фотографии в воскресных газетах, реакция в стране.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "paragraphs 1–5 and passage on the Sunday newspapers"
+        },
+        {
+          "source_id": "za_mandela_speeches",
+          "repository": "The Presidency, Republic of South Africa",
+          "url": "http://www.mandela.gov.za/mandela_speeches/1990/900211_release.htm",
+          "title": "Nelson Mandela's address in Cape Town on his release from prison",
+          "record_identifier": "http://www.mandela.gov.za/mandela_speeches/1990/900211_release.htm",
+          "document_date": "1990-02-11",
+          "language": "en",
+          "evidence_type": "government_document",
+          "supports": "Речь в день освобождения.",
+          "is_primary": true,
+          "claim_coverage": "partial",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "heading and opening"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1994-flag-anthem",
+      "start_date": "1994-05-10",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "culture_leisure",
+      "subcategory": null,
+      "historical_summary": "В 1994 году у страны появился новый флаг, а прежний гимн стал звучать вместе с «Нкоси сикелел иАфрика». На инаугурации президента 10 мая флаг подняли перед зданием правительства в Претории.",
+      "historical_summary_en": "In 1994 the country gained a new flag, and the old anthem was now played alongside Nkosi Sikelel’ iAfrika. The flag was raised at the presidential inauguration in Pretoria on 10 May.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Новый флаг и два гимна",
+      "title_en": "A new flag and two anthems",
+      "source_ids": [
+        "za_csm"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_csm",
+          "repository": "The Christian Science Monitor",
+          "url": "https://www.csmonitor.com/1994/0511/11012.html",
+          "title": "Mandela Takes Helm in S. Africa",
+          "record_identifier": "https://www.csmonitor.com/1994/0511/11012.html",
+          "document_date": "1994-05-11",
+          "language": "en",
+          "evidence_type": "contemporary_newspaper",
+          "supports": "Подъём нового национального флага на инаугурации 10 мая 1994 года у здания Союза.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "paragraphs 1–4"
+        },
+        {
+          "source_id": "za_csm",
+          "repository": "The Christian Science Monitor",
+          "url": "https://www.csmonitor.com/1994/0510/10011.html",
+          "title": "It's Official: President Mandela",
+          "record_identifier": "https://www.csmonitor.com/1994/0510/10011.html",
+          "document_date": "1994-05-10",
+          "language": "en",
+          "evidence_type": "contemporary_newspaper",
+          "supports": "Оба гимна исполнены подряд и получают равный статус.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "passage on Die Stem and Nkosi Sikelel’ iAfrika"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "za-1995-rugby-world-cup",
+      "start_date": "1995-06",
+      "end_date": null,
+      "date_precision": "month",
+      "approximate": false,
+      "country_codes": [
+        "ZA"
+      ],
+      "geographic_scope": "national",
+      "location_ids": [
+        "za"
+      ],
+      "category": "sport",
+      "subcategory": null,
+      "historical_summary": "В 1995 году Южная Африка приняла Кубок мира по регби и выиграла его. На финал в Йоханнесбурге в июне Нельсон Мандела пришёл в зелёной майке сборной, хотя прежде многие связывали этот спорт с апартеидом.",
+      "historical_summary_en": "In 1995 South Africa hosted the Rugby World Cup and won it. Nelson Mandela came to the final in Johannesburg in June wearing the team’s green jersey, although many had associated the sport with apartheid.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "title": "Кубок мира по регби",
+      "title_en": "Rugby World Cup",
+      "source_ids": [
+        "za_gov_milestones",
+        "za_mandela_speeches",
+        "za_csm"
+      ],
+      "evidence": [
+        {
+          "source_id": "za_gov_milestones",
+          "repository": "South African Government",
+          "url": "https://www.gov.za/issues/20years/milestones-20-years-freedom",
+          "title": "Milestones of 20 Years of Freedom",
+          "record_identifier": "https://www.gov.za/issues/20years/milestones-20-years-freedom",
+          "document_date": "2014",
+          "language": "en",
+          "evidence_type": "institutional_history",
+          "supports": "Южная Африка приняла и выиграла Кубок мира по регби 1995 года, спорт прежде считался олицетворением апартеида.",
+          "is_primary": false,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "section on the 1995 Rugby World Cup"
+        },
+        {
+          "source_id": "za_mandela_speeches",
+          "repository": "The Presidency, Republic of South Africa",
+          "url": "http://www.mandela.gov.za/mandela_speeches/1995/950720_newsmaker.htm",
+          "title": "Address by Nelson Mandela on receiving Pretoria Press Club's 1994 Newsmaker of the Year Award",
+          "record_identifier": "http://www.mandela.gov.za/mandela_speeches/1995/950720_newsmaker.htm",
+          "document_date": "1995-07-20",
+          "language": "en",
+          "evidence_type": "government_document",
+          "supports": "Слова президента о Кубке мира по регби через несколько недель после финала.",
+          "is_primary": true,
+          "claim_coverage": "partial",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "paragraph on the Rugby World Cup"
+        },
+        {
+          "source_id": "za_csm",
+          "repository": "The Christian Science Monitor",
+          "url": "https://www.csmonitor.com/World/Africa/2019/1108/How-rugby-became-a-marker-for-inclusion-in-South-Africa",
+          "title": "How rugby became a marker for inclusion in South Africa",
+          "record_identifier": "https://www.csmonitor.com/World/Africa/2019/1108/How-rugby-became-a-marker-for-inclusion-in-South-Africa",
+          "document_date": "2019-11-08",
+          "language": "en",
+          "evidence_type": "contemporary_newspaper",
+          "supports": "Воспоминание о финале июня 1995 года в Йоханнесбурге и о майке сборной на Манделе.",
+          "is_primary": false,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+          "access_conditions": "Открытый документ, прочитан указанный фрагмент без регистрации.",
+          "locator": "opening paragraphs"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    }
+  ]
+}

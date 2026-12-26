@@ -5531,6 +5531,216 @@
       "occupations": [],
       "valid_from": null,
       "valid_to": null
+    },
+    "za": {
+      "parents": [
+        {
+          "id": "world",
+          "from": "1910-05-31",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1910-05-31",
+      "valid_to": null
+    },
+    "za-cape-colony": {
+      "parents": [
+        {
+          "id": "gb",
+          "from": null,
+          "to": "1910-05-30"
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": "1910-05-30"
+    },
+    "state-za-transvaal": {
+      "parents": [
+        {
+          "id": "world",
+          "from": null,
+          "to": "1900-08-31"
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": "1900-08-31"
+    },
+    "za-transvaal-colony": {
+      "parents": [
+        {
+          "id": "gb",
+          "from": "1900-09-01",
+          "to": "1910-05-30"
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1900-09-01",
+      "valid_to": "1910-05-30"
+    },
+    "za-johannesburg": {
+      "parents": [
+        {
+          "id": "state-za-transvaal",
+          "from": null,
+          "to": "1900-08-31"
+        },
+        {
+          "id": "za-transvaal-colony",
+          "from": "1900-09-01",
+          "to": "1910-05-30"
+        },
+        {
+          "id": "za-transvaal",
+          "from": "1910-05-31",
+          "to": "1994-04-26"
+        },
+        {
+          "id": "za-gauteng",
+          "from": "1994-04-27",
+          "to": null
+        }
+      ],
+      "occupations": [
+        {
+          "by_ru": "Британские войска",
+          "from": "1900-05-31",
+          "to": "1900-08-31",
+          "source_id": "za_occupation"
+        }
+      ],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "za-cape-town": {
+      "parents": [
+        {
+          "id": "za-cape-colony",
+          "from": null,
+          "to": "1910-05-30"
+        },
+        {
+          "id": "za-cape",
+          "from": "1910-05-31",
+          "to": "1994-04-26"
+        },
+        {
+          "id": "za-western-cape",
+          "from": "1994-04-27",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "za-natal-colony": {
+      "parents": [
+        {
+          "id": "gb",
+          "from": null,
+          "to": "1910-05-30"
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": "1910-05-30"
+    },
+    "za-transvaal": {
+      "parents": [
+        {
+          "id": "za",
+          "from": "1910-05-31",
+          "to": "1994-04-26"
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1910-05-31",
+      "valid_to": "1994-04-26"
+    },
+    "za-cape": {
+      "parents": [
+        {
+          "id": "za",
+          "from": "1910-05-31",
+          "to": "1994-04-26"
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1910-05-31",
+      "valid_to": "1994-04-26"
+    },
+    "za-natal": {
+      "parents": [
+        {
+          "id": "za",
+          "from": "1910-05-31",
+          "to": "1994-04-26"
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1910-05-31",
+      "valid_to": "1994-04-26"
+    },
+    "za-western-cape": {
+      "parents": [
+        {
+          "id": "za",
+          "from": "1994-04-27",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1994-04-27",
+      "valid_to": null
+    },
+    "za-gauteng": {
+      "parents": [
+        {
+          "id": "za",
+          "from": "1994-04-27",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1994-04-27",
+      "valid_to": null
+    },
+    "za-kwazulu-natal": {
+      "parents": [
+        {
+          "id": "za",
+          "from": "1994-04-27",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1994-04-27",
+      "valid_to": null
+    },
+    "za-durban": {
+      "parents": [
+        {
+          "id": "za-natal-colony",
+          "from": null,
+          "to": "1910-05-30"
+        },
+        {
+          "id": "za-natal",
+          "from": "1910-05-31",
+          "to": "1994-04-26"
+        },
+        {
+          "id": "za-kwazulu-natal",
+          "from": "1994-04-27",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
     }
   }
 }

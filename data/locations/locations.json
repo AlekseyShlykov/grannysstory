@@ -10560,6 +10560,36 @@
       "abolished": []
     },
     {
+      "id": "state-za-transvaal",
+      "type": "state",
+      "level": "national",
+      "country": "ZA",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Южно-Африканская Республика (Трансвааль)",
+          "locative": "в Трансваале",
+          "from": null,
+          "to": "1900-08-31"
+        }
+      ],
+      "parents": [
+        {
+          "id": "world",
+          "from": null,
+          "to": "1900-08-31"
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": "1900-08-31",
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
       "id": "su",
       "type": "state",
       "level": "national",
@@ -12100,6 +12130,467 @@
       "parents": [],
       "occupations": [],
       "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "za",
+      "type": "state",
+      "level": "national",
+      "country": "ZA",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Южно-Африканский Союз",
+          "locative": "в Южно-Африканском Союзе",
+          "from": "1910-05-31",
+          "to": "1961-05-30"
+        },
+        {
+          "name": "Южно-Африканская Республика",
+          "locative": "в Южно-Африканской Республике",
+          "from": "1961-05-31",
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "world",
+          "from": "1910-05-31",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1910-05-31",
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "za-cape",
+      "type": "province",
+      "level": "regional",
+      "country": "ZA",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Капская провинция",
+          "locative": "в Капской провинции",
+          "from": "1910-05-31",
+          "to": "1994-04-26"
+        }
+      ],
+      "parents": [
+        {
+          "id": "za",
+          "from": "1910-05-31",
+          "to": "1994-04-26"
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1910-05-31",
+      "validTo": "1994-04-26",
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "za-cape-colony",
+      "type": "colony",
+      "level": "constituent",
+      "country": "ZA",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Капская колония",
+          "locative": "в Капской колонии",
+          "from": null,
+          "to": "1910-05-30"
+        }
+      ],
+      "parents": [
+        {
+          "id": "gb",
+          "from": null,
+          "to": "1910-05-30"
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": "1910-05-30",
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "za-cape-town",
+      "type": "city",
+      "level": "municipal",
+      "country": "ZA",
+      "settlementClass": "large_city",
+      "wikidata": null,
+      "coordinates": {
+        "lat": -33.926,
+        "lon": 18.423
+      },
+      "names": [
+        {
+          "name": "Кейптаун",
+          "locative": "в Кейптауне",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "za-cape-colony",
+          "from": null,
+          "to": "1910-05-30"
+        },
+        {
+          "id": "za-cape",
+          "from": "1910-05-31",
+          "to": "1994-04-26"
+        },
+        {
+          "id": "za-western-cape",
+          "from": "1994-04-27",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
+      "id": "za-durban",
+      "type": "city",
+      "level": "municipal",
+      "country": "ZA",
+      "settlementClass": "large_city",
+      "wikidata": null,
+      "coordinates": {
+        "lat": -29.858,
+        "lon": 31.029
+      },
+      "names": [
+        {
+          "name": "Дурбан",
+          "locative": "в Дурбане",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "za-natal-colony",
+          "from": null,
+          "to": "1910-05-30"
+        },
+        {
+          "id": "za-natal",
+          "from": "1910-05-31",
+          "to": "1994-04-26"
+        },
+        {
+          "id": "za-kwazulu-natal",
+          "from": "1994-04-27",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
+      "id": "za-gauteng",
+      "type": "province",
+      "level": "regional",
+      "country": "ZA",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Претория — Витватерсранд — Феринихинг",
+          "locative": "в провинции Претория — Витватерсранд — Феринихинг",
+          "from": "1994-04-27",
+          "to": "1995-07-02"
+        },
+        {
+          "name": "Гаутенг",
+          "locative": "в Гаутенге",
+          "from": "1995-07-03",
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "za",
+          "from": "1994-04-27",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1994-04-27",
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "za-johannesburg",
+      "type": "city",
+      "level": "municipal",
+      "country": "ZA",
+      "settlementClass": "large_city",
+      "wikidata": null,
+      "coordinates": {
+        "lat": -26.202,
+        "lon": 28.044
+      },
+      "names": [
+        {
+          "name": "Йоханнесбург",
+          "locative": "в Йоханнесбурге",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "state-za-transvaal",
+          "from": null,
+          "to": "1900-08-31"
+        },
+        {
+          "id": "za-transvaal-colony",
+          "from": "1900-09-01",
+          "to": "1910-05-30"
+        },
+        {
+          "id": "za-transvaal",
+          "from": "1910-05-31",
+          "to": "1994-04-26"
+        },
+        {
+          "id": "za-gauteng",
+          "from": "1994-04-27",
+          "to": null
+        }
+      ],
+      "occupations": [
+        {
+          "by": "Британские войска",
+          "from": "1900-05-31",
+          "to": "1900-08-31"
+        }
+      ],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
+      "id": "za-kwazulu-natal",
+      "type": "province",
+      "level": "regional",
+      "country": "ZA",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Квазулу-Натал",
+          "locative": "в Квазулу-Натале",
+          "from": "1994-04-27",
+          "to": "1997-02-03"
+        },
+        {
+          "name": "Квазулу-Натал",
+          "locative": "в Квазулу-Натале",
+          "from": "1997-02-04",
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "za",
+          "from": "1994-04-27",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1994-04-27",
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "za-natal",
+      "type": "province",
+      "level": "regional",
+      "country": "ZA",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Наталь",
+          "locative": "в Натале",
+          "from": "1910-05-31",
+          "to": "1994-04-26"
+        }
+      ],
+      "parents": [
+        {
+          "id": "za",
+          "from": "1910-05-31",
+          "to": "1994-04-26"
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1910-05-31",
+      "validTo": "1994-04-26",
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "za-natal-colony",
+      "type": "colony",
+      "level": "constituent",
+      "country": "ZA",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Колония Наталь",
+          "locative": "в колонии Наталь",
+          "from": null,
+          "to": "1910-05-30"
+        }
+      ],
+      "parents": [
+        {
+          "id": "gb",
+          "from": null,
+          "to": "1910-05-30"
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": "1910-05-30",
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "za-transvaal",
+      "type": "province",
+      "level": "regional",
+      "country": "ZA",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Трансвааль",
+          "locative": "в Трансваале",
+          "from": "1910-05-31",
+          "to": "1994-04-26"
+        }
+      ],
+      "parents": [
+        {
+          "id": "za",
+          "from": "1910-05-31",
+          "to": "1994-04-26"
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1910-05-31",
+      "validTo": "1994-04-26",
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "za-transvaal-colony",
+      "type": "colony",
+      "level": "constituent",
+      "country": "ZA",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Колония Трансвааль",
+          "locative": "в колонии Трансвааль",
+          "from": "1900-09-01",
+          "to": "1910-05-30"
+        }
+      ],
+      "parents": [
+        {
+          "id": "gb",
+          "from": "1900-09-01",
+          "to": "1910-05-30"
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1900-09-01",
+      "validTo": "1910-05-30",
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "za-western-cape",
+      "type": "province",
+      "level": "regional",
+      "country": "ZA",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Западно-Капская провинция",
+          "locative": "в Западно-Капской провинции",
+          "from": "1994-04-27",
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "za",
+          "from": "1994-04-27",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1994-04-27",
       "validTo": null,
       "legacyIds": [],
       "partitions": [],

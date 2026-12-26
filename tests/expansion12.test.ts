@@ -7,12 +7,14 @@ import { biographyIssues, generateSession } from "../src/engine/biography";
 import { chooseOption, currentScene } from "../src/engine/dialogue";
 import { lifeMilestones, milestoneByEventId } from "../src/engine/history/milestones";
 import { LOCAL_SHARE, timelineBackgrounds } from "../src/engine/lifeTimeline";
+import { currentOccupation } from "../src/engine/work";
 import { parseSave, serializeSave } from "../src/engine/persistence";
 import { worldRegionOptions } from "../src/engine/setup";
 import { getLocation, historyChainAt, sovereignAt } from "../src/engine/world/geography";
 import { relevantEvents } from "../src/engine/world/events";
 import { checkMove } from "../src/engine/world/migration";
 import { branchCatalog } from "../content/scenes/branchCatalog";
+import { occupations } from "../content/scenes/occupations";
 import { countryContent } from "../content/scenes/countries";
 import { mildClimateLines, mildWinterCountries } from "../content/scenes/mildClimate";
 import { translateText } from "../src/i18n";
@@ -25,6 +27,13 @@ const RELEASED: { code: string; cities: string[]; sovereigns: [day: string, city
     code: "AU",
     cities: ["au-sydney", "au-melbourne", "au-brisbane"],
     sovereigns: [["1900-06-01", "au-sydney", "gb"], ["1901-01-01", "au-sydney", "au"], ["1900-12-31", "au-brisbane", "gb"], ["1950-06-01", "au-melbourne", "au"]]
+  },
+  {
+    code: "ZA",
+    cities: ["za-johannesburg", "za-cape-town", "za-durban"],
+    sovereigns: [["1900-06-30", "za-johannesburg", "state-za-transvaal"], ["1905-01-01", "za-johannesburg", "gb"], ["1910-05-30", "za-durban", "gb"], ["1910-05-31", "za-cape-town", "za"], ["2000-01-01", "za-durban", "za"]],
+    // Rights depended on the recorded category, which the game leaves unsaid: these claims would silently decide it.
+    neverHeard: /ходила с пропуском|меня не останавливали|мы голосовали|туземц|кафр|банту/i
   }
 ];
 const YEARS = [1900, 1908, 1920, 1931, 1940];
@@ -147,6 +156,28 @@ describe("one life stays consistent across its turning points", () => {
       expect(new Set(told).size, `${label}: ${told.join(", ")}`).toBe(told.length);
     }
     expect(gone).toBeGreaterThan(0);
+  });
+
+  it("retires her from the work she chose, and keeps her mother in the town where she left her", () => {
+    let workshop = 0;
+    for (const city of ["au-melbourne", "za-johannesburg", "tver"]) for (let seed = 0; seed < 40; seed += 1) {
+      const label = `${city}/${seed}`;
+      const outcome = seed % 2 ? "pathA" : "pathB";
+      const ended = play(generateSession(selection(city, 1900 + (seed * 7) % 41, `work-${seed}`), packFor(city)), outcome);
+      const lines = ended.dialogue.transcript.map((row) => row.text);
+      const profession = ended.biography.branches.find((branch) => branch.type === "profession");
+      const job = currentOccupation(ended);
+      if (profession && job) {
+        expect(job.kind, label).toBe(outcome === "pathA" ? "craft" : "office");
+        if (outcome === "pathA" && ended.biography.branches[0] !== profession) workshop += 1;
+        const others = occupations.filter((row) => row.id !== job.id && row.late !== job.late);
+        expect(others.filter((row) => lines.some((line) => line.includes(row.late))).map((row) => row.id), label).toEqual([]);
+      }
+      const love = lines.findIndex((line) => line.includes("и мама, оставшаяся одна"));
+      const left = lines.findIndex((line) => /Уехала\. В дороге всё казалось|Поехала\. Чемодан был чужой/.test(line));
+      if (love >= 0 && left >= 0) expect(love, label).toBeLessThan(left);
+    }
+    expect(workshop).toBeGreaterThan(0);
   });
 });
 

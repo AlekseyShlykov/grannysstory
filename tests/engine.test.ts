@@ -277,11 +277,18 @@ describe("conversation and atlas", () => {
     for (let index = 0; index < 60; index += 1) {
       for (const outcome of ["pathA", "pathB"] as const) {
         let state = generated(selection("tver", 1900 + (index % 41), `work-${index}`));
+        // A later choice between the workshop and the office may give her a second job; the first stays her beginning.
+        const jobs = new Map([currentOccupation(state)].flatMap((job) => job ? [[job.id, job] as const] : []));
         for (let guard = 0; state.screen !== "atlas" && guard < 40; guard += 1) {
           const options = currentScene(state).options;
           state = chooseOption(state, options.find((option) => option.id === outcome)?.id ?? options[guard % options.length]!.id);
+          const job = currentOccupation(state);
+          if (job) jobs.set(job.id, job);
         }
-        const occupation = currentOccupation(state)!;
+        const lastJob = currentOccupation(state)!;
+        const occupation = [...jobs.values()][0]!;
+        expect(jobs.size, `work-${index}`).toBeLessThanOrEqual(2);
+        if (jobs.size > 1) expect(state.biography.branches.slice(1).some((branch) => branch.type === "profession" && branch.outcome?.id === outcome)).toBe(true);
         expect(occupation, `work-${index}`).toBeTruthy();
         titles.add(occupation.title);
         const work = state.biography.work!;
@@ -290,11 +297,12 @@ describe("conversation and atlas", () => {
         expect(occupation.countries).toContain("RU");
         if (occupation.placeIds) expect(occupation.placeIds).toContain(`ru-${residenceAtYear(state, work.startYear)}`);
         const branch = state.biography.branches[0]!;
-        if (branch.type === "profession") expect(occupation.kind).toBe(outcome === "pathA" ? "craft" : "office");
+        if (state.biography.branches.some((candidate) => candidate.type === "profession")) expect(lastJob.kind).toBe(outcome === "pathA" ? "craft" : "office");
         if (branch.type === "education") expect(occupation.trained).toBe(outcome === "pathA");
         const spoken = state.dialogue.transcript.filter((turn) => turn.speaker === "grandmother").map((turn) => turn.text).join("\n");
-        const stages = ["start", "middle", "late"].map((stage) => spoken.indexOf(workLine(state, occupation, stage as "start" | "middle" | "late")));
-        expect(stages.every((position) => position >= 0), `work-${index} ${occupation.id}`).toBe(true);
+        const middle = [occupation, lastJob].find((job) => spoken.includes(workLine(state, job, "middle"))) ?? lastJob;
+        const stages = [workLine(state, occupation, "start"), workLine(state, middle, "middle"), workLine(state, lastJob, "late")].map((line) => spoken.indexOf(line));
+        expect(stages.every((position) => position >= 0), `work-${index} ${occupation.id} ${lastJob.id}`).toBe(true);
         expect(stages).toEqual([...stages].sort((a, b) => a - b));
         expect(knownAtlasEvents(state).some((event) => event.id === "life:work")).toBe(true);
       }

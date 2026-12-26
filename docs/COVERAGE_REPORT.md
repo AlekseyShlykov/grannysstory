@@ -37,7 +37,7 @@
 | CU | 0 (250) | 0 (125) | — |
 | CA | 0 (250) | 0 (125) | — |
 | AU | 301 (250) | 95 (125) | constituent 5, municipal 168, national 89, regional 39 |
-| ZA | 0 (250) | 0 (125) | — |
+| ZA | 218 (250) | 81 (125) | constituent 5, municipal 122, national 71, regional 20 |
 | CD | 0 (250) | 0 (125) | — |
 | NG | 0 (250) | 0 (125) | — |
 | EG | 0 (250) | 0 (125) | — |
@@ -50,7 +50,7 @@
 | IR | 0 (250) | 0 (125) | — |
 | PH | 0 (250) | 0 (125) | — |
 
-Статусы всех авторских записей (включая неэкспортированные): AU:verified 301, BA:verified 58, CN:verified 306, DE:verified 333, ES:verified 87, FI:needs_review 1, FI:verified 254, FR:verified 173, GB:verified 199, GR:verified 76, HR:verified 65, IT:verified 290, JP:needs_review 1, JP:verified 79, ME:verified 46, PL:needs_review 5, PL:verified 170, RS:verified 94, RU:verified 200, SI:verified 72, TR:verified 271, US:needs_review 1, US:verified 202.
+Статусы всех авторских записей (включая неэкспортированные): AU:verified 301, BA:verified 58, CN:verified 306, DE:verified 333, ES:verified 87, FI:needs_review 1, FI:verified 254, FR:verified 173, GB:verified 199, GR:verified 76, HR:verified 65, IT:verified 290, JP:needs_review 1, JP:verified 79, ME:verified 46, PL:needs_review 5, PL:verified 170, RS:verified 94, RU:verified 200, SI:verified 72, TR:verified 271, US:needs_review 1, US:verified 202, ZA:verified 218.
 
 ## Чем подтверждены события
 
@@ -87,7 +87,7 @@
 | CU | 0 | 0% | 0% |
 | CA | 0 | 0% | 0% |
 | AU | 301 | 87% | 0% |
-| ZA | 0 | 0% | 0% |
+| ZA | 218 | 76% | 0% |
 | CD | 0 | 0% | 0% |
 | NG | 0 | 0% | 0% |
 | EG | 0 | 0% | 0% |
@@ -133,7 +133,7 @@
 | CU | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | CA | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | AU | 34 | 22 | 10 | 25 | 24 | 23 | 19 | 35 | 28 | 19 | 27 | 24 | 11 |
-| ZA | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| ZA | 11 | 13 | 12 | 13 | 19 | 22 | 17 | 11 | 18 | 29 | 13 | 36 | 4 |
 | CD | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | NG | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | EG | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -179,7 +179,7 @@
 | CU | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | CA | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | AU | 14 | 10 | 18 | 37 | 30 | 25 | 24 | 16 | 7 | 15 | 15 | 3 | 0 |
-| ZA | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| ZA | 1 | 7 | 3 | 11 | 4 | 17 | 8 | 4 | 1 | 9 | 6 | 15 | 3 |
 | CD | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | NG | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | EG | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -223,7 +223,7 @@
 - **CU**: нет
 - **CA**: нет
 - **AU**: infrastructure_transport 48, social_policy 22, culture_leisure 22, labor 21, political_change 20, housing_urban 18, public_health 16, education 15, environment 12, women_rights 12, media_communication 12, disaster 12, war_conflict 11, consumer_life 11, sport 9, migration 6, everyday_life 6, family_law 6, local_economy 5, healthcare 5, repression 4, economic_crisis 4, border_administrative 2, technology 2
-- **ZA**: нет
+- **ZA**: political_change 37, repression 22, housing_urban 22, culture_leisure 15, infrastructure_transport 15, labor 14, healthcare 13, public_health 11, local_economy 10, education 9, social_policy 8, war_conflict 7, family_law 6, disaster 5, sport 5, environment 5, media_communication 3, everyday_life 3, consumer_life 2, women_rights 2, occupation 1, technology 1, migration 1, border_administrative 1
 - **CD**: нет
 - **NG**: нет
 - **EG**: нет
@@ -267,7 +267,7 @@
 - **CU**: нет
 - **CA**: нет
 - **AU**: housing 22, transport 12, prices_spending 10, healthcare 7, women_employment 7, migration 5, wages_income 5, communication 4, work 3, leisure_culture 3, demography 3, family_marriage 3, appliances 3, retirement 2, consumer_goods 2, education 2, social_policy 1, food 1
-- **ZA**: нет
+- **ZA**: housing 14, women_employment 9, transport 9, work 7, leisure_culture 6, family_marriage 5, prices_spending 5, education 4, food 4, consumer_goods 4, retirement 3, social_policy 2, migration 2, healthcare 2, wages_income 1, communication 1, demography 1, fertility_childlessness 1, appliances 1
 - **CD**: нет
 - **NG**: нет
 - **EG**: нет
@@ -494,6 +494,19 @@
 | `us-oh-washington` округ Вашингтон (Огайо) | county | 3 |
 | `us-il` Иллинойс | us_state | 1 |
 | `us-ny` штат Нью-Йорк | us_state | 1 |
+| `za` Южно-Африканская Республика | state | 71 |
+| `za-johannesburg` Йоханнесбург | city | 43 |
+| `za-durban` Дурбан | city | 40 |
+| `za-cape-town` Кейптаун | city | 39 |
+| `za-transvaal-colony` Колония Трансвааль | colony | 5 |
+| `za-gauteng` Гаутенг | province | 5 |
+| `za-kwazulu-natal` Квазулу-Натал | province | 5 |
+| `za-western-cape` Западно-Капская провинция | province | 5 |
+| `za-cape-colony` Капская колония | colony | 3 |
+| `za-natal-colony` Колония Наталь | colony | 3 |
+| `za-natal` Наталь | province | 2 |
+| `za-transvaal` Трансвааль | province | 2 |
+| `za-cape` Капская провинция | province | 1 |
 
 ## Собственные записи узлов по десятилетиям
 
@@ -711,6 +724,19 @@
 | `us-oh` | us_state | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 |
 | `us-oh-holmes` | county | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 1 | 1 | 2 | 1 |
 | `us-oh-washington` | county | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 1 | 0 | 0 | 1 | 0 |
+| `za` | state | 0 | 6 | 4 | 4 | 6 | 7 | 6 | 4 | 5 | 17 | 6 | 5 | 1 |
+| `za-cape` | province | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| `za-cape-colony` | colony | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| `za-cape-town` | city | 1 | 2 | 2 | 2 | 3 | 4 | 5 | 2 | 6 | 4 | 1 | 6 | 1 |
+| `za-durban` | city | 2 | 2 | 3 | 2 | 4 | 5 | 3 | 3 | 2 | 3 | 1 | 9 | 1 |
+| `za-gauteng` | province | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 4 | 0 |
+| `za-johannesburg` | city | 3 | 3 | 3 | 5 | 3 | 5 | 3 | 2 | 4 | 4 | 4 | 3 | 1 |
+| `za-kwazulu-natal` | province | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 4 | 0 |
+| `za-natal` | province | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 |
+| `za-natal-colony` | colony | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| `za-transvaal` | province | 0 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| `za-transvaal-colony` | colony | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| `za-western-cape` | province | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 5 | 0 |
 
 ## Унаследованное покрытие населённых пунктов
 
@@ -817,6 +843,9 @@
 | `us-holmes-county-rural` | 0 | 1 (1) | 5 (3) | 6 (6) | 8 (8) | 8 (6) | 9 (7) | 11 (10) | 10 (8) | 4 (4) | 5 (5) | 6 (5) | 4 (4) | 5 (5) | нет |
 | `us-marietta` | 6 | 1 (1) | 7 (5) | 6 (6) | 8 (8) | 9 (7) | 9 (7) | 13 (12) | 11 (9) | 5 (5) | 4 (4) | 5 (4) | 3 (3) | 4 (4) | нет |
 | `us-new-york-city` | 40 | 4 (3) | 9 (5) | 7 (7) | 12 (12) | 12 (8) | 11 (9) | 16 (15) | 12 (10) | 6 (5) | 5 (4) | 7 (6) | 5 (4) | 8 (8) | да |
+| `za-cape-town` | 39 | 4 (3) | 8 (4) | 6 (6) | 6 (5) | 10 (8) | 11 (3) | 11 (5) | 6 (4) | 11 (5) | 21 (19) | 7 (7) | 16 (15) | 2 (2) | да |
+| `za-durban` | 40 | 5 (4) | 8 (5) | 7 (6) | 6 (5) | 11 (7) | 12 (4) | 10 (5) | 7 (4) | 8 (4) | 20 (18) | 8 (8) | 18 (17) | 2 (2) | да |
+| `za-johannesburg` | 43 | 8 (3) | 9 (4) | 7 (6) | 9 (7) | 10 (7) | 13 (5) | 9 (5) | 6 (4) | 9 (5) | 22 (20) | 10 (10) | 12 (12) | 2 (2) | да |
 
 ## Пробелы
 
@@ -906,5 +935,5 @@
 
 ## Источники
 
-- Использовано (`accessed`): 601.
-- Зарегистрировано, но не использовано: 117: au_abs_site (inaccessible), au_aiatsis (inaccessible), au_austlii (inaccessible), au_bom (inaccessible), au_fwc (inaccessible), au_hathitrust (inaccessible), au_hreoc (inaccessible), au_melbourne_city (inaccessible), au_naa (inaccessible), au_nsw_legislation (inaccessible), au_nsw_parliament (inaccessible), au_papers_past (inaccessible), au_parlinfo (inaccessible), au_qld_parliament (inaccessible), au_slq (inaccessible), au_sydney_city_archives (inaccessible), au_trove (inaccessible), ba_muzej_sarajeva (inaccessible), cn_difangzhi (catalogued), cn_nbs_data (catalogued), cn_nlc (catalogued), cn_yearbooks (catalogued), es_ahcb_guide_1912 (catalogued), es_barcelona_la84_report_download_lead (inaccessible), es_barcelona_md_olympics_1992_inaccessible (inaccessible), es_loc_barcelona_1908 (inaccessible), es_oviedo_bop_1910_access_lead (inaccessible), fi_digi_kansalliskirjasto (catalogued), fi_finna (catalogued), fi_kansallisarkisto (catalogued), fr_ad_13 (catalogued), fr_ad_nord (catalogued), fr_ad_rhone (catalogued), fr_bnf_api (catalogued), fr_britannica (catalogued), fr_chemins_de_memoire (inaccessible), fr_data_gouv (catalogued), fr_francearchives (inaccessible), fr_ined (inaccessible), fr_larousse (catalogued), fr_ratp (inaccessible), fr_unesco_whc (inaccessible), fr_vie_publique (catalogued), gb_bna (inaccessible), gb_parliament (inaccessible), gb_tna_discovery (catalogued), gb_ukds (catalogued), gb_vision_of_britain (inaccessible), gr_acropolis_museum (inaccessible), gr_bank_of_greece (inaccessible), gr_city_of_athens (inaccessible), gr_culture_ministry (inaccessible), gr_ekt_ejournals (inaccessible), gr_esm_consilium (inaccessible), gr_gak (catalogued), gr_hellenic_parliament (inaccessible), gr_nlg (inaccessible), gr_presidency (inaccessible), hr_daz (inaccessible), it_bncr (catalogued), it_internet_culturale (catalogued), it_lastampa_archivio (catalogued), it_san (catalogued), it_treccani (catalogued), jp_jacar_tokyo_1943 (inaccessible), jp_kantei_2020_emergency_missing (inaccessible), jp_kyoto_yearbook_maintenance (inaccessible), jp_peace_treaty_pdf_blocked (inaccessible), jp_school_original_scan_blocked (inaccessible), jp_soumu_2020_cash_unavailable (inaccessible), me_dacg (catalogued), me_skupstina (inaccessible), me_undrr (inaccessible), pl_britannica (inaccessible), pl_culture_pl (inaccessible), pl_fbc (catalogued), pl_ipn_main (catalogued), pl_isap (inaccessible), pl_muzeum_tarnow (inaccessible), pl_polona (catalogued), pl_pwn (inaccessible), rs_anno (inaccessible), rs_arcanum (inaccessible), rs_bms_digital (catalogued), rs_gallica (inaccessible), rs_hungaricana (inaccessible), rs_loc_chronam (inaccessible), rs_nbs_digital (catalogued), rs_novisad_city (catalogued), rs_subotica_city (inaccessible), rs_subotica_library (catalogued), ru_bigenc (catalogued), ru_demoscope (inaccessible), ru_gato (catalogued), ru_glavarchiv (catalogued), ru_prozhito (catalogued), ru_rgakfd (catalogued), ru_rosstat (inaccessible), ru_spbarchives (inaccessible), si_arsq (inaccessible), si_dlib (catalogued), si_mnzs (catalogued), si_sazu (catalogued), si_sta (inaccessible), si_ukc (inaccessible), tr_ataturk_kitapligi (catalogued), tr_devlet_arsivleri (catalogued), tr_milli_kutuphane (catalogued), tr_tuik (catalogued), us_britannica (inaccessible), us_chicago_encyclopedia (inaccessible), us_dol (catalogued), us_ipums (catalogued), us_loc (catalogued), us_ohio_history (inaccessible), us_smithsonian (catalogued), us_ssa (inaccessible).
+- Использовано (`accessed`): 761.
+- Зарегистрировано, но не использовано: 119: au_abs_site (inaccessible), au_aiatsis (inaccessible), au_austlii (inaccessible), au_bom (inaccessible), au_fwc (inaccessible), au_hathitrust (inaccessible), au_hreoc (inaccessible), au_melbourne_city (inaccessible), au_naa (inaccessible), au_nsw_legislation (inaccessible), au_nsw_parliament (inaccessible), au_papers_past (inaccessible), au_parlinfo (inaccessible), au_qld_parliament (inaccessible), au_slq (inaccessible), au_sydney_city_archives (inaccessible), au_trove (inaccessible), ba_muzej_sarajeva (inaccessible), cn_difangzhi (catalogued), cn_nbs_data (catalogued), cn_nlc (catalogued), cn_yearbooks (catalogued), es_ahcb_guide_1912 (catalogued), es_barcelona_la84_report_download_lead (inaccessible), es_barcelona_md_olympics_1992_inaccessible (inaccessible), es_loc_barcelona_1908 (inaccessible), es_oviedo_bop_1910_access_lead (inaccessible), fi_digi_kansalliskirjasto (catalogued), fi_finna (catalogued), fi_kansallisarkisto (catalogued), fr_ad_13 (catalogued), fr_ad_nord (catalogued), fr_ad_rhone (catalogued), fr_bnf_api (catalogued), fr_britannica (catalogued), fr_chemins_de_memoire (inaccessible), fr_data_gouv (catalogued), fr_francearchives (inaccessible), fr_ined (inaccessible), fr_larousse (catalogued), fr_ratp (inaccessible), fr_unesco_whc (inaccessible), fr_vie_publique (catalogued), gb_bna (inaccessible), gb_parliament (inaccessible), gb_tna_discovery (catalogued), gb_ukds (catalogued), gb_vision_of_britain (inaccessible), gr_acropolis_museum (inaccessible), gr_bank_of_greece (inaccessible), gr_city_of_athens (inaccessible), gr_culture_ministry (inaccessible), gr_ekt_ejournals (inaccessible), gr_esm_consilium (inaccessible), gr_gak (catalogued), gr_hellenic_parliament (inaccessible), gr_nlg (inaccessible), gr_presidency (inaccessible), hr_daz (inaccessible), it_bncr (catalogued), it_internet_culturale (catalogued), it_lastampa_archivio (catalogued), it_san (catalogued), it_treccani (catalogued), jp_jacar_tokyo_1943 (inaccessible), jp_kantei_2020_emergency_missing (inaccessible), jp_kyoto_yearbook_maintenance (inaccessible), jp_peace_treaty_pdf_blocked (inaccessible), jp_school_original_scan_blocked (inaccessible), jp_soumu_2020_cash_unavailable (inaccessible), me_dacg (catalogued), me_skupstina (inaccessible), me_undrr (inaccessible), pl_britannica (inaccessible), pl_culture_pl (inaccessible), pl_fbc (catalogued), pl_ipn_main (catalogued), pl_isap (inaccessible), pl_muzeum_tarnow (inaccessible), pl_polona (catalogued), pl_pwn (inaccessible), rs_anno (inaccessible), rs_arcanum (inaccessible), rs_bms_digital (catalogued), rs_gallica (inaccessible), rs_hungaricana (inaccessible), rs_loc_chronam (inaccessible), rs_nbs_digital (catalogued), rs_novisad_city (catalogued), rs_subotica_city (inaccessible), rs_subotica_library (catalogued), ru_bigenc (catalogued), ru_demoscope (inaccessible), ru_gato (catalogued), ru_glavarchiv (catalogued), ru_prozhito (catalogued), ru_rgakfd (catalogued), ru_rosstat (inaccessible), ru_spbarchives (inaccessible), si_arsq (inaccessible), si_dlib (catalogued), si_mnzs (catalogued), si_sazu (catalogued), si_sta (inaccessible), si_ukc (inaccessible), tr_ataturk_kitapligi (catalogued), tr_devlet_arsivleri (catalogued), tr_milli_kutuphane (catalogued), tr_tuik (catalogued), us_britannica (inaccessible), us_chicago_encyclopedia (inaccessible), us_dol (catalogued), us_ipums (catalogued), us_loc (catalogued), us_ohio_history (inaccessible), us_smithsonian (catalogued), us_ssa (inaccessible), za_joburg_report_2009_2010 (inaccessible), za_statssa_cape_town_2011 (inaccessible).

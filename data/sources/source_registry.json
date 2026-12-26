@@ -25402,6 +25402,5891 @@
       ]
     },
     {
+      "source_id": "za_geonames",
+      "name": "GeoNames: South Africa",
+      "publisher": "GeoNames",
+      "country": "ZA",
+      "url": "https://www.geonames.org/za/largest-cities-in-south-africa.html",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "geography"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "GeoNames CC BY; https://www.geonames.org/export. Только координаты и современные названия, не историческое свидетельство.",
+      "attribution_required": true,
+      "access_restrictions": [
+        "Данные as-is; исторические границы не подтверждают."
+      ],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "gazetteer",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-johannesburg",
+        "za-cape-town",
+        "za-durban"
+      ],
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API не проверялся и не использовался."
+      },
+      "repository": "GeoNames"
+    },
+    {
+      "source_id": "za_interim_constitution_1993",
+      "name": "Constitution of the Republic of South Africa, Act 200 of 1993",
+      "publisher": "Department of Justice and Constitutional Development, South Africa",
+      "country": "ZA",
+      "url": "https://www.justice.gov.za/trc/legal/sacon93.htm",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Открытая лицензия не установлена. В игре только собственный пересказ фактов; сканы, фото, цитаты и персональные данные не воспроизводятся.",
+      "attribution_required": true,
+      "access_restrictions": [
+        "Публичный просмотр; разрешение на перепубликацию материалов не установлено."
+      ],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "notes": "",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Department of Justice and Constitutional Development, South Africa",
+      "evidence_type": "legal_publication",
+      "document_date": "1994-01-25"
+    },
+    {
+      "source_id": "za_joburg_report_2009_2010",
+      "name": "City of Johannesburg Annual Report 2009/10: performance report",
+      "publisher": "City of Johannesburg",
+      "country": "ZA",
+      "url": "https://joburg.org.za/documents_/Documents/Annual%20Reports/20092010/performance_report.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Открытая лицензия не установлена. В игре только собственный пересказ фактов; сканы, фото, цитаты и персональные данные не воспроизводятся.",
+      "attribution_required": true,
+      "access_restrictions": [
+        "Публичный просмотр; разрешение на перепубликацию материалов не установлено."
+      ],
+      "status": "inaccessible",
+      "accessed": "2026-11-16",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [],
+      "notes": "Вместо PDF пришёл HTML. Прежняя сверка 16.11.2026, здесь использованы другие документы.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "City of Johannesburg"
+    },
+    {
+      "source_id": "za_transport_report_2011_2012",
+      "name": "Department of Transport Annual Report 2011/2012",
+      "publisher": "Department of Transport, South Africa",
+      "country": "ZA",
+      "url": "https://dotevents.transport.gov.za/Test.TransportWeb/wp-content/uploads/2023/06/2rd_ConsolidatedQuarterReport_2012_13.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Открытая лицензия не установлена. В игре только собственный пересказ фактов; сканы, фото, цитаты и персональные данные не воспроизводятся.",
+      "attribution_required": true,
+      "access_restrictions": [
+        "Публичный просмотр; разрешение на перепубликацию материалов не установлено."
+      ],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-cape-town",
+        "za-johannesburg"
+      ],
+      "notes": "",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Department of Transport, South Africa",
+      "document_date": "2012",
+      "evidence_type": "administrative_report"
+    },
+    {
+      "source_id": "za_statssa_cape_town_2011",
+      "name": "Statistics South Africa, Census 2011 Cape Town profile",
+      "publisher": "Statistics South Africa",
+      "country": "ZA",
+      "url": "https://www.statssa.gov.za/?id=city-of-cape-town-municipality&page_id=1021",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "not_accessible",
+      "bulk_download": false,
+      "license": "Открытая лицензия не установлена. В игре только собственный пересказ фактов; сканы, фото, цитаты и персональные данные не воспроизводятся.",
+      "attribution_required": true,
+      "access_restrictions": [
+        "Публичный просмотр; разрешение на перепубликацию материалов не установлено."
+      ],
+      "status": "inaccessible",
+      "accessed": null,
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [],
+      "notes": "HTTP 403. Цифры из поисковой выдачи не импортированы.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Statistics South Africa"
+    },
+    {
+      "source_id": "za_resettlement_report_1958_1959",
+      "name": "Natives Resettlement Board, Annual Report 1958/59, U.G.15/1960",
+      "publisher": "South African History Online / Government Printer, Pretoria",
+      "repository": "South African History Online / Government Printer, Pretoria",
+      "country": "ZA",
+      "url": "https://sahistory.org.za/sites/default/files/archive-files3/rep19600126.037.011.001.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Открытая лицензия не установлена. В игре только собственный пересказ фактов; сканы, фото, цитаты и персональные данные не воспроизводятся.",
+      "attribution_required": true,
+      "access_restrictions": [
+        "Публичный просмотр; разрешение на перепубликацию материалов не установлено."
+      ],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-johannesburg"
+      ],
+      "notes": "Первичный отчёт органа апартеида, издан в 1960. Прочитаны сканы обложки и печатных с.1–5. Предвзятая административная терминология не принимается как нейтральная характеристика людей. SHA-256 7d2ba3893ed74fbe12939a617366abd6418ec2a7f8e63f2ef497b71677eb6df7",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "document_date": "1960",
+      "evidence_type": "administrative_report"
+    },
+    {
+      "source_id": "za_population_registration_original_1950",
+      "name": "Population Registration Act, No.30 of 1950",
+      "publisher": "Parliament of the Union of South Africa; copy held by South African History Online",
+      "repository": "Parliament of the Union of South Africa; copy held by South African History Online",
+      "country": "ZA",
+      "url": "https://sahistory.org.za/sites/default/files/archive-files2/leg19500707.028.020.030.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Открытая лицензия не установлена. В игре только собственный пересказ фактов; сканы, фото, цитаты и персональные данные не воспроизводятся.",
+      "attribution_required": true,
+      "access_restrictions": [
+        "Публичный просмотр; разрешение на перепубликацию материалов не установлено."
+      ],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "notes": "Прочитан оригинал статутного сборника, с.275–289: assent 22.06.1950, статьи 1–13. PDF содержит также соседние законы. Описываются категории расистского законодательства, не биологические или современные идентичности. Статья 5 оригинала содержит три общие категории с дальнейшим делением; нельзя подменять её поздней схемой из четырёх категорий.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "evidence_type": "legal_publication",
+      "document_date": "1950-06-22"
+    },
+    {
+      "source_id": "za_group_areas_original_1950",
+      "name": "Group Areas Act, No.41 of 1950",
+      "publisher": "South African History Archive / Digital Innovation South Africa",
+      "repository": "South African History Archive / Digital Innovation South Africa",
+      "country": "ZA",
+      "url": "https://www.saha.org.za/downloadfile.php?path=virtex/tut_chp05_groupareasact_1950.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Открытая лицензия не установлена. В игре только собственный пересказ фактов; сканы, фото, цитаты и персональные данные не воспроизводятся.",
+      "attribution_required": true,
+      "access_restrictions": [
+        "Публичный просмотр; разрешение на перепубликацию материалов не установлено."
+      ],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "notes": "Скачана публичная Access copy без обхода ограничений; визуально прочитаны первые 5 страниц PDF, печатные с.407–415, статьи 1–3. Оригинал: assent 24.06.1950. Дата April 1950 на карточке SAHA не использована как дата закона. Цифровые права DISA, лицензия на воспроизведение скана не установлена.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "evidence_type": "legal_publication",
+      "document_date": "1950-06-24"
+    },
+    {
+      "source_id": "za_registration_repeal_1991",
+      "name": "Population Registration Act Repeal Act, No.114 of 1991",
+      "publisher": "Government Gazette / Government of South Africa",
+      "repository": "Government Gazette / Government of South Africa",
+      "country": "ZA",
+      "url": "https://www.gov.za/sites/default/files/gcis_document/201505/act-114-1991.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Открытая лицензия не установлена. В игре только собственный пересказ фактов; сканы, фото, цитаты и персональные данные не воспроизводятся.",
+      "attribution_required": true,
+      "access_restrictions": [
+        "Публичный просмотр; разрешение на перепубликацию материалов не установлено."
+      ],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "notes": "Обычная HTTPS-загрузка после тайм-аута веб-чтения, текст PDF прочитан: Gazette 13342, 28.06.1991, с.2 и Schedule I. Подписание 27.06, действие 28.06 по официальной карточке. Статья 1(3) сохраняла действующий регистр по Identification Act 1986 до отмены Конституции 1983; отмена расовой регистрации не означает немедленную отмену всех институтов апартеида.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "evidence_type": "legal_publication",
+      "document_date": "1991-06-27"
+    },
+    {
+      "source_id": "za_district_six_judgment_2019",
+      "name": "District Six Committee and Others v Minister: judgment LCC54/2018",
+      "publisher": "Land Claims Court of South Africa; public copy hosted by Legalbrief",
+      "repository": "Land Claims Court of South Africa; public copy hosted by Legalbrief",
+      "country": "ZA",
+      "url": "https://legalbrief.co.za/media/filestore/2019/08/Case_No_LCC54.2018_DISTRICT_SIX_JUDGMENT.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Открытая лицензия не установлена. В игре только собственный пересказ фактов; сканы, фото, цитаты и персональные данные не воспроизводятся.",
+      "attribution_required": true,
+      "access_restrictions": [
+        "Публичный просмотр; разрешение на перепубликацию материалов не установлено."
+      ],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-cape-town"
+      ],
+      "notes": "Визуально прочитаны сканы с.1,5–6,39–41. Решение вынесено 02.08.2019 (первая и последняя страницы). Первичный документ для решения 2019; описание прокламации 1966 на с.6 — ретроспективная вторичная опора, сам Gazette 1370 не прочитан. SAFLII вернул 403, ограничения не обходились. Числа имущества/жителей и личные имена истцов в игру не перенесены.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "evidence_type": "institutional_history",
+      "document_date": "2019-08-02"
+    },
+    {
+      "source_id": "za_annex",
+      "name": "Annexation of South African Republic",
+      "publisher": "AngloBoerWar.com, History of the War in South Africa, Appendix 9",
+      "repository": "AngloBoerWar.com, History of the War in South Africa, Appendix 9",
+      "country": "ZA",
+      "url": "https://www.angloboerwar.com/images/pdf/maurice03-a9.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "government_document"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "state-za-transvaal",
+        "za-transvaal-colony"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "Текст прокламации в документальном приложении.",
+      "document_date": "1900-09-01",
+      "evidence_type": "government_document"
+    },
+    {
+      "source_id": "za_occupation",
+      "name": "Lord Roberts crosses the Vaal River en route to Pretoria",
+      "publisher": "South African History Online",
+      "repository": "South African History Online",
+      "country": "ZA",
+      "url": "https://sahistory.org.za/dated-event/lord-roberts-crosses-vaal-river-en-route-pretoria",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "institutional_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-johannesburg"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2019-09-30",
+      "evidence_type": "institutional_history"
+    },
+    {
+      "source_id": "za_union",
+      "name": "Proclamation of the Union of South Africa",
+      "publisher": "The London Gazette, No. 28314 via Wikisource",
+      "repository": "The London Gazette, No. 28314 via Wikisource",
+      "country": "ZA",
+      "url": "https://en.wikisource.org/wiki/Proclamation_of_the_Union_of_South_Africa",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "legal_publication"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-cape-colony",
+        "za-natal-colony",
+        "za-transvaal-colony",
+        "za"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1909-12-02",
+      "evidence_type": "legal_publication"
+    },
+    {
+      "source_id": "za_act09",
+      "name": "South Africa Act, 1909",
+      "publisher": "UK Parliament via Wikisource",
+      "repository": "UK Parliament via Wikisource",
+      "country": "ZA",
+      "url": "https://en.wikisource.org/wiki/South_Africa_Act%2C_1909",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "legal_publication"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-cape-colony",
+        "za-natal-colony",
+        "za-transvaal-colony",
+        "za"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1909-09-20",
+      "evidence_type": "legal_publication"
+    },
+    {
+      "source_id": "za_act61",
+      "name": "Republic of South Africa Constitution Act, 1961",
+      "publisher": "Parliament of South Africa via Wikisource",
+      "repository": "Parliament of South Africa via Wikisource",
+      "country": "ZA",
+      "url": "https://en.wikisource.org/wiki/Republic_of_South_Africa_Constitution_Act%2C_1961/Unamended",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "legal_publication"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1961",
+      "evidence_type": "legal_publication"
+    },
+    {
+      "source_id": "za_natal94",
+      "name": "Constitution of the Republic of South Africa Amendment Act, 1994",
+      "publisher": "South African Government",
+      "repository": "South African Government",
+      "country": "ZA",
+      "url": "https://www.gov.za/sites/default/files/gcis_document/201409/a2-1994.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "legal_publication"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-kwazulu-natal"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1994-03-03",
+      "evidence_type": "legal_publication"
+    },
+    {
+      "source_id": "za_pwv",
+      "name": "Constitution of the Republic of South Africa Amendment Act, 1995",
+      "publisher": "Department of Justice",
+      "repository": "Department of Justice",
+      "country": "ZA",
+      "url": "https://www.justice.gov.za/legislation/constitution/history/act/AMEND/ACT95020.PDF",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "legal_publication"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-gauteng"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1995-07-03",
+      "evidence_type": "legal_publication"
+    },
+    {
+      "source_id": "za_brt",
+      "name": "Speech by Minister of Transport Sibusiso Ndebele official launch of the BRT / Rea Vaya System, Westgate Station, Johannesburg",
+      "publisher": "South African Government",
+      "repository": "South African Government",
+      "country": "ZA",
+      "url": "https://www.gov.za/news/speeches/speech-minister-transport-sibusiso-ndebele-official-launch-brt-rea-vaya-system",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "government_document"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-johannesburg"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2009-08-30",
+      "evidence_type": "government_document"
+    },
+    {
+      "source_id": "za_peace",
+      "name": "Peace of Vereeniging",
+      "publisher": "Transvaal Administration via Wikisource",
+      "repository": "Transvaal Administration via Wikisource",
+      "country": "ZA",
+      "url": "https://en.wikisource.org/wiki/Peace_of_Vereeniging",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "legal_publication"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-transvaal-colony"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1902-05-31",
+      "evidence_type": "legal_publication"
+    },
+    {
+      "source_id": "za_customs",
+      "name": "South Africa",
+      "publisher": "UK Parliament, Hansard",
+      "repository": "UK Parliament, Hansard",
+      "country": "ZA",
+      "url": "https://hansard.parliament.uk/lords/1903-06-11/debates/deaf576c-1261-4242-907b-f92ab7b0fc52/SouthAfrica",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "government_document"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-cape-colony",
+        "za-natal-colony",
+        "za-transvaal-colony"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1903-06-11",
+      "evidence_type": "government_document"
+    },
+    {
+      "source_id": "za_tariff",
+      "name": "South Africa",
+      "publisher": "UK Parliament, Hansard",
+      "repository": "UK Parliament, Hansard",
+      "country": "ZA",
+      "url": "https://hansard.parliament.uk/Lords/1906-05-22/debates/b0beb433-0fbf-4727-91de-8188cb25c184/SouthAfrica",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "government_document"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-cape-colony",
+        "za-natal-colony",
+        "za-transvaal-colony"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1906-05-22",
+      "evidence_type": "government_document"
+    },
+    {
+      "source_id": "za_act96",
+      "name": "Constitution of the Republic of South Africa, 1996",
+      "publisher": "Department of Justice",
+      "repository": "Department of Justice",
+      "country": "ZA",
+      "url": "https://www.justice.gov.za/legislation/acts/1996-108.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "legal_publication"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1996-12-16",
+      "evidence_type": "legal_publication"
+    },
+    {
+      "source_id": "za_jt",
+      "name": "Johannesburg Timeline 1800-1991",
+      "publisher": "South African History Online",
+      "repository": "South African History Online",
+      "country": "ZA",
+      "url": "https://sahistory.org.za/article/johannesburg-timeline-1800-1991",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "institutional_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-johannesburg",
+        "za-transvaal"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2011-04-01",
+      "evidence_type": "institutional_history"
+    },
+    {
+      "source_id": "za_ct",
+      "name": "Cape Town Timeline 1300-1997",
+      "publisher": "South African History Online",
+      "repository": "South African History Online",
+      "country": "ZA",
+      "url": "https://sahistory.org.za/article/cape-town-timeline-1300-1997",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "institutional_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-cape-town",
+        "za-cape"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2011-04-01",
+      "evidence_type": "institutional_history"
+    },
+    {
+      "source_id": "za_dt",
+      "name": "Durban Timeline 1497-1990",
+      "publisher": "South African History Online",
+      "repository": "South African History Online",
+      "country": "ZA",
+      "url": "https://sahistory.org.za/article/durban-timeline-1497-1990",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "institutional_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-durban",
+        "za-natal",
+        "za-natal-colony"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2011-04-01",
+      "evidence_type": "institutional_history"
+    },
+    {
+      "source_id": "za_year10",
+      "name": "South Africa Yearbook 2010/11, Transport",
+      "publisher": "Government Communication and Information System",
+      "repository": "Government Communication and Information System",
+      "country": "ZA",
+      "url": "https://www.gcis.gov.za/sites/default/files/docs/resourcecentre/yearbook/chapter23.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "administrative_report"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za",
+        "za-johannesburg",
+        "za-cape-town",
+        "za-durban",
+        "za-gauteng"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2010/11",
+      "evidence_type": "administrative_report"
+    },
+    {
+      "source_id": "za_air",
+      "name": "Smooth take-off for Durban's new airport",
+      "publisher": "SAnews",
+      "repository": "SAnews",
+      "country": "ZA",
+      "url": "https://www.sanews.gov.za/south-africa/smooth-take-durbans-new-airport",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "contemporary_newspaper"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-durban"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2010-05-01",
+      "evidence_type": "contemporary_newspaper"
+    },
+    {
+      "source_id": "za_aids",
+      "name": "Deputy President Cyril Ramaphosa: Opening of 21st International Aids Conference",
+      "publisher": "South African Government",
+      "repository": "South African Government",
+      "country": "ZA",
+      "url": "https://www.gov.za/speeches/deputy-president-cyril-ramaphosa-opening-21st-international-aids-conference-18-jul-2016",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "government_document"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-durban"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2016-07-18",
+      "evidence_type": "government_document"
+    },
+    {
+      "source_id": "za_water",
+      "name": "Cape residents limited to 50 litres of water",
+      "publisher": "SAnews",
+      "repository": "SAnews",
+      "country": "ZA",
+      "url": "https://www.sanews.gov.za/node/37579",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "contemporary_newspaper"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-cape-town"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2018-01-19",
+      "evidence_type": "contemporary_newspaper"
+    },
+    {
+      "source_id": "za_bank",
+      "name": "History",
+      "publisher": "South African Reserve Bank",
+      "repository": "South African Reserve Bank",
+      "country": "ZA",
+      "url": "https://www.resbank.co.za/en/home/about-us/history",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "institutional_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "undated",
+      "evidence_type": "institutional_history"
+    },
+    {
+      "source_id": "za_loan",
+      "name": "Transnet, Japan sign loan agreement to widen Dbn harbour",
+      "publisher": "SAnews",
+      "repository": "SAnews",
+      "country": "ZA",
+      "url": "https://www.sanews.gov.za/south-africa/transnet-japan-sign-loan-agreement-widen-dbn-harbour",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "contemporary_newspaper"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-durban"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2009-03-27",
+      "evidence_type": "contemporary_newspaper"
+    },
+    {
+      "source_id": "za_stadium",
+      "name": "CT 2010 stadium completed just in time",
+      "publisher": "SAnews",
+      "repository": "SAnews",
+      "country": "ZA",
+      "url": "https://www.sanews.gov.za/south-africa/ct-2010-stadium-completed-just-time",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "contemporary_newspaper"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-cape-town"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2009-12-15",
+      "evidence_type": "contemporary_newspaper"
+    },
+    {
+      "source_id": "za_strikes",
+      "name": "1973 Durban Strikes",
+      "publisher": "South African History Online",
+      "repository": "South African History Online",
+      "country": "ZA",
+      "url": "https://sahistory.org.za/article/1973-durban-strikes",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "institutional_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-durban"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2014-01-08",
+      "evidence_type": "institutional_history"
+    },
+    {
+      "source_id": "za_soweto",
+      "name": "Human Rights Violations, Submissions – Questions and Answers, Soweto – June 16 Hearings",
+      "publisher": "Truth and Reconciliation Commission",
+      "repository": "Truth and Reconciliation Commission",
+      "country": "ZA",
+      "url": "https://www.justice.gov.za/TrC/hrvtrans/soweto/montsisi.htm",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "oral_testimony"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-johannesburg"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1996-07-22",
+      "evidence_type": "oral_testimony"
+    },
+    {
+      "source_id": "za_trc_d",
+      "name": "Change of venue for the KwaZulu-Natal/Orange Free State first hearings",
+      "publisher": "Truth and Reconciliation Commission",
+      "repository": "Truth and Reconciliation Commission",
+      "country": "ZA",
+      "url": "https://www.justice.gov.za/trc/media/pr/1996/p960430a.htm",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "government_document"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-durban"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1996-04-30",
+      "evidence_type": "government_document"
+    },
+    {
+      "source_id": "za_trc_c",
+      "name": "News release from the Truth and Reconciliation Commission",
+      "publisher": "Truth and Reconciliation Commission",
+      "repository": "Truth and Reconciliation Commission",
+      "country": "ZA",
+      "url": "https://www.justice.gov.za/trc/media/pr/1996/p960418a.htm",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "government_document"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-cape-town"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1996-04-18",
+      "evidence_type": "government_document"
+    },
+    {
+      "source_id": "za_summit",
+      "name": "The Johannesburg Declaration on Sustainable Development",
+      "publisher": "Mpumalanga Department of Human Settlements",
+      "repository": "Mpumalanga Department of Human Settlements",
+      "country": "ZA",
+      "url": "https://dhs.mpg.gov.za/The_Johannesburg_Declaration.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "government_document"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-johannesburg"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2002-09-04",
+      "evidence_type": "government_document"
+    },
+    {
+      "source_id": "za_c12",
+      "name": "Dream come true for Cape residents",
+      "publisher": "SAnews",
+      "repository": "SAnews",
+      "country": "ZA",
+      "url": "https://www.sanews.gov.za/south-africa/dream-come-true-cape-residents",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "contemporary_newspaper"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-cape-town"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2015-10-08",
+      "evidence_type": "contemporary_newspaper"
+    },
+    {
+      "source_id": "za_d13",
+      "name": "Cornubia: the pride, joy of 482 home owners",
+      "publisher": "SAnews",
+      "repository": "SAnews",
+      "country": "ZA",
+      "url": "https://www.sanews.gov.za/node/21713",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "contemporary_newspaper"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-durban"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2014-04-06",
+      "evidence_type": "contemporary_newspaper"
+    },
+    {
+      "source_id": "za_d14",
+      "name": "KZN celebrates COP17 success",
+      "publisher": "SAnews",
+      "repository": "SAnews",
+      "country": "ZA",
+      "url": "https://www.sanews.gov.za/south-africa/kzn-celebrates-cop17-success",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "contemporary_newspaper"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-durban"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2011-12-15",
+      "evidence_type": "contemporary_newspaper"
+    },
+    {
+      "source_id": "za_j20",
+      "name": "Bridge brings communities, services closer",
+      "publisher": "SAnews",
+      "repository": "SAnews",
+      "country": "ZA",
+      "url": "https://www.sanews.gov.za/node/31130",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "contemporary_newspaper"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-johannesburg"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2016-06-01",
+      "evidence_type": "contemporary_newspaper"
+    },
+    {
+      "source_id": "za_j21",
+      "name": "New library opens at Sekwati Primary School",
+      "publisher": "SAnews",
+      "repository": "SAnews",
+      "country": "ZA",
+      "url": "https://www.sanews.gov.za/south-africa/new-library-opens-sekwati-primary-school",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "contemporary_newspaper"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-johannesburg"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2014-02-28",
+      "evidence_type": "contemporary_newspaper"
+    },
+    {
+      "source_id": "za_j22",
+      "name": "Soweto's first school for autistic children officially opened",
+      "publisher": "SAnews",
+      "repository": "SAnews",
+      "country": "ZA",
+      "url": "https://www.sanews.gov.za/south-africa/sowetos-first-school-autistic-children-officially-opened",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "contemporary_newspaper"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-johannesburg"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2016-01-19",
+      "evidence_type": "contemporary_newspaper"
+    },
+    {
+      "source_id": "za_d31",
+      "name": "Queen Mary 2 leaves Port of Durban",
+      "publisher": "SAnews",
+      "repository": "SAnews",
+      "country": "ZA",
+      "url": "https://www.sanews.gov.za/south-africa/queen-mary-2-leaves-port-durban",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "contemporary_newspaper"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-durban"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2020-04-03",
+      "evidence_type": "contemporary_newspaper"
+    },
+    {
+      "source_id": "za_land",
+      "name": "Natives Land Act, No. 27 of 1913",
+      "publisher": "South African History Online",
+      "repository": "South African History Online",
+      "country": "ZA",
+      "url": "https://sahistory.org.za/sites/default/files/leg19130619.028.020.027.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "legal_publication"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1913-06-16",
+      "evidence_type": "legal_publication"
+    },
+    {
+      "source_id": "za_passes",
+      "name": "Natives (Abolition of Passes and Co-ordination of Documents) Act, No. 67 of 1952",
+      "publisher": "South African History Online",
+      "repository": "South African History Online",
+      "country": "ZA",
+      "url": "https://sahistory.org.za/sites/default/files/archive-files/leg19520711.028.020.067.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "legal_publication"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1952-06-28",
+      "evidence_type": "legal_publication"
+    },
+    {
+      "source_id": "za_influx",
+      "name": "Abolition of Influx Control Act, 1986",
+      "publisher": "South African Government",
+      "repository": "South African Government",
+      "country": "ZA",
+      "url": "https://www.gov.za/sites/default/files/gcis_document/201503/act-68-1986.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "legal_publication"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1986-06-27",
+      "evidence_type": "legal_publication"
+    },
+    {
+      "source_id": "za_divorce",
+      "name": "Divorce Act, 1979",
+      "publisher": "South African Government",
+      "repository": "South African Government",
+      "country": "ZA",
+      "url": "https://www.gov.za/sites/default/files/gcis_document/201503/act-70-1979.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "legal_publication"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1979-06-08",
+      "evidence_type": "legal_publication"
+    },
+    {
+      "source_id": "za_marriage",
+      "name": "Marriage Act, 1961",
+      "publisher": "South African Government",
+      "repository": "South African Government",
+      "country": "ZA",
+      "url": "https://www.gov.za/sites/default/files/gcis_document/201505/act-25-1961.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "legal_publication"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1961-04-21",
+      "evidence_type": "legal_publication"
+    },
+    {
+      "source_id": "za_leave",
+      "name": "Basic Conditions of Employment Act, 1997",
+      "publisher": "South African Government",
+      "repository": "South African Government",
+      "country": "ZA",
+      "url": "https://www.gov.za/sites/default/files/gcis_document/201409/a75-97.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "legal_publication"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1997-11-26",
+      "evidence_type": "legal_publication"
+    },
+    {
+      "source_id": "za_school",
+      "name": "South African Schools Act 84 of 1996",
+      "publisher": "Department of Basic Education",
+      "repository": "Department of Basic Education",
+      "country": "ZA",
+      "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=aIolZ6UsZ5U%3D&tabid=185",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "legal_publication"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1996",
+      "evidence_type": "legal_publication"
+    },
+    {
+      "source_id": "za_tv",
+      "name": "Start of daily television transmissions",
+      "publisher": "South African History Online",
+      "repository": "South African History Online",
+      "country": "ZA",
+      "url": "https://sahistory.org.za/dated-event/start-daily-television-transmissions",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "institutional_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2019-09-30",
+      "evidence_type": "institutional_history"
+    },
+    {
+      "source_id": "za_war1",
+      "name": "Imperial German Forces forced to unconditional surrender by Union of South Africa Forces during World War I",
+      "publisher": "South African History Online",
+      "repository": "South African History Online",
+      "country": "ZA",
+      "url": "https://sahistory.org.za/dated-event/imperial-german-forces-forced-unconditional-surrender-union-south-africa-forces-during",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "institutional_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2019-08-22",
+      "evidence_type": "institutional_history"
+    },
+    {
+      "source_id": "za_war2",
+      "name": "SA joins World War II",
+      "publisher": "South African History Online",
+      "repository": "South African History Online",
+      "country": "ZA",
+      "url": "https://sahistory.org.za/dated-event/sa-joins-world-war-ii",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "institutional_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2019-08-22",
+      "evidence_type": "institutional_history"
+    },
+    {
+      "source_id": "za_votes",
+      "name": "Speech by Ms Susan Shabangu, MP, Minister in the Presidency responsible for Women, at the conference of the South African Chapter of the International Association of Women Judges: The University of Pretoria",
+      "publisher": "South African Government",
+      "repository": "South African Government",
+      "country": "ZA",
+      "url": "https://www.gov.za/news/speeches/speech-ms-susan-shabangu-mp-minister-presidency-responsible-women-conference-south",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "institutional_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2014-08-10",
+      "evidence_type": "institutional_history"
+    },
+    {
+      "source_id": "za_social",
+      "name": "Social Security Review 2021",
+      "publisher": "Department of Social Development",
+      "repository": "Department of Social Development",
+      "country": "ZA",
+      "url": "https://www.dsd.gov.za/index.php/documents?catid=73&id=372&m=0&task=download.send",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "secondary_academic"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2021",
+      "evidence_type": "secondary_academic"
+    },
+    {
+      "source_id": "za_pension",
+      "name": "Pension Funds Act 24 of 1956",
+      "publisher": "South African Government",
+      "repository": "South African Government",
+      "country": "ZA",
+      "url": "https://www.gov.za/sites/default/files/gcis_document/201505/act-24-1956_0.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "legal_publication"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1956-05-11",
+      "evidence_type": "legal_publication"
+    },
+    {
+      "source_id": "za_drugs",
+      "name": "Drugs Control Act, 1965",
+      "publisher": "South African Government",
+      "repository": "South African Government",
+      "country": "ZA",
+      "url": "https://www.gov.za/sites/default/files/gcis_document/201505/act-101-1965.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "legal_publication"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1965-07-07",
+      "evidence_type": "legal_publication"
+    },
+    {
+      "source_id": "za_property",
+      "name": "Matrimonial Property Act, 1984",
+      "publisher": "South African Government",
+      "repository": "South African Government",
+      "country": "ZA",
+      "url": "https://www.gov.za/sites/default/files/gcis_document/201503/act-88-1984.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "legal_publication"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1984-07-25",
+      "evidence_type": "legal_publication"
+    },
+    {
+      "source_id": "za_tricameral",
+      "name": "Republic of South Africa Constitution Act, 1983",
+      "publisher": "Parliament of South Africa via Wikisource",
+      "repository": "Parliament of South Africa via Wikisource",
+      "country": "ZA",
+      "url": "https://en.wikisource.org/wiki/Republic_of_South_Africa_Constitution_Act%2C_1983/Unamended",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "legal_publication"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1983",
+      "evidence_type": "legal_publication"
+    },
+    {
+      "source_id": "za_customary",
+      "name": "Recognition of Customary Marriages Act 120 of 1998",
+      "publisher": "Department of Justice",
+      "repository": "Department of Justice",
+      "country": "ZA",
+      "url": "https://www.justice.gov.za/legislation/acts/1998-120.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "legal_publication"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1998-11-20",
+      "evidence_type": "legal_publication"
+    },
+    {
+      "source_id": "za_civil",
+      "name": "Civil Union Act 17 of 2006",
+      "publisher": "South African Government",
+      "repository": "South African Government",
+      "country": "ZA",
+      "url": "https://www.gov.za/sites/default/files/gcis_document/201409/a17-061.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "legal_publication"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2006",
+      "evidence_type": "legal_publication"
+    },
+    {
+      "source_id": "za_age",
+      "name": "Social Assistance Amendment Act 6 of 2008",
+      "publisher": "South African Government",
+      "repository": "South African Government",
+      "country": "ZA",
+      "url": "https://www.gov.za/documents/social-assistance-amendment-act-0",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "legal_publication"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2008-07-09",
+      "evidence_type": "legal_publication"
+    },
+    {
+      "source_id": "za_grants",
+      "name": "Minister Bathabile Dlamini welcomes increase in social grants as outlined in national budget",
+      "publisher": "South African Government",
+      "repository": "South African Government",
+      "country": "ZA",
+      "url": "https://www.gov.za/news/media-statements/minister-bathabile-dlamini-welcomes-increase-social-grants-outlined-national",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "government_document"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2014-02-26",
+      "evidence_type": "government_document"
+    },
+    {
+      "source_id": "za_wages",
+      "name": "Labour on naming and shaming of employers who fail to comply with National Minimum Wage",
+      "publisher": "South African Government",
+      "repository": "South African Government",
+      "country": "ZA",
+      "url": "https://www.gov.za/news/media-statements/labour-naming-and-shaming-employers-who-fail-comply-national-minimum-wage-30",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "government_document"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2019-01-30",
+      "evidence_type": "government_document"
+    },
+    {
+      "source_id": "za_rates",
+      "name": "Employment and Labour on new National Minimum Wage rate",
+      "publisher": "South African Government",
+      "repository": "South African Government",
+      "country": "ZA",
+      "url": "https://www.gov.za/news/media-statements/employment-and-labour-new-national-minimum-wage-rate-24-feb-2020",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "government_document"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2020-02-24",
+      "evidence_type": "government_document"
+    },
+    {
+      "source_id": "za_lock",
+      "name": "President Ramaphosa announces a nationwide lockdown",
+      "publisher": "SAnews",
+      "repository": "SAnews",
+      "country": "ZA",
+      "url": "https://www.sanews.gov.za/node/46961",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "contemporary_newspaper"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2020-03-23",
+      "evidence_type": "contemporary_newspaper"
+    },
+    {
+      "source_id": "za_history",
+      "name": "History",
+      "publisher": "South African Government",
+      "repository": "South African Government",
+      "country": "ZA",
+      "url": "https://www.gov.za/about-sa/history",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "institutional_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "undated",
+      "evidence_type": "institutional_history"
+    },
+    {
+      "source_id": "za_election",
+      "name": "30th Anniversary of Freedom and Democracy, 2024",
+      "publisher": "Department of Justice",
+      "repository": "Department of Justice",
+      "country": "ZA",
+      "url": "https://www.justice.gov.za/constitution/docs/30thAnniversary.html",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "institutional_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2024",
+      "evidence_type": "institutional_history"
+    },
+    {
+      "source_id": "za_business",
+      "name": "Some glaring absences in business submissions to TRC: Tutu",
+      "publisher": "SAPA, TRC press archive",
+      "repository": "SAPA, TRC press archive",
+      "country": "ZA",
+      "url": "https://www.justice.gov.za/TrC/media/1997/9711/s971111c.htm",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "contemporary_newspaper"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-johannesburg"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1997-11-11",
+      "evidence_type": "contemporary_newspaper"
+    },
+    {
+      "source_id": "za_hope",
+      "name": "My District Today, Issue no. 20: Temporary COVID-19 hospital opens",
+      "publisher": "Government Communication and Information System",
+      "repository": "Government Communication and Information System",
+      "country": "ZA",
+      "url": "https://www.gcis.gov.za/sites/default/files/docs/MDT%20Issue%2020.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "government_document"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-cape-town"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2020-06",
+      "evidence_type": "government_document"
+    },
+    {
+      "source_id": "za_d40",
+      "name": "Toyota investment a sign of confidence in SA",
+      "publisher": "SAnews",
+      "repository": "SAnews",
+      "country": "ZA",
+      "url": "https://www.sanews.gov.za/south-africa/toyota-investment-sign-confidence-sa",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "contemporary_newspaper"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-durban"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2016-05-24",
+      "evidence_type": "contemporary_newspaper"
+    },
+    {
+      "source_id": "za_rail",
+      "name": "Minister Ndebele welcomes Gautrain’s Johannesburg to Tshwane line",
+      "publisher": "South African Government",
+      "repository": "South African Government",
+      "country": "ZA",
+      "url": "https://www.gov.za/news/media-statements/minister-ndebele-welcomes-gautrain%E2%80%99s-johannesburg-tshwane-line-01-aug-2011",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "government_document"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-gauteng"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2011-08-01",
+      "evidence_type": "government_document"
+    },
+    {
+      "source_id": "za_toll",
+      "name": "Speech by Transport Minister, Ms Dipuo Peters during press briefing on the first day of e-tolling",
+      "publisher": "South African Government",
+      "repository": "South African Government",
+      "country": "ZA",
+      "url": "https://www.gov.za/news/media-statements/speech-transport-minister-ms-dipuo-peters-during-press-briefing-first-day-e",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "government_document"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-gauteng"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2013-12-03",
+      "evidence_type": "government_document"
+    },
+    {
+      "source_id": "za_admission",
+      "name": "Gauteng MEC for Education Barbara Creecy Statement on 2014 learner admissions",
+      "publisher": "South African Government",
+      "repository": "South African Government",
+      "country": "ZA",
+      "url": "https://www.gov.za/news/media-statements/gauteng-mec-education-barbara-creecy-statement-2014-learner-admissions-08-apr",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "government_document"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-gauteng"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2013-04-08",
+      "evidence_type": "government_document"
+    },
+    {
+      "source_id": "za_meal",
+      "name": "Western Cape Government further expands access to meals at schools",
+      "publisher": "South African Government",
+      "repository": "South African Government",
+      "country": "ZA",
+      "url": "https://www.gov.za/news/media-statements/western-cape-government-further-expands-access-meals-schools-29-apr-2013",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "government_document"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-western-cape"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2013-04-29",
+      "evidence_type": "government_document"
+    },
+    {
+      "source_id": "za_wifi",
+      "name": "MEC Alan Winde opens new Western Cape Wi-Fi hotspots",
+      "publisher": "South African Government",
+      "repository": "South African Government",
+      "country": "ZA",
+      "url": "https://www.gov.za/speeches/new-wi-fi-hotspots-western-cape-26-sep-2016-0000",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "government_document"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-western-cape"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2016-09-26",
+      "evidence_type": "government_document"
+    },
+    {
+      "source_id": "za_enrol",
+      "name": "Minister Schäfer announces the opening of enrolments for 2020",
+      "publisher": "Western Cape Government",
+      "repository": "Western Cape Government",
+      "country": "ZA",
+      "url": "https://www.westerncape.gov.za/education/article/minister-schafer-announces-opening-enrolments-2020",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "government_document"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-western-cape"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2019-02-14",
+      "evidence_type": "government_document"
+    },
+    {
+      "source_id": "za_dry",
+      "name": "Western Cape declared a disaster area",
+      "publisher": "SAnews",
+      "repository": "SAnews",
+      "country": "ZA",
+      "url": "https://www.sanews.gov.za/south-africa/western-cape-declared-disaster-area",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "contemporary_newspaper"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-western-cape"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2017-05-23",
+      "evidence_type": "contemporary_newspaper"
+    },
+    {
+      "source_id": "za_drought",
+      "name": "KwaZulu-Natal on prolonged drought",
+      "publisher": "South African Government",
+      "repository": "South African Government",
+      "country": "ZA",
+      "url": "https://www.gov.za/news/media-statements/kwazulu-natal-prolonged-drought-19-nov-2015",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "government_document"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-kwazulu-natal"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2015-11-19",
+      "evidence_type": "government_document"
+    },
+    {
+      "source_id": "za_book",
+      "name": "KwaZulu-Natal Arts and Culture introduces e-books for provincial libraries",
+      "publisher": "South African Government",
+      "repository": "South African Government",
+      "country": "ZA",
+      "url": "https://www.gov.za/news/media-statements/kwazulu-natal-arts-and-culture-introduces-e-books-provincial-libraries-23-jul",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "government_document"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-kwazulu-natal"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2015-07-23",
+      "evidence_type": "government_document"
+    },
+    {
+      "source_id": "za_khealth",
+      "name": "Budget speech presented by the MEC for Health S Dhlomo at the KwaZulu-Natal Legislature House",
+      "publisher": "South African Government",
+      "repository": "South African Government",
+      "country": "ZA",
+      "url": "https://www.gov.za/news/speeches/budget-speech-presented-mec-health-s-dhlomo-kwazulu-natal-legislature-house-22-apr",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "government_document"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-kwazulu-natal"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2010-04-22",
+      "evidence_type": "government_document"
+    },
+    {
+      "source_id": "za_plan",
+      "name": "Media briefing by the Premier Zweli Mkhize and members of Cabinet, Pietermaritzburg",
+      "publisher": "South African Government",
+      "repository": "South African Government",
+      "country": "ZA",
+      "url": "https://www.gov.za/news/media-statements/media-briefing-premier-zweli-mkhize-and-members-cabinet-pietermaritzburg-13",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "government_document"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-kwazulu-natal"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2012-12-13",
+      "evidence_type": "government_document"
+    },
+    {
+      "source_id": "za_votes14",
+      "name": "Announcement of final results: 2014 National and Provincial Elections",
+      "publisher": "South African Government",
+      "repository": "South African Government",
+      "country": "ZA",
+      "url": "https://www.gov.za/news/media-statements/announcement-final-results-2014-national-and-provincial-elections-10-may-2014",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "government_document"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za",
+        "za-gauteng",
+        "za-kwazulu-natal",
+        "za-western-cape"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2014-05-10",
+      "evidence_type": "government_document"
+    },
+    {
+      "source_id": "za_khay",
+      "name": "New Khayelitsha Hospital officially opened",
+      "publisher": "South African Government",
+      "repository": "South African Government",
+      "country": "ZA",
+      "url": "https://www.gov.za/news/media-statements/new-khayelitsha-hospital-officially-opened-17-apr-2012",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "government_document"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-cape-town"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2012-04-17",
+      "evidence_type": "government_document"
+    },
+    {
+      "source_id": "za_speech",
+      "name": "ADDRESS BY THE STATE PRESIDENT, MR FW DE KLERK, DMS, AT THE OPENING OF THE SECOND SESSION OF THE NINTH PARLIAMENT OF THE REPUBLIC OF SOUTH AFRICA, CAPE TOWN, 2 FEBRUARY 1990",
+      "publisher": "South African Government",
+      "repository": "South African Government",
+      "country": "ZA",
+      "url": "https://www.gov.za/news/address-state-president-mr-fw-de-klerk-dms-opening-second-session-ninth-parliament-republic",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "government_document"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1990-02-02",
+      "evidence_type": "government_document"
+    },
+    {
+      "source_id": "za_plague_d",
+      "name": "Questions – Plague at Durban—Precautions at St Helena",
+      "publisher": "UK Parliament, Hansard",
+      "repository": "UK Parliament, Hansard",
+      "country": "ZA",
+      "url": "https://hansard.parliament.uk/Commons/1901-05-16/debates/c3841007-7888-424e-84e7-25a8e611f7ca/Questions",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "government_document"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-durban"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1901-05-16",
+      "evidence_type": "government_document"
+    },
+    {
+      "source_id": "za_plague_c",
+      "name": "Commons Chamber – Plague at Capetown",
+      "publisher": "UK Parliament, Hansard",
+      "repository": "UK Parliament, Hansard",
+      "country": "ZA",
+      "url": "https://hansard.parliament.uk/commons/1901-02-25/debates/0da53210-d910-4b87-92aa-ce37d66aa346/CommonsChamber",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "government_document"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-cape-town"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1901-02-25",
+      "evidence_type": "government_document"
+    },
+    {
+      "source_id": "za_mines",
+      "name": "Transvaal Gold Mines—Labour and Output",
+      "publisher": "UK Parliament, Hansard",
+      "repository": "UK Parliament, Hansard",
+      "country": "ZA",
+      "url": "https://hansard.parliament.uk/Commons/1905-03-08/debates/0b05c3f5-8147-4407-a1f6-9599c0d1fafb/TransvaalGoldMines%E2%80%94LabourAndOutput",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "government_document"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-transvaal-colony"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1905-03-08",
+      "evidence_type": "government_document"
+    },
+    {
+      "source_id": "za_medics",
+      "name": "Medical, Dental and Supplementary Health Service Professions Act, 1974",
+      "publisher": "South African Government",
+      "repository": "South African Government",
+      "country": "ZA",
+      "url": "https://www.gov.za/sites/default/files/gcis_document/201505/act-56-1974.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "legal_publication"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1974-10-16",
+      "evidence_type": "legal_publication"
+    },
+    {
+      "source_id": "za_apartheid_school",
+      "name": "Bantu Education Act 47 of 1953",
+      "publisher": "South African History Online",
+      "repository": "South African History Online",
+      "country": "ZA",
+      "url": "https://sahistory.org.za/sites/default/files/archive-files2/leg19531009.028.020.047.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "legal_publication"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1953-10-05",
+      "evidence_type": "legal_publication"
+    },
+    {
+      "source_id": "za_fuel",
+      "name": "Fuel Price History: 2018",
+      "publisher": "Department of Mineral and Petroleum Resources",
+      "repository": "Department of Mineral and Petroleum Resources",
+      "country": "ZA",
+      "url": "https://www.dmpr.gov.za/Portals/0/Energy_Website/files/esources/petroleum/December2018/Fuel-Price-History.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "government_document"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2018",
+      "evidence_type": "government_document"
+    },
+    {
+      "source_id": "za_surname",
+      "name": "Home Affairs on unauthorised changes of surnames for married women",
+      "publisher": "Department of Home Affairs",
+      "repository": "Department of Home Affairs",
+      "country": "ZA",
+      "url": "https://www.gov.za/news/media-statements/home-affairs-unauthorised-changes-surnames-married-women-25-jul-2019",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "government_document"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2019-07-25",
+      "evidence_type": "government_document"
+    },
+    {
+      "source_id": "za_pensionmemo",
+      "name": "Social Assistance Amendment Bill [B17-2008]",
+      "publisher": "South African Government",
+      "repository": "South African Government",
+      "country": "ZA",
+      "url": "https://www.gov.za/sites/default/files/gcis_document/201409/b17-08.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "government_document"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2008",
+      "evidence_type": "government_document"
+    },
+    {
+      "source_id": "za_meer",
+      "name": "Fatima Meer, South African anti-Apartheid activist is born",
+      "publisher": "South African History Online",
+      "repository": "South African History Online",
+      "country": "ZA",
+      "url": "https://sahistory.org.za/dated-event/fatima-meer-south-african-anti-apartheid-activist-born",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "institutional_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-durban"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2014-08-11",
+      "evidence_type": "institutional_history"
+    },
+    {
+      "source_id": "za_nyembe",
+      "name": "Dorothy Nomzansi Nyembe",
+      "publisher": "South African History Online",
+      "repository": "South African History Online",
+      "country": "ZA",
+      "url": "https://sahistory.org.za/people/dorothy-nomzansi-nyembe",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "institutional_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-natal"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "undated",
+      "evidence_type": "institutional_history"
+    },
+    {
+      "source_id": "za_cato",
+      "name": "Women’s Revolts in Natal: 1959",
+      "publisher": "South African History Online",
+      "repository": "South African History Online",
+      "country": "ZA",
+      "url": "https://sahistory.org.za/article/womens-revolts-natal-1959",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "institutional_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-durban",
+        "za-natal"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2015-06-15",
+      "evidence_type": "institutional_history"
+    },
+    {
+      "source_id": "za_move",
+      "name": "Pauline Podbrey",
+      "publisher": "South African History Online",
+      "repository": "South African History Online",
+      "country": "ZA",
+      "url": "https://sahistory.org.za/people/pauline-podbrey",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "institutional_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-durban",
+        "za-johannesburg"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "undated",
+      "evidence_type": "institutional_history"
+    },
+    {
+      "source_id": "za_move_c",
+      "name": "Jean Bernadt (nee Alkin)",
+      "publisher": "South African History Online",
+      "repository": "South African History Online",
+      "country": "ZA",
+      "url": "https://sahistory.org.za/people/jean-bernadt-nee-alkin",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "institutional_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-cape-town",
+        "za-johannesburg"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "undated",
+      "evidence_type": "institutional_history"
+    },
+    {
+      "source_id": "za_eb_c",
+      "name": "1911 Encyclopædia Britannica/Cape Town",
+      "publisher": "Encyclopædia Britannica via Wikisource",
+      "repository": "Encyclopædia Britannica via Wikisource",
+      "country": "ZA",
+      "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Cape_Town",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "encyclopedia"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "encyclopedia",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-cape-town"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1911",
+      "evidence_type": "encyclopedia"
+    },
+    {
+      "source_id": "za_eb_d",
+      "name": "1911 Encyclopædia Britannica/Durban",
+      "publisher": "Encyclopædia Britannica via Wikisource",
+      "repository": "Encyclopædia Britannica via Wikisource",
+      "country": "ZA",
+      "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Durban",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "encyclopedia"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "encyclopedia",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-durban"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1911",
+      "evidence_type": "encyclopedia"
+    },
+    {
+      "source_id": "za_eb_j",
+      "name": "1911 Encyclopædia Britannica/Johannesburg",
+      "publisher": "Encyclopædia Britannica via Wikisource",
+      "repository": "Encyclopædia Britannica via Wikisource",
+      "country": "ZA",
+      "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Johannesburg",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "encyclopedia"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "encyclopedia",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-johannesburg"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1911",
+      "evidence_type": "encyclopedia"
+    },
+    {
+      "source_id": "za_z50",
+      "name": "Excitement as census gets underway",
+      "publisher": "SAnews",
+      "repository": "SAnews",
+      "country": "ZA",
+      "url": "https://www.sanews.gov.za/south-africa/excitement-census-gets-underway",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "contemporary_newspaper"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2011-10-10",
+      "evidence_type": "contemporary_newspaper"
+    },
+    {
+      "source_id": "za_d51",
+      "name": "Doors at McCord hospital to stay open",
+      "publisher": "SAnews",
+      "repository": "SAnews",
+      "country": "ZA",
+      "url": "https://www.sanews.gov.za/south-africa/doors-mccord-hospital-stay-open",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "contemporary_newspaper"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-durban"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2013-09-27",
+      "evidence_type": "contemporary_newspaper"
+    },
+    {
+      "source_id": "za_d52",
+      "name": "FIFA fan centre gets Durbanites excited",
+      "publisher": "SAnews",
+      "repository": "SAnews",
+      "country": "ZA",
+      "url": "https://www.sanews.gov.za/node/10210",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "contemporary_newspaper"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-durban"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2010-06-11",
+      "evidence_type": "contemporary_newspaper"
+    },
+    {
+      "source_id": "za_d53",
+      "name": "Operations partially resume at Port of Durban",
+      "publisher": "SAnews",
+      "repository": "SAnews",
+      "country": "ZA",
+      "url": "https://www.sanews.gov.za/south-africa/operations-partially-resume-port-durban",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "contemporary_newspaper"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-durban"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2017-10-12",
+      "evidence_type": "contemporary_newspaper"
+    },
+    {
+      "source_id": "za_j54",
+      "name": "Donation boosts bed capacity at Charlotte Maxeke Hospital",
+      "publisher": "SAnews",
+      "repository": "SAnews",
+      "country": "ZA",
+      "url": "https://www.sanews.gov.za/node/49846",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "contemporary_newspaper"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-johannesburg"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2020-11-19",
+      "evidence_type": "contemporary_newspaper"
+    },
+    {
+      "source_id": "za_language",
+      "name": "Official Languages of the Union Act, 1925",
+      "publisher": "Parliament of South Africa via Wikisource",
+      "repository": "Parliament of South Africa via Wikisource",
+      "country": "ZA",
+      "url": "https://en.wikisource.org/wiki/Official_Languages_of_the_Union_Act",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "legal_publication"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1925-05-22",
+      "evidence_type": "legal_publication"
+    },
+    {
+      "source_id": "za_ban",
+      "name": "Prohibition of Mixed Marriages Act, 1949",
+      "publisher": "Parliament of South Africa via Wikisource",
+      "repository": "Parliament of South Africa via Wikisource",
+      "country": "ZA",
+      "url": "https://en.wikisource.org/wiki/Prohibition_of_Mixed_Marriages_Act%2C_1949",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "legal_publication"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1949-07-01",
+      "evidence_type": "legal_publication"
+    },
+    {
+      "source_id": "za_revoke",
+      "name": "Immorality and Prohibition of Mixed Marriages Amendment Act, 1985",
+      "publisher": "Government Gazette via Wikisource",
+      "repository": "Government Gazette via Wikisource",
+      "country": "ZA",
+      "url": "https://en.wikisource.org/wiki/Page%3AImmorality_and_Prohibition_of_Mixed_Marriages_Amendment_Act_1985.djvu/3",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "legal_publication"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1985",
+      "evidence_type": "legal_publication"
+    },
+    {
+      "source_id": "za_repeal",
+      "name": "Abolition of Racially Based Land Measures Act, 1991",
+      "publisher": "South African Government",
+      "repository": "South African Government",
+      "country": "ZA",
+      "url": "https://www.gov.za/sites/default/files/gcis_document/201409/a108-1991ocr.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "legal_publication"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1991-06-27",
+      "evidence_type": "legal_publication"
+    },
+    {
+      "source_id": "za_cable",
+      "name": "The Table Mountain cableway, one of the biggest tourist attractions in Cape Town, is inaugurated",
+      "publisher": "South African History Online",
+      "repository": "South African History Online",
+      "country": "ZA",
+      "url": "https://sahistory.org.za/dated-event/table-mountain-cableway-one-biggest-tourist-attractions-cape-town-inaugurated",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "institutional_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-cape-town"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2023-10-04",
+      "evidence_type": "institutional_history"
+    },
+    {
+      "source_id": "za_students",
+      "name": "Langa, Nyanga and Gugulethu students march through the Cape Town CBD",
+      "publisher": "South African History Online",
+      "repository": "South African History Online",
+      "country": "ZA",
+      "url": "https://sahistory.org.za/dated-event/langa-nyanga-and-gugulethu-students-march-through-cape-town-cbd",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "institutional_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-cape-town"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2019-09-30",
+      "evidence_type": "institutional_history"
+    },
+    {
+      "source_id": "za_front",
+      "name": "United Democratic Front National Launch, August 20, 1983",
+      "publisher": "United Democratic Front, South African History Online",
+      "repository": "United Democratic Front, South African History Online",
+      "country": "ZA",
+      "url": "https://sahistory.org.za/sites/default/files/united_democratic_front_national_launch_August_20_1983.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "administrative_report"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-cape-town"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "Сборник самой организации о её учреждении. Сведения о числе участников не использованы.",
+      "document_date": "1983",
+      "evidence_type": "administrative_report"
+    },
+    {
+      "source_id": "za_cosatu",
+      "name": "COSATU – what worried the workers",
+      "publisher": "South African History Online",
+      "repository": "South African History Online",
+      "country": "ZA",
+      "url": "https://sahistory.org.za/sites/default/files/archive-files/CCV286.1021.5123.002.000.1986.3.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "contemporary_newspaper"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-durban"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "Журнальная публикация по архивному имени файла CCV286.1021.5123.002.000.1986.3. Позиция оппонентов COSATU, оценочные суждения исключены.",
+      "document_date": "1986",
+      "evidence_type": "contemporary_newspaper"
+    },
+    {
+      "source_id": "za_municipal",
+      "name": "Johannesburg municipal workers strike",
+      "publisher": "South African History Online",
+      "repository": "South African History Online",
+      "country": "ZA",
+      "url": "https://sahistory.org.za/dated-event/johannesburg-municipal-workers-strike",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "institutional_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-johannesburg"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2019-09-30",
+      "evidence_type": "institutional_history"
+    },
+    {
+      "source_id": "za_new_age",
+      "name": "New Age, 1 June 1961",
+      "publisher": "New Age, South African History Online",
+      "repository": "New Age, South African History Online",
+      "country": "ZA",
+      "url": "https://sahistory.org.za/sites/default/files/archive-files2/nav7n3361.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "contemporary_newspaper"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-johannesburg",
+        "za-cape-town"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1961-06-01",
+      "evidence_type": "contemporary_newspaper"
+    },
+    {
+      "source_id": "za_jan57",
+      "name": "New Age, 31 January 1957",
+      "publisher": "New Age, South African History Online",
+      "repository": "New Age, South African History Online",
+      "country": "ZA",
+      "url": "https://sahistory.org.za/sites/default/files/archive-files3/nav3n1557.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "contemporary_newspaper"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-johannesburg",
+        "za-cape-town",
+        "za-durban"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1957-01-31",
+      "evidence_type": "contemporary_newspaper"
+    },
+    {
+      "source_id": "za_dec57",
+      "name": "New Age, 19 December 1957",
+      "publisher": "New Age, South African History Online",
+      "repository": "New Age, South African History Online",
+      "country": "ZA",
+      "url": "https://sahistory.org.za/sites/default/files/archive-files3/nav4n957.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "contemporary_newspaper"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-johannesburg",
+        "za-cape-town",
+        "za-durban",
+        "za-transvaal"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1957-12-19",
+      "evidence_type": "contemporary_newspaper"
+    },
+    {
+      "source_id": "za_sep59",
+      "name": "New Age, 3 September 1959",
+      "publisher": "New Age, South African History Online",
+      "repository": "New Age, South African History Online",
+      "country": "ZA",
+      "url": "https://sahistory.org.za/sites/default/files/archive-files2/nav5n4659.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "contemporary_newspaper"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za",
+        "za-johannesburg",
+        "za-cape-town",
+        "za-durban"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1959-09-03",
+      "evidence_type": "contemporary_newspaper"
+    },
+    {
+      "source_id": "za_mar62",
+      "name": "New Age, 29 March 1962",
+      "publisher": "New Age, South African History Online",
+      "repository": "New Age, South African History Online",
+      "country": "ZA",
+      "url": "https://sahistory.org.za/sites/default/files/archive-files2/nav8n2462.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "contemporary_newspaper"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-johannesburg",
+        "za-cape-town"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1962-03-29",
+      "evidence_type": "contemporary_newspaper"
+    },
+    {
+      "source_id": "za_oct62",
+      "name": "New Age, 11 October 1962",
+      "publisher": "New Age, South African History Online",
+      "repository": "New Age, South African History Online",
+      "country": "ZA",
+      "url": "https://sahistory.org.za/sites/default/files/archive-files2/nav8n5262.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "contemporary_newspaper"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-johannesburg",
+        "za-cape-town",
+        "za-durban"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1962-10-11",
+      "evidence_type": "contemporary_newspaper"
+    },
+    {
+      "source_id": "za_factory",
+      "name": "Minister Davies Opens Unilever's R670 Million New Durban Facility",
+      "publisher": "South African Government",
+      "repository": "South African Government",
+      "country": "ZA",
+      "url": "https://www.gov.za/minister-davies-opens-unilevers-r670-million-new-durban-facility",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "government_document"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-durban"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2011-12-13",
+      "evidence_type": "government_document"
+    },
+    {
+      "source_id": "za_c63",
+      "name": "President inspects new train sets to improve punctuality, safety",
+      "publisher": "SAnews",
+      "repository": "SAnews",
+      "country": "ZA",
+      "url": "https://www.sanews.gov.za/south-africa/president-inspects-new-train-sets-improve-punctuality-safety",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "contemporary_newspaper"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-cape-town"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2019-04-09",
+      "evidence_type": "contemporary_newspaper"
+    },
+    {
+      "source_id": "za_private",
+      "name": "Joint Forum: Private Sector Workgroup, Draft Basic Position",
+      "publisher": "National Treasury, Joint Forum",
+      "repository": "National Treasury, Joint Forum",
+      "country": "ZA",
+      "url": "https://www.treasury.gov.za/publications/other/ssrr/Session%20Four%20Papers/Private%20Sector%20workgroup%20paper%20041207.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "secondary_academic"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "Проект для обсуждения, с. 4, §3.4 о действовавших условиях частных фондов. Не является утверждённой позицией форума.",
+      "document_date": "undated",
+      "evidence_type": "secondary_academic"
+    },
+    {
+      "source_id": "za_maintenance",
+      "name": "Maintenance Act 99 of 1998",
+      "publisher": "Department of Justice and Constitutional Development",
+      "repository": "Department of Justice and Constitutional Development",
+      "country": "ZA",
+      "url": "https://justice.gov.za/legislation/acts/1998-099.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "legal_publication"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1998-11-19",
+      "evidence_type": "legal_publication"
+    },
+    {
+      "source_id": "za_uie",
+      "name": "Unemployment Insurance Act, 2001 (Act 63 of 2001)",
+      "publisher": "Parliament of South Africa",
+      "repository": "Parliament of South Africa",
+      "country": "ZA",
+      "url": "https://www.parliament.gov.za/storage/app/media/Acts/2001/Act_63_of_2001_Unemployment_Insurance_Act.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "legal_publication"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2002-01-13",
+      "evidence_type": "legal_publication"
+    },
+    {
+      "source_id": "za_equity",
+      "name": "Employment Equity Act, 1998 (Act 55 of 1998)",
+      "publisher": "Parliament of South Africa",
+      "repository": "Parliament of South Africa",
+      "country": "ZA",
+      "url": "https://www.parliament.gov.za/storage/app/media/Acts/1998/Act_55_of_1998_Employment_Equity_Act.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "legal_publication"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1998-10-19",
+      "evidence_type": "legal_publication"
+    },
+    {
+      "source_id": "za_holidays",
+      "name": "Public Holidays Act 36 of 1994",
+      "publisher": "Government Gazette",
+      "repository": "Government Gazette",
+      "country": "ZA",
+      "url": "https://www.gov.za/sites/default/files/gcis_document/201409/act36of1994.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "legal_publication"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1994-12-07",
+      "evidence_type": "legal_publication"
+    },
+    {
+      "source_id": "za_myciti",
+      "name": "MyCiti bus service launch applauded",
+      "publisher": "Southern & East African Tourism Update",
+      "repository": "Southern & East African Tourism Update",
+      "country": "ZA",
+      "url": "https://www.tourismupdate.com/article/myciti-bus-service-launch-applauded",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "contemporary_newspaper"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-cape-town"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2011-05-16",
+      "evidence_type": "contemporary_newspaper"
+    },
+    {
+      "source_id": "za_nic",
+      "name": "68. Passive resistance 1946-1947",
+      "publisher": "Natal Indian Congress, South African History Online",
+      "repository": "Natal Indian Congress, South African History Online",
+      "country": "ZA",
+      "url": "https://sahistory.org.za/archive/68-passive-resistance-1946-1947",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "administrative_report"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-natal",
+        "za-transvaal",
+        "za-cape",
+        "za-cape-town",
+        "za-johannesburg",
+        "za-durban"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "Отчёт совета кампании в N.I.C. Agenda Book за 1947 год, воспроизведённый частично. Позиция организаторов движения.",
+      "document_date": "1947",
+      "evidence_type": "administrative_report"
+    },
+    {
+      "source_id": "za_nov59",
+      "name": "New Age, 5 November 1959",
+      "publisher": "New Age, South African History Online",
+      "repository": "New Age, South African History Online",
+      "country": "ZA",
+      "url": "https://sahistory.org.za/sites/default/files/archive-files2/nav6n359.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "contemporary_newspaper"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-johannesburg",
+        "za-cape-town",
+        "za-durban"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1959-11-05",
+      "evidence_type": "contemporary_newspaper"
+    },
+    {
+      "source_id": "za_riot49",
+      "name": "Report of the Commission of Enquiry into Riots in Durban",
+      "publisher": "Union of South Africa, SAHO",
+      "repository": "Union of South Africa, SAHO",
+      "country": "ZA",
+      "url": "https://sahistory.org.za/sites/default/files/archive-files3/report_of_the_commission_of_enquiry_into_riots_in_durban.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "administrative_report"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-durban"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1949-04-07",
+      "evidence_type": "administrative_report"
+    },
+    {
+      "source_id": "za_sugar63",
+      "name": "The Bulk Sugar Terminal Being Constructed at Maydon Wharf, Durban for South African Sugar Terminals (Proprietary) Limited",
+      "publisher": "South African Sugar Technologists’ Association",
+      "repository": "South African Sugar Technologists’ Association",
+      "country": "ZA",
+      "url": "https://dochub.sasri.org.za/server/api/core/bitstreams/d631d6e3-e696-4e1a-8123-98882196330e/content",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "administrative_report"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-durban"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1963-04",
+      "evidence_type": "administrative_report"
+    },
+    {
+      "source_id": "za_time73",
+      "name": "SOUTH AFRICA: Usufu!",
+      "publisher": "TIME",
+      "repository": "TIME",
+      "country": "ZA",
+      "url": "https://time.com/archive/6840719/south-africa-usufu/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "contemporary_newspaper"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-durban"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1973-02-19",
+      "evidence_type": "contemporary_newspaper"
+    },
+    {
+      "source_id": "za_evictions",
+      "name": "Cato Manor, Durban",
+      "publisher": "South African History Online",
+      "repository": "South African History Online",
+      "country": "ZA",
+      "url": "https://sahistory.org.za/place/cato-manor-durban",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "institutional_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-durban"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "undated",
+      "evidence_type": "institutional_history"
+    },
+    {
+      "source_id": "za_hirson",
+      "name": "Whatever Did Happen at Jaggersfontein? Or Diamonds Are Forever – But Gold Is for Now!",
+      "publisher": "Wits University, History Workshop",
+      "repository": "Wits University, History Workshop",
+      "country": "ZA",
+      "url": "https://wiredspace.wits.ac.za/server/api/core/bitstreams/6e2dcd69-0bc2-45e7-832c-953b32ac1ff0/content",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "secondary_academic"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "academic",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-durban"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1987-02",
+      "evidence_type": "secondary_academic"
+    },
+    {
+      "source_id": "za_beer29",
+      "name": "Women, employment and the changing economic scene, 1920s",
+      "publisher": "South African History Online",
+      "repository": "South African History Online",
+      "country": "ZA",
+      "url": "https://sahistory.org.za/article/women-employment-and-changing-economic-scene-1920s",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "institutional_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-durban"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2019-08-07",
+      "evidence_type": "institutional_history"
+    },
+    {
+      "source_id": "za_hoa_debates",
+      "name": "Debates of the House of Assembly (Hansard)",
+      "publisher": "Parliament of South Africa",
+      "repository": "ZA HANSARDS, University of the Witwatersrand (WiSER) and University of Johannesburg",
+      "country": "ZA",
+      "url": "https://www.hansards.org.za/hoa",
+      "historical_coverage": {
+        "from": 1910,
+        "to": 1989
+      },
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "government_document"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "Стенограммы Палаты собрания 1910–1914, 1924–1930, 1933, 1940–1946, 1961–1989 годов, оцифровка печатных томов. Есть пропуски по годам.",
+      "document_date": null,
+      "evidence_type": "government_document"
+    },
+    {
+      "source_id": "za_uk_hansard_1960",
+      "name": "Union of South Africa (Racialist Policies), HC Deb 8 April 1960",
+      "publisher": "UK Parliament",
+      "repository": "Historic Hansard",
+      "country": "ZA",
+      "url": "https://api.parliament.uk/historic-hansard/commons/1960/apr/08/union-of-south-africa-racialist-policies",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "government_document"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "Стенограмма дебатов британской Палаты общин. Источник современен событиям, но передаёт сообщения прессы и позиции депутатов.",
+      "document_date": "1960-04-08",
+      "evidence_type": "government_document"
+    },
+    {
+      "source_id": "za_unsc_res_1960",
+      "name": "Security Council resolution 134 (1960)",
+      "publisher": "United Nations",
+      "repository": "United Nations Digital Library",
+      "country": "ZA",
+      "url": "https://digitallibrary.un.org/record/112105/files/S_RES_134%281960%29-EN.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "government_document"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1960-04-01",
+      "evidence_type": "government_document"
+    },
+    {
+      "source_id": "za_csm",
+      "name": "The Christian Science Monitor, archive",
+      "publisher": "The Christian Science Monitor",
+      "repository": "csmonitor.com",
+      "country": "ZA",
+      "url": "https://www.csmonitor.com/1992/0319/19011.html",
+      "historical_coverage": {
+        "from": 1980,
+        "to": 2020
+      },
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "contemporary_newspaper"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": null,
+      "evidence_type": "contemporary_newspaper"
+    },
+    {
+      "source_id": "za_trc_sapa_1996",
+      "name": "SAPA reports on the Truth and Reconciliation Commission, April 1996",
+      "publisher": "South African Press Association",
+      "repository": "Department of Justice, TRC archive",
+      "country": "ZA",
+      "url": "https://www.justice.gov.za/trc/media/1996/9604/s960415e.htm",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "contemporary_newspaper"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1996-04-15",
+      "evidence_type": "contemporary_newspaper"
+    },
+    {
+      "source_id": "za_gcis_2003_hiv",
+      "name": "Cabinet statement on treatment plan for HIV and AIDS",
+      "publisher": "Department of Health / GCIS",
+      "repository": "Government Communication and Information System",
+      "country": "ZA",
+      "url": "https://www.gcis.gov.za/cabinet-statement-on-treatplan-plan-for-hiv-and-aids",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "government_document"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2003-11-19",
+      "evidence_type": "government_document"
+    },
+    {
+      "source_id": "za_gcis_2008_power",
+      "name": "Media briefing on National Electricity Emergency Programme",
+      "publisher": "GCIS",
+      "repository": "Government Communication and Information System",
+      "country": "ZA",
+      "url": "https://www.gcis.gov.za/media-briefing-on-national-electricity-emergency-programme",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "government_document"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2008-01-25",
+      "evidence_type": "government_document"
+    },
+    {
+      "source_id": "za_sanews_2010_opening",
+      "name": "Opening Ceremony gets underway",
+      "publisher": "SAnews",
+      "repository": "SAnews",
+      "country": "ZA",
+      "url": "https://www.sanews.gov.za/south-africa/opening-ceremony-gets-underway",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "contemporary_newspaper"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2010-06-11",
+      "evidence_type": "contemporary_newspaper"
+    },
+    {
+      "source_id": "za_presidency_2013_mandela",
+      "name": "Address to the nation on the departure of former President Nelson Mandela",
+      "publisher": "The Presidency",
+      "repository": "The Presidency",
+      "country": "ZA",
+      "url": "https://thepresidency.gov.za/address-nation-president-jacob-zuma-departure-former-president-nelson-mandela",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "government_document"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "2013-12-05",
+      "evidence_type": "government_document"
+    },
+    {
+      "source_id": "za_new_age_aug_1956",
+      "name": "New Age, vol. 2, no. 42",
+      "publisher": "New Age",
+      "repository": "South African History Online",
+      "country": "ZA",
+      "url": "https://sahistory.org.za/sites/default/files/archive-files3/nav2n4256.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "contemporary_newspaper"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "Файл на сайте обрезан, читаются первые страницы скана. Газета поддерживала движение Конгресса.",
+      "document_date": "1956-08-16",
+      "evidence_type": "contemporary_newspaper"
+    },
+    {
+      "source_id": "za_sona_1994",
+      "name": "1994 State of the Nation Address",
+      "publisher": "The Presidency",
+      "repository": "South African Government",
+      "country": "ZA",
+      "url": "https://www.gov.za/news/speeches/president-nelson-mandela-1994-state-nation-address-24-may-1994",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "government_document"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1994-05-24",
+      "evidence_type": "government_document"
+    },
+    {
+      "source_id": "za_phr_1919",
+      "name": "Influenza in South Africa. Public Health Reports, vol. 34, no. 16",
+      "publisher": "United States Public Health Service",
+      "repository": "Internet Archive, JSTOR Early Journal Content",
+      "country": "ZA",
+      "url": "https://archive.org/details/jstor-4575115",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "administrative_report"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1919-04-18",
+      "evidence_type": "administrative_report"
+    },
+    {
+      "source_id": "za_moh_johannesburg",
+      "name": "Report of the Medical Officer of Health on the public health and sanitary circumstances of Johannesburg",
+      "publisher": "City of Johannesburg",
+      "repository": "Wellcome Collection / Internet Archive",
+      "country": "ZA",
+      "url": "https://archive.org/details/b31487865",
+      "historical_coverage": {
+        "from": 1904,
+        "to": 1973
+      },
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "municipal_record"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "municipal",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-johannesburg"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "Годовые отчёты санитарного врача города, сканы Wellcome Collection. Не за все годы. В отчётах используются расовые обозначения того времени.",
+      "document_date": null,
+      "evidence_type": "municipal_record"
+    },
+    {
+      "source_id": "za_uk_hansard_1947",
+      "name": "His Majesty’s Return from South Africa, HC Deb 12 May 1947",
+      "publisher": "UK Parliament",
+      "repository": "Historic Hansard",
+      "country": "ZA",
+      "url": "https://api.parliament.uk/historic-hansard/commons/1947/may/12/his-majestys-return-from-south-africa",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "government_document"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1947-05-12",
+      "evidence_type": "government_document"
+    },
+    {
+      "source_id": "za_time_1948",
+      "name": "SOUTH AFRICA: These Things Happen",
+      "publisher": "TIME",
+      "repository": "TIME archive",
+      "country": "ZA",
+      "url": "https://time.com/archive/6791863/south-africa-these-things-happen/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "contemporary_newspaper"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1948-06-07",
+      "evidence_type": "contemporary_newspaper"
+    },
+    {
+      "source_id": "za_round_table",
+      "name": "The Round Table (quarterly review of the politics of the British Commonwealth)",
+      "publisher": "The Round Table; Macmillan",
+      "repository": "Internet Archive, Serials in Microfilm",
+      "country": "ZA",
+      "url": "https://archive.org/details/pub_round-table",
+      "historical_coverage": {
+        "from": 1910,
+        "to": 1962
+      },
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "contemporary_newspaper"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "Квартальный журнал с постоянным разделом о Южной Африке, статьи написаны современниками событий. Взгляд британский, близкий к правительству Союза, оценки отделены от фактов. Читались выпуски 1914–1960 годов.",
+      "document_date": null,
+      "evidence_type": "contemporary_newspaper"
+    },
+    {
+      "source_id": "za_mandela_speeches",
+      "name": "Speeches and messages by Nelson Mandela",
+      "publisher": "The Presidency, Republic of South Africa",
+      "repository": "Mandela tribute site of the Presidency",
+      "country": "ZA",
+      "url": "http://www.mandela.gov.za/mandela_speeches/",
+      "historical_coverage": {
+        "from": 1950,
+        "to": 2008
+      },
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "government_document"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "Тексты речей с датой и местом, правительственный сайт. Читались только указанные страницы.",
+      "document_date": null,
+      "evidence_type": "government_document"
+    },
+    {
+      "source_id": "za_moh_cape_town",
+      "name": "Report of the Medical Officer of Health on the public health and sanitary circumstances of Cape Town",
+      "publisher": "City of Cape Town",
+      "repository": "Wellcome Collection / Internet Archive",
+      "country": "ZA",
+      "url": "https://archive.org/details/b31485649",
+      "historical_coverage": {
+        "from": 1902,
+        "to": 1985
+      },
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "municipal_record"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "municipal",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-cape-town"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "Годовые отчёты санитарного врача города, сканы Wellcome Collection. В отчётах используются расовые обозначения того времени.",
+      "document_date": null,
+      "evidence_type": "municipal_record"
+    },
+    {
+      "source_id": "za_moh_durban",
+      "name": "Report of the Medical Officer of Health, Borough (City) of Durban",
+      "publisher": "City of Durban",
+      "repository": "Wellcome Collection / Internet Archive",
+      "country": "ZA",
+      "url": "https://archive.org/details/b31486472",
+      "historical_coverage": {
+        "from": 1901,
+        "to": 1982
+      },
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "municipal_record"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "municipal",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-durban"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "Годовые отчёты санитарного врача города, сканы Wellcome Collection. В отчётах используются расовые обозначения того времени.",
+      "document_date": null,
+      "evidence_type": "municipal_record"
+    },
+    {
+      "source_id": "za_gov_milestones",
+      "name": "Milestones of 20 Years of Freedom",
+      "publisher": "Government Communication and Information System",
+      "repository": "South African Government",
+      "country": "ZA",
+      "url": "https://www.gov.za/issues/20years/milestones-20-years-freedom",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "institutional_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": null,
+      "evidence_type": "institutional_history"
+    },
+    {
+      "source_id": "za_time_1967_transplant",
+      "name": "Time magazine report on the first heart transplant",
+      "publisher": "Time",
+      "repository": "TIME archive",
+      "country": "ZA",
+      "url": "https://time.com/archive/6631459/surgery-the-ultimate-operation/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "contemporary_newspaper"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-cape-town"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1967-12-15",
+      "evidence_type": "contemporary_newspaper"
+    },
+    {
+      "source_id": "za_usphr_1904",
+      "name": "Public Health Reports, 1904 (foreign and insular reports)",
+      "publisher": "United States Public Health and Marine-Hospital Service",
+      "repository": "JSTOR Early Journal Content / Internet Archive",
+      "country": "ZA",
+      "url": "https://archive.org/details/jstor-4551816",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "administrative_report"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-johannesburg"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": "1904-04-29",
+      "evidence_type": "administrative_report"
+    },
+    {
+      "source_id": "za_wits_history",
+      "name": "History and heritage of the University of the Witwatersrand",
+      "publisher": "University of the Witwatersrand",
+      "repository": "University website",
+      "country": "ZA",
+      "url": "https://www.wits.ac.za/about-wits/history-and-heritage/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "institutional_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "institution",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-johannesburg"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": null,
+      "evidence_type": "institutional_history"
+    },
+    {
+      "source_id": "za_sahistory_soweto",
+      "name": "Soweto, Johannesburg",
+      "publisher": "South African History Online",
+      "repository": "South African History Online",
+      "country": "ZA",
+      "url": "https://sahistory.org.za/place/soweto-johannesburg",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "ZA"
+      ],
+      "categories": [
+        "institutional_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Только собственный пересказ фактов. Права на воспроизведение оригинала не проверены.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "secondary",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "za-johannesburg"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "notes": "",
+      "document_date": null,
+      "evidence_type": "institutional_history"
+    },
+    {
       "source_id": "prlib_moscow_air_raid_1941",
       "name": "Сводка штаба МПВО г. Москвы о результатах воздушного налёта в ночь с 21 на 22 июля 1941 года",
       "publisher": "Президентская библиотека имени Б. Н. Ельцина / Российский государственный военный архив",

@@ -1,5 +1,6 @@
 import { occupations, retirementAge } from "../../content/scenes/occupations";
 import type { Occupation, WorkKind } from "../../content/scenes/occupations";
+import { branchCatalog } from "../../content/scenes/branchCatalog";
 import { worldData } from "../data/worldStore";
 import type { BranchDefinition, GameSessionState, LifeEvent, StartSelection, WorkState } from "../data/types";
 import { seededRandom } from "./random";
@@ -32,10 +33,17 @@ interface OccupationFilter {
   allowPlaceSpecific: boolean;
 }
 
+/**
+ * The youngest grandmother was born in 1940, so most jobs end their starting range in 1965. That bound says when a first
+ * job could begin, not when the trade ended: a woman changing her trade later may still enter it if it was not closed.
+ */
+const LAST_FIRST_JOB_YEAR = 1965;
+
 function eligible(place: PlaceFacts, year: number, filter: OccupationFilter): Occupation[] {
   const base = occupations.filter((occupation) => occupation.countries.includes(place.country)
     && occupation.settlement === place.settlement
-    && year >= occupation.from && year <= occupation.to
+    && year >= occupation.from && Math.min(year, LAST_FIRST_JOB_YEAR) <= occupation.to
+    && (!occupation.closure || occupation.closure.year > year)
     && (!occupation.placeIds || (filter.allowPlaceSpecific && occupation.placeIds.includes(place.locationId))));
   const narrowed = base.filter((occupation) => (filter.kind === undefined || occupation.kind === filter.kind)
     && (filter.trained === undefined || occupation.trained === filter.trained));
@@ -76,6 +84,24 @@ export function planWork(
   const mayMove = Boolean(branch.movesOnA || branch.movesOnB);
   const occupationId = pickOccupation(placeFacts(birthPlaceId), startYear, { allowPlaceSpecific: !mayMove }, random);
   return occupationId ? { startYear, occupationId } : undefined;
+}
+
+/**
+ * A profession choice made later in life changes the job she retires from: a trade learned in the workshop, or the
+ * office she stayed in. When it was her first turning point, `planWork` has already prepared both jobs.
+ */
+export function workAfterProfessionChoice(state: GameSessionState, placeId: string, year: number, outcomeId: "pathA" | "pathB"): WorkState | undefined {
+  const work = state.biography.work;
+  if (!work || (work.byOutcome && state.biography.branches[0]?.type === "profession")) return work;
+  const kind: WorkKind = outcomeId === "pathA" ? "craft" : "office";
+  const current = currentOccupation(state);
+  if (outcomeId === "pathB" && current?.kind === kind) return work;
+  const mayStillMove = state.biography.branches.some((branch) => !branch.resolved
+    && branchCatalog.some((definition) => definition.type === branch.type && (definition.movesOnA || definition.movesOnB)));
+  const pool = eligible(placeFacts(placeId), year, { kind, allowPlaceSpecific: !mayStillMove })
+    .filter((occupation) => occupation.kind === kind && occupation.id !== current?.id);
+  if (!pool.length) return work;
+  return { startYear: work.startYear, occupationId: seededRandom(`${state.selection.runSeed}:later-profession`).pick(pool).id };
 }
 
 /** The job that is canon so far; null while it still depends on an unresolved turning point. */
