@@ -45,6 +45,8 @@ export interface MilestoneDefinition {
    * war or a change of state. For lives in which such records follow one another (South Africa of the 1950s).
    */
   insistent?: true;
+  /** Her lines speak of the whole country although the records come from single cities; counted as national history. */
+  nationwide?: true;
   /**
    * Places (world location ids) where the record is true but these lines are not: a resident whose chain on the
    * event date contains one of them does not hear this milestone. Example: Finns lived in the Russian Empire but

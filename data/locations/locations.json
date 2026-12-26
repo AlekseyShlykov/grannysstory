@@ -2,6 +2,549 @@
   "generated": true,
   "locations": [
     {
+      "id": "at",
+      "type": "state",
+      "level": "national",
+      "country": "AT",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Республика Немецкая Австрия",
+          "locative": "в Немецкой Австрии",
+          "from": "1918-11-12",
+          "to": "1919-10-21"
+        },
+        {
+          "name": "Австрийская Республика",
+          "locative": "в Австрии",
+          "from": "1919-10-22",
+          "to": "1934-04-30"
+        },
+        {
+          "name": "Федеративное государство Австрия",
+          "locative": "в Австрии",
+          "from": "1934-05-01",
+          "to": "1938-03-12"
+        },
+        {
+          "name": "Австрийская Республика",
+          "locative": "в Австрии",
+          "from": "1945-04-27",
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "world",
+          "from": "1918-11-12",
+          "to": "1938-03-12"
+        },
+        {
+          "id": "world",
+          "from": "1945-04-27",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1918-11-12",
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [
+        {
+          "from": "1938-03-13",
+          "to": "1945-04-26"
+        }
+      ]
+    },
+    {
+      "id": "at-cisleithania",
+      "type": "constituent_country",
+      "level": "constituent",
+      "country": "AT",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Австрийская половина монархии",
+          "locative": "в австрийской половине монархии",
+          "from": "1867",
+          "to": "1918-11-11"
+        }
+      ],
+      "parents": [
+        {
+          "id": "state-at-hu",
+          "from": "1867",
+          "to": "1918-11-11"
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1867",
+      "validTo": "1918-11-11",
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "at-gau-steiermark",
+      "type": "region",
+      "level": "regional",
+      "country": "AT",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Рейхсгау Штирия",
+          "locative": "в Штирии",
+          "from": "1939-05-01",
+          "to": "1945-04-26"
+        }
+      ],
+      "parents": [
+        {
+          "id": "state-de-reich",
+          "from": "1939-05-01",
+          "to": "1945-04-26"
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1939-05-01",
+      "validTo": "1945-04-26",
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "at-gau-tirol",
+      "type": "region",
+      "level": "regional",
+      "country": "AT",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Рейхсгау Тироль",
+          "locative": "в Тироле",
+          "from": "1939-05-01",
+          "to": "1945-04-26"
+        }
+      ],
+      "parents": [
+        {
+          "id": "state-de-reich",
+          "from": "1939-05-01",
+          "to": "1945-04-26"
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1939-05-01",
+      "validTo": "1945-04-26",
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "at-gau-wien",
+      "type": "region",
+      "level": "regional",
+      "country": "AT",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Рейхсгау Вена",
+          "locative": "в Вене",
+          "from": "1939-05-01",
+          "to": "1945-04-26"
+        }
+      ],
+      "parents": [
+        {
+          "id": "state-de-reich",
+          "from": "1939-05-01",
+          "to": "1945-04-26"
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1939-05-01",
+      "validTo": "1945-04-26",
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "at-graz",
+      "type": "city",
+      "level": "municipal",
+      "country": "AT",
+      "settlementClass": "large_city",
+      "wikidata": null,
+      "coordinates": {
+        "lat": 47.067,
+        "lon": 15.442
+      },
+      "names": [
+        {
+          "name": "Грац",
+          "locative": "в Граце",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "at-steiermark",
+          "from": "1867",
+          "to": "1938-03-12"
+        },
+        {
+          "id": "state-de-reich",
+          "from": "1938-03-13",
+          "to": "1939-04-30"
+        },
+        {
+          "id": "at-gau-steiermark",
+          "from": "1939-05-01",
+          "to": "1945-04-26"
+        },
+        {
+          "id": "at-steiermark",
+          "from": "1945-04-27",
+          "to": null
+        }
+      ],
+      "occupations": [
+        {
+          "by": "СССР",
+          "from": "1945-05-09",
+          "to": "1945-07-23"
+        },
+        {
+          "by": "Великобритания",
+          "from": "1945-07-24",
+          "to": "1955-10"
+        }
+      ],
+      "validFrom": "1867",
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
+      "id": "at-innsbruck",
+      "type": "city",
+      "level": "municipal",
+      "country": "AT",
+      "settlementClass": "large_city",
+      "wikidata": null,
+      "coordinates": {
+        "lat": 47.263,
+        "lon": 11.395
+      },
+      "names": [
+        {
+          "name": "Инсбрук",
+          "locative": "в Инсбруке",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "at-tirol",
+          "from": "1867",
+          "to": "1938-03-12"
+        },
+        {
+          "id": "state-de-reich",
+          "from": "1938-03-13",
+          "to": "1939-04-30"
+        },
+        {
+          "id": "at-gau-tirol",
+          "from": "1939-05-01",
+          "to": "1945-04-26"
+        },
+        {
+          "id": "at-tirol",
+          "from": "1945-04-27",
+          "to": null
+        }
+      ],
+      "occupations": [
+        {
+          "by": "США",
+          "from": "1945-05-03",
+          "to": "1945-07-09"
+        },
+        {
+          "by": "Франция",
+          "from": "1945-07-10",
+          "to": "1955-10"
+        }
+      ],
+      "validFrom": "1867",
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
+      "id": "at-noe",
+      "type": "land",
+      "level": "regional",
+      "country": "AT",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Нижняя Австрия",
+          "locative": "в Нижней Австрии",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "at-cisleithania",
+          "from": "1867",
+          "to": "1918-11-11"
+        },
+        {
+          "id": "at",
+          "from": "1918-11-12",
+          "to": "1938-03-12"
+        },
+        {
+          "id": "at",
+          "from": "1945-04-27",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1867",
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [
+        {
+          "from": "1938-03-13",
+          "to": "1945-04-26"
+        }
+      ]
+    },
+    {
+      "id": "at-steiermark",
+      "type": "land",
+      "level": "regional",
+      "country": "AT",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Штирия",
+          "locative": "в Штирии",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "at-cisleithania",
+          "from": "1867",
+          "to": "1918-11-11"
+        },
+        {
+          "id": "at",
+          "from": "1918-11-12",
+          "to": "1938-03-12"
+        },
+        {
+          "id": "at",
+          "from": "1945-04-27",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1867",
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [
+        {
+          "from": "1938-03-13",
+          "to": "1945-04-26"
+        }
+      ]
+    },
+    {
+      "id": "at-tirol",
+      "type": "land",
+      "level": "regional",
+      "country": "AT",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Тироль",
+          "locative": "в Тироле",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "at-cisleithania",
+          "from": "1867",
+          "to": "1918-11-11"
+        },
+        {
+          "id": "at",
+          "from": "1918-11-12",
+          "to": "1938-03-12"
+        },
+        {
+          "id": "at",
+          "from": "1945-04-27",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1867",
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [
+        {
+          "from": "1938-03-13",
+          "to": "1945-04-26"
+        }
+      ]
+    },
+    {
+      "id": "at-wien",
+      "type": "city",
+      "level": "municipal",
+      "country": "AT",
+      "settlementClass": "capital",
+      "wikidata": null,
+      "coordinates": {
+        "lat": 48.208,
+        "lon": 16.372
+      },
+      "names": [
+        {
+          "name": "Вена",
+          "locative": "в Вене",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "at-noe",
+          "from": "1867",
+          "to": "1920-11-09"
+        },
+        {
+          "id": "at-wien-land",
+          "from": "1920-11-10",
+          "to": "1938-03-12"
+        },
+        {
+          "id": "state-de-reich",
+          "from": "1938-03-13",
+          "to": "1939-04-30"
+        },
+        {
+          "id": "at-gau-wien",
+          "from": "1939-05-01",
+          "to": "1945-04-26"
+        },
+        {
+          "id": "at-wien-land",
+          "from": "1945-04-27",
+          "to": null
+        }
+      ],
+      "occupations": [
+        {
+          "by": "СССР",
+          "from": "1945-04-13",
+          "to": "1945-08-31"
+        },
+        {
+          "by": "СССР, США, Великобритания и Франция, четыре сектора",
+          "from": "1945-09-01",
+          "to": "1955-10"
+        }
+      ],
+      "validFrom": "1867",
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
+      "id": "at-wien-land",
+      "type": "land",
+      "level": "regional",
+      "country": "AT",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Земля Вена",
+          "locative": "в Вене",
+          "from": "1920-11-10",
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "at-noe",
+          "from": "1920-11-10",
+          "to": "1921-12-31"
+        },
+        {
+          "id": "at",
+          "from": "1922-01-01",
+          "to": "1938-03-12"
+        },
+        {
+          "id": "at",
+          "from": "1945-04-27",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1920-11-10",
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [
+        {
+          "from": "1938-03-13",
+          "to": "1945-04-26"
+        }
+      ]
+    },
+    {
       "id": "au",
       "type": "state",
       "level": "national",

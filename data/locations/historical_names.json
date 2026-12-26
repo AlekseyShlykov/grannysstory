@@ -1,6 +1,285 @@
 {
   "generated": true,
   "names": {
+    "at-cisleithania": {
+      "local": [
+        {
+          "name": "Die im Reichsrat vertretenen Königreiche und Länder",
+          "lang": "de",
+          "from": "1867",
+          "to": "1918-11-11"
+        }
+      ],
+      "ru": [
+        {
+          "name": "Австрийская половина монархии",
+          "name_en": "the Austrian half of the monarchy",
+          "locative": "в австрийской половине монархии",
+          "from": "1867",
+          "to": "1918-11-11"
+        }
+      ],
+      "alt": []
+    },
+    "at": {
+      "local": [
+        {
+          "name": "Republik Deutschösterreich",
+          "lang": "de",
+          "from": "1918-11-12",
+          "to": "1919-10-21"
+        },
+        {
+          "name": "Republik Österreich",
+          "lang": "de",
+          "from": "1919-10-22",
+          "to": "1934-04-30"
+        },
+        {
+          "name": "Bundesstaat Österreich",
+          "lang": "de",
+          "from": "1934-05-01",
+          "to": "1938-03-12"
+        },
+        {
+          "name": "Republik Österreich",
+          "lang": "de",
+          "from": "1945-04-27",
+          "to": null
+        }
+      ],
+      "ru": [
+        {
+          "name": "Республика Немецкая Австрия",
+          "name_en": "Republic of German-Austria",
+          "locative": "в Немецкой Австрии",
+          "from": "1918-11-12",
+          "to": "1919-10-21"
+        },
+        {
+          "name": "Австрийская Республика",
+          "name_en": "Republic of Austria",
+          "locative": "в Австрии",
+          "from": "1919-10-22",
+          "to": "1934-04-30"
+        },
+        {
+          "name": "Федеративное государство Австрия",
+          "name_en": "Federal State of Austria",
+          "locative": "в Австрии",
+          "from": "1934-05-01",
+          "to": "1938-03-12"
+        },
+        {
+          "name": "Австрийская Республика",
+          "name_en": "Republic of Austria",
+          "locative": "в Австрии",
+          "from": "1945-04-27",
+          "to": null
+        }
+      ],
+      "alt": []
+    },
+    "at-noe": {
+      "local": [
+        {
+          "name": "Niederösterreich",
+          "lang": "de",
+          "from": null,
+          "to": null
+        }
+      ],
+      "ru": [
+        {
+          "name": "Нижняя Австрия",
+          "name_en": "Lower Austria",
+          "locative": "в Нижней Австрии",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt": []
+    },
+    "at-steiermark": {
+      "local": [
+        {
+          "name": "Steiermark",
+          "lang": "de",
+          "from": null,
+          "to": null
+        }
+      ],
+      "ru": [
+        {
+          "name": "Штирия",
+          "name_en": "Styria",
+          "locative": "в Штирии",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt": []
+    },
+    "at-tirol": {
+      "local": [
+        {
+          "name": "Tirol",
+          "lang": "de",
+          "from": null,
+          "to": null
+        }
+      ],
+      "ru": [
+        {
+          "name": "Тироль",
+          "name_en": "Tyrol",
+          "locative": "в Тироле",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt": []
+    },
+    "at-wien-land": {
+      "local": [
+        {
+          "name": "Wien",
+          "lang": "de",
+          "from": "1920-11-10",
+          "to": null
+        }
+      ],
+      "ru": [
+        {
+          "name": "Земля Вена",
+          "name_en": "State of Vienna",
+          "locative": "в Вене",
+          "from": "1920-11-10",
+          "to": null
+        }
+      ],
+      "alt": []
+    },
+    "at-gau-wien": {
+      "local": [
+        {
+          "name": "Reichsgau Wien",
+          "lang": "de",
+          "from": "1939-05-01",
+          "to": "1945-04-26"
+        }
+      ],
+      "ru": [
+        {
+          "name": "Рейхсгау Вена",
+          "name_en": "Reichsgau Vienna",
+          "locative": "в Вене",
+          "from": "1939-05-01",
+          "to": "1945-04-26"
+        }
+      ],
+      "alt": []
+    },
+    "at-gau-steiermark": {
+      "local": [
+        {
+          "name": "Reichsgau Steiermark",
+          "lang": "de",
+          "from": "1939-05-01",
+          "to": "1945-04-26"
+        }
+      ],
+      "ru": [
+        {
+          "name": "Рейхсгау Штирия",
+          "name_en": "Reichsgau Styria",
+          "locative": "в Штирии",
+          "from": "1939-05-01",
+          "to": "1945-04-26"
+        }
+      ],
+      "alt": []
+    },
+    "at-gau-tirol": {
+      "local": [
+        {
+          "name": "Reichsgau Tirol",
+          "lang": "de",
+          "from": "1939-05-01",
+          "to": "1945-04-26"
+        }
+      ],
+      "ru": [
+        {
+          "name": "Рейхсгау Тироль",
+          "name_en": "Reichsgau Tyrol",
+          "locative": "в Тироле",
+          "from": "1939-05-01",
+          "to": "1945-04-26"
+        }
+      ],
+      "alt": []
+    },
+    "at-wien": {
+      "local": [
+        {
+          "name": "Wien",
+          "lang": "de",
+          "from": null,
+          "to": null
+        }
+      ],
+      "ru": [
+        {
+          "name": "Вена",
+          "name_en": "Vienna",
+          "locative": "в Вене",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt": []
+    },
+    "at-graz": {
+      "local": [
+        {
+          "name": "Graz",
+          "lang": "de",
+          "from": null,
+          "to": null
+        }
+      ],
+      "ru": [
+        {
+          "name": "Грац",
+          "name_en": "Graz",
+          "locative": "в Граце",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt": []
+    },
+    "at-innsbruck": {
+      "local": [
+        {
+          "name": "Innsbruck",
+          "lang": "de",
+          "from": null,
+          "to": null
+        }
+      ],
+      "ru": [
+        {
+          "name": "Инсбрук",
+          "name_en": "Innsbruck",
+          "locative": "в Инсбруке",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt": []
+    },
     "au": {
       "local": [
         {

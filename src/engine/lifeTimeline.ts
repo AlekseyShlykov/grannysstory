@@ -216,7 +216,7 @@ function worldCandidates(state: GameSessionState): BackgroundCandidate[] | null 
           placeId: "",
           level: item.level,
           // Constituent (England) and international records reach her as country-level history.
-          scope: isLocalLevel(item.level) ? "local" as const : "national" as const,
+          scope: isLocalLevel(item.level) && !milestone?.nationwide ? "local" as const : "national" as const,
           category: item.event.category,
           milestoneId: milestone?.id
         }
@@ -330,12 +330,18 @@ export function timelineBackgrounds(state: GameSessionState): Map<number, Timeli
     const isUrgent = (candidate: BackgroundCandidate) => URGENT_KINDS.has(byId.get(candidate.background.milestoneId ?? "")?.kind ?? "");
     const milestones = matches.filter((candidate) => candidate.background.milestoneId);
     // Two war-class milestones in one interval (occupation, then liberation) are told in order, not one of them.
-    const urgentPair = milestones.filter(isUrgent).sort((a, b) => a.startYear - b.startYear
-      || (a.startDate ?? String(a.startYear)).localeCompare(b.startDate ?? String(b.startYear))).slice(0, 2);
+    const byStart = (a: BackgroundCandidate, b: BackgroundCandidate) => a.startYear - b.startYear
+      || (a.startDate ?? String(a.startYear)).localeCompare(b.startDate ?? String(b.startYear));
+    const urgentPair = milestones.filter(isUrgent).sort(byStart).slice(0, 2);
     const insistent = milestones.filter((candidate) => byId.get(candidate.background.milestoneId!)?.insistent);
-    const milestone = urgentPair[0] ?? (insistent.length ? insistent[random.int(0, insistent.length - 1)] : best(milestones));
+    // One war-class milestone beside an insistent one (deportations, then liberation): both are told, in order.
+    const pressing = insistent.filter((candidate) => !urgentPair.includes(candidate));
+    const pair = urgentPair.length === 1 && pressing.length
+      ? [urgentPair[0]!, pressing[random.int(0, pressing.length - 1)]!].sort(byStart)
+      : urgentPair;
+    const milestone = pair[0] ?? (insistent.length ? insistent[random.int(0, insistent.length - 1)] : best(milestones));
     return {
-      second: urgentPair[1],
+      second: pair[1],
       point,
       personal: matches.find((candidate) => candidate.background.scope === "personal"),
       milestone,

@@ -48,6 +48,14 @@ const RELEASED: { code: string; cities: string[]; sovereigns: [day: string, city
     // Nobody "returns home" across the borders of 1920, and the rescue or guilt of 1944 is never hers.
     neverHeard: /исконн|вернули наши земли|мы прятали|я прятала/i,
     coldWinters: true
+  },
+  {
+    code: "AT",
+    cities: ["at-wien", "at-graz", "at-innsbruck"],
+    sovereigns: [["1900-06-01", "at-wien", "state-at-hu"], ["1918-11-12", "at-graz", "at"], ["1938-03-12", "at-innsbruck", "at"], ["1938-03-13", "at-wien", "state-de-reich"], ["1945-04-26", "at-graz", "state-de-reich"], ["1945-04-27", "at-innsbruck", "at"], ["2020-01-01", "at-wien", "at"]],
+    // 1938 is neither a rescue nor a triumph in her mouth, and the country is not only a victim.
+    neverHeard: /мы прятали|я прятала|наш фюрер|воссоединени|мы были первой жертвой/i,
+    coldWinters: true
   }
 ];
 const YEARS = [1900, 1908, 1920, 1931, 1940];
@@ -137,6 +145,55 @@ describe.each(RELEASED)("release of $code", ({ code, cities, sovereigns, neverHe
     const content = countryContent.find((entry) => entry.country === code)!;
     const text = JSON.stringify([content.regionNarratives, content.occupations, content.milestones.map((row) => row.voice), content.historicalVoice]);
     expect(text).not.toMatch(/(^|[^а-яё])ты [а-яё]+(л|ла|лся|лась)([^а-яё]|$)/i);
+  });
+});
+
+describe("what is told about the hardest Austrian years", () => {
+  const spoken = (city: string, year: number, seed: string) => play(generateSession(selection(city, year, seed), packFor(city)), "pathB").dialogue.transcript.map((row) => row.text).join("\n");
+
+  it("never tells of 1938 without the violence against the Jews, and leaves these lines to Austrian lives", () => {
+    const annexation = countryContent.find((entry) => entry.country === "AT")!.milestones.find((row) => row.id === "at-1938-annexation")!.voice;
+    const own = [annexation.heard, annexation.young, annexation.lived];
+    let told = 0;
+    for (const city of ["at-wien", "at-graz", "at-innsbruck"]) for (const year of [1902, 1913, 1924, 1931, 1936]) {
+      const text = spoken(city, year, `hard-${year}`);
+      if (own.some((line) => text.includes(line))) { told += 1; expect(text, `${city}/${year}`).toContain("громили синагоги и квартиры евреев"); }
+    }
+    expect(told).toBe(15);
+    for (const city of ["de-berlin", "de-hamburg", "hu-budapest"]) for (const year of [1905, 1927]) {
+      const text = spoken(city, year, `abroad-${year}`);
+      expect(own.some((line) => text.includes(line)), `${city}/${year}`).toBe(false);
+    }
+  });
+
+  it("puts an insistent milestone beside a war-class one of the same years, in order", () => {
+    let pairs = 0;
+    for (let year = 1900; year <= 1940; year += 1) for (const item of timelineBackgrounds(generateSession(selection("at-wien", year, `pair-${year}`), packFor("at-wien"))).values()) {
+      if (!item.companion) continue;
+      expect(item.companion.year, String(year)).toBeGreaterThanOrEqual(item.year);
+      if (item.milestoneId === "at-1941-deportations" && item.companion.milestoneId === "at-1945-end") pairs += 1;
+    }
+    expect(pairs).toBeGreaterThan(0);
+  });
+
+  it("does not step back to an older circumstance once the same answer has told something later", () => {
+    let framed = 0;
+    for (const city of ["at-innsbruck", "hu-szeged", "au-sydney", "tver"]) for (let seed = 0; seed < 25; seed += 1) {
+      let state = generateSession(selection(city, 1900 + (seed * 7) % 41, `order-${seed}`), packFor(city));
+      const anchors = new Set(state.biography.branches.map((branch) => branch.historicalAnchor && `context:world:${branch.historicalAnchor.id}`).filter(Boolean));
+      const known = () => new Map(state.biography.lifeEvents.filter((event) => event.known && event.provenance === "VERIFIED_HISTORICAL").map((event) => [event.id, event.year]));
+      for (let guard = 0; guard < 80 && state.screen !== "atlas"; guard += 1) {
+        const before = known();
+        const options = currentScene(state).options.filter((option) => option.id !== "history-more");
+        state = chooseOption(state, options[guard % options.length]!.id);
+        const fresh = [...known()].filter(([id]) => !before.has(id));
+        const anchor = fresh.find(([id]) => anchors.has(id));
+        if (!anchor) continue;
+        framed += 1;
+        expect(Math.max(...fresh.map(([, year]) => year)), `${city}/${seed}`).toBeLessThanOrEqual(anchor[1]);
+      }
+    }
+    expect(framed).toBeGreaterThan(20);
   });
 });
 

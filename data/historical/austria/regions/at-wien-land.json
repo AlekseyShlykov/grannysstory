@@ -1,0 +1,315 @@
+{
+  "records": [
+    {
+      "id": "at-wien-land-1920-11-10-assembly",
+      "title": "Первое заседание ландтага",
+      "title_en": "First sitting of the provincial assembly",
+      "start_date": "1920-11-10",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "AT"
+      ],
+      "geographic_scope": "regional",
+      "location_ids": [
+        "at-wien-land"
+      ],
+      "category": "political_change",
+      "subcategory": "assembly",
+      "historical_summary": "Городской совет Вены впервые собрался в качестве ландтага и принял городскую конституцию.",
+      "historical_summary_en": "Vienna’s city council met as a provincial assembly for the first time and adopted the city constitution.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "source_ids": [
+        "at_sep",
+        "at_bv"
+      ],
+      "evidence": [
+        {
+          "source_id": "at_sep",
+          "repository": "Stadt Wien",
+          "url": "https://presse.wien.gv.at/suche?_RKSearch_WAR_RKSearchWienAtCustomerportlet_articleId=12089507&_RKSearch_WAR_RKSearchWienAtCustomerportlet_groupId=27041&_RKSearch_WAR_RKSearchWienAtCustomerportlet_jspPage=%2Fhtml%2FviewStart.jsp&_RKSearch_WAR_RKSearchWienAtCustomerportlet_rkResourceAction=convert&_RKSearch_WAR_RKSearchWienAtCustomerportlet_showContent=true&_RKSearch_WAR_RKSearchWienAtCustomerportlet_targetExtension=pdf&p_p_cacheability=cacheLevelPage&p_p_id=RKSearch_WAR_RKSearchWienAtCustomerportlet&p_p_lifecycle=2&p_p_mode=view&p_p_resource_id=convertArticle&p_p_state=maximized#page=1",
+          "title": "Wien feiert seine 100jährige Geschichte als eigenes Bundesland",
+          "record_identifier": "https://presse.wien.gv.at/suche?_RKSearch_WAR_RKSearchWienAtCustomerportlet_articleId=12089507&_RKSearch_WAR_RKSearchWienAtCustomerportlet_groupId=27041&_RKSearch_WAR_RKSearchWienAtCustomerportlet_jspPage=%2Fhtml%2FviewStart.jsp&_RKSearch_WAR_RKSearchWienAtCustomerportlet_rkResourceAction=convert&_RKSearch_WAR_RKSearchWienAtCustomerportlet_showContent=true&_RKSearch_WAR_RKSearchWienAtCustomerportlet_targetExtension=pdf&p_p_cacheability=cacheLevelPage&p_p_id=RKSearch_WAR_RKSearchWienAtCustomerportlet&p_p_lifecycle=2&p_p_mode=view&p_p_resource_id=convertArticle&p_p_state=maximized#page=1",
+          "document_date": "2020-11-10",
+          "language": "de",
+          "evidence_type": "institutional_history",
+          "supports": "Городской совет Вены впервые собрался в качестве ландтага и принял городскую конституцию.",
+          "is_primary": false,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Права на оригинал не передаются. Только пересказ фактов.",
+          "access_conditions": "Открыто без регистрации.",
+          "locator": "Wien wird ein eigenes Bundesland"
+        },
+        {
+          "source_id": "at_bv",
+          "repository": "Verfassungen.at",
+          "url": "https://www.verfassungen.at/at18-34/oesterreich20.htm",
+          "title": "Bundes-Verfassungsgesetz der Republik Österreich (1920)",
+          "record_identifier": "https://www.verfassungen.at/at18-34/oesterreich20.htm",
+          "document_date": "1920-10-01",
+          "language": "de",
+          "evidence_type": "legal_publication",
+          "supports": "Полномочия венских органов",
+          "is_primary": true,
+          "claim_coverage": "partial",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Права на оригинал не передаются. Только пересказ фактов.",
+          "access_conditions": "Открыто без регистрации.",
+          "locator": "Art. 112–114"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "medium",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "at-wien-land-1922-01-01-separation",
+      "title": "Завершение разделения земель",
+      "title_en": "Separation of the provinces completed",
+      "start_date": "1922-01-01",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "AT"
+      ],
+      "geographic_scope": "regional",
+      "location_ids": [
+        "at-wien-land"
+      ],
+      "category": "border_administrative",
+      "subcategory": "separation",
+      "historical_summary": "Основные положения закона об отделении Вены вступили в силу. Вена и Нижняя Австрия стали самостоятельными землями.",
+      "historical_summary_en": "The main provisions of the separation law came into force. Vienna and Lower Austria became separate provinces.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "source_ids": [
+        "at_sep2",
+        "at_tr"
+      ],
+      "evidence": [
+        {
+          "source_id": "at_sep2",
+          "repository": "Verfassungen.at",
+          "url": "https://www.verfassungen.at/niederoesterreich/lvg20-trennung.htm",
+          "title": "Verfassungsgesetz, womit ein selbständiges Land Wien gebildet wird (Trennungsgesetz, 1921)",
+          "record_identifier": "https://www.verfassungen.at/niederoesterreich/lvg20-trennung.htm",
+          "document_date": "1921-12-29",
+          "language": "de",
+          "evidence_type": "legal_publication",
+          "supports": "Основные положения закона об отделении Вены вступили в силу. Вена и Нижняя Австрия стали самостоятельными землями.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Права на оригинал не передаются. Только пересказ фактов.",
+          "access_conditions": "Открыто без регистрации.",
+          "locator": "Art. 1, 20"
+        },
+        {
+          "source_id": "at_tr",
+          "repository": "RIS",
+          "url": "https://ris.bka.gv.at/Dokumente/Landesnormen/LWI40005949/LWI40005949.html",
+          "title": "Trennungsgesetz, LGBl. 153/1921",
+          "record_identifier": "https://ris.bka.gv.at/Dokumente/Landesnormen/LWI40005949/LWI40005949.html",
+          "document_date": "1921",
+          "language": "de",
+          "evidence_type": "legal_publication",
+          "supports": "Дата вступления",
+          "is_primary": true,
+          "claim_coverage": "partial",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Права на оригинал не передаются. Только пересказ фактов.",
+          "access_conditions": "Открыто без регистрации.",
+          "locator": "Art. 20"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "at-wien-land-1999-06-24-care",
+      "title": "Пособие по уходу за маленькими детьми",
+      "title_en": "Care allowance for young children",
+      "start_date": "1999-06-24",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "AT"
+      ],
+      "geographic_scope": "regional",
+      "location_ids": [
+        "at-wien-land"
+      ],
+      "category": "social_policy",
+      "subcategory": "care",
+      "historical_summary": "Ландтаг единогласно одобрил изменение, позволявшее назначать пособие по уходу и на нуждавшихся в нём детей младше трёх лет.",
+      "historical_summary_en": "The provincial assembly unanimously approved a change allowing care allowance for children under three who needed care.",
+      "affected_groups": [
+        "parents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "source_ids": [
+        "at_wcare"
+      ],
+      "evidence": [
+        {
+          "source_id": "at_wcare",
+          "repository": "Stadt Wien",
+          "url": "https://presse.wien.gv.at/1999/06/24/wiener-landtag-3",
+          "title": "Archivmeldung: Wiener Landtag (3) - Presse-Service",
+          "record_identifier": "https://presse.wien.gv.at/1999/06/24/wiener-landtag-3",
+          "document_date": "1999-06-24",
+          "language": "de",
+          "evidence_type": "provincial_record",
+          "supports": "Ландтаг единогласно одобрил изменение, позволявшее назначать пособие по уходу и на нуждавшихся в нём детей младше трёх лет.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Права на оригинал не передаются. Только пересказ фактов.",
+          "access_conditions": "Открыто без регистрации.",
+          "locator": "Änderung des Wiener Pflegegeldgesetzes, Abstimmung"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "at-wien-land-2010-06-22-minimum",
+      "title": "Проект минимального обеспечения",
+      "title_en": "Proposed minimum income support",
+      "start_date": "2010-06-22",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "AT"
+      ],
+      "geographic_scope": "regional",
+      "location_ids": [
+        "at-wien-land"
+      ],
+      "category": "social_policy",
+      "subcategory": "minimum",
+      "historical_summary": "Вена представила пакет социальных мер для рассмотрения ландтагом. В него вошёл проект минимального обеспечения с учётом нуждаемости.",
+      "historical_summary_en": "Vienna presented social measures for consideration by the provincial assembly. They included a proposal for means-tested minimum income support.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "source_ids": [
+        "at_wmin"
+      ],
+      "evidence": [
+        {
+          "source_id": "at_wmin",
+          "repository": "Stadt Wien",
+          "url": "https://presse.wien.gv.at/2010/06/22/kommender-landtag-wien-schnuert-sozialpaket-2010",
+          "title": "Archivmeldung: Kommender Landtag: Wien schnürt Sozialpaket 2010 - Presse-Service",
+          "record_identifier": "https://presse.wien.gv.at/2010/06/22/kommender-landtag-wien-schnuert-sozialpaket-2010",
+          "document_date": "2010-06-22",
+          "language": "de",
+          "evidence_type": "provincial_record",
+          "supports": "Вена представила пакет социальных мер для рассмотрения ландтагом. В него вошёл проект минимального обеспечения с учётом нуждаемости.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Права на оригинал не передаются. Только пересказ фактов.",
+          "access_conditions": "Открыто без регистрации.",
+          "locator": "Sozialpaket 2010"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "at-wien-land-2018-11-22-youth",
+      "title": "Правила для подростков",
+      "title_en": "Rules for teenagers",
+      "start_date": "2018-11-22",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "AT"
+      ],
+      "geographic_scope": "regional",
+      "location_ids": [
+        "at-wien-land"
+      ],
+      "category": "social_policy",
+      "subcategory": "youth",
+      "historical_summary": "Венский ландтаг принял поправки к закону о защите молодёжи. При обсуждении депутаты говорили о том, до какого часа подростки могут оставаться вне дома.",
+      "historical_summary_en": "Vienna’s provincial assembly passed amendments to the youth protection law. Members discussed how late teenagers could stay out.",
+      "affected_groups": [
+        "parents",
+        "young_adults"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "source_ids": [
+        "at_wjug"
+      ],
+      "evidence": [
+        {
+          "source_id": "at_wjug",
+          "repository": "Stadt Wien",
+          "url": "https://presse.wien.gv.at/2018/11/22/30-wiener-landtag-6",
+          "title": "Archivmeldung: 30. Wiener Landtag (6) - Presse-Service",
+          "record_identifier": "https://presse.wien.gv.at/2018/11/22/30-wiener-landtag-6",
+          "document_date": "2018-11-22",
+          "language": "de",
+          "evidence_type": "provincial_record",
+          "supports": "Венский ландтаг принял поправки к закону о защите молодёжи. При обсуждении депутаты говорили о том, до какого часа подростки могут оставаться вне дома.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-26",
+          "rights": "Права на оригинал не передаются. Только пересказ фактов.",
+          "access_conditions": "Открыто без регистрации.",
+          "locator": "Änderung des Wiener Jugendschutzgesetzes, Abstimmung"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    }
+  ]
+}

@@ -1,3 +1,4 @@
+import { content as at } from "./at";
 import { content as au } from "./au";
 import { content as ba } from "./ba";
 import { content as cn } from "./cn";
@@ -16,4 +17,4 @@ import { content as tr } from "./tr";
 import { content as za } from "./za";
 import type { CountryContent } from "./types";
 
-export const countryContent: readonly CountryContent[] = [it, de, cn, fi, tr, rs, hr, si, ba, me, gr, es, jp, au, za, hu];
+export const countryContent: readonly CountryContent[] = [it, de, cn, fi, tr, rs, hr, si, ba, me, gr, es, jp, au, za, hu, at];

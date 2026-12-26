@@ -451,7 +451,10 @@ export function chooseOption(state: GameSessionState, optionId: string): GameSes
   if (introducesBranch) {
     const branch = activeBranchDefinition(next);
     const anchor = nextUnresolvedBranch(next)?.historicalAnchor;
-    if (anchor) {
+    // The circumstance may be up to four years older than the decision. She does not go back to it once this very
+    // answer has told something later.
+    const toldLater = background && [background, background.companion].some((item) => item && item.year > (anchor?.year ?? item.year));
+    if (anchor && !toldLater) {
       next = addKnownEvent(next, anchorAsLifeEvent(anchor, residenceAt(next, anchor.year)), { pride: false, regret: false, gratitude: false, acceptance: false });
       const framing = narrateFraming(anchor.year - state.selection.birthYear, anchor.summary, state.selection.runSeed);
       if (framing) speech.push(framing);

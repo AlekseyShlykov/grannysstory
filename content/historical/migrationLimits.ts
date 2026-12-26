@@ -19,5 +19,10 @@ export const unreviewedMigrationWindows = [
     country: "HU", fromYear: 1944, toYear: 1944,
     eventIds: ["hu-1944-german-occupation", "hu-1944-deportations"],
     note: "German occupation from March and the front from the autumn. No ordinary move for work or love is generated in this year."
+  },
+  {
+    country: "AT", fromYear: 1944, toYear: 1955,
+    eventIds: ["at-graz-1944-03-19-bombing", "at-1945-04-27-independence", "at-1955-10-26-neutrality"],
+    note: "The last year of the war, then four zones with their own rules until October 1955. People did travel between them; the permits and dates are not reviewed, so new choices move outside this window."
   }
 ] as const;
