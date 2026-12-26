@@ -1,0 +1,283 @@
+{
+ "schema": 1,
+ "objective": "archive-expansion-12-countries-35-cities-1900-2020",
+ "order": [
+  "AU",
+  "ZA",
+  "HU",
+  "AT",
+  "AR",
+  "CL",
+  "PH",
+  "TH",
+  "MA",
+  "NG",
+  "IR",
+  "RU"
+ ],
+ "cities": {
+  "AU": [
+   "au-sydney",
+   "au-melbourne",
+   "au-brisbane"
+  ],
+  "ZA": [
+   "za-johannesburg",
+   "za-cape-town",
+   "za-durban"
+  ],
+  "HU": [
+   "hu-budapest",
+   "hu-debrecen",
+   "hu-szeged"
+  ],
+  "AT": [
+   "at-vienna",
+   "at-graz",
+   "at-innsbruck"
+  ],
+  "AR": [
+   "ar-buenos-aires",
+   "ar-cordoba",
+   "ar-rosario"
+  ],
+  "CL": [
+   "cl-santiago",
+   "cl-valparaiso",
+   "cl-concepcion"
+  ],
+  "PH": [
+   "ph-manila",
+   "ph-cebu",
+   "ph-davao"
+  ],
+  "TH": [
+   "th-bangkok",
+   "th-chiang-mai",
+   "th-phuket"
+  ],
+  "MA": [
+   "ma-casablanca",
+   "ma-rabat",
+   "ma-marrakech"
+  ],
+  "NG": [
+   "ng-lagos",
+   "ng-abuja",
+   "ng-ibadan"
+  ],
+  "IR": [
+   "ir-tehran",
+   "ir-isfahan",
+   "ir-shiraz"
+  ],
+  "RU": [
+   "ru-tomsk",
+   "ru-vladivostok"
+  ]
+ },
+ "tasks": [
+  {
+   "id": "foundation",
+   "state": "completed",
+   "updated": "2026-12-26",
+   "note": "strict primary-evidence regime, brief, coverage script"
+  },
+  {
+   "id": "au.research",
+   "state": "pending"
+  },
+  {
+   "id": "au.texts",
+   "state": "pending"
+  },
+  {
+   "id": "au.integration",
+   "state": "pending"
+  },
+  {
+   "id": "au.publication",
+   "state": "pending"
+  },
+  {
+   "id": "za.research",
+   "state": "pending"
+  },
+  {
+   "id": "za.texts",
+   "state": "pending"
+  },
+  {
+   "id": "za.integration",
+   "state": "pending"
+  },
+  {
+   "id": "za.publication",
+   "state": "pending"
+  },
+  {
+   "id": "hu.research",
+   "state": "pending"
+  },
+  {
+   "id": "hu.texts",
+   "state": "pending"
+  },
+  {
+   "id": "hu.integration",
+   "state": "pending"
+  },
+  {
+   "id": "hu.publication",
+   "state": "pending"
+  },
+  {
+   "id": "at.research",
+   "state": "pending"
+  },
+  {
+   "id": "at.texts",
+   "state": "pending"
+  },
+  {
+   "id": "at.integration",
+   "state": "pending"
+  },
+  {
+   "id": "at.publication",
+   "state": "pending"
+  },
+  {
+   "id": "ar.research",
+   "state": "pending"
+  },
+  {
+   "id": "ar.texts",
+   "state": "pending"
+  },
+  {
+   "id": "ar.integration",
+   "state": "pending"
+  },
+  {
+   "id": "ar.publication",
+   "state": "pending"
+  },
+  {
+   "id": "cl.research",
+   "state": "pending"
+  },
+  {
+   "id": "cl.texts",
+   "state": "pending"
+  },
+  {
+   "id": "cl.integration",
+   "state": "pending"
+  },
+  {
+   "id": "cl.publication",
+   "state": "pending"
+  },
+  {
+   "id": "ph.research",
+   "state": "pending"
+  },
+  {
+   "id": "ph.texts",
+   "state": "pending"
+  },
+  {
+   "id": "ph.integration",
+   "state": "pending"
+  },
+  {
+   "id": "ph.publication",
+   "state": "pending"
+  },
+  {
+   "id": "th.research",
+   "state": "pending"
+  },
+  {
+   "id": "th.texts",
+   "state": "pending"
+  },
+  {
+   "id": "th.integration",
+   "state": "pending"
+  },
+  {
+   "id": "th.publication",
+   "state": "pending"
+  },
+  {
+   "id": "ma.research",
+   "state": "pending"
+  },
+  {
+   "id": "ma.texts",
+   "state": "pending"
+  },
+  {
+   "id": "ma.integration",
+   "state": "pending"
+  },
+  {
+   "id": "ma.publication",
+   "state": "pending"
+  },
+  {
+   "id": "ng.research",
+   "state": "pending"
+  },
+  {
+   "id": "ng.texts",
+   "state": "pending"
+  },
+  {
+   "id": "ng.integration",
+   "state": "pending"
+  },
+  {
+   "id": "ng.publication",
+   "state": "pending"
+  },
+  {
+   "id": "ir.research",
+   "state": "pending"
+  },
+  {
+   "id": "ir.texts",
+   "state": "pending"
+  },
+  {
+   "id": "ir.integration",
+   "state": "pending"
+  },
+  {
+   "id": "ir.publication",
+   "state": "pending"
+  },
+  {
+   "id": "ru.research",
+   "state": "pending"
+  },
+  {
+   "id": "ru.texts",
+   "state": "pending"
+  },
+  {
+   "id": "ru.integration",
+   "state": "pending"
+  },
+  {
+   "id": "ru.publication",
+   "state": "pending"
+  },
+  {
+   "id": "final.report",
+   "state": "pending"
+  }
+ ]
+}

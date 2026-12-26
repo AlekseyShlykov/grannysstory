@@ -9,7 +9,7 @@ import sys
 from checkpoint import ROOT, PROGRESS, atomic_write
 sys.path.insert(0, str(ROOT / 'scripts/historical-data/lib'))
 from dataset import Dataset, event_span
-from primary_evidence import COUNTRIES, PERIODS, share
+from primary_evidence import FIRST_EXPANSION as COUNTRIES, PERIODS, share
 
 
 def eras(records):

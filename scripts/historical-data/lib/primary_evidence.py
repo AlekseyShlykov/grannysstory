@@ -1,7 +1,12 @@
-"""Document-level rules for the six-country expansion. Legacy records keep their published policy."""
+"""Document-level rules for the archive expansions. Legacy records keep their published policy."""
 from urllib.parse import urlparse
 
-COUNTRIES = {'ES', 'JP', 'BR', 'ZA', 'CD', 'EG'}
+FIRST_EXPANSION = {'ES', 'JP', 'BR', 'ZA', 'CD', 'EG'}
+# 12-country expansion, December 2026. Russia is absent on purpose: its published records keep their policy,
+# only its new records opt in one by one through research_standard.
+TWELVE_EXPANSION = {'AU', 'NG', 'TH', 'MA', 'AR', 'ZA', 'HU', 'AT', 'CL', 'IR', 'PH'}
+COUNTRIES = FIRST_EXPANSION | TWELVE_EXPANSION
+STANDARD = 'primary-archive-v1'
 PERIODS = [(1900, 1919), (1920, 1939), (1940, 1959), (1960, 1979), (1980, 1999), (2000, 2009), (2010, 2020)]
 PRIMARY_TYPES = {'contemporary_newspaper', 'municipal_record', 'provincial_record', 'government_document',
                  'census', 'statistical_yearbook', 'map', 'administrative_report', 'legal_publication',
@@ -12,7 +17,7 @@ REQUIRED = ('source_id', 'repository', 'url', 'title', 'record_identifier', 'doc
 
 def applies(record):
     codes = set(record.get('country_codes', [])) | {record.get('country_code')}
-    return bool(codes & COUNTRIES)
+    return bool(codes & COUNTRIES) or record.get('research_standard') == STANDARD
 
 
 def evidence_errors(item, sources):

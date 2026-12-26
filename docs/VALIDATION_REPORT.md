@@ -1,6 +1,6 @@
 # Отчёт проверки исторических данных
 
-Сгенерирован `scripts/historical-data/validate/validate.py` 2026-11-18.
+Сгенерирован `scripts/historical-data/validate/validate.py` 2026-12-26.
 
 - Мест: 312; источников: 687; событий: 2983; контекстных записей: 658.
 - Статусы событий: needs_review: 8, verified: 2975.

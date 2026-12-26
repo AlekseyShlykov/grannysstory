@@ -13,16 +13,27 @@ import { parseSave, serializeSave } from "../src/engine/persistence";
 import { loadWholeWorld, packFor, playToEnd } from "./worldHelpers";
 import { selection } from "./helpers";
 
-// The owner confirmed that the 18 explicitly listed cities are the complete scope.
+// First expansion: 18 cities. Second expansion (December 2026): 35 cities in 12 countries.
 const PLANNED_GROUPS = [
   ["es-madrid", "es-barcelona", "es-oviedo", "es-malaga"],
   ["jp-tokyo", "jp-kyoto", "jp-osaka", "jp-hiroshima"],
   ["br-sao-paulo", "br-rio-de-janeiro", "br-salvador"],
-  ["za-johannesburg", "za-cape-town"],
+  ["za-johannesburg", "za-cape-town", "za-durban"],
   ["cd-kinshasa", "cd-lubumbashi"],
-  ["eg-cairo", "eg-alexandria", "eg-luxor"]
+  ["eg-cairo", "eg-alexandria", "eg-luxor"],
+  ["au-sydney", "au-melbourne", "au-brisbane"],
+  ["ng-lagos", "ng-abuja", "ng-ibadan"],
+  ["th-bangkok", "th-chiang-mai", "th-phuket"],
+  ["ma-casablanca", "ma-rabat", "ma-marrakech"],
+  ["ar-buenos-aires", "ar-cordoba", "ar-rosario"],
+  ["hu-budapest", "hu-debrecen", "hu-szeged"],
+  ["at-vienna", "at-graz", "at-innsbruck"],
+  ["cl-santiago", "cl-valparaiso", "cl-concepcion"],
+  ["ir-tehran", "ir-isfahan", "ir-shiraz"],
+  ["ru-tomsk", "ru-vladivostok"],
+  ["ph-manila", "ph-cebu", "ph-davao"]
 ];
-const COUNTRIES = new Set(["ES", "JP", "BR", "ZA", "CD", "EG"]);
+const COUNTRIES = new Set(["ES", "JP", "BR", "ZA", "CD", "EG", "AU", "NG", "TH", "MA", "AR", "HU", "AT", "CL", "IR", "PH"]);
 const authoredLocations = import.meta.glob<{ locations: { id: string; coordinate_evidence_url?: string }[] }>(
   "../data/locations/*.json", { eager: true, import: "default" });
 // Country releases are incremental. Every authored city must be exported and tested; a country whose
@@ -33,7 +44,7 @@ const CITIES = GROUPS.flat();
 let world: WorldData;
 beforeAll(() => { world = loadWholeWorld(); });
 
-describe("six-country research packages", () => {
+describe("archive expansion packages", () => {
   it.each(CITIES)("registers %s with a real coordinate reference, without enabling an unreviewed life", (id) => {
     const location = getLocation(world, id)!;
     expect(location, id).toBeDefined();
@@ -111,7 +122,7 @@ describe("six-country research packages", () => {
         expect(Number((event.end ?? event.start).slice(0, 4))).toBeLessThanOrEqual(2020);
         expect(event.sourceIds.every((id) => ids.has(id)), event.id).toBe(true);
       }
-      for (const context of pack.contexts.filter((row) => /^(es|jp|br|za|cd|eg)-/.test(row.locationId))) {
+      for (const context of pack.contexts.filter((row) => /^(es|jp|br|za|cd|eg|au|ng|th|ma|ar|hu|at|cl|ir|ph)-/.test(row.locationId))) {
         expect(context.from).toBeGreaterThanOrEqual(1900);
         expect(context.to).toBeLessThanOrEqual(2020);
       }

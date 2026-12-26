@@ -22,7 +22,9 @@ COUNTRY_DIRS = {"FR": "france", "US": "usa", "GB": "england", "PL": "poland", "R
                 "AT": "austria", "HU": "hungary", "CZ": "czechia", "SK": "slovakia", "PT": "portugal", "IE": "ireland",
                 "ES": "spain", "AR": "argentina", "CL": "chile", "BR": "brazil", "CU": "cuba", "CA": "canada",
                 "AU": "australia", "ZA": "south-africa", "CD": "congo-kinshasa", "NG": "nigeria", "EG": "egypt",
-                "MA": "morocco", "JP": "japan", "TH": "thailand", "VN": "vietnam", "SG": "singapore", "IN": "india"}
+                "MA": "morocco", "JP": "japan", "TH": "thailand", "VN": "vietnam", "SG": "singapore", "IN": "india",
+                # 12-country expansion (docs/EXPANSION_12_COVERAGE.md); the others of the twelve are listed above
+                "IR": "iran", "PH": "philippines"}
 COUNTRY_FILES = {code: code.lower() for code in COUNTRY_DIRS}
 # Countries added in world-1.2 carry English text next to the Russian (title_en, historical_summary_en, …).
 COUNTRIES_WITH_ENGLISH = set(COUNTRY_DIRS) - {"FR", "US", "GB", "PL", "RU"}

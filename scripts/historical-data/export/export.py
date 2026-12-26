@@ -25,7 +25,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "lib"))
 from dataset import COUNTRY_DIRS, DATA, LEVEL_BY_TYPE, ROOT, STRICT_BATCH, STRICT_BATCH_LAST_YEAR, Dataset, event_span, period_end, period_start  # noqa: E402
-from primary_evidence import COUNTRIES as PRIMARY_COUNTRIES, applies as strict_archive_record, has_primary  # noqa: E402
+from primary_evidence import COUNTRIES as PRIMARY_COUNTRIES, STANDARD as PRIMARY_STANDARD, applies as strict_archive_record, has_primary  # noqa: E402
 
 DB_PATH = DATA / "research" / "historical.sqlite"
 OUT = ROOT / "public" / "data" / "world"
@@ -445,7 +445,12 @@ def is_batch_place(data: Dataset, location: dict) -> bool:
 
 
 BATCH_COUNTRIES = {"RS", "HR", "SI", "BA", "ME", "GR", "AT", "HU", "CZ", "SK", "PT", "IE", "ES", "AR", "CL", "BR", "CU",
-                   "CA", "AU", "ZA", "CD", "NG", "EG", "MA", "JP", "TH", "VN", "SG", "IN"}
+                   "CA", "AU", "ZA", "CD", "NG", "EG", "MA", "JP", "TH", "VN", "SG", "IN", "IR", "PH"}
+
+
+def strict_place(location: dict) -> bool:
+    """A settlement judged by primary documents: a whole country, or a single new city of an older country."""
+    return location.get("country") in PRIMARY_COUNTRIES or location.get("research_standard") == PRIMARY_STANDARD
 
 
 def readiness(data: Dataset, events: list, contexts: list, cover: dict) -> dict:
@@ -468,12 +473,12 @@ def readiness(data: Dataset, events: list, contexts: list, cover: dict) -> dict:
             "eras": len(eras) >= READINESS_MIN_ERAS,
             "everydayContext": context_count > 0,
         }
-        if location.get('country') in PRIMARY_COUNTRIES:
+        if strict_place(location):
             # Detailed history and authored voices are still reviewed separately from having coordinates.
             checks['historicalGeography'] = location.get('geography_review') == 'verified'
             checks['localEverydayContext'] = any(context['location_id'] == location['id'] for context in contexts)
             checks['narrativeReviewed'] = location.get('narrative_review') == 'verified'
-            country_events = [event for event in events if location['country'] in event.get('country_codes', [])]
+            country_events = [event for event in events if location['country'] in event.get('country_codes', []) and strict_archive_record(event)]
             checks['countryPrimaryShare'] = bool(country_events) and sum(has_primary(event, data.sources) for event in country_events) * 100 >= len(country_events) * 55
         if not own:
             state = "registered"
@@ -564,7 +569,7 @@ def main() -> int:
         cover.setdefault(location_id, {})["readiness"] = item["state"]
     # Research-only registrations must not become migration destinations for an existing saved life.
     for location in locations:
-        if location.get('country') in PRIMARY_COUNTRIES and location['type'] in SETTLEMENT_TYPES:
+        if strict_place(location) and location['type'] in SETTLEMENT_TYPES:
             location['researchOnly'] = ready.get(location['id'], {}).get('state') != 'supported'
     locations_checksum = dump(OUT / 'locations.json', {'version': WORLD_DATASET_VERSION, 'locations': locations})
     manifest = {
