@@ -14,6 +14,7 @@ import { lifeProfile, lifeResidences } from "./world/biographyLink";
 import { eventEndYear, isLocalLevel, relevantEvents } from "./world/events";
 import { getLocation, resolveLocationId } from "./world/geography";
 import { milestoneByEventId, milestoneById } from "./history/milestones";
+import { climateLine } from "./climate";
 
 export interface LifeTimelinePoint {
   year: number;
@@ -83,6 +84,12 @@ export function phaseAtAge(age: number): LifePhase {
 }
 
 export function fragmentForPoint(state: GameSessionState, point: LifeTimelinePoint): LifeCourseFragment {
+  const fragment = drawnFragment(state, point);
+  const detail = climateLine(state, fragment.detail);
+  return detail === fragment.detail ? fragment : { ...fragment, detail };
+}
+
+function drawnFragment(state: GameSessionState, point: LifeTimelinePoint): LifeCourseFragment {
   const earlyBeat = earlyBeatForState(state, point.age);
   if (earlyBeat) return earlyBeat;
   const phase = phaseAtAge(point.age);
@@ -175,7 +182,8 @@ function worldCandidates(state: GameSessionState): BackgroundCandidate[] | null 
     // Sensitive records are spoken only through a milestone's hand-written lines, never from their summary.
     .filter(({ item, milestone }) => (milestone?.includeLegalMilestone || isNarrativeHistoricalEvent(item.event.title))
       && (!item.event.sensitive || item.event.legacy || milestone)
-      && !reserved.has(item.event.id)
+      // The background of a turning point already speaks for every record of its milestone.
+      && !(milestone?.eventIds ?? [item.event.id]).some((id) => reserved.has(id))
       && !ownLifeEvents.has(`context:${item.event.id}`))
     .map(({ item, milestone }) => {
       const key = item.event.legacy && item.level === "national" ? `context:national:${item.event.id}` : `context:world:${item.event.id}`;

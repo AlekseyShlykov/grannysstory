@@ -29,11 +29,13 @@ import { narrativeHeadline } from "./eventTitles";
 import { milestoneById, occupiedAfter } from "./history/milestones";
 import { atlasMemoriesForBand, atlasMemorySpeech } from "./memory/atlas";
 import type { AtlasMemory } from "./memory/atlas";
+import { motherAliveIn } from "./memory/lifeFacts";
 import { isReflectionPoint, tellReflection } from "./regrets";
 import { getLocation, resolveLocationId } from "./world/geography";
 import { seededRandom } from "./random";
 import { currentOccupation, nextWorkStage, workFactId, workLifeEvent, workLine } from "./work";
 import type { WorkStage } from "./work";
+import { climateLine } from "./climate";
 
 export interface DialogueOption {
   id: string;
@@ -219,7 +221,7 @@ function tellWork(state: GameSessionState, stage: WorkStage): { state: GameSessi
 /** Her first words to the question actually asked; the seed and the moment pick one of two openings. */
 function answerBridge(state: GameSessionState, bridges: Readonly<Record<string, readonly [string, string]>>, question: string | null, salt: string): string | null {
   const pair = question ? bridges[question] : undefined;
-  return pair ? pair[seededRandom(`${state.selection.runSeed}:bridge:${salt}`).int(0, 1)]! : null;
+  return pair ? climateLine(state, pair[seededRandom(`${state.selection.runSeed}:bridge:${salt}`).int(0, 1)]!) : null;
 }
 
 function withBridge(bridge: string | null, answer: string): string {
@@ -445,7 +447,8 @@ export function chooseOption(state: GameSessionState, optionId: string): GameSes
       const framing = narrateFraming(anchor.year - state.selection.birthYear, anchor.summary, state.selection.runSeed);
       if (framing) speech.push(framing);
     }
-    speech.push(branch.setup);
+    const motherGone = !motherAliveIn(next, nextUnresolvedBranch(next)?.year ?? point.year);
+    speech.push(motherGone && branch.setupWithoutMother ? branch.setupWithoutMother : branch.setup);
     next = revealBranchSetup(next);
     return withTurn(next, option.text, speech.filter(Boolean).join("\n\n"), false, false);
   }
@@ -457,7 +460,7 @@ export function chooseOption(state: GameSessionState, optionId: string): GameSes
       .filter((branch, index, all) => all.findIndex((candidate) => candidate.id === branch.id) === index);
     for (const branch of remembered) {
       const definition = branchDefinition(branch.type);
-      speech.push(branch.outcome!.id === "pathA" ? definition.lateA : definition.lateB);
+      speech.push(climateLine(state, branch.outcome!.id === "pathA" ? definition.lateA : definition.lateB));
     }
     const closing = threadClosingFor(next);
     if (closing) speech.push(closing);

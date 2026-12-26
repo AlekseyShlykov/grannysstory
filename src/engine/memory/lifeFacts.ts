@@ -130,6 +130,14 @@ export function aliveIn(person: Person | undefined, year: number): boolean {
   return Boolean(person && person.birthYear <= year && (person.deathYear === undefined || person.deathYear === null || person.deathYear >= year));
 }
 
+/** Older saves may have settled the care decision (its consequence speaks of the mother's death) apart from her recorded death. */
+export function motherAliveIn(state: GameSessionState, year: number): boolean {
+  const care = state.biography.branches.find((branch) => branch.type === "familyResponsibility");
+  if (care?.resolved && care.outcome?.id === "pathB" && care.year + 8 <= year) return false;
+  const mother = personById(state, "grandmother_mother");
+  return !mother || aliveIn(mother, year);
+}
+
 export function siblingOf(state: GameSessionState): Person | undefined {
   const relationship = state.biography.relationship;
   if (relationship.variant === "great_aunt") return personById(state, relationship.familyAnchorId);

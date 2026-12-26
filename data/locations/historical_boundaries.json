@@ -2,6 +2,141 @@
   "generated": true,
   "note": "Временные связи «место → родитель»; суверенитет — верхнее государство цепочки на дату.",
   "relations": {
+    "au": {
+      "parents": [
+        {
+          "id": "world",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1901-01-01",
+      "valid_to": null
+    },
+    "au-colony-new-south-wales": {
+      "parents": [
+        {
+          "id": "gb",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": "1900-12-31"
+    },
+    "au-colony-victoria": {
+      "parents": [
+        {
+          "id": "gb",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": "1900-12-31"
+    },
+    "au-colony-queensland": {
+      "parents": [
+        {
+          "id": "gb",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": "1900-12-31"
+    },
+    "au-nsw": {
+      "parents": [
+        {
+          "id": "au",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1901-01-01",
+      "valid_to": null
+    },
+    "au-vic": {
+      "parents": [
+        {
+          "id": "au",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1901-01-01",
+      "valid_to": null
+    },
+    "au-qld": {
+      "parents": [
+        {
+          "id": "au",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1901-01-01",
+      "valid_to": null
+    },
+    "au-sydney": {
+      "parents": [
+        {
+          "id": "au-colony-new-south-wales",
+          "from": null,
+          "to": "1900-12-31"
+        },
+        {
+          "id": "au-nsw",
+          "from": "1901-01-01",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "au-melbourne": {
+      "parents": [
+        {
+          "id": "au-colony-victoria",
+          "from": null,
+          "to": "1900-12-31"
+        },
+        {
+          "id": "au-vic",
+          "from": "1901-01-01",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "au-brisbane": {
+      "parents": [
+        {
+          "id": "au-colony-queensland",
+          "from": null,
+          "to": "1900-12-31"
+        },
+        {
+          "id": "au-qld",
+          "from": "1901-01-01",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
     "ba-bosnia-herzegovina-land": {
       "parents": [
         {

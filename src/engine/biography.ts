@@ -23,7 +23,7 @@ import { narrativeHeadline } from "./eventTitles";
 import { narrativeRegionId, validateSelection } from "./setup";
 import { branchAnchorCandidates, chooseBranchWithHistory, lifeProfile, lifeResidences } from "./world/biographyLink";
 import { getLocation, resolveLocationId } from "./world/geography";
-import { checkMove, corridorDestinations, pickDestination } from "./world/migration";
+import { checkMove, corridorDestinations, pickDestination, recalculatesRoutes } from "./world/migration";
 import { unreviewedMigrationWindows } from "../../content/historical/migrationLimits";
 import { migrationCorridors } from "../../content/historical/migrationCorridors";
 import { annotatePartitions, placeAtYear, undecidedPartition } from "./world/partition";
@@ -304,9 +304,9 @@ function historicalLifeEvent(selection: StartSelection, event: HistoricalEvent, 
 
 function initialBiography(selection: StartSelection, pack: RegionPack): BiographyState {
   const random = seededRandom(selection.runSeed);
-  const earlyThread = earlyLifeThreadForSeed(selection.runSeed);
   const birthPlaceId = random.pick(pack.birthPlaces);
   const country = getLocation(worldData(), birthPlaceId)?.country ?? "RU";
+  const earlyThread = earlyLifeThreadForSeed(selection.runSeed, country);
   const family = createFamily(selection, random, country);
   const people = [...family.people, ...childhoodFamily(selection, family.relationship, family.people)];
   const branch = random.pick(branchCatalog);
@@ -400,8 +400,14 @@ function initialBiography(selection: StartSelection, pack: RegionPack): Biograph
     historicalAnchor: index === 0 ? plan.anchor : null
   }));
   branchPlans.sort((a, b) => a.year - b.year);
+  // The care decision is about her mother's last illness: she lives to see it and dies before its consequence is told.
+  const careYear = branchPlans.find(({ definition }) => definition.type === "familyResponsibility")?.year;
+  const motherDeath = careYear === undefined ? null
+    : Math.min(careYear + seededRandom(`${selection.runSeed}:mother-illness`).int(2, 7), selection.conversationYear - 1);
   return {
     ...draft,
+    people: motherDeath === null ? draft.people
+      : draft.people.map((person) => person.id === "grandmother_mother" ? { ...person, deathYear: motherDeath } : person),
     ...(work ? { work } : {}),
     canon: planCanon(selection, draft),
     themes: [...new Set([...branchPlans.flatMap(({ definition }) => definition.themes), "healthAgingAndIndependence", "smallJoysAndGratitude", "meaningAndLegacy"])] as BiographyState["themes"],
@@ -441,7 +447,7 @@ export function generateSession(selection: StartSelection, pack: RegionPack): Ga
     dialogue: {
       sceneId: "timeline",
       step: 0,
-      transcript: [{ speaker: "grandmother", text: earlyLifeThreadForSeed(selection.runSeed).opening }]
+      transcript: [{ speaker: "grandmother", text: earlyLifeThreadForSeed(selection.runSeed, getLocation(worldData(), biography.residenceHistory[0]?.placeId ?? "")?.country).opening }]
     },
     discovery: { facts: [{ id: "fact:birth", learnedAtStep: 0, lifeEventIds: ["life:birth"] }] },
     screen: "conversation",
@@ -470,7 +476,7 @@ export function commitBranch(state: GameSessionState, outcomeId: "pathA" | "path
   const wantsMove = outcomeId === "pathA" ? definition.movesOnA : definition.movesOnB;
   // Earlier reviewed domestic choices may already have taken her to the planned destination. Only this still
   // unresolved route is recalculated; past residences and disclosed branches remain immutable.
-  if (wantsMove && ["ES", "JP"].includes(getLocation(worldData(), birthPlaceId)?.country ?? "")
+  if (wantsMove && recalculatesRoutes(worldData(), birthPlaceId)
       && (!destination || !checkMove(worldData(), currentPlaceId, destination, active.year).ok)) {
     destination = pickDestination(worldData(), currentPlaceId, active.year,
       seededRandom(`${state.selection.runSeed}:move:${active.id}`));

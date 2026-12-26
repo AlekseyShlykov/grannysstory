@@ -29,6 +29,7 @@ export interface RegionOption {
 
 const LEGACY_LOCATIONS = new Set(["ru-moscow", "ru-saint-petersburg", "ru-tver", "ru-veliky-novgorod", "ru-smolensk"]);
 const COUNTRY_IDS: Record<string, string> = {
+  AU: "australia",
   ES: "spain",
   JP: "japan",
   ME: "montenegro",

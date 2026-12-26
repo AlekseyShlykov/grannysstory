@@ -317,6 +317,8 @@ export interface BranchDefinition {
   type: BranchType;
   label: string;
   setup: string;
+  /** The same moment when her mother is no longer alive. */
+  setupWithoutMother?: string;
   questionA: string;
   questionB: string;
   answerA: string;

@@ -2,6 +2,8 @@
 // (the place name is the historical one for that year); who told her and any detail of the day are fiction
 // and are never stored as facts. `where` already carries its preposition: «в Калинине», «в деревне …».
 
+import { mildWinterCountries } from "./mildClimate";
+
 export type BirthStatement = (year: number, where: string) => string;
 
 function capitalised(text: string): string {
@@ -24,10 +26,11 @@ export const birthStatements: readonly BirthStatement[] = [
   (year, where) => `Мама говорила, что я родилась ${where} в ${year} году, в тот самый год, когда у нас наконец перестала течь крыша. Так у неё и считалось: крыша и я.`
 ];
 
-// Japanese residents did not all have a passport, a church birth record, or a blizzard at their birth.
+// Not everyone had a passport, a church birth record, or a blizzard at their birth.
 // Reuse the neutral fictional forms; published countries keep their established seeded palette.
+const NEUTRAL_BIRTH_COUNTRIES = new Set(["JP", ...mildWinterCountries]);
 export function birthStatementsForCountry(country: string | null): readonly BirthStatement[] {
-  return country === "JP" ? birthStatements.filter((_, index) => ![0, 2, 4].includes(index)) : birthStatements;
+  return country && NEUTRAL_BIRTH_COUNTRIES.has(country) ? birthStatements.filter((_, index) => ![0, 2, 4].includes(index)) : birthStatements;
 }
 
 // What she says next, before her own earliest memory. An empty string means she goes straight to it.

@@ -8,6 +8,42 @@
 |---|---|---|---|---|---|---|---|---|---|---:|
 | [ANNO — AustriaN Newspapers Online](https://anno.onb.ac.at/) | `rs-novi-sad`, `rs-subotica`, `rs-beograd` | 1900–2020 | de | newspaper_archive | нет | нет | — | — | inaccessible | 0 |
 
+## AU
+
+| Источник | Места | Годы | Язык | Тип | API | Выгрузка | Лицензия | Ограничения | Статус | Записей |
+|---|---|---|---|---|---|---|---|---|---|---:|
+| [Victorian Year Book](https://archive.org/details/13012-vic-yr-book-1919-20) | `au-vic`, `au-melbourne` | 1902–2002 | en | statistics | не проверено | нет | Официальное издание; скан Internet Archive (коллекция australian-statistics, метка CC BY-NC-ND 4.0 у загрузчика). В игре только пересказ фактов. | — | accessed | 96 |
+| [Official Year Book of the Commonwealth of Australia / Year Book Australia](https://archive.org/details/australian-statistics) | — | 1908–2012 | en | statistics | не проверено | нет | Официальное издание; скан Internet Archive (коллекция australian-statistics, метка CC BY-NC-ND 4.0 у загрузчика). В игре только пересказ фактов. | — | accessed | 75 |
+| [Official Year Book of New South Wales](https://archive.org/details/13001-nswyr-book-1919) | `au-nsw`, `au-sydney` | 1904–2004 | en | statistics | не проверено | нет | Официальное издание; скан Internet Archive (коллекция australian-statistics, метка CC BY-NC-ND 4.0 у загрузчика). В игре только пересказ фактов. | — | accessed | 72 |
+| [Queensland Year Book](https://archive.org/details/13013-qld-yr-book-1941) | `au-qld`, `au-brisbane` | 1901–2001 | en | statistics | не проверено | нет | Официальное издание; скан Internet Archive (коллекция australian-statistics, метка CC BY-NC-ND 4.0 у загрузчика). В игре только пересказ фактов. | — | accessed | 58 |
+| [Federal Register of Legislation (Acts as made)](https://www.legislation.gov.au/) | — | 1901–2020 | en | government | да | нет | CC BY 4.0 (https://www.legislation.gov.au/terms-of-use) | — | accessed | 51 |
+| [ABC News (Australia), archived daily reports](https://www.abc.net.au/news/) | — | 2003–2020 | en | newspaper | не проверено | нет | © ABC. В игре только пересказ факта, без цитат и изображений. | — | accessed | 36 |
+| [Historic Hansard: Commonwealth of Australia Parliamentary Debates, 1901–1980](https://historichansard.net/) | — | 1901–1980 | en | government | не проверено | нет | CC BY-NC-ND 3.0 AU (Parliament of Australia) | — | accessed | 7 |
+| [Queensland Ministerial Media Statements](https://statements.qld.gov.au/) | `au-qld`, `au-brisbane` | 1996–2020 | en | government | не проверено | нет | © The State of Queensland, CC BY 4.0 по условиям сайта. В игре только пересказ факта. | — | accessed | 7 |
+| [PM Transcripts: speeches and media releases of Australian Prime Ministers](https://pmtranscripts.pmc.gov.au/) | — | 1945–2018 | en | government | не проверено | нет | CC BY 4.0, кроме отмеченного (https://pmtranscripts.pmc.gov.au/copyright) | — | accessed | 4 |
+| [The Sydney Morning Herald, 1900–1918 (scans)](https://archive.org/details/The_Sydney_Morning_Herald_06_08_1906) | `au-sydney`, `au-nsw` | 1900–1918 | en | newspaper | не проверено | нет | Издания до 1919 года; скан Internet Archive. В игре только пересказ фактов. | — | accessed | 4 |
+| [Official reports on plague at Sydney (1900) and in Queensland (1900–1907)](https://archive.org/details/b32183021) | `au-sydney`, `au-brisbane` | 1900–1907 | en | government | не проверено | нет | Wellcome Collection / Internet Archive; документ до 1910 года. В игре только собственный пересказ фактов. | — | accessed | 3 |
+| [Australian War Memorial: collection records](https://www.awm.gov.au/collection/) | `au-brisbane` | 1939–1945 | en | archive | не проверено | нет | Карточки коллекции; часть снимков помечена как Public Domain. Изображения не используются. | — | accessed | 2 |
+| [The Port of Sydney: Official Handbook (1919)](https://archive.org/details/portofsydneyoffi00sydn) | `au-sydney` | 1901–1919 | en | administrative | не проверено | нет | Издание 1919 года. В игре только пересказ фактов. | — | accessed | 1 |
+| [Australian Bureau of Statistics (website)](https://www.abs.gov.au/) | — | — | en | statistics | не проверено | нет | не проверялась: содержание не открывалось | сайт закрыт на обслуживание (503) до 4.01.2027; ежегодники ABS читались в Internet Archive. | inaccessible | 0 |
+| [AIATSIS](https://aiatsis.gov.au/) | — | — | en | archive | не проверено | нет | не проверялась: содержание не открывалось | ответ 403. | inaccessible | 0 |
+| [AustLII](https://www.austlii.edu.au/) | — | — | en | government | не проверено | нет | не проверялась: содержание не открывалось | ответ 403. | inaccessible | 0 |
+| [Bureau of Meteorology: historical floods and storms](http://www.bom.gov.au/) | — | — | en | government | не проверено | нет | не проверялась: содержание не открывалось | ответ 403. | inaccessible | 0 |
+| [Fair Work Commission: historical decisions](https://www.fwc.gov.au/) | — | — | en | government | не проверено | нет | не проверялась: содержание не открывалось | ответ 403; решения арбитража взяты из ежегодников. | inaccessible | 0 |
+| [GeoNames: Australia](https://www.geonames.org/2077456/australia.html) | `au-sydney`, `au-melbourne`, `au-brisbane` | — | en | gazetteer | не проверено | нет | GeoNames CC BY 4.0. Только координаты и современные названия. | Данные as-is; исторические границы не подтверждают. | accessed | 0 |
+| [HathiTrust Digital Library](https://babel.hathitrust.org/) | — | — | en | archive | не проверено | нет | не проверялась: содержание не открывалось | ответ 403. | inaccessible | 0 |
+| [Australian Human Rights Commission (Bringing Them Home)](https://humanrights.gov.au/) | — | — | en | government | не проверено | нет | не проверялась: содержание не открывалось | ответ 403; доклад 1997 года напрямую не прочитан. | inaccessible | 0 |
+| [City of Melbourne (website and archives)](https://www.melbourne.vic.gov.au/) | `au-melbourne` | — | en | municipal | не проверено | нет | не проверялась: содержание не открывалось | пустой ответ 202 вместо страницы. | inaccessible | 0 |
+| [National Archives of Australia: RecordSearch](https://recordsearch.naa.gov.au/) | — | — | en | archive | не проверено | нет | не проверялась: содержание не открывалось | ответ 403. | inaccessible | 0 |
+| [NSW legislation](https://legislation.nsw.gov.au/) | `au-nsw` | — | en | government | не проверено | нет | не проверялась: содержание не открывалось | ответ 403. | inaccessible | 0 |
+| [Parliament of New South Wales](https://www.parliament.nsw.gov.au/) | `au-nsw` | — | en | government | не проверено | нет | не проверялась: содержание не открывалось | ответ 403. | inaccessible | 0 |
+| [Papers Past](https://paperspast.natlib.govt.nz/) | — | — | en | newspaper | не проверено | нет | не проверялась: содержание не открывалось | страница защиты Incapsula вместо содержания. | inaccessible | 0 |
+| [ParlInfo / Parliament of Australia](https://parlinfo.aph.gov.au/) | — | — | en | government | не проверено | нет | не проверялась: содержание не открывалось | ответ 403; дебаты до 1980 года читались в Historic Hansard. | inaccessible | 0 |
+| [Queensland Parliament (Hansard, tabled papers)](https://www.parliament.qld.gov.au/) | `au-qld` | — | en | government | не проверено | нет | не проверялась: содержание не открывалось | ответ 403. | inaccessible | 0 |
+| [State Library of Queensland (catalogue)](https://www.slq.qld.gov.au/) | `au-qld`, `au-brisbane` | — | en | archive | не проверено | нет | не проверялась: содержание не открывалось | ответ 403. | inaccessible | 0 |
+| [City of Sydney Archives & History Resources](https://archives.cityofsydney.nsw.gov.au/) | `au-sydney` | — | en | municipal | не проверено | нет | не проверялась: содержание не открывалось | ответ 403. | inaccessible | 0 |
+| [Trove: newspapers and gazettes](https://trove.nla.gov.au/) | — | — | en | newspaper | не проверено | нет | не проверялась: содержание не открывалось | на автоматический запрос показывает проверку «making sure you're not a bot». | inaccessible | 0 |
+
 ## BA
 
 | Источник | Места | Годы | Язык | Тип | API | Выгрузка | Лицензия | Ограничения | Статус | Записей |

@@ -2,6 +2,333 @@
   "generated": true,
   "locations": [
     {
+      "id": "au",
+      "type": "state",
+      "level": "national",
+      "country": "AU",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Австралия",
+          "locative": "в Австралии",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "world",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1901-01-01",
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "au-brisbane",
+      "type": "city",
+      "level": "municipal",
+      "country": "AU",
+      "settlementClass": "large_city",
+      "wikidata": null,
+      "coordinates": {
+        "lat": -27.46794,
+        "lon": 153.02809
+      },
+      "names": [
+        {
+          "name": "Брисбен",
+          "locative": "в Брисбене",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "au-colony-queensland",
+          "from": null,
+          "to": "1900-12-31"
+        },
+        {
+          "id": "au-qld",
+          "from": "1901-01-01",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
+      "id": "au-colony-new-south-wales",
+      "type": "colony",
+      "level": "constituent",
+      "country": "AU",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Новый Южный Уэльс",
+          "locative": "в Новом Южном Уэльсе",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "gb",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": "1900-12-31",
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "au-colony-queensland",
+      "type": "colony",
+      "level": "constituent",
+      "country": "AU",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Квинсленд",
+          "locative": "в Квинсленде",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "gb",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": "1900-12-31",
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "au-colony-victoria",
+      "type": "colony",
+      "level": "constituent",
+      "country": "AU",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Виктория",
+          "locative": "в Виктории",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "gb",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": "1900-12-31",
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "au-melbourne",
+      "type": "city",
+      "level": "municipal",
+      "country": "AU",
+      "settlementClass": "large_city",
+      "wikidata": null,
+      "coordinates": {
+        "lat": -37.814,
+        "lon": 144.96332
+      },
+      "names": [
+        {
+          "name": "Мельбурн",
+          "locative": "в Мельбурне",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "au-colony-victoria",
+          "from": null,
+          "to": "1900-12-31"
+        },
+        {
+          "id": "au-vic",
+          "from": "1901-01-01",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
+      "id": "au-nsw",
+      "type": "region",
+      "level": "regional",
+      "country": "AU",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Новый Южный Уэльс",
+          "locative": "в Новом Южном Уэльсе",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "au",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1901-01-01",
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "au-qld",
+      "type": "region",
+      "level": "regional",
+      "country": "AU",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Квинсленд",
+          "locative": "в Квинсленде",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "au",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1901-01-01",
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "au-sydney",
+      "type": "city",
+      "level": "municipal",
+      "country": "AU",
+      "settlementClass": "large_city",
+      "wikidata": null,
+      "coordinates": {
+        "lat": -33.86785,
+        "lon": 151.20732
+      },
+      "names": [
+        {
+          "name": "Сидней",
+          "locative": "в Сиднее",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "au-colony-new-south-wales",
+          "from": null,
+          "to": "1900-12-31"
+        },
+        {
+          "id": "au-nsw",
+          "from": "1901-01-01",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
+      "id": "au-vic",
+      "type": "region",
+      "level": "regional",
+      "country": "AU",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Виктория",
+          "locative": "в Виктории",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "au",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1901-01-01",
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
       "id": "ba",
       "type": "state",
       "level": "national",

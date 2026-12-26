@@ -15,6 +15,7 @@ import type {
   PersonalSignificance,
   ThemeId
 } from "../../data/types";
+import { climateLine } from "../climate";
 import { earlyLifeThreadForState } from "../earlyLifeThread";
 import { seededRandom } from "../random";
 import { getLocation } from "../world/geography";
@@ -223,7 +224,7 @@ function realise(state: GameSessionState, record: AtlasRecord, annotation: Atlas
   const now = fill(variant.now, state, band);
   const birthPlace = state.biography.residenceHistory[0]?.placeId;
   const country = birthPlace ? getLocation(worldData(), birthPlace)?.country : null;
-  const scene = countryMemoryScenes[country ?? ""]?.[`${annotation.key}:${annotation.variants.indexOf(variant)}`] ?? variant.scene;
+  const scene = countryMemoryScenes[country ?? ""]?.[`${annotation.key}:${annotation.variants.indexOf(variant)}`] ?? climateLine(state, variant.scene);
   return {
     record,
     annotation,

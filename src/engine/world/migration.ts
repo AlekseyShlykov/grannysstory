@@ -38,6 +38,16 @@ export function checkMove(world: WorldData, fromId: string, toId: string, year: 
 }
 
 /** Settlements she could plausibly move to in a given year, larger places first. */
+/**
+ * Countries whose menu cities are few and reviewed together: an unresolved domestic move is recalculated when an
+ * earlier choice has already taken her to the planned destination.
+ */
+const RECALCULATED_ROUTES = new Set(["ES", "JP", "AU", "NG", "TH", "MA", "AR", "ZA", "HU", "AT", "CL", "IR", "PH"]);
+
+export function recalculatesRoutes(world: WorldData, placeId: string): boolean {
+  return RECALCULATED_ROUTES.has(getLocation(world, placeId)?.country ?? "");
+}
+
 export function plausibleDestinations(world: WorldData, fromId: string, year: number, allowInternational = false): WorldLocation[] {
   return [...world.locations.values()]
     .filter((location) => checkMove(world, fromId, location.id, year, allowInternational).ok)

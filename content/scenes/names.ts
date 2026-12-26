@@ -16,6 +16,12 @@ export interface NamePalette {
 }
 
 export const namePalettes: Record<string, NamePalette> = {
+  // Common girls' names of New South Wales registers of 1900–1940 (secondary retellings, see research notes) with
+  // ordinary English-language surnames; says nothing about families that came from elsewhere or were always there.
+  AU: {
+    firstNames: ["Дороти", "Эдна", "Тельма", "Бетти", "Маргарет", "Кэтлин", "Айви", "Глэдис", "Элси", "Джин"],
+    surnames: ["Макдональд", "Келли", "О’Брайен", "Харрис", "Уокер", "Митчелл", "Мёрфи", "Стюарт", "Уайт", "Робертсон"]
+  },
   // Fictional Japanese palette for the supported cohorts, not measured regional name frequencies.
   JP: {
     firstNames: ["Хару", "Фуми", "Ёси", "Сидзу", "Умэ", "Кику", "Сатико", "Тосико"],
