@@ -1,0 +1,1419 @@
+{
+ "records": [
+  {
+   "id": "hu-ctx-bud-1910-population",
+   "country_code": "HU",
+   "location_id": "hu-budapest",
+   "period_start": 1900,
+   "period_end": 1910,
+   "context_type": "demography",
+   "attribute": "population_1900_1910",
+   "title": "Город прибавляет почти сто пятьдесят тысяч",
+   "title_en": "A city grows by almost a hundred and fifty thousand",
+   "description": "Между переписями 1900 и 1910 годов Будапешт прибавил 148 тысяч жителей. Число относится ко всем наличным жителям столицы без пригородов.",
+   "description_en": "Between the censuses of 1900 and 1910 Budapest gained 148 thousand inhabitants. The figure covers everyone present in the capital, without the suburbs.",
+   "statistics": [
+    {
+     "indicator": "население",
+     "value": 732322,
+     "unit": "человек",
+     "year": 1900,
+     "area_id": "hu-budapest",
+     "population": "наличное население города",
+     "method_note": "перепись, границы города того времени",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "прирост населения за 1901–1910 годы",
+     "value": 148049,
+     "unit": "человек",
+     "year": 1910,
+     "area_id": "hu-budapest",
+     "population": "наличное население города",
+     "method_note": "разность двух переписей в той же таблице",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00006/pdf/EPA05299_magyar_statisztikai_evkonyv_1911.pdf#page=31",
+     "title": "A városok népességének száma és szaporodása 1890-től 1910-ig — Magyar statisztikai évkönyv, 1911",
+     "record_identifier": "EPA 05299/00006 (1911)",
+     "document_date": "1911",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "население Будапешта 1890, 1900 и прирост до 1910",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 31 PDF-файла, прочитано по изображению"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-bud-1911-food-prices",
+   "country_code": "HU",
+   "location_id": "hu-budapest",
+   "period_start": 1911,
+   "period_end": 1911,
+   "context_type": "prices_spending",
+   "attribute": "food_prices_1911",
+   "title": "Цены на рынке в 1911 году",
+   "title_en": "Market prices in 1911",
+   "description": "В 1911 году в Будапеште килограмм пшеничного хлеба стоил в среднем 38 филлеров, литр молока 26, килограмм свинины 2 кроны 16 филлеров, сотня яиц 7 крон 15 филлеров. Это средние розничные цены города для покупателей продуктов среднего качества, о доходах семей таблица не говорит.",
+   "description_en": "In 1911 in Budapest a kilo of wheat bread cost 38 fillér on average, a litre of milk 26, a kilo of pork 2 crowns 16 fillér and a hundred eggs 7 crowns 15 fillér. These are average retail prices in the city for goods of medium quality; the table says nothing about family incomes.",
+   "statistics": [
+    {
+     "indicator": "цена пшеничного хлеба",
+     "value": 38,
+     "unit": "филлеров за кг",
+     "year": 1911,
+     "area_id": "hu-budapest",
+     "population": "покупатели в розничной торговле Будапешта",
+     "method_note": "средняя годовая цена среднего качества с потребительским налогом",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "цена молока",
+     "value": 26,
+     "unit": "филлеров за литр",
+     "year": 1911,
+     "area_id": "hu-budapest",
+     "population": "покупатели в розничной торговле Будапешта",
+     "method_note": "средняя годовая цена, неснятое молоко",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "цена свинины",
+     "value": 216,
+     "unit": "филлеров за кг",
+     "year": 1911,
+     "area_id": "hu-budapest",
+     "population": "покупатели в розничной торговле Будапешта",
+     "method_note": "средняя годовая цена",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00006/pdf/EPA05299_magyar_statisztikai_evkonyv_1911.pdf#page=195",
+     "title": "A fontosabb termények és háztartási fogyasztási czikkek 1911. évi átlagárai — Magyar statisztikai évkönyv, 1911",
+     "record_identifier": "EPA 05299/00006 (1911)",
+     "document_date": "1911",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "столбец «Budapesten»: хлеб, молоко, свинина, яйца",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 195 PDF-файла, прочитано по изображению"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-bud-1911-telephone",
+   "country_code": "HU",
+   "location_id": "hu-budapest",
+   "period_start": 1911,
+   "period_end": 1911,
+   "context_type": "communication",
+   "attribute": "telephone_1911",
+   "title": "Двадцать две тысячи телефонов",
+   "title_en": "Twenty-two thousand telephones",
+   "description": "В 1911 году в Будапеште было 22 193 телефонных аппарата, из них 221 общественный. За год по городу говорили почти семьдесят миллионов раз. Аппарат был у малой части города, в котором жило больше 880 тысяч человек.",
+   "description_en": "In 1911 Budapest had 22,193 telephones, 221 of them public. Almost seventy million local calls were made in the year. The telephone belonged to a small part of a city of more than 880 thousand people.",
+   "statistics": [
+    {
+     "indicator": "телефонные станции",
+     "value": 22193,
+     "unit": "аппаратов",
+     "year": 1911,
+     "area_id": "hu-budapest",
+     "population": "абоненты и общественные переговорные пункты города",
+     "method_note": "учёт почтового ведомства на конец года",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "местные разговоры",
+     "value": 69789005,
+     "unit": "разговоров за год",
+     "year": 1911,
+     "area_id": "hu-budapest",
+     "population": "абоненты и общественные переговорные пункты города",
+     "method_note": "учёт почтового ведомства",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00006/pdf/EPA05299_magyar_statisztikai_evkonyv_1911.pdf#page=301",
+     "title": "A városi közhasználatú távbeszélők forgalma és berendezése 1911-ben — Magyar statisztikai évkönyv, 1911",
+     "record_identifier": "EPA 05299/00006 (1911)",
+     "document_date": "1911",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "число станций и местных разговоров в Будапеште",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 301 PDF-файла, прочитано по изображению"
+    },
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00006/pdf/EPA05299_magyar_statisztikai_evkonyv_1911.pdf#page=31",
+     "title": "A városok népességének száma — Magyar statisztikai évkönyv, 1911",
+     "record_identifier": "EPA 05299/00006 (1911)",
+     "document_date": "1911",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "население города в 1910 году",
+     "is_primary": true,
+     "claim_coverage": "partial",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 31 PDF-файла, прочитано по изображению"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-bud-1911-tobacco-women",
+   "country_code": "HU",
+   "location_id": "hu-budapest",
+   "period_start": 1911,
+   "period_end": 1911,
+   "context_type": "women_employment",
+   "attribute": "tobacco_factories_1911",
+   "title": "Три табачные фабрики, почти одни женщины",
+   "title_en": "Three tobacco factories, almost all women",
+   "description": "На трёх государственных табачных фабриках Будапешта, в Эржебетвароше, Ладьманьоше и Обуде, в 1911 году работали 2876 женщин и 420 мужчин. В Обуде больше восьмисот женщин делали папиросы, в Эржебетвароше семьсот с лишним сворачивали сигары. Таблица охватывает рабочих, без служащих.",
+   "description_en": "In 1911 the three state tobacco factories of Budapest, in Erzsébetváros, Lágymányos and Óbuda, employed 2,876 women and 420 men. In Óbuda more than eight hundred women made cigarettes, and in Erzsébetváros over seven hundred rolled cigars. The table covers workers, not office staff.",
+   "statistics": [
+    {
+     "indicator": "работницы табачных фабрик",
+     "value": 2876,
+     "unit": "человек",
+     "year": 1911,
+     "area_id": "hu-budapest",
+     "population": "рабочие трёх государственных табачных фабрик Будапешта",
+     "method_note": "сумма трёх строк таблицы: 758 + 959 + 1159",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "рабочие мужчины табачных фабрик",
+     "value": 420,
+     "unit": "человек",
+     "year": 1911,
+     "area_id": "hu-budapest",
+     "population": "рабочие трёх государственных табачных фабрик Будапешта",
+     "method_note": "сумма трёх строк таблицы: 57 + 192 + 171",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00006/pdf/EPA05299_magyar_statisztikai_evkonyv_1911.pdf#page=211",
+     "title": "A magyar királyi dohánygyárak munkásszemélyzete 1911-ben — Magyar statisztikai évkönyv, 1911",
+     "record_identifier": "EPA 05299/00006 (1911)",
+     "document_date": "1911",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "рабочие трёх будапештских фабрик по полу и цехам",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 211 PDF-файла, прочитано по изображению"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-bud-1902-telefon-hirmondo",
+   "country_code": "HU",
+   "location_id": "hu-budapest",
+   "period_start": 1902,
+   "period_end": 1902,
+   "context_type": "leisure_culture",
+   "attribute": "telefon_hirmondo_1902",
+   "title": "Музыка по телефону",
+   "title_en": "Music down the telephone",
+   "description": "В 1902 году подписчики «Телефон Хирмондо» могли слушать дома цыганскую музыку из кафе «Элит» и «Эмке» с восьми до одиннадцати вечера. Музыку прерывали биржевые курсы и последние новости, начало номера объявляли сигналом. Запись говорит только о платных абонентах этой службы.",
+   "description_en": "In 1902 subscribers to the Telefon Hírmondó could listen at home to Gypsy music from the Elite and Emke cafés from eight to eleven in the evening. It was broken off for stock prices and the latest news, and a signal announced each item. This describes only the paying subscribers of the service.",
+   "statistics": [],
+   "source_ids": [
+    "hu_epa_budapesti_naplo"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_budapesti_naplo",
+     "repository": "Országos Széchényi Könyvtár, Elektronikus Periodika Archívum",
+     "url": "https://epa.oszk.hu/04300/04337/01162/pdf/EPA04337_budapesti_naplo_1902_090.pdf#page=6",
+     "title": "Budapesti Napló, 1902-04-02",
+     "record_identifier": "EPA04337_budapesti_naplo_1902_090 / EPA 04300/04337/01162",
+     "document_date": "1902-04-02",
+     "language": "hu",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "передача цыганской музыки из двух кафе, часы, перерывы на новости",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан номера с текстовым слоем; прочитан без входа и обхода ограничений.",
+     "locator": "с. 6 PDF-файла"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-bud-1941-housing-density",
+   "country_code": "HU",
+   "location_id": "hu-budapest",
+   "period_start": 1910,
+   "period_end": 1941,
+   "context_type": "housing",
+   "attribute": "people_per_house_1910_1941",
+   "title": "Дома мельче, комнаты свободнее",
+   "title_en": "Fewer people to a house",
+   "description": "В 1910 году на один жилой дом Будапешта приходилось в среднем почти сорок пять человек, в 1941 году двадцать пять. Домов за это время стало больше чем вдвое. На одну частную квартиру в 1941 году приходилось почти четверо. Это средние по всему городу, теснота рабочих кварталов в них не видна.",
+   "description_en": "In 1910 an average of almost forty-five people lived in each residential building in Budapest; in 1941 it was twenty-five. The number of buildings had more than doubled. In 1941 there were almost four people to each private flat. These are averages for the whole city and hide the crowding of working-class districts.",
+   "statistics": [
+    {
+     "indicator": "жителей на один жилой дом",
+     "value": 44.86,
+     "unit": "человек",
+     "year": 1910,
+     "area_id": "hu-budapest",
+     "population": "наличное население Будапешта",
+     "method_note": "перепись",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "жителей на один жилой дом",
+     "value": 24.87,
+     "unit": "человек",
+     "year": 1941,
+     "area_id": "hu-budapest",
+     "population": "наличное население Будапешта",
+     "method_note": "перепись, предварительные итоги; понятие дома не вполне совпадает с 1910 годом",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "жителей на одну частную квартиру",
+     "value": 3.91,
+     "unit": "человек",
+     "year": 1941,
+     "area_id": "hu-budapest",
+     "population": "наличное население Будапешта",
+     "method_note": "перепись, предварительные итоги",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00028/pdf/EPA05299_magyar_statisztikai_evkonyv_1942.pdf#page=42",
+     "title": "A lakóházak és a magánlakások száma 1910-ben és 1941-ben — Magyar statisztikai évkönyv, 1942",
+     "record_identifier": "EPA 05299/00028 (1942)",
+     "document_date": "1942",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "строка «Budapest»: дома, квартиры, жителей на дом и квартиру",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 42 PDF-файла, прочитано по изображению"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-bud-1930-literacy",
+   "country_code": "HU",
+   "location_id": "hu-budapest",
+   "period_start": 1920,
+   "period_end": 1930,
+   "context_type": "education",
+   "attribute": "literacy_1920_1930",
+   "title": "Читать умеют почти все",
+   "title_en": "Almost everyone can read",
+   "description": "В 1920 году читать и писать умели 94,7 процента жителей Будапешта старше шести лет, в 1930 году 96,7. Больше девяноста одной тысячи человек, считая малышей, грамоты не знали.",
+   "description_en": "In 1920 94.7 per cent of Budapest’s inhabitants over six could read and write, in 1930 96.7 per cent. Over ninety-one thousand people, small children included, could not.",
+   "statistics": [
+    {
+     "indicator": "умеют читать и писать",
+     "value": 94.7,
+     "unit": "процентов",
+     "year": 1920,
+     "area_id": "hu-budapest",
+     "population": "жители старше шести лет",
+     "method_note": "перепись",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "умеют читать и писать",
+     "value": 96.7,
+     "unit": "процентов",
+     "year": 1930,
+     "area_id": "hu-budapest",
+     "population": "жители старше шести лет",
+     "method_note": "перепись",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00019/pdf/EPA05299_magyar_statisztikai_evkonyv_1931.pdf#page=34",
+     "title": "A népesség írni és olvasni tudása törvényhatóságonkint 1920-ban és 1930-ban — Magyar statisztikai évkönyv, 1931",
+     "record_identifier": "EPA 05299/00019 (1931)",
+     "document_date": "1931",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "строка «Budapest székesfőváros»",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 34 PDF-файла, прочитано по изображению"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-bud-1931-prices",
+   "country_code": "HU",
+   "location_id": "hu-budapest",
+   "period_start": 1931,
+   "period_end": 1931,
+   "context_type": "prices_spending",
+   "attribute": "retail_prices_1931",
+   "title": "Что почём в кризисный год",
+   "title_en": "What things cost in a year of crisis",
+   "description": "В 1931 году килограмм полубелого фабричного хлеба стоил в Будапеште сначала 35 филлеров, к декабрю 42, литр молока около трети пенгё. Женские чёрные ботинки на шнурках стоили 19 пенгё, фабричное женское платье второго сорта 64, пара чулок от 2 пенгё до 1,65. Мясо к концу года дешевело. Это цены городских магазинов.",
+   "description_en": "In 1931 a kilo of half-brown factory bread cost 35 fillér in Budapest at first and 42 by December; a litre of milk was about a third of a pengő. A pair of women’s black lace-up boots cost 19 pengő, a second-grade factory-made dress 64, a pair of stockings between 2 pengő and 1.65. Meat grew cheaper towards the end of the year. These are prices in the city’s shops.",
+   "statistics": [
+    {
+     "indicator": "цена полубелого хлеба",
+     "value": 0.35,
+     "unit": "пенгё за кг",
+     "year": 1931,
+     "area_id": "hu-budapest",
+     "population": "покупатели в магазинах Будапешта",
+     "method_note": "цена на конец января",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "цена полубелого хлеба",
+     "value": 0.42,
+     "unit": "пенгё за кг",
+     "year": 1931,
+     "area_id": "hu-budapest",
+     "population": "покупатели в магазинах Будапешта",
+     "method_note": "цена на конец декабря",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "цена женских ботинок",
+     "value": 19,
+     "unit": "пенгё за пару",
+     "year": 1931,
+     "area_id": "hu-budapest",
+     "population": "покупатели в магазинах Будапешта",
+     "method_note": "чёрные, на шнурках; весь год без изменений",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00019/pdf/EPA05299_magyar_statisztikai_evkonyv_1931.pdf#page=150",
+     "title": "Áralakulás Budapesten. Kiskereskedelmi árak 1931-ben — Magyar statisztikai évkönyv, 1931",
+     "record_identifier": "EPA 05299/00019 (1931)",
+     "document_date": "1931",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "цены хлеба, молока, мяса, одежды и обуви по месяцам",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 150 PDF-файла, прочитано по изображению"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-bud-1931-women-wages",
+   "country_code": "HU",
+   "location_id": "hu-budapest",
+   "period_start": 1931,
+   "period_end": 1931,
+   "context_type": "wages_income",
+   "attribute": "hourly_wages_1931",
+   "title": "Тридцать девять филлеров в час",
+   "title_en": "Thirty-nine fillér an hour",
+   "description": "Работнице, которую в 1931 году нанимали через государственную биржу труда в Будапеште, обещали в среднем 36–39 филлеров в час, квалифицированному рабочему 55–60. Килограмм хлеба стоил тогда почти столько же, сколько она получала за час. Запись описывает только тех, кого устроила биржа и кому платили деньгами.",
+   "description_en": "A woman worker hired through the public labour exchange in Budapest in 1931 was offered 36 to 39 fillér an hour on average, a skilled workman 55 to 60. A kilo of bread cost almost as much as she earned in an hour. This describes only those placed by the exchange and paid wholly in cash.",
+   "statistics": [
+    {
+     "indicator": "почасовая плата работницы",
+     "value": 38,
+     "unit": "филлеров",
+     "year": 1931,
+     "area_id": "hu-budapest",
+     "population": "работницы, устроенные биржей труда Будапешта",
+     "method_note": "среднее за первый квартал, только денежная плата",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "почасовая плата квалифицированного рабочего",
+     "value": 60,
+     "unit": "филлеров",
+     "year": 1931,
+     "area_id": "hu-budapest",
+     "population": "рабочие, устроенные биржей труда Будапешта",
+     "method_note": "среднее за первый квартал, только денежная плата",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00019/pdf/EPA05299_magyar_statisztikai_evkonyv_1931.pdf#page=62",
+     "title": "A hatósági munkaközvetítők útján megajánlott órabérek 1931-ben — Magyar statisztikai évkönyv, 1931",
+     "record_identifier": "EPA 05299/00019 (1931)",
+     "document_date": "1931",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "строки «Nőmunkás» и «Szakmunkás», столбцы Будапешта",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 62 PDF-файла, прочитано по изображению"
+    },
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00019/pdf/EPA05299_magyar_statisztikai_evkonyv_1931.pdf#page=150",
+     "title": "Kiskereskedelmi árak 1931-ben — Magyar statisztikai évkönyv, 1931",
+     "record_identifier": "EPA 05299/00019 (1931)",
+     "document_date": "1931",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "цена хлеба",
+     "is_primary": true,
+     "claim_coverage": "partial",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 150 PDF-файла, прочитано по изображению"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-bud-1931-radio",
+   "country_code": "HU",
+   "location_id": "hu-budapest",
+   "period_start": 1931,
+   "period_end": 1942,
+   "context_type": "communication",
+   "attribute": "radio_licences",
+   "title": "От детектора к ламповому приёмнику",
+   "title_en": "From crystal set to valve radio",
+   "description": "В конце 1931 года в Будапеште было 111 774 радиоабонента, и три четверти их приёмников были детекторными. В 1942 году абонентов стало 213 357, детекторных приёмников осталось пять с половиной тысяч. Считали разрешения, а не слушателей.",
+   "description_en": "At the end of 1931 Budapest had 111,774 licensed radio owners, three quarters of them with crystal sets. In 1942 there were 213,357, and only five and a half thousand crystal sets were left. The figures count licences, not listeners.",
+   "statistics": [
+    {
+     "indicator": "радиоабоненты",
+     "value": 111774,
+     "unit": "разрешений",
+     "year": 1931,
+     "area_id": "hu-budapest",
+     "population": "владельцы приёмников с разрешением",
+     "method_note": "на конец года",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "из них детекторные приёмники",
+     "value": 83647,
+     "unit": "приёмников",
+     "year": 1931,
+     "area_id": "hu-budapest",
+     "population": "владельцы приёмников с разрешением",
+     "method_note": "на конец года",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "радиоабоненты",
+     "value": 213357,
+     "unit": "разрешений",
+     "year": 1942,
+     "area_id": "hu-budapest",
+     "population": "владельцы приёмников с разрешением",
+     "method_note": "на конец года",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00019/pdf/EPA05299_magyar_statisztikai_evkonyv_1931.pdf#page=210",
+     "title": "A rádiószolgálat 1929-től 1931-ig — Magyar statisztikai évkönyv, 1931",
+     "record_identifier": "EPA 05299/00019 (1931)",
+     "document_date": "1931",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "разрешения и виды приёмников в Будапеште",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 210 PDF-файла, прочитано по изображению"
+    },
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00028/pdf/EPA05299_magyar_statisztikai_evkonyv_1942.pdf#page=152",
+     "title": "Rádiószolgálat 1940-től 1942-ig — Magyar statisztikai évkönyv, 1942",
+     "record_identifier": "EPA 05299/00028 (1942)",
+     "document_date": "1942",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "разрешения и виды приёмников в 1942 году",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 152 PDF-файла, прочитано по изображению"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-bud-1931-letters",
+   "country_code": "HU",
+   "location_id": "hu-budapest",
+   "period_start": 1931,
+   "period_end": 1931,
+   "context_type": "communication",
+   "attribute": "letters_per_person_1931",
+   "title": "Сто тринадцать писем на человека",
+   "title_en": "A hundred and thirteen letters a head",
+   "description": "В 1931 году будапештские почтальоны разнесли по 112,8 письма на каждого жителя, от младенца до старика, больше чем втрое против среднего по стране. Телефонных аппаратов в городе было 48 792. В число писем входит и деловая почта.",
+   "description_en": "In 1931 the postmen of Budapest delivered 112.8 letters for every inhabitant, babies and old people included, over three times the national average. The city had 48,792 telephones. Business mail is counted in.",
+   "statistics": [
+    {
+     "indicator": "доставленных писем на жителя",
+     "value": 112.8,
+     "unit": "писем в год",
+     "year": 1931,
+     "area_id": "hu-budapest",
+     "population": "все жители города",
+     "method_note": "обычные и заказные отправления, отнесённые к расчётному населению",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "телефонные станции",
+     "value": 48792,
+     "unit": "аппаратов",
+     "year": 1931,
+     "area_id": "hu-budapest",
+     "population": "абоненты города",
+     "method_note": "учёт почтового ведомства",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00019/pdf/EPA05299_magyar_statisztikai_evkonyv_1931.pdf#page=209",
+     "title": "A posta, a távíró és a távbeszélő főbb adatai törvényhatóságonkint — Magyar statisztikai évkönyv, 1931",
+     "record_identifier": "EPA 05299/00019 (1931)",
+     "document_date": "1931",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "письма на жителя и телефонные аппараты Будапешта",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 209 PDF-файла, прочитано по изображению"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-bud-1931-births",
+   "country_code": "HU",
+   "location_id": "hu-budapest",
+   "period_start": 1931,
+   "period_end": 1931,
+   "context_type": "fertility_childlessness",
+   "attribute": "births_1931",
+   "title": "Город, где мало рожают",
+   "title_en": "A city of few births",
+   "description": "В 1931 году в Будапеште родилось 16,5 ребёнка на тысячу жителей, меньше, чем в любой другой части страны, и в тот год умерло чуть больше людей, чем родилось. Из каждых ста новорождённых около двадцати были вне брака, почти тринадцать не дожили до года.",
+   "description_en": "In 1931 16.5 children were born in Budapest for every thousand inhabitants, fewer than anywhere else in the country, and slightly more people died than were born that year. Of every hundred babies about twenty were born outside marriage and almost thirteen did not live to be one.",
+   "statistics": [
+    {
+     "indicator": "живорождений на тысячу жителей",
+     "value": 16.5,
+     "unit": "на 1000",
+     "year": 1931,
+     "area_id": "hu-budapest",
+     "population": "все жители города",
+     "method_note": "к расчётному населению середины года",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "рождённых вне брака",
+     "value": 19.9,
+     "unit": "процентов",
+     "year": 1931,
+     "area_id": "hu-budapest",
+     "population": "родившиеся в городе",
+     "method_note": "на сто родившихся",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "умерли до года",
+     "value": 12.8,
+     "unit": "на 100 живорождённых",
+     "year": 1931,
+     "area_id": "hu-budapest",
+     "population": "родившиеся в городе",
+     "method_note": "смерти до года на сто живорождений того же года",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00019/pdf/EPA05299_magyar_statisztikai_evkonyv_1931.pdf#page=36",
+     "title": "A népesedési mozgalom főeredményei törvényhatóságonkint 1929-től 1931-ig — Magyar statisztikai évkönyv, 1931",
+     "record_identifier": "EPA 05299/00019 (1931)",
+     "document_date": "1931",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "строка «Budapest székesfőváros»: рождаемость, внебрачные, младенческая смертность",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 36 PDF-файла, прочитано по изображению"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-bud-1931-divorce",
+   "country_code": "HU",
+   "location_id": "hu-budapest",
+   "period_start": 1929,
+   "period_end": 1931,
+   "context_type": "family_marriage",
+   "attribute": "divorces_1929_1931",
+   "title": "Развод в столице",
+   "title_en": "Divorce in the capital",
+   "description": "В 1929–1931 годах суды расторгли или признали недействительными 1391, 1579 и 1328 браков супругов, чьим последним общим домом был Будапешт, больше четверти всех таких дел в стране. Развод был возможен, но это по-прежнему малая часть семей: в 1931 году в городе поженились больше десяти тысяч пар.",
+   "description_en": "In 1929–1931 the courts dissolved or annulled 1,391, 1,579 and 1,328 marriages of couples whose last shared home was in Budapest, over a quarter of all such cases in the country. Divorce was possible but still touched few families: over ten thousand couples married in the city in 1931.",
+   "statistics": [
+    {
+     "indicator": "расторгнутые и недействительные браки",
+     "value": 1391,
+     "unit": "браков",
+     "year": 1929,
+     "area_id": "hu-budapest",
+     "population": "супруги, последним общим жильём которых был Будапешт",
+     "method_note": "вступившие в силу решения судов",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "расторгнутые и недействительные браки",
+     "value": 1328,
+     "unit": "браков",
+     "year": 1931,
+     "area_id": "hu-budapest",
+     "population": "супруги, последним общим жильём которых был Будапешт",
+     "method_note": "вступившие в силу решения судов",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00019/pdf/EPA05299_magyar_statisztikai_evkonyv_1931.pdf#page=342",
+     "title": "Az érvénytelenített és a felbontott házasságok — Magyar statisztikai évkönyv, 1931",
+     "record_identifier": "EPA 05299/00019 (1931)",
+     "document_date": "1931",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "число расторгнутых браков по последнему месту жительства",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 342 PDF-файла, прочитано по изображению"
+    },
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00019/pdf/EPA05299_magyar_statisztikai_evkonyv_1931.pdf#page=36",
+     "title": "A népesedési mozgalom főeredményei — Magyar statisztikai évkönyv, 1931",
+     "record_identifier": "EPA 05299/00019 (1931)",
+     "document_date": "1931",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "число браков в 1931 году",
+     "is_primary": true,
+     "claim_coverage": "partial",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 36 PDF-файла, прочитано по изображению"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-bud-1931-women-students",
+   "country_code": "HU",
+   "location_id": "hu-budapest",
+   "period_start": 1930,
+   "period_end": 1931,
+   "context_type": "education",
+   "attribute": "women_students_1930",
+   "title": "Тысяча студенток",
+   "title_en": "A thousand women students",
+   "description": "В первом семестре 1930/31 учебного года в Будапештском университете имени Петера Пазманя, без экономического факультета, учились 1028 женщин и 4434 мужчины. По всем университетам страны женщин больше всего было на философских факультетах, на юридических почти не было.",
+   "description_en": "In the first term of 1930/31 there were 1,028 women and 4,434 men at the University of Budapest, not counting the faculty of economics. Across the country’s universities women were mostly in the arts faculties and almost absent from law.",
+   "statistics": [
+    {
+     "indicator": "студентки",
+     "value": 1028,
+     "unit": "человек",
+     "year": 1930,
+     "area_id": "hu-budapest",
+     "population": "студенты университета в Будапеште",
+     "method_note": "первый семестр 1930/31 года, без экономического факультета",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "студенты мужчины",
+     "value": 4434,
+     "unit": "человек",
+     "year": 1930,
+     "area_id": "hu-budapest",
+     "population": "студенты университета в Будапеште",
+     "method_note": "первый семестр 1930/31 года, без экономического факультета",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00019/pdf/EPA05299_magyar_statisztikai_evkonyv_1931.pdf#page=299",
+     "title": "A nőhallgatók száma a tudományegyetemeken; a hallgatók neme — Magyar statisztikai évkönyv, 1931",
+     "record_identifier": "EPA 05299/00019 (1931)",
+     "document_date": "1931",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "студентки и студенты Будапештского университета, распределение по факультетам",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 299 PDF-файла, прочитано по изображению"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-bud-1942-prices",
+   "country_code": "HU",
+   "location_id": "hu-budapest",
+   "period_start": 1942,
+   "period_end": 1942,
+   "context_type": "prices_spending",
+   "attribute": "retail_prices_1942",
+   "title": "Цены военного года",
+   "title_en": "Prices in a war year",
+   "description": "В 1942 году в Будапеште говядина стоила 3,60–3,70 пенгё за килограмм, лярд 3,30–3,80, яйцо от 17 до 24 филлеров. Женское фабричное платье подорожало до 110–135 пенгё, ботинки до 32. Хлеб продавали единый, пшеничный, по 44–48 филлеров. Таблица даёт официальные цены, а не цены из-под полы.",
+   "description_en": "In 1942 beef in Budapest cost 3.60 to 3.70 pengő a kilo, lard 3.30 to 3.80 and an egg between 17 and 24 fillér. A factory-made dress had risen to 110–135 pengő and boots to 32. Bread was a single standard wheat loaf at 44–48 fillér a kilo. The table gives official prices, not those paid under the counter.",
+   "statistics": [
+    {
+     "indicator": "цена лярда",
+     "value": 3.8,
+     "unit": "пенгё за кг",
+     "year": 1942,
+     "area_id": "hu-budapest",
+     "population": "покупатели в магазинах Будапешта",
+     "method_note": "цена на конец декабря",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "цена единого хлеба",
+     "value": 0.44,
+     "unit": "пенгё за кг",
+     "year": 1942,
+     "area_id": "hu-budapest",
+     "population": "покупатели в магазинах Будапешта",
+     "method_note": "цена на конец декабря",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "цена женских ботинок",
+     "value": 32,
+     "unit": "пенгё за пару",
+     "year": 1942,
+     "area_id": "hu-budapest",
+     "population": "покупатели в магазинах Будапешта",
+     "method_note": "цена на конец декабря",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00028/pdf/EPA05299_magyar_statisztikai_evkonyv_1942.pdf#page=140",
+     "title": "Áralakulás Budapesten. Kiskereskedelmi árak 1942-ben — Magyar statisztikai évkönyv, 1942",
+     "record_identifier": "EPA 05299/00028 (1942)",
+     "document_date": "1942",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "цены мяса, жира, яиц, хлеба, одежды и обуви по месяцам",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 140 PDF-файла, прочитано по изображению"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-bud-1942-new-flats",
+   "country_code": "HU",
+   "location_id": "hu-budapest",
+   "period_start": 1942,
+   "period_end": 1942,
+   "context_type": "housing",
+   "attribute": "new_flats_1942",
+   "title": "Комната для прислуги в новой квартире",
+   "title_en": "A maid’s room in the new flat",
+   "description": "В 1942 году в Будапеште построили 6679 новых квартир. В пяти с половиной тысячах была ванная комната, в 2737 комната для прислуги. Больше половины прироста составили однокомнатные квартиры. Речь только о новостройках, в старых домах ванных было намного меньше.",
+   "description_en": "In 1942 6,679 new flats were built in Budapest. Five and a half thousand of them had a bathroom and 2,737 a maid’s room. More than half the increase was in one-room flats. This concerns new buildings only.",
+   "statistics": [
+    {
+     "indicator": "новые квартиры",
+     "value": 6679,
+     "unit": "квартир",
+     "year": 1942,
+     "area_id": "hu-budapest",
+     "population": "квартиры, построенные в городе за год",
+     "method_note": "учёт строительства",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "из них с ванной",
+     "value": 5571,
+     "unit": "ванных комнат",
+     "year": 1942,
+     "area_id": "hu-budapest",
+     "population": "квартиры, построенные в городе за год",
+     "method_note": "учёт строительства",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "комнаты для прислуги",
+     "value": 2737,
+     "unit": "комнат",
+     "year": 1942,
+     "area_id": "hu-budapest",
+     "population": "квартиры, построенные в городе за год",
+     "method_note": "учёт строительства",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00028/pdf/EPA05299_magyar_statisztikai_evkonyv_1942.pdf#page=103",
+     "title": "A lakóházépítkezés törvényhatóságonkint 1940-től 1942-ig — Magyar statisztikai évkönyv, 1942",
+     "record_identifier": "EPA 05299/00028 (1942)",
+     "document_date": "1942",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "строка «Budapest»: новые квартиры, ванные, комнаты прислуги",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 103 PDF-файла, прочитано по изображению"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-bud-1980-2011-toilets",
+   "country_code": "HU",
+   "location_id": "hu-budapest",
+   "period_start": 1980,
+   "period_end": 2011,
+   "context_type": "housing",
+   "attribute": "flush_toilet_1980_2011",
+   "title": "Уборная в коридоре уходит",
+   "title_en": "The toilet on the landing disappears",
+   "description": "По переписи 1980 года каждая пятая жилая квартира Будапешта не имела собственного смывного туалета, среди однокомнатных почти половина. В 2011 году без него оставалась одна из семидесяти.",
+   "description_en": "According to the 1980 census one occupied flat in five in Budapest had no flush toilet of its own, and among one-room flats almost half. In 2011 one in seventy was without.",
+   "statistics": [
+    {
+     "indicator": "квартиры со смывным туалетом",
+     "value": 560200,
+     "unit": "квартир из 696383",
+     "year": 1980,
+     "area_id": "hu-budapest",
+     "population": "жилые занятые квартиры",
+     "method_note": "перепись",
+     "source_id": "hu_ksh_census_2011"
+    },
+    {
+     "indicator": "квартиры со смывным туалетом",
+     "value": 776108,
+     "unit": "квартир из 787334",
+     "year": 2011,
+     "area_id": "hu-budapest",
+     "population": "жилые занятые квартиры",
+     "method_note": "перепись",
+     "source_id": "hu_ksh_census_2011"
+    },
+    {
+     "indicator": "однокомнатные квартиры со смывным туалетом",
+     "value": 131798,
+     "unit": "квартир из 240178",
+     "year": 1980,
+     "area_id": "hu-budapest",
+     "population": "занятые однокомнатные квартиры",
+     "method_note": "перепись",
+     "source_id": "hu_ksh_census_2011"
+    }
+   ],
+   "source_ids": [
+    "hu_ksh_census_2011"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_ksh_census_2011",
+     "repository": "Központi Statisztikai Hivatal",
+     "url": "https://www.ksh.hu/nepszamlalas/docs/tablak/teruleti/01/01_1_3_4_1.xls",
+     "title": "A lakott lakások felszereltség és szobaszám szerint — Népszámlálás 2011",
+     "record_identifier": "KSH népszámlálás 2011, 01_1_3_4_1",
+     "document_date": "2013",
+     "language": "hu",
+     "evidence_type": "census",
+     "supports": "квартиры с туалетом и всего, 1980–2011",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый файл XLS; прочитан без входа и обхода ограничений.",
+     "locator": "таблица 1.3.4.1, строка места"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-bud-1970-2011-alone",
+   "country_code": "HU",
+   "location_id": "hu-budapest",
+   "period_start": 1970,
+   "period_end": 2011,
+   "context_type": "family_marriage",
+   "attribute": "one_person_households",
+   "title": "Всё больше живут одни",
+   "title_en": "More and more people live alone",
+   "description": "В 1970 году четверть будапештских хозяйств состояла из одного человека, в 2011 году больше сорока процентов. Число считает всех, кто живёт один, и студентов, и вдов, и разведённых.",
+   "description_en": "In 1970 a quarter of Budapest households consisted of one person; in 2011 more than forty per cent did. The figure counts everyone living alone, students, widows and the divorced alike.",
+   "statistics": [
+    {
+     "indicator": "хозяйства из одного человека",
+     "value": 190524,
+     "unit": "хозяйств из 748280",
+     "year": 1970,
+     "area_id": "hu-budapest",
+     "population": "все хозяйства города",
+     "method_note": "перепись",
+     "source_id": "hu_ksh_census_2011"
+    },
+    {
+     "indicator": "хозяйства из одного человека",
+     "value": 339115,
+     "unit": "хозяйств из 819708",
+     "year": 2011,
+     "area_id": "hu-budapest",
+     "population": "все хозяйства города",
+     "method_note": "перепись",
+     "source_id": "hu_ksh_census_2011"
+    }
+   ],
+   "source_ids": [
+    "hu_ksh_census_2011"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_ksh_census_2011",
+     "repository": "Központi Statisztikai Hivatal",
+     "url": "https://www.ksh.hu/nepszamlalas/docs/tablak/teruleti/01/01_1_2_1_2.xls",
+     "title": "A háztartások és a háztartásban élők száma háztartás-összetétel szerint — Népszámlálás 2011",
+     "record_identifier": "KSH népszámlálás 2011, 01_1_2_1_2",
+     "document_date": "2013",
+     "language": "hu",
+     "evidence_type": "census",
+     "supports": "хозяйства из одного человека и всего, 1970–2011",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый файл XLS; прочитан без входа и обхода ограничений.",
+     "locator": "таблица 1.2.1.2, строка места"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-bud-1980-childless",
+   "country_code": "HU",
+   "location_id": "hu-budapest",
+   "period_start": 1980,
+   "period_end": 2011,
+   "context_type": "fertility_childlessness",
+   "attribute": "women_without_children",
+   "title": "Женщины без детей",
+   "title_en": "Women without children",
+   "description": "По переписи 1980 года почти каждая третья женщина Будапешта шестидесяти лет и старше никогда не рожала, это женщины, родившиеся до 1920 года. В 2011 году в этом возрасте без детей была одна из семи. Перепись считает живорождённых, о приёмных детях и о причинах она не говорит.",
+   "description_en": "In the 1980 census almost one woman in three aged sixty or over in Budapest had never borne a child; these women were born before 1920. In 2011 it was one in seven at that age. The census counts live births and says nothing about adopted children or about reasons.",
+   "statistics": [
+    {
+     "indicator": "женщины без живорождённых детей",
+     "value": 81393,
+     "unit": "человек из 255939",
+     "year": 1980,
+     "area_id": "hu-budapest",
+     "population": "женщины 60 лет и старше",
+     "method_note": "перепись",
+     "source_id": "hu_ksh_census_2011"
+    },
+    {
+     "indicator": "женщины без живорождённых детей",
+     "value": 62913,
+     "unit": "человек из 272041",
+     "year": 1990,
+     "area_id": "hu-budapest",
+     "population": "женщины 60 лет и старше",
+     "method_note": "перепись",
+     "source_id": "hu_ksh_census_2011"
+    },
+    {
+     "indicator": "женщины без живорождённых детей",
+     "value": 40327,
+     "unit": "человек из 271861",
+     "year": 2011,
+     "area_id": "hu-budapest",
+     "population": "женщины 60 лет и старше",
+     "method_note": "перепись",
+     "source_id": "hu_ksh_census_2011"
+    }
+   ],
+   "source_ids": [
+    "hu_ksh_census_2011"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_ksh_census_2011",
+     "repository": "Központi Statisztikai Hivatal",
+     "url": "https://www.ksh.hu/nepszamlalas/docs/tablak/teruleti/01/01_1_1_3_4.xls",
+     "title": "A 15 éves és idősebb nők korcsoport és az élve született gyermekek száma szerint — Népszámlálás 2011",
+     "record_identifier": "KSH népszámlálás 2011, 01_1_1_3_4",
+     "document_date": "2013",
+     "language": "hu",
+     "evidence_type": "census",
+     "supports": "женщины 60 лет и старше по числу рождённых детей, 1980–2011",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый файл XLS; прочитан без входа и обхода ограничений.",
+     "locator": "таблица 1.1.3.4, строка места"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-bud-1980-2011-population",
+   "country_code": "HU",
+   "location_id": "hu-budapest",
+   "period_start": 1980,
+   "period_end": 2011,
+   "context_type": "demography",
+   "attribute": "population_1980_2011",
+   "title": "Город становится меньше",
+   "title_en": "The city shrinks",
+   "description": "В 1980 году в Будапеште жило больше двух миллионов человек, в 2001 году миллион семьсот семьдесят восемь тысяч, в 2011 году ещё на сорок девять тысяч меньше.",
+   "description_en": "In 1980 over two million people lived in Budapest, in 2001 one million seven hundred and seventy-eight thousand, and in 2011 another forty-nine thousand fewer.",
+   "statistics": [
+    {
+     "indicator": "население",
+     "value": 2059226,
+     "unit": "человек",
+     "year": 1980,
+     "area_id": "hu-budapest",
+     "population": "проживающее население города",
+     "method_note": "перепись, территория 2011 года",
+     "source_id": "hu_ksh_census_2011"
+    },
+    {
+     "indicator": "население",
+     "value": 1777921,
+     "unit": "человек",
+     "year": 2001,
+     "area_id": "hu-budapest",
+     "population": "проживающее население города",
+     "method_note": "перепись, территория 2011 года",
+     "source_id": "hu_ksh_census_2011"
+    },
+    {
+     "indicator": "население",
+     "value": 1729040,
+     "unit": "человек",
+     "year": 2011,
+     "area_id": "hu-budapest",
+     "population": "проживающее население города",
+     "method_note": "перепись",
+     "source_id": "hu_ksh_census_2011"
+    }
+   ],
+   "source_ids": [
+    "hu_ksh_census_2011"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_ksh_census_2011",
+     "repository": "Központi Statisztikai Hivatal",
+     "url": "https://www.ksh.hu/nepszamlalas/docs/tablak/teruleti/01/01_1_1_1_1.xls",
+     "title": "A népesség számának alakulása, népsűrűség, népszaporodás — Népszámlálás 2011",
+     "record_identifier": "KSH népszámlálás 2011, 01_1_1_1_1",
+     "document_date": "2013",
+     "language": "hu",
+     "evidence_type": "census",
+     "supports": "постоянно проживающее население 1980–2011",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый файл XLS; прочитан без входа и обхода ограничений.",
+     "locator": "таблица 1.1.1.1, строка места"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  }
+ ]
+}

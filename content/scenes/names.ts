@@ -35,6 +35,12 @@ export const namePalettes: Record<string, NamePalette> = {
       { firstNames: ["Фатима", "Амина"], surnames: ["Абрахамс", "Салие", "Исмаил"] }
     ]
   },
+  // Girls' names from Debrecen papers of 1900–1944 (research notes) with ordinary surnames. Hungarian puts the surname
+  // first; the Russian narration keeps the usual Russian order. The married form in -né is not modelled.
+  HU: {
+    firstNames: ["Мария", "Эржебет", "Маргит", "Анна", "Юлианна", "Шаролта", "Эстер", "Роза", "Вилма", "Пирошка", "Жужанна"],
+    surnames: ["Фаркаш", "Сабо", "Тот", "Варга", "Ковач", "Надь", "Молнар", "Балог", "Шаркади", "Орос"]
+  },
   // Fictional Japanese palette for the supported cohorts, not measured regional name frequencies.
   JP: {
     firstNames: ["Хару", "Фуми", "Ёси", "Сидзу", "Умэ", "Кику", "Сатико", "Тосико"],

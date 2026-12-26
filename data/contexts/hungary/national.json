@@ -1,0 +1,1188 @@
+{
+ "records": [
+  {
+   "id": "hu-ctx-1911-tobacco-women",
+   "country_code": "HU",
+   "location_id": "hu",
+   "period_start": 1911,
+   "period_end": 1911,
+   "context_type": "women_employment",
+   "attribute": "tobacco_factories_national_1911",
+   "title": "Табачные фабрики держались на женщинах",
+   "title_en": "The tobacco factories ran on women",
+   "description": "В 1911 году на 22 государственных табачных фабриках Венгерского королевства работал 20 341 рабочий, из них 18 497 женщин. Это одна отрасль, прочие заводы страны выглядели иначе. Границы королевства были тогда шире нынешних.",
+   "description_en": "In 1911 the 22 state tobacco factories of the Kingdom of Hungary employed 20,341 workers, 18,497 of them women. This is a single industry. The kingdom’s borders were then wider than today’s.",
+   "statistics": [
+    {
+     "indicator": "работницы табачных фабрик",
+     "value": 18497,
+     "unit": "человек из 20341",
+     "year": 1911,
+     "area_id": "hu",
+     "population": "рабочие государственных табачных фабрик королевства",
+     "method_note": "учёт ведомства, границы до 1920 года",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00006/pdf/EPA05299_magyar_statisztikai_evkonyv_1911.pdf#page=211",
+     "title": "A magyar királyi dohánygyárak munkásszemélyzete 1911-ben — Magyar statisztikai évkönyv, 1911",
+     "record_identifier": "EPA 05299/00006 (1911)",
+     "document_date": "1911",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "итог по фабрикам: женщины и мужчины",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 211 PDF-файла, прочитано по изображению"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-1920-1930-literacy",
+   "country_code": "HU",
+   "location_id": "hu",
+   "period_start": 1920,
+   "period_end": 1930,
+   "context_type": "education",
+   "attribute": "literacy_national",
+   "title": "Кто умел читать",
+   "title_en": "Who could read",
+   "description": "В 1920 году читать и писать умели 84,8 процента жителей страны от шести лет, в 1930 году 90,4.",
+   "description_en": "In 1920 84.8 per cent of the country’s people aged six and over could read and write, in 1930 90.4 per cent.",
+   "statistics": [
+    {
+     "indicator": "умеют читать и писать",
+     "value": 84.8,
+     "unit": "процентов",
+     "year": 1920,
+     "area_id": "hu",
+     "population": "жители страны от шести лет",
+     "method_note": "перепись",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "умеют читать и писать",
+     "value": 90.4,
+     "unit": "процентов",
+     "year": 1930,
+     "area_id": "hu",
+     "population": "жители страны от шести лет",
+     "method_note": "перепись",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00019/pdf/EPA05299_magyar_statisztikai_evkonyv_1931.pdf#page=34",
+     "title": "A népesség írni és olvasni tudása törvényhatóságonkint 1920-ban és 1930-ban — Magyar statisztikai évkönyv, 1931",
+     "record_identifier": "EPA 05299/00019 (1931)",
+     "document_date": "1931",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "итог по стране",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 34 PDF-файла, прочитано по изображению"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-1929-1931-infants",
+   "country_code": "HU",
+   "location_id": "hu",
+   "period_start": 1929,
+   "period_end": 1931,
+   "context_type": "healthcare",
+   "attribute": "infant_mortality_national",
+   "title": "Первый год жизни",
+   "title_en": "The first year of life",
+   "description": "В 1929 году по стране на сто родившихся приходилось почти восемнадцать смертей детей до года, в 1930 году пятнадцать, в 1931 году шестнадцать. Рождений за эти годы стало меньше, с 25 до 24 на тысячу жителей.",
+   "description_en": "In 1929 there were almost eighteen deaths of infants under one for every hundred births in the country, in 1930 fifteen and in 1931 sixteen. Births fell in those years from 25 to 24 per thousand inhabitants.",
+   "statistics": [
+    {
+     "indicator": "умерли до года",
+     "value": 17.9,
+     "unit": "на 100 живорождённых",
+     "year": 1929,
+     "area_id": "hu",
+     "population": "родившиеся в стране",
+     "method_note": "учёт актов гражданского состояния",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "умерли до года",
+     "value": 16.2,
+     "unit": "на 100 живорождённых",
+     "year": 1931,
+     "area_id": "hu",
+     "population": "родившиеся в стране",
+     "method_note": "учёт актов гражданского состояния",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00019/pdf/EPA05299_magyar_statisztikai_evkonyv_1931.pdf#page=36",
+     "title": "A népesedési mozgalom főeredményei törvényhatóságonkint 1929-től 1931-ig — Magyar statisztikai évkönyv, 1931",
+     "record_identifier": "EPA 05299/00019 (1931)",
+     "document_date": "1931",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "итог по стране за три года",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 36 PDF-файла, прочитано по изображению"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-1931-hourly-wages",
+   "country_code": "HU",
+   "location_id": "hu",
+   "period_start": 1931,
+   "period_end": 1931,
+   "context_type": "wages_income",
+   "attribute": "offered_hourly_wages_1931",
+   "title": "Девятнадцать филлеров в час",
+   "title_en": "Nineteen fillér an hour",
+   "description": "В начале 1931 года провинциальные биржи труда предлагали работницам в среднем 19 филлеров в час, а мужчинам с ремеслом 42. В Будапеште предлагали 38 и 60. Таблица учитывает только места с оплатой одними деньгами, без харчей и жилья.",
+   "description_en": "In early 1931 the labour exchanges outside the capital offered women workers 19 fillér an hour on average and skilled men 42. In Budapest it was 38 and 60. The table covers only posts paid wholly in cash, without board or lodging.",
+   "statistics": [
+    {
+     "indicator": "предложенная часовая оплата работниц",
+     "value": 19,
+     "unit": "филлеров в час",
+     "year": 1931,
+     "area_id": "hu",
+     "population": "работницы, которым предлагали место через биржи труда вне Будапешта",
+     "method_note": "средняя за первый квартал, только денежная оплата",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "предложенная часовая оплата рабочих с ремеслом",
+     "value": 42,
+     "unit": "филлеров в час",
+     "year": 1931,
+     "area_id": "hu",
+     "population": "квалифицированные рабочие через биржи труда вне Будапешта",
+     "method_note": "средняя за первый квартал, только денежная оплата",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00019/pdf/EPA05299_magyar_statisztikai_evkonyv_1931.pdf#page=62",
+     "title": "A hatósági munkaközvetítők útján megajánlott órabérek 1931-ben — Magyar statisztikai évkönyv, 1931",
+     "record_identifier": "EPA 05299/00019 (1931)",
+     "document_date": "1931",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "строки «Nőmunkás» и «Szakmunkás», первый квартал",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 62 PDF-файла, прочитано по изображению"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-1931-union-unemployed",
+   "country_code": "HU",
+   "location_id": "hu",
+   "period_start": 1929,
+   "period_end": 1931,
+   "context_type": "work",
+   "attribute": "union_unemployed_1931",
+   "title": "Без работы к Рождеству",
+   "title_en": "Out of work by Christmas",
+   "description": "В декабре 1929 года профсоюзы вели списки двадцати тысяч безработных, в декабре 1931 года тридцати трёх тысяч. Каждый четвёртый был строителем, ещё каждый четвёртый металлистом. Батраков и тех, кто не состоял в союзе, в этих списках нет.",
+   "description_en": "In December 1929 the unions had twenty thousand unemployed on their lists, in December 1931 thirty-three thousand. One in four was a building worker and another one in four a metal worker. The lists cover only those registered with the unions.",
+   "statistics": [
+    {
+     "indicator": "безработные в списках профсоюзов",
+     "value": 20288,
+     "unit": "человек",
+     "year": 1929,
+     "area_id": "hu",
+     "population": "безработные на учёте профсоюзов",
+     "method_note": "на конец декабря",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "безработные в списках профсоюзов",
+     "value": 33146,
+     "unit": "человек",
+     "year": 1931,
+     "area_id": "hu",
+     "population": "безработные на учёте профсоюзов",
+     "method_note": "на конец декабря",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00019/pdf/EPA05299_magyar_statisztikai_evkonyv_1931.pdf#page=62",
+     "title": "A munkás-érdekképviseletek által nyilvántartott munkanélküliek 1929-től 1931-ig — Magyar statisztikai évkönyv, 1931",
+     "record_identifier": "EPA 05299/00019 (1931)",
+     "document_date": "1931",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "число безработных по месяцам и профессиям",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 62 PDF-файла, прочитано по изображению"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-1929-1942-radio",
+   "country_code": "HU",
+   "location_id": "hu",
+   "period_start": 1929,
+   "period_end": 1942,
+   "context_type": "communication",
+   "attribute": "radio_licences_national",
+   "title": "Радио приходит в дома",
+   "title_en": "Radio comes home",
+   "description": "В 1929 году в стране было 267 тысяч радиоабонентов, в 1931 году 325 тысяч, в 1942 году 812 тысяч. В последнюю цифру входят и земли, присоединённые в 1938–1941 годах.",
+   "description_en": "In 1929 the country had 267 thousand licensed radio owners, in 1931 325 thousand and in 1942 812 thousand. The last figure includes the lands annexed in 1938–1941.",
+   "statistics": [
+    {
+     "indicator": "радиоабоненты",
+     "value": 266567,
+     "unit": "разрешений",
+     "year": 1929,
+     "area_id": "hu",
+     "population": "владельцы приёмников с разрешением",
+     "method_note": "на конец года",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "радиоабоненты",
+     "value": 812257,
+     "unit": "разрешений",
+     "year": 1942,
+     "area_id": "hu",
+     "population": "владельцы приёмников с разрешением",
+     "method_note": "на конец года, увеличенная территория",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00019/pdf/EPA05299_magyar_statisztikai_evkonyv_1931.pdf#page=210",
+     "title": "A rádiószolgálat 1929-től 1931-ig — Magyar statisztikai évkönyv, 1931",
+     "record_identifier": "EPA 05299/00019 (1931)",
+     "document_date": "1931",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "итог по стране",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 210 PDF-файла, прочитано по изображению"
+    },
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00028/pdf/EPA05299_magyar_statisztikai_evkonyv_1942.pdf#page=152",
+     "title": "Rádiószolgálat 1940-től 1942-ig — Magyar statisztikai évkönyv, 1942",
+     "record_identifier": "EPA 05299/00028 (1942)",
+     "document_date": "1942",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "итог по стране",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 152 PDF-файла, прочитано по изображению"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-1930-women-students",
+   "country_code": "HU",
+   "location_id": "hu",
+   "period_start": 1930,
+   "period_end": 1931,
+   "context_type": "education",
+   "attribute": "women_students_national",
+   "title": "На юридическом почти ни одной",
+   "title_en": "Hardly a woman in law",
+   "description": "Весной 1931 года в четырёх университетах страны учились 1763 женщины, шестнадцать из ста студентов. На философских факультетах, откуда выходили учительницы, женщин была половина, на медицинских каждая десятая, на юридических почти ни одной.",
+   "description_en": "In the spring of 1931 1,763 women were studying at the country’s four universities, sixteen in every hundred students. In the arts faculties women were half, in medicine one in ten, in law almost none.",
+   "statistics": [
+    {
+     "indicator": "студентки университетов",
+     "value": 1763,
+     "unit": "человек",
+     "year": 1931,
+     "area_id": "hu",
+     "population": "студенты четырёх университетов",
+     "method_note": "второй семестр 1930/31 года, 15,8 процента всех студентов",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00019/pdf/EPA05299_magyar_statisztikai_evkonyv_1931.pdf#page=299",
+     "title": "A nőhallgatók száma a tudományegyetemeken tudománykarok szerint 1928/929-től 1930/931-ig — Magyar statisztikai évkönyv, 1931",
+     "record_identifier": "EPA 05299/00019 (1931)",
+     "document_date": "1931",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "женщины по факультетам и доля",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 299 PDF-файла, прочитано по изображению"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-1929-1931-divorce",
+   "country_code": "HU",
+   "location_id": "hu",
+   "period_start": 1929,
+   "period_end": 1931,
+   "context_type": "family_marriage",
+   "attribute": "divorces_national",
+   "title": "Разводились немногие",
+   "title_en": "Few divorced",
+   "description": "В 1929 году суды страны расторгли или признали недействительными 5162 брака, в 1931 году 4357. Это решения судов за год, на всю страну.",
+   "description_en": "In 1929 the country’s courts dissolved or annulled 5,162 marriages, in 1931 4,357. These are court decisions for the year in the whole country.",
+   "statistics": [
+    {
+     "indicator": "расторгнутые и недействительные браки",
+     "value": 5162,
+     "unit": "браков",
+     "year": 1929,
+     "area_id": "hu",
+     "population": "супруги по решениям судов страны",
+     "method_note": "судебная статистика",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "расторгнутые и недействительные браки",
+     "value": 4357,
+     "unit": "браков",
+     "year": 1931,
+     "area_id": "hu",
+     "population": "супруги по решениям судов страны",
+     "method_note": "судебная статистика",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00019/pdf/EPA05299_magyar_statisztikai_evkonyv_1931.pdf#page=342",
+     "title": "Az érvénytelenített és a felbontott házasságok — Magyar statisztikai évkönyv, 1931",
+     "record_identifier": "EPA 05299/00019 (1931)",
+     "document_date": "1931",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "число расторгнутых и недействительных браков за 1929–1931 годы",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 342 PDF-файла, прочитано по изображению"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-1941-education",
+   "country_code": "HU",
+   "location_id": "hu",
+   "period_start": 1941,
+   "period_end": 1941,
+   "context_type": "education",
+   "attribute": "schooling_by_sex_1941",
+   "title": "Образование мужчин и женщин",
+   "title_en": "Schooling of men and women",
+   "description": "По переписи 1941 года читать и писать не умели десять с половиной мужчин из ста и четырнадцать женщин. Диплом высшей школы был почти у двух мужчин из ста и лишь у двух женщин из тысячи. Считали жителей от шести лет вместе с присоединёнными землями.",
+   "description_en": "In the 1941 census ten and a half men in a hundred and fourteen women could neither read nor write. Almost two men in a hundred had a degree, but only two women in a thousand. The count covers people aged six and over, the annexed lands included.",
+   "statistics": [
+    {
+     "indicator": "женщины с высшим образованием",
+     "value": 0.2,
+     "unit": "процентов",
+     "year": 1941,
+     "area_id": "hu",
+     "population": "женщины от шести лет",
+     "method_note": "перепись, увеличенная территория",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "мужчины с высшим образованием",
+     "value": 1.8,
+     "unit": "процентов",
+     "year": 1941,
+     "area_id": "hu",
+     "population": "мужчины от шести лет",
+     "method_note": "перепись, увеличенная территория",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "женщины, не умеющие читать и писать",
+     "value": 13.9,
+     "unit": "процентов",
+     "year": 1941,
+     "area_id": "hu",
+     "population": "женщины от шести лет",
+     "method_note": "перепись, увеличенная территория",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00028/pdf/EPA05299_magyar_statisztikai_evkonyv_1942.pdf#page=42",
+     "title": "A 6 éves és idősebb népesség műveltsége 1941-ben — Magyar statisztikai évkönyv, 1942",
+     "record_identifier": "EPA 05299/00028 (1942)",
+     "document_date": "1942",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "доли мужчин и женщин по образованию",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 42 PDF-файла, прочитано по изображению"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-1942-state-children",
+   "country_code": "HU",
+   "location_id": "hu",
+   "period_start": 1942,
+   "period_end": 1942,
+   "context_type": "social_policy",
+   "attribute": "state_children_1942",
+   "title": "Дети на попечении государства",
+   "title_en": "Children in the care of the state",
+   "description": "К концу 1942 года государственные детские приюты отвечали за 45 919 детей. Почти 39 тысяч из них жили не в приютах, а в посёлках, куда их отдавали на воспитание. В Дебрецене под опекой приюта было 5850 детей, в Сегеде 3267.",
+   "description_en": "At the end of 1942 the state children’s homes were responsible for 45,919 children. Almost 39 thousand of them had been placed in settlements outside the homes. The Debrecen home had 5,850 children in its care and the Szeged home 3,267.",
+   "statistics": [
+    {
+     "indicator": "дети под опекой приютов",
+     "value": 45919,
+     "unit": "детей",
+     "year": 1942,
+     "area_id": "hu",
+     "population": "дети под опекой государственных приютов",
+     "method_note": "на конец года, увеличенная территория",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "дети, размещённые в посёлках",
+     "value": 38883,
+     "unit": "детей",
+     "year": 1942,
+     "area_id": "hu",
+     "population": "дети под опекой государственных приютов",
+     "method_note": "на конец года, увеличенная территория",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00028/pdf/EPA05299_magyar_statisztikai_evkonyv_1942.pdf#page=103",
+     "title": "Az állami gyermekmenhelyek. Főbb adatok 1940-től 1942-ig — Magyar statisztikai évkönyv, 1942",
+     "record_identifier": "EPA 05299/00028 (1942)",
+     "document_date": "1942",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "дети под опекой и размещённые в посёлках, строки приютов",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 103 PDF-файла, прочитано по изображению"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-1946-day-wage",
+   "country_code": "HU",
+   "location_id": "hu",
+   "period_start": 1946,
+   "period_end": 1946,
+   "context_type": "wages_income",
+   "attribute": "public_works_wage_1946",
+   "title": "Первые форинты за день работы",
+   "title_en": "The first forints for a day’s work",
+   "description": "В начале августа 1946 года, сразу после появления форинта, министр установил, сколько стоит день: тем, кто откупался от общественных работ, в провинции считали 2 форинта 40 филлеров за день. Это расчётная ставка, а не заработок рабочего на заводе.",
+   "description_en": "In early August 1946, just after the forint was introduced, the minister set the value of a day: those who paid instead of doing public work were charged at 2 forints 40 fillér a day outside the capital. It was a reckoning rate, not a factory wage.",
+   "statistics": [
+    {
+     "indicator": "расчётная дневная ставка",
+     "value": 2.4,
+     "unit": "форинта",
+     "year": 1946,
+     "area_id": "hu",
+     "population": "откуп от общественных работ вне столицы",
+     "method_note": "ставка, установленная министром восстановления",
+     "source_id": "hu_epa_neplap_debrecen"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_neplap_debrecen"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_neplap_debrecen",
+     "repository": "Országos Széchényi Könyvtár, Elektronikus Periodika Archívum",
+     "url": "https://epa.oszk.hu/05500/05501/00358/pdf/EPA05501_neplap_1946_170.pdf#page=1",
+     "title": "Néplap (Debrecen), 1946-08-02",
+     "record_identifier": "EPA05501_neplap_1946_170 / EPA 05500/05501/00358",
+     "document_date": "1946-08-02",
+     "language": "hu",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "общая дневная ставка для расчёта откупа от общественных работ в провинции",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан номера с текстовым слоем; прочитан без входа и обхода ограничений.",
+     "locator": "с. 1 PDF-файла"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-1949-bread",
+   "country_code": "HU",
+   "location_id": "hu",
+   "period_start": 1949,
+   "period_end": 1949,
+   "context_type": "food",
+   "attribute": "bread_prices_1949",
+   "title": "Хлеб без карточек",
+   "title_en": "Bread without coupons",
+   "description": "С 1 сентября 1949 года хлеб в Венгрии продавали без карточек, впервые за восемь лет. Полубелый хлеб стоил 1 форинт 60 филлеров, более тёмный форинт. Норму белой муки подняли до двух с половиной килограммов в месяц.",
+   "description_en": "From 1 September 1949 bread was sold without coupons in Hungary for the first time in eight years. Half-white bread cost 1 forint 60 and a darker kind 1 forint. The ration of white flour rose to two and a half kilos a month.",
+   "statistics": [
+    {
+     "indicator": "цена полубелого хлеба",
+     "value": 1.6,
+     "unit": "форинта за кг",
+     "year": 1949,
+     "area_id": "hu",
+     "population": "покупатели по всей стране",
+     "method_note": "государственная цена",
+     "source_id": "hu_dm_delmagyarorszag"
+    }
+   ],
+   "source_ids": [
+    "hu_dm_delmagyarorszag"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_dm_delmagyarorszag",
+     "repository": "SZTE Klebelsberg Könyvtár, DélmagyArchív",
+     "url": "http://dmarchiv.bibl.u-szeged.hu/11712/1/dm_1949_193.pdf#page=1",
+     "title": "Délmagyarország, 1949-08-20",
+     "record_identifier": "dm_1949_193 / eprint 11712",
+     "document_date": "1949-08-20",
+     "language": "hu",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "отмена карточек на хлеб с 1 сентября, цены хлеба, норма муки",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан номера с текстовым слоем; прочитан без входа и обхода ограничений.",
+     "locator": "с. 1 PDF-файла"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-1950-1981-married-names",
+   "country_code": "HU",
+   "location_id": "hu",
+   "period_start": 1950,
+   "period_end": 1981,
+   "context_type": "family_marriage",
+   "attribute": "married_names",
+   "title": "Имя мужа и маленькое «-né»",
+   "title_en": "The husband’s name and a small -né",
+   "description": "Замужнюю женщину в газетах и списках обычно называли полным именем мужа с окончанием «-né», жена Лайоша Шаркади становилась Sarkadi Lajosné. Незамужних писали их собственным именем, фамилия впереди. Так подписаны работницы табачной и текстильной фабрик в 1950 году и вдова в объявлении 1981 года. Закон о семье разрешал оставить и своё имя.",
+   "description_en": "Newspapers and lists usually called a married woman by her husband’s full name with the ending -né: the wife of Lajos Sarkadi became Sarkadi Lajosné. Others appear under their own name, surname first. So the women of the tobacco and textile factories are named in 1950 and a widow in a notice of 1981. The family law also let a wife keep her own name.",
+   "statistics": [],
+   "source_ids": [
+    "hu_epa_hajdu_bihari_naplo",
+    "hu_epa_neplap_debrecen_1949",
+    "hu_njt"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_neplap_debrecen_1949",
+     "repository": "Országos Széchényi Könyvtár, Elektronikus Periodika Archívum",
+     "url": "https://epa.oszk.hu/05500/05503/00187/pdf/EPA05503_neplap_1950_137.pdf#page=1",
+     "title": "Néplap (Debrecen), 1950-06-16",
+     "record_identifier": "EPA05503_neplap_1950_137 / EPA 05500/05503/00187",
+     "document_date": "1950-06-16",
+     "language": "hu",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "имена работниц дебреценских фабрик",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан номера с текстовым слоем; прочитан без входа и обхода ограничений.",
+     "locator": "с. 1 PDF-файла"
+    },
+    {
+     "source_id": "hu_epa_hajdu_bihari_naplo",
+     "repository": "Országos Széchényi Könyvtár, Elektronikus Periodika Archívum",
+     "url": "https://epa.oszk.hu/05500/05561/07720/pdf/EPA05561_hajdu_bihari_naplo_1981_305.pdf#page=15",
+     "title": "Hajdú-Bihari Napló, 1981-12-31",
+     "record_identifier": "EPA05561_hajdu_bihari_naplo_1981_305 / EPA 05500/05561/07720",
+     "document_date": "1981-12-31",
+     "language": "hu",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "«özv. Szolnoki Andrásné» в объявлении",
+     "is_primary": true,
+     "claim_coverage": "partial",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан номера с текстовым слоем; прочитан без входа и обхода ограничений.",
+     "locator": "с. 15 PDF-файла"
+    },
+    {
+     "source_id": "hu_njt",
+     "repository": "Igazságügyi Minisztérium / MKIFK",
+     "url": "https://njt.jog.gov.hu/jogszabaly/1952-4-00-00",
+     "title": "1952. évi IV. törvény a házasságról, a családról és a gyámságról",
+     "record_identifier": "1952. évi IV. törvény",
+     "document_date": "1952",
+     "language": "hu",
+     "evidence_type": "legal_publication",
+     "supports": "разрешённые формы имени замужней женщины",
+     "is_primary": true,
+     "claim_coverage": "partial",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытая страница, прочитана без входа и обхода ограничений.",
+     "locator": "25. §"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "medium",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-1967-childcare-leave",
+   "country_code": "HU",
+   "location_id": "hu",
+   "period_start": 1967,
+   "period_end": 1967,
+   "context_type": "social_policy",
+   "attribute": "childcare_leave_1967",
+   "title": "Два года дома с ребёнком",
+   "title_en": "Two years at home with a child",
+   "description": "В 1967 году работающая мать могла остаться дома с ребёнком на два года и получать пособие. В парламенте передавали просьбу самих женщин, чтобы отпуск можно было прервать и вернуться на работу без потерь. Там же просили прибавить четыреста мест в яслях.",
+   "description_en": "In 1967 a working mother could stay at home with her child for two years on an allowance. In parliament a member passed on the women’s own request that the leave could be broken off without loss, and asked for four hundred more nursery places.",
+   "statistics": [],
+   "source_ids": [
+    "hu_epa_hajdu_bihari_naplo"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_hajdu_bihari_naplo",
+     "repository": "Országos Széchényi Könyvtár, Elektronikus Periodika Archívum",
+     "url": "https://epa.oszk.hu/05500/05561/03154/pdf/EPA05561_hajdu_bihari_naplo_1967_024.pdf#page=2",
+     "title": "Hajdú-Bihari Napló, 1967-01-28",
+     "record_identifier": "EPA05561_hajdu_bihari_naplo_1967_024 / EPA 05500/05561/03154",
+     "document_date": "1967-01-28",
+     "language": "hu",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "парламентская речь о двухлетнем пособии, просьба женщин, места в яслях",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан номера с текстовым слоем; прочитан без входа и обхода ограничений.",
+     "locator": "с. 2 PDF-файла"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-1985-sick-child",
+   "country_code": "HU",
+   "location_id": "hu",
+   "period_start": 1985,
+   "period_end": 1985,
+   "context_type": "social_policy",
+   "attribute": "sick_child_leave_1985",
+   "title": "Больничный по уходу за ребёнком",
+   "title_en": "Leave with a sick child",
+   "description": "С 1985 года на болезнь ребёнка от года до трёх лет полагалось 84 дня оплаченного отпуска в год вместо шестидесяти, от трёх до шести лет 42 вместо тридцати, а одинокому родителю 84. Теперь отпуск давали и на детей до десяти лет. Правило действовало и для членов кооперативов.",
+   "description_en": "From 1985 a parent had 84 paid days a year instead of sixty to nurse a sick child between one and three, 42 instead of thirty for a child between three and six, and a single parent 84. Leave was now also granted for children up to ten. Members of cooperatives were covered too.",
+   "statistics": [
+    {
+     "indicator": "дни на ребёнка от года до трёх лет",
+     "value": 84,
+     "unit": "дня в году",
+     "year": 1985,
+     "area_id": "hu",
+     "population": "работающие родители и члены кооперативов",
+     "method_note": "правило пособия, прежде 60 дней",
+     "source_id": "hu_epa_hajdu_bihari_naplo"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_hajdu_bihari_naplo"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_hajdu_bihari_naplo",
+     "repository": "Országos Széchényi Könyvtár, Elektronikus Periodika Archívum",
+     "url": "https://epa.oszk.hu/05500/05561/08690/pdf/EPA05561_hajdu_bihari_naplo_1985_051.pdf#page=3",
+     "title": "Hajdú-Bihari Napló, 1985-03-02",
+     "record_identifier": "EPA05561_hajdu_bihari_naplo_1985_051 / EPA 05500/05561/08690",
+     "document_date": "1985-03-02",
+     "language": "hu",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "новые сроки пособия по уходу за больным ребёнком",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан номера с текстовым слоем; прочитан без входа и обхода ограничений.",
+     "locator": "с. 3 PDF-файла"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-1980-2011-toilets",
+   "country_code": "HU",
+   "location_id": "hu",
+   "period_start": 1980,
+   "period_end": 2011,
+   "context_type": "housing",
+   "attribute": "flush_toilets_national",
+   "title": "Туалет в доме",
+   "title_en": "A toilet indoors",
+   "description": "В 1980 году смывной туалет был чуть больше чем в половине заселённых квартир и домов страны, в 2001 году в 87 из ста, в 2011 году в 94. В 1980 году его не было больше чем в полутора миллионах жилищ.",
+   "description_en": "In 1980 just over half of the occupied dwellings in the country had a flush toilet, in 2001 87 in a hundred and in 2011 94. In 1980 more than one and a half million dwellings had none.",
+   "statistics": [
+    {
+     "indicator": "жилища со смывным туалетом",
+     "value": 1800708,
+     "unit": "жилищ из 3371417",
+     "year": 1980,
+     "area_id": "hu",
+     "population": "заселённые жилища страны",
+     "method_note": "перепись",
+     "source_id": "hu_ksh_census_2011"
+    },
+    {
+     "indicator": "жилища со смывным туалетом",
+     "value": 3199776,
+     "unit": "жилищ из 3690773",
+     "year": 2001,
+     "area_id": "hu",
+     "population": "заселённые жилища страны",
+     "method_note": "перепись",
+     "source_id": "hu_ksh_census_2011"
+    },
+    {
+     "indicator": "жилища со смывным туалетом",
+     "value": 3693175,
+     "unit": "жилищ из 3912429",
+     "year": 2011,
+     "area_id": "hu",
+     "population": "заселённые жилища страны",
+     "method_note": "перепись",
+     "source_id": "hu_ksh_census_2011"
+    }
+   ],
+   "source_ids": [
+    "hu_ksh_census_2011"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_ksh_census_2011",
+     "repository": "Központi Statisztikai Hivatal",
+     "url": "https://www.ksh.hu/nepszamlalas/docs/tablak/teruleti/00/00_1_3_4_1.xls",
+     "title": "A lakott lakások felszereltség és szobaszám szerint — Népszámlálás 2011",
+     "record_identifier": "KSH népszámlálás 2011, 00_1_3_4_1",
+     "document_date": "2013",
+     "language": "hu",
+     "evidence_type": "census",
+     "supports": "квартиры со смывным туалетом и все квартиры, 1980–2011",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый файл XLS; прочитан без входа и обхода ограничений.",
+     "locator": "таблица 1.3.4.1, строка места"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-1970-2011-alone",
+   "country_code": "HU",
+   "location_id": "hu",
+   "period_start": 1970,
+   "period_end": 2011,
+   "context_type": "family_marriage",
+   "attribute": "one_person_households_national",
+   "title": "Стол на одного",
+   "title_en": "A table for one",
+   "description": "В 1970 году один человек жил в каждом шестом хозяйстве страны, в 2011 году почти в каждом третьем. За сорок лет таких хозяйств стало больше вдвое, с 590 тысяч до миллиона трёхсот.",
+   "description_en": "In 1970 one person lived alone in every sixth household in the country, in 2011 in almost every third. In forty years their number more than doubled, from 590 thousand to 1.3 million.",
+   "statistics": [
+    {
+     "indicator": "хозяйства из одного человека",
+     "value": 590207,
+     "unit": "хозяйств из 3377746",
+     "year": 1970,
+     "area_id": "hu",
+     "population": "все хозяйства страны",
+     "method_note": "перепись",
+     "source_id": "hu_ksh_census_2011"
+    },
+    {
+     "indicator": "хозяйства из одного человека",
+     "value": 1317138,
+     "unit": "хозяйств из 4105708",
+     "year": 2011,
+     "area_id": "hu",
+     "population": "все хозяйства страны",
+     "method_note": "перепись",
+     "source_id": "hu_ksh_census_2011"
+    }
+   ],
+   "source_ids": [
+    "hu_ksh_census_2011"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_ksh_census_2011",
+     "repository": "Központi Statisztikai Hivatal",
+     "url": "https://www.ksh.hu/nepszamlalas/docs/tablak/teruleti/00/00_1_2_1_2.xls",
+     "title": "A háztartások és a háztartásban élők száma háztartás-összetétel szerint — Népszámlálás 2011",
+     "record_identifier": "KSH népszámlálás 2011, 00_1_2_1_2",
+     "document_date": "2013",
+     "language": "hu",
+     "evidence_type": "census",
+     "supports": "хозяйства из одного человека, 1970–2011",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый файл XLS; прочитан без входа и обхода ограничений.",
+     "locator": "таблица 1.2.1.2, строка места"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-1980-2011-childless",
+   "country_code": "HU",
+   "location_id": "hu",
+   "period_start": 1980,
+   "period_end": 2011,
+   "context_type": "fertility_childlessness",
+   "attribute": "childless_women_60_national",
+   "title": "Женщины без детей",
+   "title_en": "Women without children",
+   "description": "В 1980 году у каждой пятой женщины старше шестидесяти лет не было рождённых детей. Это поколение, родившееся до 1920 года. В 2011 году среди женщин того же возраста таких была одна из одиннадцати. Приёмных детей эта таблица не считает.",
+   "description_en": "In 1980 one woman in five over sixty had borne no children. This was the generation born before 1920. In 2011 it was one in eleven at the same age. The table does not count adopted children.",
+   "statistics": [
+    {
+     "indicator": "женщины 60 лет и старше без живорождённых детей",
+     "value": 224411,
+     "unit": "человек из 1072358",
+     "year": 1980,
+     "area_id": "hu",
+     "population": "женщины страны от 60 лет",
+     "method_note": "перепись",
+     "source_id": "hu_ksh_census_2011"
+    },
+    {
+     "indicator": "женщины 60 лет и старше без живорождённых детей",
+     "value": 127049,
+     "unit": "человек из 1420115",
+     "year": 2011,
+     "area_id": "hu",
+     "population": "женщины страны от 60 лет",
+     "method_note": "перепись",
+     "source_id": "hu_ksh_census_2011"
+    }
+   ],
+   "source_ids": [
+    "hu_ksh_census_2011"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_ksh_census_2011",
+     "repository": "Központi Statisztikai Hivatal",
+     "url": "https://www.ksh.hu/nepszamlalas/docs/tablak/teruleti/00/00_1_1_3_4.xls",
+     "title": "A 15 éves és idősebb nők korcsoport és az élve született gyermekek száma szerint — Népszámlálás 2011",
+     "record_identifier": "KSH népszámlálás 2011, 00_1_1_3_4",
+     "document_date": "2013",
+     "language": "hu",
+     "evidence_type": "census",
+     "supports": "женщины 60 лет и старше, 1980 и 2011",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый файл XLS; прочитан без входа и обхода ограничений.",
+     "locator": "таблица 1.1.3.4, строка места"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-1975-retirement",
+   "country_code": "HU",
+   "location_id": "hu",
+   "period_start": 1975,
+   "period_end": 1980,
+   "context_type": "retirement",
+   "attribute": "pension_age_1975",
+   "title": "На пенсию в пятьдесят пять",
+   "title_en": "A pension at fifty-five",
+   "description": "По закону о социальном страховании, который действовал с 1 июля 1975 года, женщина получала право на пенсию по старости в 55 лет, мужчина в 60. Для членов сельских кооперативов возраст был на пять лет выше и к 1980 году сравнялся с заводским.",
+   "description_en": "Under the social insurance law in force from 1 July 1975 a woman qualified for an old-age pension at 55 and a man at 60. For members of farming cooperatives the age was five years higher and came down to the same level by 1980.",
+   "statistics": [
+    {
+     "indicator": "пенсионный возраст женщин",
+     "value": 55,
+     "unit": "лет",
+     "year": 1975,
+     "area_id": "hu",
+     "population": "застрахованные работницы",
+     "method_note": "закон",
+     "source_id": "hu_njt"
+    },
+    {
+     "indicator": "пенсионный возраст мужчин",
+     "value": 60,
+     "unit": "лет",
+     "year": 1975,
+     "area_id": "hu",
+     "population": "застрахованные работники",
+     "method_note": "закон",
+     "source_id": "hu_njt"
+    }
+   ],
+   "source_ids": [
+    "hu_njt"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_njt",
+     "repository": "Igazságügyi Minisztérium / MKIFK",
+     "url": "https://njt.jog.gov.hu/jogszabaly/1975-2-00-00",
+     "title": "1975. évi II. törvény a társadalombiztosításról",
+     "record_identifier": "1975. évi II. törvény",
+     "document_date": "1975",
+     "language": "hu",
+     "evidence_type": "legal_publication",
+     "supports": "пенсионный возраст, переход для кооперативов, дата вступления в силу",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытая страница, прочитана без входа и обхода ограничений.",
+     "locator": "39., 41., 125. §"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  }
+ ]
+}

@@ -1,0 +1,1317 @@
+{
+ "records": [
+  {
+   "id": "hu-ctx-deb-1910-1941-population",
+   "country_code": "HU",
+   "location_id": "hu-debrecen",
+   "period_start": 1900,
+   "period_end": 1941,
+   "context_type": "demography",
+   "attribute": "population_1900_1941",
+   "title": "Город вместе с хуторами",
+   "title_en": "The city and its farms",
+   "description": "В 1900 году в Дебрецене насчитали 75 тысяч жителей, в 1910 году почти 93 тысячи, в 1930 году 117, в 1941 году без малого 126 тысяч. Считали весь самоуправляемый город, вместе с дальними хуторами, а не только дома у церкви.",
+   "description_en": "In 1900 Debrecen had 75 thousand inhabitants, in 1910 almost 93 thousand, in 1930 117 thousand and in 1941 just under 126 thousand. The count covers the whole municipal borough, outlying farms included.",
+   "statistics": [
+    {
+     "indicator": "население",
+     "value": 75006,
+     "unit": "человек",
+     "year": 1900,
+     "area_id": "hu-debrecen",
+     "population": "наличное население самоуправляемого города с хуторами",
+     "method_note": "перепись",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "население",
+     "value": 117275,
+     "unit": "человек",
+     "year": 1930,
+     "area_id": "hu-debrecen",
+     "population": "наличное население самоуправляемого города с хуторами",
+     "method_note": "перепись",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "население",
+     "value": 125933,
+     "unit": "человек",
+     "year": 1941,
+     "area_id": "hu-debrecen",
+     "population": "наличное население самоуправляемого города с хуторами",
+     "method_note": "перепись",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00006/pdf/EPA05299_magyar_statisztikai_evkonyv_1911.pdf#page=31",
+     "title": "A városok népességének száma és szaporodása 1890-től 1910-ig — Magyar statisztikai évkönyv, 1911",
+     "record_identifier": "EPA 05299/00006 (1911)",
+     "document_date": "1911",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "население Дебрецена 1900 и прирост до 1910",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 31 PDF-файла, прочитано по изображению"
+    },
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00019/pdf/EPA05299_magyar_statisztikai_evkonyv_1931.pdf#page=28",
+     "title": "A városok népessége 1920-ban és 1930-ban — Magyar statisztikai évkönyv, 1931",
+     "record_identifier": "EPA 05299/00019 (1931)",
+     "document_date": "1931",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "население 1930 года",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 28 PDF-файла, прочитано по изображению"
+    },
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00028/pdf/EPA05299_magyar_statisztikai_evkonyv_1942.pdf#page=28",
+     "title": "A városok népessége 1910-ben, 1930-ban és 1941-ben — Magyar statisztikai évkönyv, 1942",
+     "record_identifier": "EPA 05299/00028 (1942)",
+     "document_date": "1942",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "население 1941 года",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 28 PDF-файла, прочитано по изображению"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-deb-1911-food-prices",
+   "country_code": "HU",
+   "location_id": "hu-debrecen",
+   "period_start": 1911,
+   "period_end": 1911,
+   "context_type": "prices_spending",
+   "attribute": "food_prices_1911",
+   "title": "Хлеб по 33 филлера",
+   "title_en": "Bread at 33 fillér",
+   "description": "В 1911 году в Дебрецене килограмм пшеничного хлеба стоил в среднем 33 филлера, литр молока 30, килограмм свинины 1 крону 88 филлеров, сотня яиц 7 крон 55 филлеров, откормленный гусь 11 крон 40 филлеров. Цены взяты с городского рынка, для покупок среднего качества.",
+   "description_en": "In 1911 in Debrecen a kilo of wheat bread cost 33 fillér on average, a litre of milk 30, a kilo of pork 1 crown 88 fillér, a hundred eggs 7 crowns 55 and a fattened goose 11 crowns 40. These are market prices for goods of medium quality.",
+   "statistics": [
+    {
+     "indicator": "цена пшеничного хлеба",
+     "value": 33,
+     "unit": "филлеров за кг",
+     "year": 1911,
+     "area_id": "hu-debrecen",
+     "population": "покупатели в розничной торговле Дебрецена",
+     "method_note": "средняя годовая цена среднего качества",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "цена молока",
+     "value": 30,
+     "unit": "филлеров за литр",
+     "year": 1911,
+     "area_id": "hu-debrecen",
+     "population": "покупатели в розничной торговле Дебрецена",
+     "method_note": "средняя годовая цена, неснятое молоко",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "цена откормленного гуся",
+     "value": 1140,
+     "unit": "филлеров за штуку",
+     "year": 1911,
+     "area_id": "hu-debrecen",
+     "population": "покупатели в розничной торговле Дебрецена",
+     "method_note": "средняя годовая цена",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00006/pdf/EPA05299_magyar_statisztikai_evkonyv_1911.pdf#page=195",
+     "title": "A fontosabb termények és háztartási fogyasztási czikkek 1911. évi átlagárai — Magyar statisztikai évkönyv, 1911",
+     "record_identifier": "EPA 05299/00006 (1911)",
+     "document_date": "1911",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "столбец «Debreczenben»: хлеб, молоко, свинина, яйца",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 195 PDF-файла, прочитано по изображению"
+    },
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00006/pdf/EPA05299_magyar_statisztikai_evkonyv_1911.pdf#page=194",
+     "title": "A fontosabb termények és háztartási fogyasztási czikkek 1911. évi átlagárai — Magyar statisztikai évkönyv, 1911",
+     "record_identifier": "EPA 05299/00006 (1911)",
+     "document_date": "1911",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "столбец «Debreczenben»: откормленный гусь",
+     "is_primary": true,
+     "claim_coverage": "partial",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 194 PDF-файла, прочитано по изображению"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-deb-1911-telephone",
+   "country_code": "HU",
+   "location_id": "hu-debrecen",
+   "period_start": 1911,
+   "period_end": 1931,
+   "context_type": "communication",
+   "attribute": "telephone_1911_1931",
+   "title": "Телефон у немногих",
+   "title_en": "A telephone for the few",
+   "description": "В 1911 году в Дебрецене было 1161 телефонный аппарат, девять из них общественные, за год по городу поговорили почти пять миллионов раз. Через двадцать лет аппаратов стало 1625. На город, где жило больше ста тысяч человек, это очень мало.",
+   "description_en": "In 1911 Debrecen had 1,161 telephones, nine of them public, and almost five million local calls were made in the year. Twenty years later there were 1,625, very few for a borough of more than a hundred thousand people.",
+   "statistics": [
+    {
+     "indicator": "телефонные станции",
+     "value": 1161,
+     "unit": "аппаратов",
+     "year": 1911,
+     "area_id": "hu-debrecen",
+     "population": "абоненты и общественные пункты города",
+     "method_note": "учёт почтового ведомства",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "телефонные станции",
+     "value": 1625,
+     "unit": "аппаратов",
+     "year": 1931,
+     "area_id": "hu-debrecen",
+     "population": "абоненты города",
+     "method_note": "учёт почтового ведомства",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00006/pdf/EPA05299_magyar_statisztikai_evkonyv_1911.pdf#page=302",
+     "title": "A városi közhasználatú távbeszélők forgalma és berendezése 1911-ben — Magyar statisztikai évkönyv, 1911",
+     "record_identifier": "EPA 05299/00006 (1911)",
+     "document_date": "1911",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "станции и местные разговоры в Дебрецене",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 302 PDF-файла, прочитано по изображению"
+    },
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00019/pdf/EPA05299_magyar_statisztikai_evkonyv_1931.pdf#page=209",
+     "title": "A posta, a távíró és a távbeszélő főbb adatai törvényhatóságonkint — Magyar statisztikai évkönyv, 1931",
+     "record_identifier": "EPA 05299/00019 (1931)",
+     "document_date": "1931",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "станции в Дебрецене в 1931 году",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 209 PDF-файла, прочитано по изображению"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-deb-1911-tobacco-women",
+   "country_code": "HU",
+   "location_id": "hu-debrecen",
+   "period_start": 1911,
+   "period_end": 1911,
+   "context_type": "women_employment",
+   "attribute": "tobacco_factory_1911",
+   "title": "Женщины табачной фабрики",
+   "title_en": "The women of the tobacco factory",
+   "description": "На дебреценской табачной фабрике в 1911 году работали 740 женщин и 181 мужчина. Больше четырёхсот женщин готовили трубочный табак, 264 делали папиросы. Это рабочие одной государственной фабрики, а не все работающие женщины города.",
+   "description_en": "In 1911 the Debrecen tobacco factory employed 740 women and 181 men. Over four hundred of the women prepared pipe tobacco and 264 made cigarettes. These are the workers of one state factory, not all the working women of the town.",
+   "statistics": [
+    {
+     "indicator": "работницы табачной фабрики",
+     "value": 740,
+     "unit": "человек",
+     "year": 1911,
+     "area_id": "hu-debrecen",
+     "population": "рабочие государственной табачной фабрики в Дебрецене",
+     "method_note": "учёт ведомства, без служащих",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "рабочие мужчины табачной фабрики",
+     "value": 181,
+     "unit": "человек",
+     "year": 1911,
+     "area_id": "hu-debrecen",
+     "population": "рабочие государственной табачной фабрики в Дебрецене",
+     "method_note": "учёт ведомства, без служащих",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00006/pdf/EPA05299_magyar_statisztikai_evkonyv_1911.pdf#page=211",
+     "title": "A magyar királyi dohánygyárak munkásszemélyzete 1911-ben — Magyar statisztikai évkönyv, 1911",
+     "record_identifier": "EPA 05299/00006 (1911)",
+     "document_date": "1911",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "строка «Debreczen»: рабочие по полу и цехам",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 211 PDF-файла, прочитано по изображению"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-deb-1908-zander-hours",
+   "country_code": "HU",
+   "location_id": "hu-debrecen",
+   "period_start": 1908,
+   "period_end": 1908,
+   "context_type": "healthcare",
+   "attribute": "zander_institute_1908",
+   "title": "Часы для дам, часы для господ",
+   "title_en": "Hours for ladies, hours for gentlemen",
+   "description": "В 1908 году частный институт лечебной гимнастики и ванн на Пиац-утца в Дебрецене принимал мужчин и женщин в разные часы: женщин с одиннадцати до двенадцати и с пяти до шести, детей после обеда с четырёх до шести. Лечили ревматизм, болезни сердца и последствия переломов. Это платное заведение доктора Саса, для тех, кто мог себе его позволить.",
+   "description_en": "In 1908 a private institute of remedial gymnastics and baths in Piac Street in Debrecen received men and women at different hours: women from eleven to twelve and from five to six, children in the afternoon from four to six. It treated rheumatism, heart disease and stiffness after fractures. It was Dr Szász’s private establishment, for those who could pay.",
+   "statistics": [],
+   "source_ids": [
+    "hu_epa_debreczeni_ujsag"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_debreczeni_ujsag",
+     "repository": "Országos Széchényi Könyvtár, Elektronikus Periodika Archívum",
+     "url": "https://epa.oszk.hu/05500/05567/03656/pdf/EPA05567_debreczeni_ujsag_1908_226.pdf#page=5",
+     "title": "Debreczeni Ujság, 1908-10-03",
+     "record_identifier": "EPA05567_debreczeni_ujsag_1908_226 / EPA 05500/05567/03656",
+     "document_date": "1908-10-03",
+     "language": "hu",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "объявление института Цандера: лечение, часы для мужчин, женщин и детей",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан номера с текстовым слоем; прочитан без входа и обхода ограничений.",
+     "locator": "с. 5 PDF-файла"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-deb-1930-literacy",
+   "country_code": "HU",
+   "location_id": "hu-debrecen",
+   "period_start": 1920,
+   "period_end": 1930,
+   "context_type": "education",
+   "attribute": "literacy_1920_1930",
+   "title": "Ещё восемь из ста не читают",
+   "title_en": "Eight in a hundred still cannot read",
+   "description": "В 1920 году читать и писать умели 86,3 процента жителей Дебрецена старше шести лет, в 1930 году 92,1. По возрасту таблица тех, кто не умел, не делит.",
+   "description_en": "In 1920 86.3 per cent of the people of Debrecen over six could read and write, in 1930 92.1 per cent. The table does not divide those who could not by age.",
+   "statistics": [
+    {
+     "indicator": "умеют читать и писать",
+     "value": 86.3,
+     "unit": "процентов",
+     "year": 1920,
+     "area_id": "hu-debrecen",
+     "population": "жители старше шести лет, город с хуторами",
+     "method_note": "перепись",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "умеют читать и писать",
+     "value": 92.1,
+     "unit": "процентов",
+     "year": 1930,
+     "area_id": "hu-debrecen",
+     "population": "жители старше шести лет, город с хуторами",
+     "method_note": "перепись",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00019/pdf/EPA05299_magyar_statisztikai_evkonyv_1931.pdf#page=34",
+     "title": "A népesség írni és olvasni tudása törvényhatóságonkint 1920-ban és 1930-ban — Magyar statisztikai évkönyv, 1931",
+     "record_identifier": "EPA 05299/00019 (1931)",
+     "document_date": "1931",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "строка «Debrecen tjv.»",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 34 PDF-файла, прочитано по изображению"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-deb-1930-religion",
+   "country_code": "HU",
+   "location_id": "hu-debrecen",
+   "period_start": 1930,
+   "period_end": 1930,
+   "context_type": "demography",
+   "attribute": "religion_1930",
+   "title": "Реформатский город",
+   "title_en": "A Reformed city",
+   "description": "По переписи 1930 года две трети жителей Дебрецена были реформатами, каждый пятый римским католиком. 10 044 человека, восемь с половиной процентов, были иудеями. Считали всех жителей города с хуторами.",
+   "description_en": "In the 1930 census two thirds of the people of Debrecen were Reformed and one in five Roman Catholic. 10,044 people, eight and a half per cent, were Jewish by religion. The count covers the borough with its farms.",
+   "statistics": [
+    {
+     "indicator": "реформаты",
+     "value": 77281,
+     "unit": "человек из 117275",
+     "year": 1930,
+     "area_id": "hu-debrecen",
+     "population": "все жители города с хуторами",
+     "method_note": "перепись",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "римские католики",
+     "value": 23360,
+     "unit": "человек из 117275",
+     "year": 1930,
+     "area_id": "hu-debrecen",
+     "population": "все жители города с хуторами",
+     "method_note": "перепись",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "иудеи",
+     "value": 10044,
+     "unit": "человек из 117275",
+     "year": 1930,
+     "area_id": "hu-debrecen",
+     "population": "все жители города с хуторами",
+     "method_note": "перепись, по вероисповеданию",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00019/pdf/EPA05299_magyar_statisztikai_evkonyv_1931.pdf#page=31",
+     "title": "A népesség vallása törvényhatóságonkint 1930-ban — Magyar statisztikai évkönyv, 1931",
+     "record_identifier": "EPA 05299/00019 (1931)",
+     "document_date": "1931",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "строка «Debrecen tjv.»",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 31 PDF-файла, прочитано по изображению"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-deb-1931-births",
+   "country_code": "HU",
+   "location_id": "hu-debrecen",
+   "period_start": 1931,
+   "period_end": 1931,
+   "context_type": "fertility_childlessness",
+   "attribute": "births_1931",
+   "title": "Каждый шестой не доживал до года",
+   "title_en": "One in six did not reach the age of one",
+   "description": "В 1931 году в Дебрецене родилось 2970 детей, 25 на тысячу жителей. Из ста новорождённых около восемнадцати были вне брака, семнадцать умирали до года. В целом по стране в тот год до года не доживали шестнадцать из ста.",
+   "description_en": "In 1931 2,970 children were born in Debrecen, 25 for every thousand inhabitants. Of every hundred babies about eighteen were born outside marriage and seventeen died before the age of one. In the country as a whole it was sixteen that year.",
+   "statistics": [
+    {
+     "indicator": "живорождения",
+     "value": 2970,
+     "unit": "детей",
+     "year": 1931,
+     "area_id": "hu-debrecen",
+     "population": "родившиеся в городе с хуторами",
+     "method_note": "учёт актов гражданского состояния",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "умерли до года",
+     "value": 17.1,
+     "unit": "на 100 живорождённых",
+     "year": 1931,
+     "area_id": "hu-debrecen",
+     "population": "родившиеся в городе с хуторами",
+     "method_note": "смерти до года на сто живорождений того же года",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00019/pdf/EPA05299_magyar_statisztikai_evkonyv_1931.pdf#page=36",
+     "title": "A népesedési mozgalom főeredményei törvényhatóságonkint 1929-től 1931-ig — Magyar statisztikai évkönyv, 1931",
+     "record_identifier": "EPA 05299/00019 (1931)",
+     "document_date": "1931",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "строка «Debrecen tjv.» и итог по стране",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 36 PDF-файла, прочитано по изображению"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-deb-1931-labour-exchange",
+   "country_code": "HU",
+   "location_id": "hu-debrecen",
+   "period_start": 1931,
+   "period_end": 1931,
+   "context_type": "women_employment",
+   "attribute": "labour_exchange_1931",
+   "title": "Женщины на бирже труда",
+   "title_en": "Women at the labour exchange",
+   "description": "В 1931 году на городской бирже труда в Дебрецене работу искали 6261 женщина и 13 492 мужчины. Хозяева за год попросили прислать 6032 работницы, и всего биржа устроила больше восемнадцати тысяч человек. Таблица говорит только о тех, кто пошёл на биржу.",
+   "description_en": "In 1931 6,261 women and 13,492 men came to the public labour exchange in Debrecen for work. Employers asked for 6,032 women in the year, and the exchange placed over eighteen thousand people in all. The table covers only those who went to the exchange.",
+   "statistics": [
+    {
+     "indicator": "обращения женщин за работой",
+     "value": 6261,
+     "unit": "обращений",
+     "year": 1931,
+     "area_id": "hu-debrecen",
+     "population": "обратившиеся на городскую биржу труда",
+     "method_note": "учёт биржи за год",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "спрос на работниц",
+     "value": 6032,
+     "unit": "мест",
+     "year": 1931,
+     "area_id": "hu-debrecen",
+     "population": "заявки работодателей на бирже",
+     "method_note": "учёт биржи за год",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "устроены на работу",
+     "value": 18076,
+     "unit": "человек",
+     "year": 1931,
+     "area_id": "hu-debrecen",
+     "population": "мужчины, женщины и ученики, устроенные биржей",
+     "method_note": "учёт биржи за год",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00019/pdf/EPA05299_magyar_statisztikai_evkonyv_1931.pdf#page=61",
+     "title": "A vidéki hatósági munkaközvetítők részletesen 1929-től 1931-ig — Magyar statisztikai évkönyv, 1931",
+     "record_identifier": "EPA 05299/00019 (1931)",
+     "document_date": "1931",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "строка «Debrecen»: спрос, обращения, устроенные",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 61 PDF-файла, прочитано по изображению"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-deb-1931-1942-radio",
+   "country_code": "HU",
+   "location_id": "hu-debrecen",
+   "period_start": 1931,
+   "period_end": 1942,
+   "context_type": "communication",
+   "attribute": "radio_licences",
+   "title": "Приёмник на двадцать и на десять человек",
+   "title_en": "One radio for twenty people, then for ten",
+   "description": "В конце 1931 года в Дебрецене было 5545 радиоабонентов, в 1942 году 12 783, примерно один на десять жителей. Цифра показывает разрешения на приёмник, поэтому слушателей было больше.",
+   "description_en": "At the end of 1931 Debrecen had 5,545 licensed radio owners and in 1942 12,783, about one for every ten inhabitants. The figure counts licences, so there were more listeners than that.",
+   "statistics": [
+    {
+     "indicator": "радиоабоненты",
+     "value": 5545,
+     "unit": "разрешений",
+     "year": 1931,
+     "area_id": "hu-debrecen",
+     "population": "владельцы приёмников с разрешением",
+     "method_note": "на конец года",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "радиоабоненты",
+     "value": 12783,
+     "unit": "разрешений",
+     "year": 1942,
+     "area_id": "hu-debrecen",
+     "population": "владельцы приёмников с разрешением",
+     "method_note": "на конец года",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00019/pdf/EPA05299_magyar_statisztikai_evkonyv_1931.pdf#page=210",
+     "title": "A rádiószolgálat 1929-től 1931-ig — Magyar statisztikai évkönyv, 1931",
+     "record_identifier": "EPA 05299/00019 (1931)",
+     "document_date": "1931",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "строка «Debrecen»",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 210 PDF-файла, прочитано по изображению"
+    },
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00028/pdf/EPA05299_magyar_statisztikai_evkonyv_1942.pdf#page=152",
+     "title": "Rádiószolgálat 1940-től 1942-ig — Magyar statisztikai évkönyv, 1942",
+     "record_identifier": "EPA 05299/00028 (1942)",
+     "document_date": "1942",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "строка «Debrecen»",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 152 PDF-файла, прочитано по изображению"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-deb-1930-women-students",
+   "country_code": "HU",
+   "location_id": "hu-debrecen",
+   "period_start": 1930,
+   "period_end": 1931,
+   "context_type": "education",
+   "attribute": "women_students_1930",
+   "title": "Одна студентка на десятерых",
+   "title_en": "One woman student in ten",
+   "description": "В первом семестре 1930/31 учебного года в Дебреценском университете учились 147 женщин и 1341 мужчина. Во втором семестре 351 студент жил в общежитии, 270 снимали комнату.",
+   "description_en": "In the first term of 1930/31 there were 147 women and 1,341 men at the University of Debrecen. In the second term 351 students lived in hostels and 270 rented a room.",
+   "statistics": [
+    {
+     "indicator": "студентки",
+     "value": 147,
+     "unit": "человек",
+     "year": 1930,
+     "area_id": "hu-debrecen",
+     "population": "студенты Дебреценского университета",
+     "method_note": "первый семестр 1930/31 года",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "живут в общежитии",
+     "value": 351,
+     "unit": "человек",
+     "year": 1931,
+     "area_id": "hu-debrecen",
+     "population": "студенты Дебреценского университета",
+     "method_note": "второй семестр 1930/31 года",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00019/pdf/EPA05299_magyar_statisztikai_evkonyv_1931.pdf#page=299",
+     "title": "A hallgatók neme, honossága és lakásviszonya 1930/931-ben — Magyar statisztikai évkönyv, 1931",
+     "record_identifier": "EPA 05299/00019 (1931)",
+     "document_date": "1931",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "строка «Debrecen»: пол студентов и жильё",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 299 PDF-файла, прочитано по изображению"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-deb-1942-new-flats",
+   "country_code": "HU",
+   "location_id": "hu-debrecen",
+   "period_start": 1942,
+   "period_end": 1942,
+   "context_type": "housing",
+   "attribute": "new_flats_1942",
+   "title": "Новые дома без ванных",
+   "title_en": "New houses without bathrooms",
+   "description": "В 1942 году в Дебрецене построили 292 квартиры, почти все новые дома были одноэтажными. Ванная была только в пятидесяти одной из них. Почти четыре из пяти прибавившихся квартир были однокомнатными.",
+   "description_en": "In 1942 292 flats were built in Debrecen, and almost all the new houses had a ground floor only. Only fifty-one had a bathroom. Almost four in five of the flats added were one-room dwellings.",
+   "statistics": [
+    {
+     "indicator": "новые квартиры",
+     "value": 292,
+     "unit": "квартир",
+     "year": 1942,
+     "area_id": "hu-debrecen",
+     "population": "квартиры, построенные в городе за год",
+     "method_note": "учёт строительства",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "из них с ванной",
+     "value": 51,
+     "unit": "ванных комнат",
+     "year": 1942,
+     "area_id": "hu-debrecen",
+     "population": "квартиры, построенные в городе за год",
+     "method_note": "учёт строительства",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00028/pdf/EPA05299_magyar_statisztikai_evkonyv_1942.pdf#page=103",
+     "title": "A lakóházépítkezés törvényhatóságonkint 1940-től 1942-ig — Magyar statisztikai évkönyv, 1942",
+     "record_identifier": "EPA 05299/00028 (1942)",
+     "document_date": "1942",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "строка «Debrecen»",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 103 PDF-файла, прочитано по изображению"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-deb-1951-lard",
+   "country_code": "HU",
+   "location_id": "hu-debrecen",
+   "period_start": 1951,
+   "period_end": 1951,
+   "context_type": "food",
+   "attribute": "free_market_prices_1951",
+   "title": "Сало по сто форинтов",
+   "title_en": "Bacon at a hundred forints",
+   "description": "Пока в 1951 году действовали карточки, на дебреценском рынке за килограмм сала просили 80–100 форинтов. Когда карточки в декабре отменили, жир появился в магазинах по 36 форинтов. Цены названы в словах заводских рабочих, которые напечатала партийная газета.",
+   "description_en": "While rationing was in force in 1951, a kilo of bacon fat cost 80–100 forints at the Debrecen market. When ration cards were abolished in December, lard appeared in the shops at 36 forints. The figures come from factory workers’ statements printed in the party paper.",
+   "statistics": [
+    {
+     "indicator": "рыночная цена сала",
+     "value": 80,
+     "unit": "форинтов за кг",
+     "year": 1951,
+     "area_id": "hu-debrecen",
+     "population": "покупатели на дебреценском рынке",
+     "method_note": "нижняя граница по словам рабочих в газете",
+     "source_id": "hu_epa_neplap_debrecen_1949"
+    },
+    {
+     "indicator": "цена жира в магазине",
+     "value": 36,
+     "unit": "форинтов за кг",
+     "year": 1951,
+     "area_id": "hu-debrecen",
+     "population": "покупатели после отмены карточек",
+     "method_note": "по словам рабочего в газете",
+     "source_id": "hu_epa_neplap_debrecen_1949"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_neplap_debrecen_1949"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_neplap_debrecen_1949",
+     "repository": "Országos Széchényi Könyvtár, Elektronikus Periodika Archívum",
+     "url": "https://epa.oszk.hu/05500/05503/00635/pdf/EPA05503_neplap_1951_282.pdf#page=1",
+     "title": "Néplap (Debrecen), 1951-12-04",
+     "record_identifier": "EPA05503_neplap_1951_282 / EPA 05500/05503/00635",
+     "document_date": "1951-12-04",
+     "language": "hu",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "слова рабочих Дебрецена о ценах сала и жира до и после отмены карточек",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан номера с текстовым слоем; прочитан без входа и обхода ограничений.",
+     "locator": "с. 1 PDF-файла"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "medium",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-deb-1969-tram-passes",
+   "country_code": "HU",
+   "location_id": "hu-debrecen",
+   "period_start": 1969,
+   "period_end": 1970,
+   "context_type": "transport",
+   "attribute": "monthly_passes_1969",
+   "title": "Месячный билет",
+   "title_en": "The monthly pass",
+   "description": "К концу 1969 года почти пятьдесят тысяч человек каждый месяц покупали в Дебрецене месячный билет на трамвай. На неудобства с покупкой жаловались в письмах, поэтому с 1970 года билеты стали продавать у вокзала, для тех, кто ездит из сёл, в университете и на заводах.",
+   "description_en": "By the end of 1969 almost fifty thousand people bought a monthly tram pass in Debrecen. There were letters of complaint about how hard it was to get one, so from 1970 they were also sold outside the station, for those who came in from the villages, at the university and in factories.",
+   "statistics": [
+    {
+     "indicator": "месячные билеты",
+     "value": 50000,
+     "unit": "билетов в месяц",
+     "year": 1969,
+     "area_id": "hu-debrecen",
+     "population": "пассажиры дебреценского трамвая",
+     "method_note": "округлённое число транспортной компании, «почти пятьдесят тысяч»",
+     "source_id": "hu_epa_hajdu_bihari_naplo"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_hajdu_bihari_naplo"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_hajdu_bihari_naplo",
+     "repository": "Országos Széchényi Könyvtár, Elektronikus Periodika Archívum",
+     "url": "https://epa.oszk.hu/05500/05561/04050/pdf/EPA05561_hajdu_bihari_naplo_1969_302.pdf#page=1",
+     "title": "Hajdú-Bihari Napló, 1969-12-31",
+     "record_identifier": "EPA05561_hajdu_bihari_naplo_1969_302 / EPA 05500/05561/04050",
+     "document_date": "1969-12-31",
+     "language": "hu",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "почти 50 тысяч месячных билетов, новые места продажи с 1970 года",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан номера с текстовым слоем; прочитан без входа и обхода ограничений.",
+     "locator": "с. 1 PDF-файла"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-deb-1974-minigarzon",
+   "country_code": "HU",
+   "location_id": "hu-debrecen",
+   "period_start": 1974,
+   "period_end": 1975,
+   "context_type": "housing",
+   "attribute": "minigarzon_1974",
+   "title": "Комната с лифтом",
+   "title_en": "A room with a lift",
+   "description": "В последние дни 1974 года в дебреценском Венкерте сдали дом на 160 крошечных однокомнатных квартир, с современными лифтами. Въезжать начинали в январе. Запись говорит о новосёлах одного дома.",
+   "description_en": "In the last days of 1974 a block of 160 tiny one-room flats with modern lifts was handed over in Vénkert, Debrecen. People were to move in from January. This describes the new tenants of one building.",
+   "statistics": [
+    {
+     "indicator": "квартиры в новом доме",
+     "value": 160,
+     "unit": "квартир",
+     "year": 1974,
+     "area_id": "hu-debrecen",
+     "population": "новосёлы одного дома в Венкерте",
+     "method_note": "сообщение о сдаче дома",
+     "source_id": "hu_epa_hajdu_bihari_naplo"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_hajdu_bihari_naplo"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_hajdu_bihari_naplo",
+     "repository": "Országos Széchényi Könyvtár, Elektronikus Periodika Archívum",
+     "url": "https://epa.oszk.hu/05500/05561/05577/pdf/EPA05561_hajdu_bihari_naplo_1974_304.pdf#page=1",
+     "title": "Hajdú-Bihari Napló, 1974-12-31",
+     "record_identifier": "EPA05561_hajdu_bihari_naplo_1974_304 / EPA 05500/05561/05577",
+     "document_date": "1974-12-31",
+     "language": "hu",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "сдача дома на 160 малых квартир в Венкерте",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан номера с текстовым слоем; прочитан без входа и обхода ограничений.",
+     "locator": "с. 1 PDF-файла"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-deb-1976-buses",
+   "country_code": "HU",
+   "location_id": "hu-debrecen",
+   "period_start": 1976,
+   "period_end": 1976,
+   "context_type": "transport",
+   "attribute": "city_buses_1976",
+   "title": "Сто семь автобусов",
+   "title_en": "A hundred and seven buses",
+   "description": "В 1976 году по Дебрецену одновременно ходили 107 автобусов, и транспортное предприятие говорило, что управлять ими из одного места уже почти невозможно. За год купили 71 новый автобус на область и город.",
+   "description_en": "In 1976 107 buses were running in Debrecen at once, and the transport company said it was almost impossible to direct them from one place any more. Seventy-one new buses had been bought that year for the county and the city.",
+   "statistics": [
+    {
+     "indicator": "автобусы на городских линиях",
+     "value": 107,
+     "unit": "автобусов",
+     "year": 1976,
+     "area_id": "hu-debrecen",
+     "population": "городские линии Дебрецена",
+     "method_note": "слова директора предприятия",
+     "source_id": "hu_epa_hajdu_bihari_naplo"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_hajdu_bihari_naplo"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_hajdu_bihari_naplo",
+     "repository": "Országos Széchényi Könyvtár, Elektronikus Periodika Archívum",
+     "url": "https://epa.oszk.hu/05500/05561/06191/pdf/EPA05561_hajdu_bihari_naplo_1976_309.pdf#page=1",
+     "title": "Hajdú-Bihari Napló, 1976-12-31",
+     "record_identifier": "EPA05561_hajdu_bihari_naplo_1976_309 / EPA 05500/05561/06191",
+     "document_date": "1976-12-31",
+     "language": "hu",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "число автобусов на линиях города, новые автобусы",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан номера с текстовым слоем; прочитан без входа и обхода ограничений.",
+     "locator": "с. 1 PDF-файла"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-deb-1982-hairdressers",
+   "country_code": "HU",
+   "location_id": "hu-debrecen",
+   "period_start": 1982,
+   "period_end": 1982,
+   "context_type": "work",
+   "attribute": "five_day_week_hairdressers",
+   "title": "Парикмахерская до девяти вечера",
+   "title_en": "The hairdresser’s open till nine",
+   "description": "С 1 января 1982 года дебреценский кооператив парикмахеров перешёл на пятидневную неделю. По вторникам большинство салонов открывалось только в полдень, зато во вторник и среду работали до девяти вечера, а в субботу до трёх. Запись касается работниц и клиентов одного кооператива.",
+   "description_en": "From 1 January 1982 the Debrecen hairdressers’ cooperative went over to a five-day week. On Tuesdays most salons opened only at noon, but on Tuesdays and Wednesdays they worked until nine in the evening, and on Saturdays until three. This concerns the staff and customers of one cooperative.",
+   "statistics": [],
+   "source_ids": [
+    "hu_epa_hajdu_bihari_naplo"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_hajdu_bihari_naplo",
+     "repository": "Országos Széchényi Könyvtár, Elektronikus Periodika Archívum",
+     "url": "https://epa.oszk.hu/05500/05561/07720/pdf/EPA05561_hajdu_bihari_naplo_1981_305.pdf#page=15",
+     "title": "Hajdú-Bihari Napló, 1981-12-31",
+     "record_identifier": "EPA05561_hajdu_bihari_naplo_1981_305 / EPA 05500/05561/07720",
+     "document_date": "1981-12-31",
+     "language": "hu",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "объявление кооператива: пятидневная неделя и часы работы",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан номера с текстовым слоем; прочитан без входа и обхода ограничений.",
+     "locator": "с. 15 PDF-файла"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-deb-2011-water",
+   "country_code": "HU",
+   "location_id": "hu-debrecen",
+   "period_start": 2011,
+   "period_end": 2011,
+   "context_type": "housing",
+   "attribute": "utilities_2011",
+   "title": "Вода и канализация",
+   "title_en": "Water and drains",
+   "description": "По переписи 2011 года из 94 708 жилищ Дебрецена водопровод был почти везде, а к городской канализации подключили девять из десяти. Почти у восьми тысяч жилищ был собственный сток.",
+   "description_en": "In the 2011 census almost all of Debrecen’s 94,708 dwellings had piped water and nine in ten were connected to the public sewer. Almost eight thousand had drains of their own.",
+   "statistics": [
+    {
+     "indicator": "жилища с городской канализацией",
+     "value": 85834,
+     "unit": "жилищ из 94708",
+     "year": 2011,
+     "area_id": "hu-debrecen",
+     "population": "жилища и заселённые дачи города",
+     "method_note": "перепись",
+     "source_id": "hu_ksh_census_2011"
+    },
+    {
+     "indicator": "жилища с сетевым водопроводом",
+     "value": 90635,
+     "unit": "жилищ из 94708",
+     "year": 2011,
+     "area_id": "hu-debrecen",
+     "population": "жилища и заселённые дачи города",
+     "method_note": "перепись",
+     "source_id": "hu_ksh_census_2011"
+    }
+   ],
+   "source_ids": [
+    "hu_ksh_census_2011"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_ksh_census_2011",
+     "repository": "Központi Statisztikai Hivatal",
+     "url": "https://www.ksh.hu/nepszamlalas/docs/tablak/teruleti/09/09_4_3_4_1.xls",
+     "title": "A lakások és lakott üdülők felszereltség szerint, 2011 — Népszámlálás 2011",
+     "record_identifier": "KSH népszámlálás 2011, 09_4_3_4_1",
+     "document_date": "2013",
+     "language": "hu",
+     "evidence_type": "census",
+     "supports": "строка «Debrecen»: водопровод и канализация",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый файл XLS; прочитан без входа и обхода ограничений.",
+     "locator": "таблица 4.3.4.1, строка места"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-deb-2011-alone",
+   "country_code": "HU",
+   "location_id": "hu-debrecen",
+   "period_start": 2011,
+   "period_end": 2011,
+   "context_type": "family_marriage",
+   "attribute": "one_person_households_2011",
+   "title": "Одни в квартире",
+   "title_en": "Alone in the flat",
+   "description": "В 2011 году в Дебрецене больше трети хозяйств, 32 592 из 90 283, состояли из одного человека. Перепись не различает здесь студентов, вдов и тех, кто живёт один по выбору.",
+   "description_en": "In 2011 over a third of households in Debrecen, 32,592 out of 90,283, consisted of one person. The census does not separate students, widows and those living alone by choice.",
+   "statistics": [
+    {
+     "indicator": "хозяйства из одного человека",
+     "value": 32592,
+     "unit": "хозяйств из 90283",
+     "year": 2011,
+     "area_id": "hu-debrecen",
+     "population": "все хозяйства города",
+     "method_note": "перепись",
+     "source_id": "hu_ksh_census_2011"
+    }
+   ],
+   "source_ids": [
+    "hu_ksh_census_2011"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_ksh_census_2011",
+     "repository": "Központi Statisztikai Hivatal",
+     "url": "https://www.ksh.hu/nepszamlalas/docs/tablak/teruleti/09/09_4_2_1_2.xls",
+     "title": "A háztartások száma háztartás-összetétel szerint, 2011 — Népszámlálás 2011",
+     "record_identifier": "KSH népszámlálás 2011, 09_4_2_1_2",
+     "document_date": "2013",
+     "language": "hu",
+     "evidence_type": "census",
+     "supports": "строка «Debrecen»: одиночные хозяйства и все хозяйства",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый файл XLS; прочитан без входа и обхода ограничений.",
+     "locator": "таблица 4.2.1.2, строка места"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-deb-2011-children",
+   "country_code": "HU",
+   "location_id": "hu-debrecen",
+   "period_start": 2011,
+   "period_end": 2011,
+   "context_type": "fertility_childlessness",
+   "attribute": "women_by_children_2011",
+   "title": "Сколько детей",
+   "title_en": "How many children",
+   "description": "В 2011 году у каждой третьей жительницы Дебрецена старше пятнадцати лет детей не было, у каждой третьей было двое. В первую треть входят и школьницы, поэтому по этому числу нельзя судить о женщинах старшего возраста.",
+   "description_en": "In 2011 one woman in three over fifteen in Debrecen had no children, and one in three had two. The first third includes schoolgirls, so the figure says nothing about older women.",
+   "statistics": [
+    {
+     "indicator": "женщины без живорождённых детей",
+     "value": 32905,
+     "unit": "человек из 99193",
+     "year": 2011,
+     "area_id": "hu-debrecen",
+     "population": "женщины 15 лет и старше, все возрасты вместе",
+     "method_note": "перепись",
+     "source_id": "hu_ksh_census_2011"
+    },
+    {
+     "indicator": "женщины с двумя детьми",
+     "value": 33302,
+     "unit": "человек из 99193",
+     "year": 2011,
+     "area_id": "hu-debrecen",
+     "population": "женщины 15 лет и старше, все возрасты вместе",
+     "method_note": "перепись",
+     "source_id": "hu_ksh_census_2011"
+    }
+   ],
+   "source_ids": [
+    "hu_ksh_census_2011"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_ksh_census_2011",
+     "repository": "Központi Statisztikai Hivatal",
+     "url": "https://www.ksh.hu/nepszamlalas/docs/tablak/teruleti/09/09_4_1_3_2.xls",
+     "title": "A 15 éves és idősebb nők az élve született gyermekek száma szerint, 2011 — Népszámlálás 2011",
+     "record_identifier": "KSH népszámlálás 2011, 09_4_1_3_2",
+     "document_date": "2013",
+     "language": "hu",
+     "evidence_type": "census",
+     "supports": "строка «Debrecen»",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый файл XLS; прочитан без входа и обхода ограничений.",
+     "locator": "таблица 4.1.3.2, строка места"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  }
+ ]
+}

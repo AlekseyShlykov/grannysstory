@@ -12,7 +12,7 @@ import { seededRandom } from "./random";
 import { earlyBeatForState, threadAffinity } from "./earlyLifeThread";
 import { lifeProfile, lifeResidences } from "./world/biographyLink";
 import { eventEndYear, isLocalLevel, relevantEvents } from "./world/events";
-import { getLocation, resolveLocationId } from "./world/geography";
+import { getLocation, isoDay, resolveLocationId, sharesBundledHistory } from "./world/geography";
 import { milestoneByEventId, milestoneById } from "./history/milestones";
 import { climateLine } from "./climate";
 
@@ -106,7 +106,10 @@ function drawnFragment(state: GameSessionState, point: LifeTimelinePoint): LifeC
   // The branch themes and the selected childhood thread bias later memories toward a recognisable life,
   // while the seeded shuffle still preserves variation among equally compatible fragments.
   shuffled.sort((first, second) => threadAffinity(second, state) - threadAffinity(first, state));
-  return shuffled[Math.max(phaseIndex, 0) % shuffled.length]!;
+  const drawn = shuffled[Math.max(phaseIndex, 0) % shuffled.length]!;
+  const possible = (fragment: LifeCourseFragment) => (fragment.fromYear ?? 0) <= point.year;
+  // A memory of 2020 cannot come up earlier: take the next one that no other point of this phase uses.
+  return possible(drawn) ? drawn : shuffled.slice(phasePoints.length).find(possible) ?? shuffled.find(possible)!;
 }
 
 export function questionsForPoint(state: GameSessionState, point: LifeTimelinePoint): { id: ReflectionAngle; text: string }[] {
@@ -139,9 +142,11 @@ function overlaps(startYear: number, endYear: number, point: LifeTimelinePoint):
   return startYear <= point.endYear && endYear >= point.year;
 }
 
-function legacyNationalCandidates(): BackgroundCandidate[] {
+function legacyNationalCandidates(state: GameSessionState): BackgroundCandidate[] {
   const present = new Set(nationalEvents.map((event) => event.id));
   return nationalEvents.filter((event) => {
+    const year = Number(event.startDate.slice(0, 4));
+    if (!sharesBundledHistory(worldData(), residenceAt(state, Math.max(year, state.selection.birthYear)), isoDay(year))) return false;
     const milestone = milestoneByEventId.get(event.id);
     return !milestone || milestone.eventIds.find((id) => present.has(id)) === event.id;
   }).map((event) => {
@@ -284,7 +289,7 @@ export function timelineBackgrounds(state: GameSessionState): Map<number, Timeli
         scope: event.peopleIds.includes("grandmother") ? "personal" as const : "local" as const
       } satisfies TimelineBackground
     }));
-  const pool = worldCandidates(state) ?? legacyNationalCandidates();
+  const pool = worldCandidates(state) ?? legacyNationalCandidates(state);
   const candidates = [...existing, ...pool]
     .filter((candidate) => candidate.speakable)
     .sort((a, b) => a.startYear - b.startYear || a.key.localeCompare(b.key));

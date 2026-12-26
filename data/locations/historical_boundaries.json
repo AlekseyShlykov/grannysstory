@@ -3105,6 +3105,128 @@
       "valid_from": null,
       "valid_to": null
     },
+    "hu": {
+      "parents": [
+        {
+          "id": "state-at-hu",
+          "from": null,
+          "to": "1918-11-01"
+        },
+        {
+          "id": "world",
+          "from": "1918-11-02",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "hu-hajdu-bihar": {
+      "parents": [
+        {
+          "id": "hu",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "hu-csongrad": {
+      "parents": [
+        {
+          "id": "hu",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "hu-budapest": {
+      "parents": [
+        {
+          "id": "hu",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [
+        {
+          "by_ru": "Румыния",
+          "by_en": "Romania",
+          "from": "1919-08",
+          "to": "1919-11-14",
+          "source_id": "hu_mek_bandholtz"
+        },
+        {
+          "by_ru": "Германия",
+          "by_en": "Germany",
+          "from": "1944-03-19",
+          "to": "1945-02-13",
+          "source_id": "hu_epa_debreczeni_ujsag"
+        }
+      ],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "hu-debrecen": {
+      "parents": [
+        {
+          "id": "hu-hajdu-bihar",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [
+        {
+          "by_ru": "Румыния (военное управление)",
+          "by_en": "Romania (military administration)",
+          "from": "1919-05",
+          "to": "1920-03-11",
+          "source_id": "hu_epa_debreczeni_ujsag"
+        },
+        {
+          "by_ru": "Германия",
+          "by_en": "Germany",
+          "from": "1944-03-19",
+          "to": "1944-10",
+          "source_id": "hu_epa_hajdu_bihari_naplo"
+        }
+      ],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "hu-szeged": {
+      "parents": [
+        {
+          "id": "hu-csongrad",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [
+        {
+          "by_ru": "Франция (союзные войска)",
+          "by_en": "France (Allied troops)",
+          "from": "1918-12-30",
+          "to": "1920-03-01",
+          "source_id": "hu_dm_delmagyarorszag"
+        },
+        {
+          "by_ru": "Германия",
+          "by_en": "Germany",
+          "from": "1944-03-19",
+          "to": "1944-10-11",
+          "source_id": "hu_dm_delmagyarorszag"
+        }
+      ],
+      "valid_from": null,
+      "valid_to": null
+    },
     "it": {
       "parents": [
         {

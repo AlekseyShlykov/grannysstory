@@ -22,7 +22,7 @@ import { selection } from "./helpers";
 import { loadWholeWorld, packFor } from "./worldHelpers";
 
 /** Published countries of the 12-country expansion. A new country adds one entry here. */
-const RELEASED: { code: string; cities: string[]; sovereigns: [day: string, city: string, state: string][]; neverHeard?: RegExp }[] = [
+const RELEASED: { code: string; cities: string[]; sovereigns: [day: string, city: string, state: string][]; neverHeard?: RegExp; coldWinters?: true }[] = [
   {
     code: "AU",
     cities: ["au-sydney", "au-melbourne", "au-brisbane"],
@@ -34,10 +34,19 @@ const RELEASED: { code: string; cities: string[]; sovereigns: [day: string, city
     sovereigns: [["1900-06-30", "za-johannesburg", "state-za-transvaal"], ["1905-01-01", "za-johannesburg", "gb"], ["1910-05-30", "za-durban", "gb"], ["1910-05-31", "za-cape-town", "za"], ["2000-01-01", "za-durban", "za"]],
     // Rights depended on the recorded category, which the game leaves unsaid: these claims would silently decide it.
     neverHeard: /ходила с пропуском|меня не останавливали|мы голосовали|туземц|кафр|банту/i
+  },
+  {
+    code: "HU",
+    cities: ["hu-budapest", "hu-debrecen", "hu-szeged"],
+    sovereigns: [["1900-06-01", "hu-budapest", "state-at-hu"], ["1918-11-01", "hu-szeged", "state-at-hu"], ["1918-11-02", "hu-debrecen", "hu"], ["1956-11-04", "hu-budapest", "hu"], ["2020-01-01", "hu-szeged", "hu"]],
+    // Nobody "returns home" across the borders of 1920, and the rescue or guilt of 1944 is never hers.
+    neverHeard: /исконн|вернули наши земли|мы прятали|я прятала/i,
+    coldWinters: true
   }
 ];
 const YEARS = [1900, 1908, 1920, 1931, 1940];
-const FOREIGN = /колхоз|комсомол|райком|варежк|метель|печк|Алексеевн|В паспорте|в паспорте записано/;
+const FOREIGN = /колхоз|комсомол|райком|Алексеевн|В паспорте|в паспорте записано/;
+const SNOW = /варежк|метель|печк/;
 
 let world: WorldData;
 beforeAll(() => { world = loadWholeWorld(); });
@@ -50,7 +59,7 @@ function play(state: GameSessionState, outcome: "pathA" | "pathB"): GameSessionS
   return state;
 }
 
-describe.each(RELEASED)("release of $code", ({ code, cities, sovereigns, neverHeard }) => {
+describe.each(RELEASED)("release of $code", ({ code, cities, sovereigns, neverHeard, coldWinters }) => {
   it("offers every city in the menu with verified geography and at least 55% primary documents", () => {
     for (const city of cities) {
       expect(worldManifest.coverage[city]?.readiness, city).toBe("supported");
@@ -90,6 +99,7 @@ describe.each(RELEASED)("release of $code", ({ code, cities, sovereigns, neverHe
       const lines = ended.dialogue.transcript.map((row) => row.text);
       const spoken = lines.join("\n");
       expect(spoken, label).not.toMatch(FOREIGN);
+      if (!coldWinters) expect(spoken, label).not.toMatch(SNOW);
       if (neverHeard) expect(spoken, label).not.toMatch(neverHeard);
       const untranslated = lines.map((line) => translateText(line, "en")).filter((line) => /[А-Яа-яЁё]/.test(line));
       expect(untranslated, label).toEqual([]);
@@ -160,7 +170,7 @@ describe("one life stays consistent across its turning points", () => {
 
   it("retires her from the work she chose, and keeps her mother in the town where she left her", () => {
     let workshop = 0;
-    for (const city of ["au-melbourne", "za-johannesburg", "tver"]) for (let seed = 0; seed < 40; seed += 1) {
+    for (const city of ["au-melbourne", "za-johannesburg", "hu-debrecen", "tver"]) for (let seed = 0; seed < 40; seed += 1) {
       const label = `${city}/${seed}`;
       const outcome = seed % 2 ? "pathA" : "pathB";
       const ended = play(generateSession(selection(city, 1900 + (seed * 7) % 41, `work-${seed}`), packFor(city)), outcome);

@@ -7,7 +7,7 @@ import type { WorldData } from "../../data/worldTypes";
 import { worldData } from "../../data/worldStore";
 import { lifeProfile, lifeResidences } from "../world/biographyLink";
 import { eventEndYear, relevantEvents } from "../world/events";
-import { ancestorsAt, isoDay, occupationAt, resolveLocationId } from "../world/geography";
+import { ancestorsAt, isoDay, occupationAt, resolveLocationId, sharesBundledHistory } from "../world/geography";
 
 /**
  * An essential national milestone placed against one life. Four separate statements, never merged:
@@ -50,7 +50,7 @@ export function occupiedAfter(world: WorldData, placeId: string, start: string):
  * Milestones overlapping her life and her geography. With world packs, geography is the administrative chain
  * of each residence on the date (so a Warsaw resident of 1914 inherits the Russian Empire, a Gdańsk resident of
  * 1930 the Free City, and an emigrant changes country at the move). Without packs only the bundled v0.4
- * national layer (Russia) is available.
+ * national layer (Russia) is available, and only for the years she lived in that state.
  */
 export function lifeMilestones(state: GameSessionState, definitions: MilestoneDefinition[] = milestones, world: WorldData = worldData()): LifeMilestone[] {
   const toldIds = new Set(state.biography.lifeEvents.filter((event) => event.known).map((event) => event.id.replace(/^context:(national:|world:)?/, "")));
@@ -94,6 +94,8 @@ export function lifeMilestones(state: GameSessionState, definitions: MilestoneDe
     if (!definition.includeLegalMilestone && !isNarrativeHistoricalEvent(event.title)) continue;
     const year = Number(event.startDate.slice(0, 4));
     if (year < birth || year > last) continue;
+    const placeId = state.biography.residenceHistory.find((period) => year >= period.fromYear && year <= period.toYear)?.placeId ?? state.biography.residenceHistory[0]!.placeId;
+    if (!sharesBundledHistory(world, placeId, isoDay(year))) continue;
     result.push({
       definition,
       eventId: event.id,
@@ -105,7 +107,7 @@ export function lifeMilestones(state: GameSessionState, definitions: MilestoneDe
       sourceIds: [event.sourceId],
       sensitive: false,
       category: "political_change",
-      placeId: state.biography.residenceHistory.find((period) => year >= period.fromYear && year <= period.toYear)?.placeId ?? state.biography.residenceHistory[0]!.placeId,
+      placeId,
       placeOccupied: false,
       told: toldIds.has(event.id)
     });

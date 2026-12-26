@@ -16,7 +16,8 @@ import { relevantEvents, type ResidencePeriod } from "../src/engine/world/events
 import { ancestorsAt, sovereignAt, worldNameAt } from "../src/engine/world/geography";
 import { checkMove, plausibleDestinations, residenceIssues } from "../src/engine/world/migration";
 import { selection } from "./helpers";
-import { loadWholeWorld } from "./worldHelpers";
+import { lifeMilestones } from "../src/engine/history/milestones";
+import { loadWholeWorld, packFor } from "./worldHelpers";
 
 let world: WorldData;
 beforeAll(() => {
@@ -328,6 +329,17 @@ describe("offline data and fallbacks", () => {
     expect(backgrounds.every((background) => !background.id.startsWith("context:world:"))).toBe(true);
     world = loadWholeWorld();
     expect(worldData().packs.size).toBeGreaterThan(0);
+  });
+
+  it("never tells Soviet history to a life elsewhere when its packs could not be loaded", () => {
+    clearWorldPacks();
+    for (const city of ["hu-budapest", "au-sydney", "fr-lyon"]) {
+      const state = generateSession(selection(city, 1903, "offline"), packFor(city));
+      const later = [...timelineBackgrounds(state).values()].filter((background) => background.scope !== "personal" && background.year > 1918);
+      expect(later.map((background) => background.title), city).toEqual([]);
+      expect(lifeMilestones(state).filter((milestone) => milestone.year > 1918).map((milestone) => milestone.title), city).toEqual([]);
+    }
+    world = loadWholeWorld();
   });
 
   it("publishes only verified, sourced records whose scope matches their geography", () => {

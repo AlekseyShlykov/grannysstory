@@ -6242,6 +6242,302 @@
       "abolished": []
     },
     {
+      "id": "hu",
+      "type": "state",
+      "level": "national",
+      "country": "HU",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Королевство Венгрия",
+          "locative": "в Королевстве Венгрия",
+          "from": null,
+          "to": "1918-11-15"
+        },
+        {
+          "name": "Венгерская Народная Республика",
+          "locative": "в Венгерской Народной Республике",
+          "from": "1918-11-16",
+          "to": "1919-03-20"
+        },
+        {
+          "name": "Венгерская Советская Республика",
+          "locative": "в Венгерской Советской Республике",
+          "from": "1919-03-21",
+          "to": "1919-08-01"
+        },
+        {
+          "name": "Венгрия",
+          "locative": "в Венгрии",
+          "from": "1919-08-02",
+          "to": "1920-02-29"
+        },
+        {
+          "name": "Королевство Венгрия",
+          "locative": "в Королевстве Венгрия",
+          "from": "1920-03-01",
+          "to": "1946-01-31"
+        },
+        {
+          "name": "Венгерская Республика",
+          "locative": "в Венгерской Республике",
+          "from": "1946-02-01",
+          "to": "1949-08-19"
+        },
+        {
+          "name": "Венгерская Народная Республика",
+          "locative": "в Венгерской Народной Республике",
+          "from": "1949-08-20",
+          "to": "1989-10-22"
+        },
+        {
+          "name": "Венгерская Республика",
+          "locative": "в Венгерской Республике",
+          "from": "1989-10-23",
+          "to": "2011-12-31"
+        },
+        {
+          "name": "Венгрия",
+          "locative": "в Венгрии",
+          "from": "2012-01-01",
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "state-at-hu",
+          "from": null,
+          "to": "1918-11-01"
+        },
+        {
+          "id": "world",
+          "from": "1918-11-02",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "hu-budapest",
+      "type": "city",
+      "level": "municipal",
+      "country": "HU",
+      "settlementClass": "capital",
+      "wikidata": null,
+      "coordinates": {
+        "lat": 47.498,
+        "lon": 19.04
+      },
+      "names": [
+        {
+          "name": "Будапешт",
+          "locative": "в Будапеште",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "hu",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [
+        {
+          "by": "Румыния",
+          "from": "1919-08",
+          "to": "1919-11-14"
+        },
+        {
+          "by": "Германия",
+          "from": "1944-03-19",
+          "to": "1945-02-13"
+        }
+      ],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
+      "id": "hu-csongrad",
+      "type": "county",
+      "level": "district",
+      "country": "HU",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Комитат Чонград",
+          "locative": "в комитате Чонград",
+          "from": null,
+          "to": "1949-12-31"
+        },
+        {
+          "name": "Область Чонград",
+          "locative": "в области Чонград",
+          "from": "1950-01-01",
+          "to": "2020-06-03"
+        },
+        {
+          "name": "Область Чонград-Чанад",
+          "locative": "в области Чонград-Чанад",
+          "from": "2020-06-04",
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "hu",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "hu-debrecen",
+      "type": "city",
+      "level": "municipal",
+      "country": "HU",
+      "settlementClass": "large_city",
+      "wikidata": null,
+      "coordinates": {
+        "lat": 47.532,
+        "lon": 21.624
+      },
+      "names": [
+        {
+          "name": "Дебрецен",
+          "locative": "в Дебрецене",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "hu-hajdu-bihar",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [
+        {
+          "by": "Румыния (военное управление)",
+          "from": "1919-05",
+          "to": "1920-03-11"
+        },
+        {
+          "by": "Германия",
+          "from": "1944-03-19",
+          "to": "1944-10"
+        }
+      ],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
+      "id": "hu-hajdu-bihar",
+      "type": "county",
+      "level": "district",
+      "country": "HU",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Комитат Хайду",
+          "locative": "в комитате Хайду",
+          "from": null,
+          "to": "1949-12-31"
+        },
+        {
+          "name": "Область Хайду-Бихар",
+          "locative": "в области Хайду-Бихар",
+          "from": "1950-01-01",
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "hu",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "hu-szeged",
+      "type": "city",
+      "level": "municipal",
+      "country": "HU",
+      "settlementClass": "large_city",
+      "wikidata": null,
+      "coordinates": {
+        "lat": 46.253,
+        "lon": 20.148
+      },
+      "names": [
+        {
+          "name": "Сегед",
+          "locative": "в Сегеде",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "hu-csongrad",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [
+        {
+          "by": "Франция (союзные войска)",
+          "from": "1918-12-30",
+          "to": "1920-03-01"
+        },
+        {
+          "by": "Германия",
+          "from": "1944-03-19",
+          "to": "1944-10-11"
+        }
+      ],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
       "id": "it",
       "type": "state",
       "level": "national",

@@ -101,3 +101,12 @@ export function worldLocativeAt(world: WorldData, id: string, day: string): stri
 export function isSettlement(location: WorldLocation): boolean {
   return location.settlementClass !== null && ["city", "town", "village", "rural_area", "gmina"].includes(location.type);
 }
+
+/**
+ * The bundled national layer describes the state Tver belonged to. Without downloaded packs it may be told only where
+ * and when the same state ruled: never to a life in Budapest or Sydney, nor in a city that became Russian later.
+ */
+export function sharesBundledHistory(world: WorldData, placeId: string, day: string): boolean {
+  if (!resolveLocationId(world, placeId)) return !/^[a-z]{2}-/.test(placeId);
+  return sovereignAt(world, placeId, day) === sovereignAt(world, "ru-tver", day);
+}

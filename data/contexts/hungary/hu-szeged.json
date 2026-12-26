@@ -1,0 +1,1446 @@
+{
+ "records": [
+  {
+   "id": "hu-ctx-sze-1900-1930-population",
+   "country_code": "HU",
+   "location_id": "hu-szeged",
+   "period_start": 1900,
+   "period_end": 1930,
+   "context_type": "demography",
+   "attribute": "population_1900_1930",
+   "title": "Большой город на двух берегах",
+   "title_en": "A large town on two banks",
+   "description": "В 1900 году в Сегеде жили 103 тысячи человек, в 1910 году 118, в 1930 году 135 тысяч. Это весь самоуправляемый город, вместе с хуторами, которые тянулись далеко за последние улицы.",
+   "description_en": "Szeged had 103 thousand inhabitants in 1900, 118 thousand in 1910 and 135 thousand in 1930. The count covers the whole municipal borough with its farmsteads.",
+   "statistics": [
+    {
+     "indicator": "население",
+     "value": 102991,
+     "unit": "человек",
+     "year": 1900,
+     "area_id": "hu-szeged",
+     "population": "наличное население самоуправляемого города с хуторами",
+     "method_note": "перепись",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "население",
+     "value": 118328,
+     "unit": "человек",
+     "year": 1910,
+     "area_id": "hu-szeged",
+     "population": "наличное население самоуправляемого города с хуторами",
+     "method_note": "перепись: 1900 год плюс напечатанный прирост",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "население",
+     "value": 135071,
+     "unit": "человек",
+     "year": 1930,
+     "area_id": "hu-szeged",
+     "population": "наличное население самоуправляемого города с хуторами",
+     "method_note": "перепись",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00006/pdf/EPA05299_magyar_statisztikai_evkonyv_1911.pdf#page=31",
+     "title": "A városok népességének száma és szaporodása 1890-től 1910-ig — Magyar statisztikai évkönyv, 1911",
+     "record_identifier": "EPA 05299/00006 (1911)",
+     "document_date": "1911",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "население Сегеда в 1900 году и прирост до 1910",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 31 PDF-файла, прочитано по изображению"
+    },
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00019/pdf/EPA05299_magyar_statisztikai_evkonyv_1931.pdf#page=28",
+     "title": "A városok népessége 1920-ban és 1930-ban — Magyar statisztikai évkönyv, 1931",
+     "record_identifier": "EPA 05299/00019 (1931)",
+     "document_date": "1931",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "население 1930 года",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 28 PDF-файла, прочитано по изображению"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-sze-1911-food-prices",
+   "country_code": "HU",
+   "location_id": "hu-szeged",
+   "period_start": 1911,
+   "period_end": 1911,
+   "context_type": "prices_spending",
+   "attribute": "food_prices_1911",
+   "title": "Почём молоко в Сегеде",
+   "title_en": "The price of milk in Szeged",
+   "description": "В 1911 году литр молока в Сегеде стоил в среднем 23 филлера, килограмм пшеничного хлеба 26, килограмм паприки 2 кроны 29 филлеров, килограмм жареного кофе 3 кроны 86. Хлеб и молоко были дешевле, чем в Дебрецене. Это рыночные цены товара среднего качества.",
+   "description_en": "In 1911 a litre of milk cost 23 fillér on average in Szeged, a kilo of wheat bread 26, a kilo of paprika 2 crowns 29 fillér and a kilo of roasted coffee 3 crowns 86. Bread and milk were cheaper than in Debrecen. These are market prices for goods of medium quality.",
+   "statistics": [
+    {
+     "indicator": "цена молока",
+     "value": 23,
+     "unit": "филлеров за литр",
+     "year": 1911,
+     "area_id": "hu-szeged",
+     "population": "покупатели в розничной торговле Сегеда",
+     "method_note": "средняя годовая цена, неснятое молоко",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "цена пшеничного хлеба",
+     "value": 26,
+     "unit": "филлеров за кг",
+     "year": 1911,
+     "area_id": "hu-szeged",
+     "population": "покупатели в розничной торговле Сегеда",
+     "method_note": "средняя годовая цена среднего качества",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "цена паприки",
+     "value": 229,
+     "unit": "филлеров за кг",
+     "year": 1911,
+     "area_id": "hu-szeged",
+     "population": "покупатели в розничной торговле Сегеда",
+     "method_note": "средняя годовая цена",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00006/pdf/EPA05299_magyar_statisztikai_evkonyv_1911.pdf#page=195",
+     "title": "A fontosabb termények és háztartási fogyasztási czikkek 1911. évi átlagárai — Magyar statisztikai évkönyv, 1911",
+     "record_identifier": "EPA 05299/00006 (1911)",
+     "document_date": "1911",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "столбец «Szegeden»: хлеб, молоко, паприка, кофе",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 195 PDF-файла, прочитано по изображению"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-sze-1911-tobacco-women",
+   "country_code": "HU",
+   "location_id": "hu-szeged",
+   "period_start": 1911,
+   "period_end": 1911,
+   "context_type": "women_employment",
+   "attribute": "tobacco_factory_1911",
+   "title": "Сигары делали женщины",
+   "title_en": "Women made the cigars",
+   "description": "На сегедской табачной фабрике в 1911 году работали 715 женщин и всего 36 мужчин. Почти все женщины, 674, крутили сигары. Запись говорит о рабочих одной государственной фабрики.",
+   "description_en": "In 1911 the Szeged tobacco factory employed 715 women and only 36 men. Almost all the women, 674, made cigars. The record concerns the workers of one state factory.",
+   "statistics": [
+    {
+     "indicator": "работницы табачной фабрики",
+     "value": 715,
+     "unit": "человек",
+     "year": 1911,
+     "area_id": "hu-szeged",
+     "population": "рабочие государственной табачной фабрики в Сегеде",
+     "method_note": "учёт ведомства, без служащих",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "рабочие мужчины табачной фабрики",
+     "value": 36,
+     "unit": "человек",
+     "year": 1911,
+     "area_id": "hu-szeged",
+     "population": "рабочие государственной табачной фабрики в Сегеде",
+     "method_note": "учёт ведомства, без служащих",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00006/pdf/EPA05299_magyar_statisztikai_evkonyv_1911.pdf#page=211",
+     "title": "A magyar királyi dohánygyárak munkásszemélyzete 1911-ben — Magyar statisztikai évkönyv, 1911",
+     "record_identifier": "EPA 05299/00006 (1911)",
+     "document_date": "1911",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "строка «Szeged»: рабочие по полу и цехам",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 211 PDF-файла, прочитано по изображению"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-sze-1911-telephone",
+   "country_code": "HU",
+   "location_id": "hu-szeged",
+   "period_start": 1911,
+   "period_end": 1931,
+   "context_type": "communication",
+   "attribute": "telephone_1911_1931",
+   "title": "Номер из трёх цифр",
+   "title_en": "A three-digit number",
+   "description": "В 1911 году в Сегеде было 1268 телефонных аппаратов, девять из них общественные. У редакции городской газеты годом раньше был номер 836. В 1931 году аппаратов насчитали 1778 на весь город.",
+   "description_en": "In 1911 Szeged had 1,268 telephones, nine of them public. A year earlier the town newspaper’s number was 836. In 1931 there were 1,778 for the whole borough.",
+   "statistics": [
+    {
+     "indicator": "телефонные станции",
+     "value": 1268,
+     "unit": "аппаратов",
+     "year": 1911,
+     "area_id": "hu-szeged",
+     "population": "абоненты и общественные пункты города",
+     "method_note": "учёт почтового ведомства",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "телефонные станции",
+     "value": 1778,
+     "unit": "аппаратов",
+     "year": 1931,
+     "area_id": "hu-szeged",
+     "population": "абоненты города",
+     "method_note": "учёт почтового ведомства",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_dm_delmagyarorszag",
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00006/pdf/EPA05299_magyar_statisztikai_evkonyv_1911.pdf#page=301",
+     "title": "A városi közhasználatú távbeszélők forgalma és berendezése 1911-ben — Magyar statisztikai évkönyv, 1911",
+     "record_identifier": "EPA 05299/00006 (1911)",
+     "document_date": "1911",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "станции в Сегеде",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 301 PDF-файла, прочитано по изображению"
+    },
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00019/pdf/EPA05299_magyar_statisztikai_evkonyv_1931.pdf#page=209",
+     "title": "A posta, a távíró és a távbeszélő főbb adatai törvényhatóságonkint — Magyar statisztikai évkönyv, 1931",
+     "record_identifier": "EPA 05299/00019 (1931)",
+     "document_date": "1931",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "станции в Сегеде в 1931 году",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 209 PDF-файла, прочитано по изображению"
+    },
+    {
+     "source_id": "hu_dm_delmagyarorszag",
+     "repository": "SZTE Klebelsberg Könyvtár, DélmagyArchív",
+     "url": "http://dmarchiv.bibl.u-szeged.hu/8/1/dm_1910_001.pdf#page=1",
+     "title": "Délmagyarország, 1910-05-22",
+     "record_identifier": "dm_1910_001 / eprint 8",
+     "document_date": "1910-05-22",
+     "language": "hu",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "телефон редакции 836",
+     "is_primary": true,
+     "claim_coverage": "partial",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан номера с текстовым слоем; прочитан без входа и обхода ограничений.",
+     "locator": "с. 1 PDF-файла"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-sze-1910-newspaper",
+   "country_code": "HU",
+   "location_id": "hu-szeged",
+   "period_start": 1910,
+   "period_end": 1910,
+   "context_type": "leisure_culture",
+   "attribute": "newspaper_price_1910",
+   "title": "Газета за десять филлеров",
+   "title_en": "A ten-fillér newspaper",
+   "description": "Новая городская газета «Délmagyarország» в мае 1910 года стоила десять филлеров за номер, годовая подписка 24 кроны. Запись говорит о покупателях газеты, а не обо всех жителях.",
+   "description_en": "In May 1910 the new town newspaper Délmagyarország cost ten fillér a copy and 24 crowns for a year. It concerns those who bought the paper, not all inhabitants.",
+   "statistics": [
+    {
+     "indicator": "цена номера газеты",
+     "value": 10,
+     "unit": "филлеров",
+     "year": 1910,
+     "area_id": "hu-szeged",
+     "population": "покупатели газеты в Сегеде",
+     "method_note": "цена на первой странице",
+     "source_id": "hu_dm_delmagyarorszag"
+    },
+    {
+     "indicator": "годовая подписка",
+     "value": 24,
+     "unit": "крон",
+     "year": 1910,
+     "area_id": "hu-szeged",
+     "population": "подписчики газеты",
+     "method_note": "цена на первой странице",
+     "source_id": "hu_dm_delmagyarorszag"
+    }
+   ],
+   "source_ids": [
+    "hu_dm_delmagyarorszag"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_dm_delmagyarorszag",
+     "repository": "SZTE Klebelsberg Könyvtár, DélmagyArchív",
+     "url": "http://dmarchiv.bibl.u-szeged.hu/8/1/dm_1910_001.pdf#page=1",
+     "title": "Délmagyarország, 1910-05-22",
+     "record_identifier": "dm_1910_001 / eprint 8",
+     "document_date": "1910-05-22",
+     "language": "hu",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "цена номера и подписки",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан номера с текстовым слоем; прочитан без входа и обхода ограничений.",
+     "locator": "с. 1 PDF-файла"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-sze-1922-cinema",
+   "country_code": "HU",
+   "location_id": "hu-szeged",
+   "period_start": 1922,
+   "period_end": 1922,
+   "context_type": "leisure_culture",
+   "attribute": "cinema_hours_1922",
+   "title": "Воскресные сеансы",
+   "title_en": "Sunday showings",
+   "description": "В начале июня 1922 года кинотеатр «Белварошский» показывал по субботам два сеанса, в шесть и в девять, а по воскресеньям четыре, с трёх часов дня. Вечерние сеансы летом шли в летнем помещении. В те дни шла американская картина про короля мальчишек-газетчиков.",
+   "description_en": "In early June 1922 the Belvárosi cinema gave two showings on Saturdays, at six and nine, and four on Sundays from three in the afternoon. In summer the evening showings were held in the summer venue. That week it was an American picture about the king of the newsboys.",
+   "statistics": [],
+   "source_ids": [
+    "hu_dm_delmagyarorszag"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_dm_delmagyarorszag",
+     "repository": "SZTE Klebelsberg Könyvtár, DélmagyArchív",
+     "url": "http://dmarchiv.bibl.u-szeged.hu/3928/1/dm_1922_127.pdf#page=5",
+     "title": "Délmagyarország, 1922-06-03",
+     "record_identifier": "dm_1922_127 / eprint 3928",
+     "document_date": "1922-06-03",
+     "language": "hu",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "часы сеансов и программа кинотеатра",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан номера с текстовым слоем; прочитан без входа и обхода ограничений.",
+     "locator": "с. 5 PDF-файла"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-sze-1925-shoes",
+   "country_code": "HU",
+   "location_id": "hu-szeged",
+   "period_start": 1925,
+   "period_end": 1925,
+   "context_type": "social_policy",
+   "attribute": "winter_shoes_1925",
+   "title": "Зимние ботинки для школьников",
+   "title_en": "Winter shoes for schoolchildren",
+   "description": "К декабрю 1925 года ежегодный сбор для бедных школьников выдал в Сегеде 2204 пары ботинок и несколько сотен костюмов. Нуждаемость проверяли полиция и школьная инспекция. Ботинки по возможности заказывали тем сапожникам, которые давно сидели без работы.",
+   "description_en": "By December 1925 the yearly collection for poor schoolchildren in Szeged had given out 2,204 pairs of shoes and several hundred suits of clothes. The police and the school inspectorate checked who was in need. Where possible the shoes were ordered from shoemakers who had long been out of work.",
+   "statistics": [
+    {
+     "indicator": "выданная детская обувь",
+     "value": 2204,
+     "unit": "пар",
+     "year": 1925,
+     "area_id": "hu-szeged",
+     "population": "бедные школьники Сегеда",
+     "method_note": "всего с начала ежегодных сборов по декабрь 1925 года, данные ишпана",
+     "source_id": "hu_dm_delmagyarorszag"
+    }
+   ],
+   "source_ids": [
+    "hu_dm_delmagyarorszag"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_dm_delmagyarorszag",
+     "repository": "SZTE Klebelsberg Könyvtár, DélmagyArchív",
+     "url": "http://dmarchiv.bibl.u-szeged.hu/4871/1/dm_1925_158.pdf#page=2",
+     "title": "Délmagyarország, 1925-12-02",
+     "record_identifier": "dm_1925_158 / eprint 4871",
+     "document_date": "1925-12-02",
+     "language": "hu",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "«Kisrongyos»: 2204 пары обуви, одежда, проверка нуждаемости, работа безработным сапожникам",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан номера с текстовым слоем; прочитан без входа и обхода ограничений.",
+     "locator": "с. 2 PDF-файла"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-sze-1920-1930-literacy",
+   "country_code": "HU",
+   "location_id": "hu-szeged",
+   "period_start": 1920,
+   "period_end": 1930,
+   "context_type": "education",
+   "attribute": "literacy_1920_1930",
+   "title": "Грамотных больше девяти из десяти",
+   "title_en": "More than nine in ten can read",
+   "description": "В 1920 году читать и писать умели 85 процентов жителей Сегеда от шести лет, в 1930 году 93. Город считали вместе с хуторами.",
+   "description_en": "In 1920 85 per cent of the people of Szeged aged six and over could read and write, in 1930 93 per cent. The borough was counted with its farms.",
+   "statistics": [
+    {
+     "indicator": "умеют читать и писать",
+     "value": 85.0,
+     "unit": "процентов",
+     "year": 1920,
+     "area_id": "hu-szeged",
+     "population": "жители от шести лет, город с хуторами",
+     "method_note": "перепись",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "умеют читать и писать",
+     "value": 93.0,
+     "unit": "процентов",
+     "year": 1930,
+     "area_id": "hu-szeged",
+     "population": "жители от шести лет, город с хуторами",
+     "method_note": "перепись",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00019/pdf/EPA05299_magyar_statisztikai_evkonyv_1931.pdf#page=34",
+     "title": "A népesség írni és olvasni tudása törvényhatóságonkint 1920-ban és 1930-ban — Magyar statisztikai évkönyv, 1931",
+     "record_identifier": "EPA 05299/00019 (1931)",
+     "document_date": "1931",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "строка «Szeged tjv.»",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 34 PDF-файла, прочитано по изображению"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-sze-1930-religion",
+   "country_code": "HU",
+   "location_id": "hu-szeged",
+   "period_start": 1930,
+   "period_end": 1930,
+   "context_type": "demography",
+   "attribute": "religion_1930",
+   "title": "Католический город",
+   "title_en": "A Catholic town",
+   "description": "По переписи 1930 года римскими католиками были 88 из ста жителей Сегеда. Реформатов насчитали 7206, иудеев 5560, немногим больше четырёх процентов.",
+   "description_en": "In the 1930 census 88 of every hundred people in Szeged were Roman Catholic. There were 7,206 Reformed and 5,560 Jewish inhabitants, the latter a little over four per cent.",
+   "statistics": [
+    {
+     "indicator": "римские католики",
+     "value": 119002,
+     "unit": "человек из 135071",
+     "year": 1930,
+     "area_id": "hu-szeged",
+     "population": "все жители города с хуторами",
+     "method_note": "перепись",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "реформаты",
+     "value": 7206,
+     "unit": "человек из 135071",
+     "year": 1930,
+     "area_id": "hu-szeged",
+     "population": "все жители города с хуторами",
+     "method_note": "перепись",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "иудеи",
+     "value": 5560,
+     "unit": "человек из 135071",
+     "year": 1930,
+     "area_id": "hu-szeged",
+     "population": "все жители города с хуторами",
+     "method_note": "перепись, по вероисповеданию",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00019/pdf/EPA05299_magyar_statisztikai_evkonyv_1931.pdf#page=31",
+     "title": "A népesség vallása törvényhatóságonkint 1930-ban — Magyar statisztikai évkönyv, 1931",
+     "record_identifier": "EPA 05299/00019 (1931)",
+     "document_date": "1931",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "строка «Szeged tjv.»",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 31 PDF-файла, прочитано по изображению"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-sze-1931-births",
+   "country_code": "HU",
+   "location_id": "hu-szeged",
+   "period_start": 1931,
+   "period_end": 1931,
+   "context_type": "fertility_childlessness",
+   "attribute": "births_1931",
+   "title": "Рождения и ранние смерти",
+   "title_en": "Births and early deaths",
+   "description": "В 1931 году в Сегеде родились 2773 ребёнка, 20 с половиной на тысячу жителей. На сотню родившихся приходилось восемнадцать смертей детей до года. Вне брака были рождены тринадцать из ста.",
+   "description_en": "In 1931 2,773 children were born in Szeged, 20.5 for every thousand inhabitants. For every hundred births there were eighteen deaths of infants under one. Thirteen in a hundred were born outside marriage.",
+   "statistics": [
+    {
+     "indicator": "живорождения",
+     "value": 2773,
+     "unit": "детей",
+     "year": 1931,
+     "area_id": "hu-szeged",
+     "population": "родившиеся в городе с хуторами",
+     "method_note": "учёт актов гражданского состояния",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "умерли до года",
+     "value": 18.1,
+     "unit": "на 100 живорождённых",
+     "year": 1931,
+     "area_id": "hu-szeged",
+     "population": "родившиеся в городе с хуторами",
+     "method_note": "смерти до года на сто живорождений того же года",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00019/pdf/EPA05299_magyar_statisztikai_evkonyv_1931.pdf#page=36",
+     "title": "A népesedési mozgalom főeredményei törvényhatóságonkint 1929-től 1931-ig — Magyar statisztikai évkönyv, 1931",
+     "record_identifier": "EPA 05299/00019 (1931)",
+     "document_date": "1931",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "строка «Szeged tjv.»",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 36 PDF-файла, прочитано по изображению"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-sze-1931-labour-exchange",
+   "country_code": "HU",
+   "location_id": "hu-szeged",
+   "period_start": 1931,
+   "period_end": 1931,
+   "context_type": "women_employment",
+   "attribute": "labour_exchange_1931",
+   "title": "Работы на всех не хватало",
+   "title_en": "Not enough work to go round",
+   "description": "В 1931 году на городскую биржу труда в Сегеде обратились 14 836 мужчин и 2641 женщина, а хозяева просили 10 384 работника и 1522 работницы. Цифры говорят о тех, кто пошёл искать место через биржу, а не обо всех безработных.",
+   "description_en": "In 1931 14,836 men and 2,641 women applied to the public labour exchange in Szeged, while employers asked for 10,384 men and 1,522 women. The figures cover those who looked for work through the exchange, not all the unemployed.",
+   "statistics": [
+    {
+     "indicator": "обращения женщин за работой",
+     "value": 2641,
+     "unit": "обращений",
+     "year": 1931,
+     "area_id": "hu-szeged",
+     "population": "обратившиеся на городскую биржу труда",
+     "method_note": "учёт биржи за год",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "спрос на работниц",
+     "value": 1522,
+     "unit": "мест",
+     "year": 1931,
+     "area_id": "hu-szeged",
+     "population": "заявки работодателей на бирже",
+     "method_note": "учёт биржи за год",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00019/pdf/EPA05299_magyar_statisztikai_evkonyv_1931.pdf#page=61",
+     "title": "A vidéki hatósági munkaközvetítők részletesen 1929-től 1931-ig — Magyar statisztikai évkönyv, 1931",
+     "record_identifier": "EPA 05299/00019 (1931)",
+     "document_date": "1931",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "строка «Szeged»: спрос и обращения",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 61 PDF-файла, прочитано по изображению"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-sze-1931-1942-radio",
+   "country_code": "HU",
+   "location_id": "hu-szeged",
+   "period_start": 1931,
+   "period_end": 1942,
+   "context_type": "communication",
+   "attribute": "radio_licences",
+   "title": "Радио от Берлина до Лондона",
+   "title_en": "Radio from Berlin to London",
+   "description": "В 1926 году сегедская газета печатала вечернюю программу Берлина, Лейпцига и Лондона для тех, у кого уже был приёмник. К концу 1931 года в городе было 6302 радиоабонента, в 1942 году 13 253.",
+   "description_en": "In 1926 the Szeged paper printed the evening programmes of Berlin, Leipzig and London for those who already had a set. At the end of 1931 the town had 6,302 licensed owners, in 1942 13,253.",
+   "statistics": [
+    {
+     "indicator": "радиоабоненты",
+     "value": 6302,
+     "unit": "разрешений",
+     "year": 1931,
+     "area_id": "hu-szeged",
+     "population": "владельцы приёмников с разрешением",
+     "method_note": "на конец года",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "радиоабоненты",
+     "value": 13253,
+     "unit": "разрешений",
+     "year": 1942,
+     "area_id": "hu-szeged",
+     "population": "владельцы приёмников с разрешением",
+     "method_note": "на конец года",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_dm_delmagyarorszag",
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00019/pdf/EPA05299_magyar_statisztikai_evkonyv_1931.pdf#page=210",
+     "title": "A rádiószolgálat 1929-től 1931-ig — Magyar statisztikai évkönyv, 1931",
+     "record_identifier": "EPA 05299/00019 (1931)",
+     "document_date": "1931",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "строка «Szeged»",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 210 PDF-файла, прочитано по изображению"
+    },
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00028/pdf/EPA05299_magyar_statisztikai_evkonyv_1942.pdf#page=152",
+     "title": "Rádiószolgálat 1940-től 1942-ig — Magyar statisztikai évkönyv, 1942",
+     "record_identifier": "EPA 05299/00028 (1942)",
+     "document_date": "1942",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "строка «Szeged»",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 152 PDF-файла, прочитано по изображению"
+    },
+    {
+     "source_id": "hu_dm_delmagyarorszag",
+     "repository": "SZTE Klebelsberg Könyvtár, DélmagyArchív",
+     "url": "http://dmarchiv.bibl.u-szeged.hu/4942/1/dm_1926_050.pdf#page=8",
+     "title": "Délmagyarország, 1926-03-02",
+     "record_identifier": "dm_1926_050 / eprint 4942",
+     "document_date": "1926-03-02",
+     "language": "hu",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "программа зарубежных радиостанций",
+     "is_primary": true,
+     "claim_coverage": "partial",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан номера с текстовым слоем; прочитан без входа и обхода ограничений.",
+     "locator": "с. 8 PDF-файла"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-sze-1930-women-students",
+   "country_code": "HU",
+   "location_id": "hu-szeged",
+   "period_start": 1930,
+   "period_end": 1931,
+   "context_type": "education",
+   "attribute": "women_students_1930",
+   "title": "Студентки на съёмных комнатах",
+   "title_en": "Students in rented rooms",
+   "description": "В первом семестре 1930/31 года в Сегедском университете учились 292 женщины и 1539 мужчин. Весной 383 студента снимали комнату, 307 жили в общежитии, 96 у родственников. Женщин здесь было вдвое больше, чем в Дебрецене.",
+   "description_en": "In the first term of 1930/31 there were 292 women and 1,539 men at the University of Szeged. In the second term 383 students rented a room, 307 lived in hostels and 96 with relatives. There were twice as many women as in Debrecen.",
+   "statistics": [
+    {
+     "indicator": "студентки",
+     "value": 292,
+     "unit": "человек",
+     "year": 1930,
+     "area_id": "hu-szeged",
+     "population": "студенты Сегедского университета",
+     "method_note": "первый семестр 1930/31 года",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "снимают комнату",
+     "value": 383,
+     "unit": "человек",
+     "year": 1931,
+     "area_id": "hu-szeged",
+     "population": "студенты Сегедского университета",
+     "method_note": "второй семестр 1930/31 года",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00019/pdf/EPA05299_magyar_statisztikai_evkonyv_1931.pdf#page=299",
+     "title": "A hallgatók neme, honossága és lakásviszonya 1930/931-ben — Magyar statisztikai évkönyv, 1931",
+     "record_identifier": "EPA 05299/00019 (1931)",
+     "document_date": "1931",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "строка «Szeged»: пол студентов и жильё",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 299 PDF-файла, прочитано по изображению"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-sze-1944-house-ads",
+   "country_code": "HU",
+   "location_id": "hu-szeged",
+   "period_start": 1944,
+   "period_end": 1944,
+   "context_type": "housing",
+   "attribute": "house_prices_1944",
+   "title": "Дом в Уйсегеде",
+   "title_en": "A house in Újszeged",
+   "description": "В начале апреля 1944 года в газетном объявлении двухкомнатный дом в Уйсегеде просили 35 000 пенгё, четырёхкомнатный с удобствами на мощёной улице 109 000. Это цены продавцов, за сколько дома ушли, газета не сообщает.",
+   "description_en": "In early April 1944 a newspaper advertisement asked 35,000 pengő for a two-room house in Újszeged and 109,000 for a four-room one with modern comforts on a paved street. These are asking prices.",
+   "statistics": [
+    {
+     "indicator": "цена двухкомнатного дома",
+     "value": 35000,
+     "unit": "пенгё",
+     "year": 1944,
+     "area_id": "hu-szeged",
+     "population": "предложение в газетном объявлении, Уйсегед",
+     "method_note": "цена продавца",
+     "source_id": "hu_dm_delmagyarorszag"
+    },
+    {
+     "indicator": "цена четырёхкомнатного дома с удобствами",
+     "value": 109000,
+     "unit": "пенгё",
+     "year": 1944,
+     "area_id": "hu-szeged",
+     "population": "предложение в газетном объявлении, Уйсегед",
+     "method_note": "цена продавца",
+     "source_id": "hu_dm_delmagyarorszag"
+    }
+   ],
+   "source_ids": [
+    "hu_dm_delmagyarorszag"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_dm_delmagyarorszag",
+     "repository": "SZTE Klebelsberg Könyvtár, DélmagyArchív",
+     "url": "http://dmarchiv.bibl.u-szeged.hu/10285/1/dm_1944__077.pdf#page=6",
+     "title": "Délmagyarország, 1944-04-05",
+     "record_identifier": "dm_1944__077 / eprint 10285",
+     "document_date": "1944-04-05",
+     "language": "hu",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "объявление о продаже домов с ценами",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан номера с текстовым слоем; прочитан без входа и обхода ограничений.",
+     "locator": "с. 6 PDF-файла"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-sze-1942-new-flats",
+   "country_code": "HU",
+   "location_id": "hu-szeged",
+   "period_start": 1942,
+   "period_end": 1942,
+   "context_type": "housing",
+   "attribute": "new_flats_1942",
+   "title": "Построили сто, снесли пятьдесят шесть",
+   "title_en": "A hundred built, fifty-six pulled down",
+   "description": "В 1942 году в Сегеде появилась 101 новая квартира, из них сорок с ванной, двадцать пять с комнатой для прислуги. За тот же год снесли 56 домов, так что жилья почти не прибавилось.",
+   "description_en": "In 1942 101 new flats were built in Szeged, forty with a bathroom and twenty-five with a maid’s room. Fifty-six houses disappeared in the same year, so the stock hardly grew.",
+   "statistics": [
+    {
+     "indicator": "новые квартиры",
+     "value": 101,
+     "unit": "квартир",
+     "year": 1942,
+     "area_id": "hu-szeged",
+     "population": "квартиры, построенные в городе за год",
+     "method_note": "учёт строительства",
+     "source_id": "hu_epa_stat_yearbook"
+    },
+    {
+     "indicator": "исчезнувшие дома",
+     "value": 56,
+     "unit": "домов",
+     "year": 1942,
+     "area_id": "hu-szeged",
+     "population": "жилые дома города",
+     "method_note": "учёт строительства",
+     "source_id": "hu_epa_stat_yearbook"
+    }
+   ],
+   "source_ids": [
+    "hu_epa_stat_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_epa_stat_yearbook",
+     "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+     "url": "https://epa.oszk.hu/05200/05299/00028/pdf/EPA05299_magyar_statisztikai_evkonyv_1942.pdf#page=103",
+     "title": "A lakóházépítkezés törvényhatóságonkint 1940-től 1942-ig — Magyar statisztikai évkönyv, 1942",
+     "record_identifier": "EPA 05299/00028 (1942)",
+     "document_date": "1942",
+     "language": "hu",
+     "evidence_type": "statistical_yearbook",
+     "supports": "строка «Szeged»",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан тома; прочитан без входа и обхода ограничений.",
+     "locator": "с. 103 PDF-файла, прочитано по изображению"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-sze-1958-bread",
+   "country_code": "HU",
+   "location_id": "hu-szeged",
+   "period_start": 1958,
+   "period_end": 1959,
+   "context_type": "food",
+   "attribute": "bread_factory_1958",
+   "title": "Пять тысяч кило хлеба в день",
+   "title_en": "Five thousand kilos of bread a day",
+   "description": "Новый хлебозавод рядом с текстильным комбинатом в конце 1958 года рассчитали на пять тысяч кило хлеба и пятьдесят тысяч булочек в день. С его пуском город собирался закрыть несколько старых пекарен, которые когда-то устроили частные хозяева.",
+   "description_en": "At the end of 1958 the new bread factory next to the textile works was planned for five thousand kilos of bread and fifty thousand rolls a day. With it the town meant to close several old bakeries set up long before by private owners.",
+   "statistics": [
+    {
+     "indicator": "плановый выпуск хлеба",
+     "value": 5000,
+     "unit": "кг в день",
+     "year": 1958,
+     "area_id": "hu-szeged",
+     "population": "новый хлебозавод Сегеда",
+     "method_note": "проектная мощность из газеты",
+     "source_id": "hu_dm_delmagyarorszag"
+    }
+   ],
+   "source_ids": [
+    "hu_dm_delmagyarorszag"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_dm_delmagyarorszag",
+     "repository": "SZTE Klebelsberg Könyvtár, DélmagyArchív",
+     "url": "http://dmarchiv.bibl.u-szeged.hu/14569/1/dm_1958_307.pdf#page=1",
+     "title": "Délmagyarország, 1958-12-31",
+     "record_identifier": "dm_1958_307 / eprint 14569",
+     "document_date": "1958-12-31",
+     "language": "hu",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "мощность нового хлебозавода и закрытие старых пекарен",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан номера с текстовым слоем; прочитан без входа и обхода ограничений.",
+     "locator": "с. 1 PDF-файла"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-sze-1961-savings",
+   "country_code": "HU",
+   "location_id": "hu-szeged",
+   "period_start": 1961,
+   "period_end": 1961,
+   "context_type": "consumer_goods",
+   "attribute": "car_savings_1961",
+   "title": "Книжка, по которой выигрывают машину",
+   "title_en": "The savings book that might win a car",
+   "description": "К концу 1961 года у 746 жителей Сегеда была сберегательная книжка с розыгрышем автомобилей. Вклады горожан в сберкассе за год выросли на 21 миллион форинтов.",
+   "description_en": "By the end of 1961 746 people in Szeged held a savings book that entered them in a draw for a motor car. The town’s savings bank deposits had grown by 21 million forints in the year.",
+   "statistics": [
+    {
+     "indicator": "книжки с розыгрышем автомобилей",
+     "value": 746,
+     "unit": "владельцев",
+     "year": 1961,
+     "area_id": "hu-szeged",
+     "population": "жители Сегеда, вкладчики сберкассы OTP",
+     "method_note": "данные сберкассы в газете",
+     "source_id": "hu_dm_delmagyarorszag"
+    },
+    {
+     "indicator": "прирост вкладов",
+     "value": 21,
+     "unit": "млн форинтов",
+     "year": 1961,
+     "area_id": "hu-szeged",
+     "population": "вкладчики сберкассы OTP в Сегеде",
+     "method_note": "данные сберкассы в газете",
+     "source_id": "hu_dm_delmagyarorszag"
+    }
+   ],
+   "source_ids": [
+    "hu_dm_delmagyarorszag"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_dm_delmagyarorszag",
+     "repository": "SZTE Klebelsberg Könyvtár, DélmagyArchív",
+     "url": "http://dmarchiv.bibl.u-szeged.hu/15490/1/dm_1961_307.pdf#page=1",
+     "title": "Délmagyarország, 1961-12-31",
+     "record_identifier": "dm_1961_307 / eprint 15490",
+     "document_date": "1961-12-31",
+     "language": "hu",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "вклады в Сегеде и число книжек с розыгрышем автомобилей",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан номера с текстовым слоем; прочитан без входа и обхода ограничений.",
+     "locator": "с. 1 PDF-файла"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-sze-1973-new-homes",
+   "country_code": "HU",
+   "location_id": "hu-szeged",
+   "period_start": 1973,
+   "period_end": 1973,
+   "context_type": "housing",
+   "attribute": "new_homes_1973",
+   "title": "Полторы тысячи ключей за год",
+   "title_en": "Fifteen hundred sets of keys in a year",
+   "description": "В 1973 году строительная компания DÉLÉP сдала 1803 квартиры, большую часть в сегедском районе Тарьян, где новое жильё получили 1463 семьи. Дома собирали из панелей собственного завода. Запись говорит о семьях, которые переехали.",
+   "description_en": "In 1973 the building company DÉLÉP handed over 1,803 flats, most of them in the Tarján district of Szeged, where 1,463 families were getting new homes. The blocks were assembled from panels made in its own factory. This concerns the families who moved in.",
+   "statistics": [
+    {
+     "indicator": "сданные квартиры",
+     "value": 1803,
+     "unit": "квартир",
+     "year": 1973,
+     "area_id": "hu-szeged",
+     "population": "квартиры компании DÉLÉP в Сегеде и окрестных сёлах",
+     "method_note": "данные компании в газете",
+     "source_id": "hu_dm_delmagyarorszag"
+    },
+    {
+     "indicator": "семьи в новых квартирах",
+     "value": 1463,
+     "unit": "семей",
+     "year": 1973,
+     "area_id": "hu-szeged",
+     "population": "новосёлы Сегеда, район Тарьян",
+     "method_note": "данные компании в газете",
+     "source_id": "hu_dm_delmagyarorszag"
+    }
+   ],
+   "source_ids": [
+    "hu_dm_delmagyarorszag"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_dm_delmagyarorszag",
+     "repository": "SZTE Klebelsberg Könyvtár, DélmagyArchív",
+     "url": "http://dmarchiv.bibl.u-szeged.hu/19163/1/dm_1973_304.pdf#page=1",
+     "title": "Délmagyarország, 1973-12-30",
+     "record_identifier": "dm_1973_304 / eprint 19163",
+     "document_date": "1973-12-30",
+     "language": "hu",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "сдано 1803 квартиры, 1463 семьи получают новое жильё",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан номера с текстовым слоем; прочитан без входа и обхода ограничений.",
+     "locator": "с. 1 PDF-файла"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-sze-1990-council-flats",
+   "country_code": "HU",
+   "location_id": "hu-szeged",
+   "period_start": 1990,
+   "period_end": 1990,
+   "context_type": "housing",
+   "attribute": "council_flat_queue_1990",
+   "title": "Очередь на муниципальное жильё",
+   "title_en": "Waiting for a council flat",
+   "description": "В декабре 1990 года около двух с половиной тысяч человек в Сегеде ждали муниципальной квартиры, потому что купить или построить свою не могли. В те же дни город решил продавать часть нового дома, который строили для самых нуждающихся, и самая маленькая квартира в нём стоила два миллиона форинтов.",
+   "description_en": "In December 1990 about two and a half thousand people in Szeged were waiting for a council flat because they could not afford to buy or build. At the same time the town decided to sell flats in a new block first meant for those in greatest need, and the smallest cost two million forints.",
+   "statistics": [
+    {
+     "indicator": "ожидающие муниципальной квартиры",
+     "value": 2500,
+     "unit": "человек",
+     "year": 1990,
+     "area_id": "hu-szeged",
+     "population": "жители Сегеда, просившие социальное жильё",
+     "method_note": "округлённое число в газете",
+     "source_id": "hu_dm_delmagyarorszag"
+    }
+   ],
+   "source_ids": [
+    "hu_dm_delmagyarorszag"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_dm_delmagyarorszag",
+     "repository": "SZTE Klebelsberg Könyvtár, DélmagyArchív",
+     "url": "http://dmarchiv.bibl.u-szeged.hu/24387/1/dm_1990_316.pdf#page=1",
+     "title": "Délmagyarország, 1990-12-15",
+     "record_identifier": "dm_1990_316 / eprint 24387",
+     "document_date": "1990-12-15",
+     "language": "hu",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "число ожидающих муниципального жилья, продажа квартир дома J",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан номера с текстовым слоем; прочитан без входа и обхода ограничений.",
+     "locator": "с. 1 PDF-файла"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-sze-1998-dirt-roads",
+   "country_code": "HU",
+   "location_id": "hu-szeged",
+   "period_start": 1998,
+   "period_end": 1998,
+   "context_type": "transport",
+   "attribute": "unpaved_roads_1998",
+   "title": "Пятьдесят шесть километров без асфальта",
+   "title_en": "Fifty-six kilometres without asphalt",
+   "description": "В 1998 году в Сегеде оставалось 56 километров немощёных улиц. Больше всего их было в Петёфителепе и Бакто, пыльных или грязных, смотря по погоде. Город решил отдать на дороги сорок шесть миллионов форинтов налога с автомобилей. При прежних темпах асфальт пришёл бы ко всем лет через десять или пятнадцать.",
+   "description_en": "In 1998 Szeged still had 56 kilometres of unpaved streets, most of them in Petőfitelep and Baktó, dusty or muddy. The town decided to spend 46 million forints of vehicle tax on roads. At the old pace it would have taken ten to fifteen years to pave every street.",
+   "statistics": [
+    {
+     "indicator": "немощёные улицы",
+     "value": 56,
+     "unit": "км",
+     "year": 1998,
+     "area_id": "hu-szeged",
+     "population": "улицы на территории Сегеда",
+     "method_note": "данные городской администрации в газете",
+     "source_id": "hu_dm_delmagyarorszag"
+    }
+   ],
+   "source_ids": [
+    "hu_dm_delmagyarorszag"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_dm_delmagyarorszag",
+     "repository": "SZTE Klebelsberg Könyvtár, DélmagyArchív",
+     "url": "http://dmarchiv.bibl.u-szeged.hu/26689/1/dm_1998_154.pdf#page=1",
+     "title": "Délmagyarország, 1998-07-03",
+     "record_identifier": "dm_1998_154 / eprint 26689",
+     "document_date": "1998-07-03",
+     "language": "hu",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "протяжённость немощёных улиц, районы, налог на дороги",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый PDF-скан номера с текстовым слоем; прочитан без входа и обхода ограничений.",
+     "locator": "с. 1 PDF-файла"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-sze-2011-alone",
+   "country_code": "HU",
+   "location_id": "hu-szeged",
+   "period_start": 2011,
+   "period_end": 2011,
+   "context_type": "family_marriage",
+   "attribute": "one_person_households_2011",
+   "title": "Две из пяти квартир на одного",
+   "title_en": "Two flats in five for one person",
+   "description": "В 2011 году в Сегеде из 75 479 хозяйств 30 122 состояли из одного человека, это почти сорок процентов. По возрасту эта таблица их не делит.",
+   "description_en": "In 2011 30,122 of the 75,479 households in Szeged consisted of one person, almost forty per cent. This table does not divide them by age.",
+   "statistics": [
+    {
+     "indicator": "хозяйства из одного человека",
+     "value": 30122,
+     "unit": "хозяйств из 75479",
+     "year": 2011,
+     "area_id": "hu-szeged",
+     "population": "все хозяйства города",
+     "method_note": "перепись",
+     "source_id": "hu_ksh_census_2011"
+    }
+   ],
+   "source_ids": [
+    "hu_ksh_census_2011"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_ksh_census_2011",
+     "repository": "Központi Statisztikai Hivatal",
+     "url": "https://www.ksh.hu/nepszamlalas/docs/tablak/teruleti/06/06_4_2_1_2.xls",
+     "title": "A háztartások száma háztartás-összetétel szerint, 2011 — Népszámlálás 2011",
+     "record_identifier": "KSH népszámlálás 2011, 06_4_2_1_2",
+     "document_date": "2013",
+     "language": "hu",
+     "evidence_type": "census",
+     "supports": "строка «Szeged»: одиночные хозяйства и все хозяйства",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый файл XLS; прочитан без входа и обхода ограничений.",
+     "locator": "таблица 4.2.1.2, строка места"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "hu-ctx-sze-2011-degrees",
+   "country_code": "HU",
+   "location_id": "hu-szeged",
+   "period_start": 2011,
+   "period_end": 2011,
+   "context_type": "education",
+   "attribute": "degree_holders_2011",
+   "title": "Женщин с дипломом больше",
+   "title_en": "More women than men with a degree",
+   "description": "В 2011 году высшее образование было у 36 551 жителя Сегеда, у 20 864 женщин и 15 687 мужчин. Считали всех горожан от семи лет.",
+   "description_en": "In 2011 36,551 people in Szeged had a degree, 20,864 women and 15,687 men. The table counts everyone in the town aged seven and over.",
+   "statistics": [
+    {
+     "indicator": "женщины с высшим образованием",
+     "value": 20864,
+     "unit": "человек",
+     "year": 2011,
+     "area_id": "hu-szeged",
+     "population": "жители города от семи лет",
+     "method_note": "перепись",
+     "source_id": "hu_ksh_census_2011"
+    },
+    {
+     "indicator": "мужчины с высшим образованием",
+     "value": 15687,
+     "unit": "человек",
+     "year": 2011,
+     "area_id": "hu-szeged",
+     "population": "жители города от семи лет",
+     "method_note": "перепись",
+     "source_id": "hu_ksh_census_2011"
+    }
+   ],
+   "source_ids": [
+    "hu_ksh_census_2011"
+   ],
+   "evidence": [
+    {
+     "source_id": "hu_ksh_census_2011",
+     "repository": "Központi Statisztikai Hivatal",
+     "url": "https://www.ksh.hu/nepszamlalas/docs/tablak/teruleti/06/06_4_1_4_1.xls",
+     "title": "A 7 éves és idősebb népesség legmagasabb befejezett iskolai végzettség szerint, 2011 — Népszámlálás 2011",
+     "record_identifier": "KSH népszámlálás 2011, 06_4_1_4_1",
+     "document_date": "2013",
+     "language": "hu",
+     "evidence_type": "census",
+     "supports": "строка «Szeged»: высшее образование по полу",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Открытая лицензия не установлена. В игре только собственный пересказ факта; сканы, фотографии и цитаты не воспроизводятся.",
+     "access_conditions": "Открытый файл XLS; прочитан без входа и обхода ограничений.",
+     "locator": "таблица 4.1.4.1, строка места"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  }
+ ]
+}

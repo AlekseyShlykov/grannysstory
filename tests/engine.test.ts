@@ -310,6 +310,19 @@ describe("conversation and atlas", () => {
     expect(titles.size).toBeGreaterThanOrEqual(6);
   });
 
+  it("keeps the memory of the pandemic for 2020 and never repeats another one instead", () => {
+    let told = 0;
+    for (const birthYear of [1900, 1908, 1915, 1920, 1932, 1940]) for (let index = 0; index < 120; index += 1) {
+      const state = generated(selection("tver", birthYear, `glass-${index}`));
+      const old = lifeTimelinePoints(state.selection).filter((point) => phaseAtAge(point.age) === "oldAge");
+      const titles = old.map((point) => fragmentForPoint(state, point).title);
+      expect(new Set(titles).size, `${birthYear}/${index}`).toBe(titles.length);
+      const at = titles.indexOf("Разговор через стекло");
+      if (at >= 0) { told += 1; expect(old[at]!.year, `${birthYear}/${index}`).toBe(2020); }
+    }
+    expect(told).toBeGreaterThan(0);
+  });
+
   it("keeps education, profession and promotion choices inside working life", () => {
     const workChoices = new Set(["education", "profession", "familyResponsibility"]);
     for (const birthYear of [1900, 1920, 1940]) {

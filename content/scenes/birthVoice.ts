@@ -28,7 +28,7 @@ export const birthStatements: readonly BirthStatement[] = [
 
 // Not everyone had a passport, a church birth record, or a blizzard at their birth.
 // Reuse the neutral fictional forms; published countries keep their established seeded palette.
-const NEUTRAL_BIRTH_COUNTRIES = new Set(["JP", ...mildWinterCountries]);
+const NEUTRAL_BIRTH_COUNTRIES = new Set(["JP", "HU", ...mildWinterCountries]);
 export function birthStatementsForCountry(country: string | null): readonly BirthStatement[] {
   return country && NEUTRAL_BIRTH_COUNTRIES.has(country) ? birthStatements.filter((_, index) => ![0, 2, 4].includes(index)) : birthStatements;
 }

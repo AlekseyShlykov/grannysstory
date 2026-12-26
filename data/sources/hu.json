@@ -1,0 +1,1671 @@
+{
+ "sources": [
+  {
+   "source_id": "hu_geonames",
+   "name": "GeoNames: крупнейшие города Венгрии",
+   "publisher": "GeoNames",
+   "country": "HU",
+   "url": "https://www.geonames.org/HU/largest-cities-in-hungary.html",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "HU"
+   ],
+   "categories": [
+    "geography"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "GeoNames CC BY 4.0. Только координаты и современные названия.",
+   "attribution_required": true,
+   "access_restrictions": [
+    "Исторические границы не подтверждает."
+   ],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "gazetteer",
+   "languages": [
+    "en"
+   ],
+   "location_ids": [
+    "hu-budapest",
+    "hu-debrecen",
+    "hu-szeged"
+   ],
+   "notes": "",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "GeoNames"
+  },
+  {
+   "source_id": "hu_ezer_ev_torvenyei",
+   "name": "Ezer év törvényei (историческое собрание законов Венгрии 1000–1948)",
+   "publisher": "Wolters Kluwer, Ezer év törvényei",
+   "country": "HU",
+   "url": "https://net.jogtar.hu/ezer-ev-torveny?docid=92100033.TV",
+   "historical_coverage": {
+    "from": 1000,
+    "to": 1948
+   },
+   "geographic_coverage": [
+    "HU"
+   ],
+   "categories": [
+    "political_change",
+    "family_law",
+    "labor",
+    "education"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Тексты законов — официальные документы; оформление базы принадлежит Wolters Kluwer.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "government",
+   "languages": [
+    "hu"
+   ],
+   "location_ids": [],
+   "notes": "Полные тексты законов с датой обнародования (с 1920 года). Законы 1949–1989 годов в открытом разделе не отдаются (404).",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Wolters Kluwer, Ezer év törvényei"
+  },
+  {
+   "source_id": "hu_epa_debreczeni_ujsag",
+   "name": "Debreczeni Ujság (ежедневная газета, Дебрецен, 1898–1944)",
+   "publisher": "Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+   "country": "HU",
+   "url": "https://epa.oszk.hu/05500/05567",
+   "historical_coverage": {
+    "from": 1898,
+    "to": 1944
+   },
+   "geographic_coverage": [
+    "HU"
+   ],
+   "categories": [
+    "history"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Открытая лицензия не установлена. В игре только собственный пересказ фактов; сканы, фото и цитаты не воспроизводятся.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "newspaper",
+   "languages": [
+    "hu"
+   ],
+   "location_ids": [
+    "hu-debrecen",
+    "hu-hajdu-bihar"
+   ],
+   "notes": "PDF каждого номера с распознанным текстом. Качество распознавания слабее в 1924–1936 годах. Издание независимо-национального, в 1944 году правительственного направления: фразеология тех лет в записи не переносится.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)"
+  },
+  {
+   "source_id": "hu_epa_debreczeni_fuggetlen_ujsag",
+   "name": "Debreczeni Független Ujság (ежедневная газета, 1903–1938)",
+   "publisher": "Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+   "country": "HU",
+   "url": "https://epa.oszk.hu/05500/05563",
+   "historical_coverage": {
+    "from": 1903,
+    "to": 1938
+   },
+   "geographic_coverage": [
+    "HU"
+   ],
+   "categories": [
+    "history"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Открытая лицензия не установлена. В игре только собственный пересказ фактов; сканы, фото и цитаты не воспроизводятся.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "newspaper",
+   "languages": [
+    "hu"
+   ],
+   "location_ids": [
+    "hu-debrecen"
+   ],
+   "notes": "",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)"
+  },
+  {
+   "source_id": "hu_epa_hajdu_bihari_naplo",
+   "name": "Hajdú-Bihari Napló (ежедневная газета, Дебрецен, 1956–1991)",
+   "publisher": "Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+   "country": "HU",
+   "url": "https://epa.oszk.hu/05500/05561",
+   "historical_coverage": {
+    "from": 1956,
+    "to": 1991
+   },
+   "geographic_coverage": [
+    "HU"
+   ],
+   "categories": [
+    "history"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Открытая лицензия не установлена. В игре только собственный пересказ фактов; сканы, фото и цитаты не воспроизводятся.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "newspaper",
+   "languages": [
+    "hu"
+   ],
+   "location_ids": [
+    "hu-debrecen",
+    "hu-hajdu-bihar"
+   ],
+   "notes": "До 1989 года орган областного комитета ВСРП: берутся факты и даты, не оценки.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)"
+  },
+  {
+   "source_id": "hu_dm_delmagyarorszag",
+   "name": "Délmagyarország (ежедневная газета, Сегед, 1910–2010)",
+   "publisher": "SZTE Klebelsberg Könyvtár, DélmagyArchív",
+   "country": "HU",
+   "url": "https://dmarchiv.bibl.u-szeged.hu/view/full_volume/newspaper/",
+   "historical_coverage": {
+    "from": 1910,
+    "to": 2010
+   },
+   "geographic_coverage": [
+    "HU"
+   ],
+   "categories": [
+    "history"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Открытая лицензия не установлена. В игре только собственный пересказ фактов; сканы, фото и цитаты не воспроизводятся.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "newspaper",
+   "languages": [
+    "hu"
+   ],
+   "location_ids": [
+    "hu-szeged",
+    "hu-csongrad"
+   ],
+   "notes": "Полные номера в PDF с текстовым слоем. robots.txt просит паузу 10 секунд: номера открывались поштучно. С 1949 по 1989 год партийная газета: берутся факты и даты, не оценки.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "SZTE Klebelsberg Könyvtár, DélmagyArchív"
+  },
+  {
+   "source_id": "hu_mkogy",
+   "name": "Törvények és országgyűlési határozatok (база парламента, тексты с 1990 года)",
+   "publisher": "Országgyűlés / Wolters Kluwer",
+   "country": "HU",
+   "url": "https://mkogy.jogtar.hu/jogszabaly?docid=A17H0019.OGY",
+   "historical_coverage": {
+    "from": 1990,
+    "to": 2020
+   },
+   "geographic_coverage": [
+    "HU"
+   ],
+   "categories": [
+    "political_change",
+    "social_policy",
+    "education",
+    "labor"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Тексты законов и постановлений — официальные документы; оформление базы принадлежит Wolters Kluwer.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "government",
+   "languages": [
+    "hu"
+   ],
+   "location_ids": [],
+   "notes": "Полные тексты законов и постановлений парламента.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Országgyűlés / Wolters Kluwer"
+  },
+  {
+   "source_id": "hu_kormanyhivatalok",
+   "name": "Csongrád-Csanád vármegye: история комитата (портал правительственных управлений)",
+   "publisher": "Magyar Kormányhivatalok portálja",
+   "country": "HU",
+   "url": "http://www.kormanyhivatalok.hu/kormanyhivatalok/csongrad-csanad/megye/partkontroll",
+   "historical_coverage": {
+    "from": 1950,
+    "to": 2010
+   },
+   "geographic_coverage": [
+    "HU"
+   ],
+   "categories": [
+    "border_administrative",
+    "history"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Открытая лицензия не установлена. В игре только собственный пересказ фактов; сканы, фото и цитаты не воспроизводятся.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "institutional",
+   "languages": [
+    "hu"
+   ],
+   "location_ids": [
+    "hu-csongrad",
+    "hu-szeged"
+   ],
+   "notes": "Современный обзор для административной истории: реформа 1950 года, центр комитата.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Magyar Kormányhivatalok portálja"
+  },
+  {
+   "source_id": "hu_frus",
+   "name": "Foreign Relations of the United States (документы 1944 и 1956 годов о Венгрии)",
+   "publisher": "Office of the Historian, U.S. Department of State",
+   "country": "HU",
+   "url": "https://history.state.gov/historicaldocuments/frus1944v03",
+   "historical_coverage": {
+    "from": 1944,
+    "to": 1957
+   },
+   "geographic_coverage": [
+    "HU"
+   ],
+   "categories": [
+    "war_conflict",
+    "repression",
+    "migration"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Общественное достояние (публикация правительства США).",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "archive",
+   "languages": [
+    "en"
+   ],
+   "location_ids": [],
+   "notes": "Опубликованные дипломатические телеграммы и ноты. Открыты по одному документу.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Office of the Historian, U.S. Department of State"
+  },
+  {
+   "source_id": "hu_ushmm",
+   "name": "Holocaust Encyclopedia: Deportation of Hungarian Jews",
+   "publisher": "United States Holocaust Memorial Museum",
+   "country": "HU",
+   "url": "https://www.ushmm.org/learn/timeline-of-events/1942-1945/deportation-of-hungarian-jews",
+   "historical_coverage": {
+    "from": 1944,
+    "to": 1944
+   },
+   "geographic_coverage": [
+    "HU"
+   ],
+   "categories": [
+    "repression"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Открытая лицензия не установлена. В игре только собственный пересказ фактов; сканы, фото и цитаты не воспроизводятся.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "museum",
+   "languages": [
+    "en"
+   ],
+   "location_ids": [],
+   "notes": "Вторичный источник: общие даты и числа депортации.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "United States Holocaust Memorial Museum"
+  },
+  {
+   "source_id": "hu_avalon",
+   "name": "Avalon Project: Armistice Agreement with Hungary, 1945",
+   "publisher": "Yale Law School, Lillian Goldman Law Library",
+   "country": "HU",
+   "url": "https://avalon.law.yale.edu/wwii/hungary.asp",
+   "historical_coverage": {
+    "from": 1945,
+    "to": 1945
+   },
+   "geographic_coverage": [
+    "HU"
+   ],
+   "categories": [
+    "war_conflict"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Официальный документ; оформление сайта Yale Law School.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "archive",
+   "languages": [
+    "en"
+   ],
+   "location_ids": [],
+   "notes": "",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Yale Law School, Lillian Goldman Law Library"
+  },
+  {
+   "source_id": "hu_njt",
+   "name": "Nemzeti Jogszabálytár (национальная база законодательства)",
+   "publisher": "Igazságügyi Minisztérium / MKIFK",
+   "country": "HU",
+   "url": "https://njt.jog.gov.hu/jogszabaly/1975-2-00-00",
+   "historical_coverage": {
+    "from": 1949,
+    "to": 2020
+   },
+   "geographic_coverage": [
+    "HU"
+   ],
+   "categories": [
+    "social_policy",
+    "family_law"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Тексты законов — официальные документы; база принадлежит издателю.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "government",
+   "languages": [
+    "hu"
+   ],
+   "location_ids": [],
+   "notes": "Законы 1949–1989 годов, действовавшие и после 1990 года, даны в последней редакции со сносками: проверялось, что нужные параграфы не помечены как изменённые.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Igazságügyi Minisztérium / MKIFK"
+  },
+  {
+   "source_id": "hu_epa_a_reggel",
+   "name": "A Reggel (еженедельник по понедельникам, Будапешт, 1922–1948)",
+   "publisher": "Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+   "country": "HU",
+   "url": "https://epa.oszk.hu/04000/04004",
+   "historical_coverage": {
+    "from": 1922,
+    "to": 1948
+   },
+   "geographic_coverage": [
+    "HU"
+   ],
+   "categories": [
+    "history"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Открытая лицензия не установлена. В игре только собственный пересказ фактов; сканы, фото и цитаты не воспроизводятся.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "newspaper",
+   "languages": [
+    "hu"
+   ],
+   "location_ids": [
+    "hu-budapest"
+   ],
+   "notes": "PDF номеров с распознанным текстом, без указания даты в оглавлении: дата определялась по тексту номера. Часть лет (1931) без текстового слоя, 1939–1944 годов в собрании нет.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)"
+  },
+  {
+   "source_id": "hu_epa_budapesti_naplo",
+   "name": "Budapesti Napló (ежедневная газета, Будапешт, 1896–1904 в открытом собрании)",
+   "publisher": "Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+   "country": "HU",
+   "url": "https://epa.oszk.hu/04300/04337",
+   "historical_coverage": {
+    "from": 1899,
+    "to": 1904
+   },
+   "geographic_coverage": [
+    "HU"
+   ],
+   "categories": [
+    "history"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Открытая лицензия не установлена. В игре только собственный пересказ фактов; сканы, фото и цитаты не воспроизводятся.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "newspaper",
+   "languages": [
+    "hu"
+   ],
+   "location_ids": [
+    "hu-budapest"
+   ],
+   "notes": "PDF каждого номера с распознанным текстом.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)"
+  },
+  {
+   "source_id": "hu_epa_vasarnapi_ujsag",
+   "name": "Vasárnapi Ujság (иллюстрированный еженедельник, Будапешт, 1854–1921)",
+   "publisher": "Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+   "country": "HU",
+   "url": "https://epa.oszk.hu/00000/00030",
+   "historical_coverage": {
+    "from": 1854,
+    "to": 1921
+   },
+   "geographic_coverage": [
+    "HU"
+   ],
+   "categories": [
+    "history"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Открытая лицензия не установлена. В игре только собственный пересказ фактов; сканы, фото и цитаты не воспроизводятся.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "magazine",
+   "languages": [
+    "hu"
+   ],
+   "location_ids": [
+    "hu-budapest"
+   ],
+   "notes": "Номера с распознанным текстом и фотографиями; снимки в игру не переносятся.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)"
+  },
+  {
+   "source_id": "hu_mek_bandholtz",
+   "name": "Harry Hill Bandholtz. An Undiplomatic Diary (дневник члена межсоюзнической военной миссии, 1919–1920)",
+   "publisher": "Országos Széchényi Könyvtár, Magyar Elektronikus Könyvtár (MEK 08202)",
+   "country": "HU",
+   "url": "https://www.mek.oszk.hu/08200/08202/",
+   "historical_coverage": {
+    "from": 1919,
+    "to": 1920
+   },
+   "geographic_coverage": [
+    "HU"
+   ],
+   "categories": [
+    "occupation",
+    "war_conflict"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Издание 1933 года (Columbia University Press); открытый доступ в MEK, лицензия на перевод и цитаты не установлена. Только пересказ.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "archive",
+   "languages": [
+    "en"
+   ],
+   "location_ids": [
+    "hu-budapest"
+   ],
+   "notes": "Дневник американского генерала; оценки румынской стороны у него резкие, поэтому берутся только даты и действия.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Országos Széchényi Könyvtár, Magyar Elektronikus Könyvtár (MEK 08202)"
+  },
+  {
+   "source_id": "hu_bkk",
+   "name": "BKK, Budapesti Közlekedési Központ: сообщения городского транспорта",
+   "publisher": "Budapesti Közlekedési Központ",
+   "country": "HU",
+   "url": "https://bkk.hu/hirek/",
+   "historical_coverage": {
+    "from": 2013,
+    "to": 2020
+   },
+   "geographic_coverage": [
+    "HU"
+   ],
+   "categories": [
+    "infrastructure_transport"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Открытая лицензия не установлена. В игре только собственный пересказ фактов; сканы, фото и цитаты не воспроизводятся.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "municipal",
+   "languages": [
+    "hu"
+   ],
+   "location_ids": [
+    "hu-budapest"
+   ],
+   "notes": "Сообщения городской транспортной компании в день события.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Budapesti Közlekedési Központ"
+  },
+  {
+   "source_id": "hu_katasztrofavedelem",
+   "name": "Итоги паводка на Дунае 2013 года",
+   "publisher": "BM Országos Katasztrófavédelmi Főigazgatóság",
+   "country": "HU",
+   "url": "https://www.katasztrofavedelem.hu/417/arviz-2013/2269/az-arviz-szamokban",
+   "historical_coverage": {
+    "from": 2013,
+    "to": 2013
+   },
+   "geographic_coverage": [
+    "HU"
+   ],
+   "categories": [
+    "disaster"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Открытая лицензия не установлена. В игре только собственный пересказ фактов; сканы, фото и цитаты не воспроизводятся.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "government",
+   "languages": [
+    "hu"
+   ],
+   "location_ids": [
+    "hu-budapest"
+   ],
+   "notes": "",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "BM Országos Katasztrófavédelmi Főigazgatóság"
+  },
+  {
+   "source_id": "hu_worldaquatics",
+   "name": "World Aquatics: сообщения о чемпионате мира 2017 года",
+   "publisher": "World Aquatics (FINA)",
+   "country": "HU",
+   "url": "https://www.worldaquatics.com/news/1910174/fabulous-opening-ceremony-sets-the-tone-in-budapest",
+   "historical_coverage": {
+    "from": 2017,
+    "to": 2017
+   },
+   "geographic_coverage": [
+    "HU"
+   ],
+   "categories": [
+    "sport"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Открытая лицензия не установлена. В игре только собственный пересказ фактов; сканы, фото и цитаты не воспроизводятся.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "institutional",
+   "languages": [
+    "en"
+   ],
+   "location_ids": [
+    "hu-budapest"
+   ],
+   "notes": "",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "World Aquatics (FINA)"
+  },
+  {
+   "source_id": "hu_police",
+   "name": "Сообщения полиции Венгрии",
+   "publisher": "Magyar Rendőrség",
+   "country": "HU",
+   "url": "https://www.police.hu/hu/hirek-es-informaciok/legfrissebb-hireink/bunugyek/nema-tiszteletadas",
+   "historical_coverage": {
+    "from": 2019,
+    "to": 2020
+   },
+   "geographic_coverage": [
+    "HU"
+   ],
+   "categories": [
+    "disaster"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Открытая лицензия не установлена. В игре только собственный пересказ фактов; сканы, фото и цитаты не воспроизводятся.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "government",
+   "languages": [
+    "hu"
+   ],
+   "location_ids": [
+    "hu-budapest"
+   ],
+   "notes": "",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Magyar Rendőrség"
+  },
+  {
+   "source_id": "hu_hvg",
+   "name": "HVG: новости онлайн",
+   "publisher": "HVG Kiadó",
+   "country": "HU",
+   "url": "https://hvg.hu/itthon/",
+   "historical_coverage": {
+    "from": 2019,
+    "to": 2020
+   },
+   "geographic_coverage": [
+    "HU"
+   ],
+   "categories": [
+    "political_change",
+    "disaster"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Открытая лицензия не установлена. В игре только собственный пересказ фактов; сканы, фото и цитаты не воспроизводятся.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "news",
+   "languages": [
+    "hu"
+   ],
+   "location_ids": [
+    "hu-budapest"
+   ],
+   "notes": "Современные сообщения СМИ, учитываются как вторичные.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "HVG Kiadó"
+  },
+  {
+   "source_id": "hu_osa",
+   "name": "Vera and Donald Blinken Open Society Archives: дома с жёлтой звездой 1944 года",
+   "publisher": "Blinken OSA Archivum",
+   "country": "HU",
+   "url": "https://archivum.org/hu/public-programs/public-history-projects/yellow-star-houses-1944-2014",
+   "historical_coverage": {
+    "from": 1944,
+    "to": 1944
+   },
+   "geographic_coverage": [
+    "HU"
+   ],
+   "categories": [
+    "repression"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Открытая лицензия не установлена. В игре только собственный пересказ фактов; сканы, фото и цитаты не воспроизводятся.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "archive",
+   "languages": [
+    "hu"
+   ],
+   "location_ids": [
+    "hu-budapest"
+   ],
+   "notes": "Описание проекта прочитано. Каталог catalog.osaarchivum.org и сайт csillagoshazak.hu отвечают 403.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Blinken OSA Archivum"
+  },
+  {
+   "source_id": "hu_unideb",
+   "name": "Debreceni Egyetem: история университета",
+   "publisher": "University of Debrecen",
+   "country": "HU",
+   "url": "https://unideb.hu/en/reformed-college-university-debrecen",
+   "historical_coverage": {
+    "from": 1912,
+    "to": 2020
+   },
+   "geographic_coverage": [
+    "HU"
+   ],
+   "categories": [
+    "education"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Открытая лицензия не установлена. В игре только собственный пересказ фактов; сканы, фото и цитаты не воспроизводятся.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "university",
+   "languages": [
+    "en",
+    "hu"
+   ],
+   "location_ids": [
+    "hu-debrecen"
+   ],
+   "notes": "Институциональная история, учитывается как вторичный источник.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "University of Debrecen"
+  },
+  {
+   "source_id": "hu_dkv",
+   "name": "DKV, Debreceni Közlekedési Zrt.: история и сообщения городского транспорта",
+   "publisher": "DKV Debreceni Közlekedési Zrt.",
+   "country": "HU",
+   "url": "https://www.dkv.hu/tortenet",
+   "historical_coverage": {
+    "from": 1911,
+    "to": 2020
+   },
+   "geographic_coverage": [
+    "HU"
+   ],
+   "categories": [
+    "infrastructure_transport"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Открытая лицензия не установлена. В игре только собственный пересказ фактов; сканы, фото и цитаты не воспроизводятся.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "municipal",
+   "languages": [
+    "hu"
+   ],
+   "location_ids": [
+    "hu-debrecen"
+   ],
+   "notes": "История компании вторична; сообщения 2020 года приняты как документы дня.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "DKV Debreceni Közlekedési Zrt."
+  },
+  {
+   "source_id": "hu_epa_neplap_debrecen",
+   "name": "Néplap, Debrecen (газета компартии и её местных организаций, 1944–1948)",
+   "publisher": "Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+   "country": "HU",
+   "url": "https://epa.oszk.hu/05500/05501",
+   "historical_coverage": {
+    "from": 1944,
+    "to": 1948
+   },
+   "geographic_coverage": [
+    "HU"
+   ],
+   "categories": [
+    "history"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Открытая лицензия не установлена. В игре только собственный пересказ фактов; сканы, фото и цитаты не воспроизводятся.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "newspaper",
+   "languages": [
+    "hu"
+   ],
+   "location_ids": [
+    "hu-debrecen"
+   ],
+   "notes": "Партийная газета: берутся даты, решения и объявления, оценки не повторяются.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)"
+  },
+  {
+   "source_id": "hu_epa_neplap_debrecen_1949",
+   "name": "Néplap, Debrecen (областная партийная газета, 1949–1956)",
+   "publisher": "Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+   "country": "HU",
+   "url": "https://epa.oszk.hu/05500/05503",
+   "historical_coverage": {
+    "from": 1949,
+    "to": 1956
+   },
+   "geographic_coverage": [
+    "HU"
+   ],
+   "categories": [
+    "history"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Открытая лицензия не установлена. В игре только собственный пересказ фактов; сканы, фото и цитаты не воспроизводятся.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "newspaper",
+   "languages": [
+    "hu"
+   ],
+   "location_ids": [
+    "hu-debrecen"
+   ],
+   "notes": "Партийная газета: берутся даты, решения и объявления, оценки не повторяются.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)"
+  },
+  {
+   "source_id": "hu_debrecen_city",
+   "name": "Debrecen Megyei Jogú Város: сообщения городского самоуправления",
+   "publisher": "Debrecen Megyei Jogú Város Önkormányzata",
+   "country": "HU",
+   "url": "https://www.debrecen.hu/hu/debreceni/hireink",
+   "historical_coverage": {
+    "from": 2014,
+    "to": 2020
+   },
+   "geographic_coverage": [
+    "HU"
+   ],
+   "categories": [
+    "infrastructure_transport",
+    "public_health"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Открытая лицензия не установлена. В игре только собственный пересказ фактов; сканы, фото и цитаты не воспроизводятся.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "municipal",
+   "languages": [
+    "hu"
+   ],
+   "location_ids": [
+    "hu-debrecen"
+   ],
+   "notes": "",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Debrecen Megyei Jogú Város Önkormányzata"
+  },
+  {
+   "source_id": "hu_dehir",
+   "name": "Dehir.hu: новости Дебрецена",
+   "publisher": "Dehir.hu",
+   "country": "HU",
+   "url": "https://dehir.hu/debrecen/",
+   "historical_coverage": {
+    "from": 2014,
+    "to": 2020
+   },
+   "geographic_coverage": [
+    "HU"
+   ],
+   "categories": [
+    "local_economy",
+    "culture_leisure"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Открытая лицензия не установлена. В игре только собственный пересказ фактов; сканы, фото и цитаты не воспроизводятся.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "news",
+   "languages": [
+    "hu"
+   ],
+   "location_ids": [
+    "hu-debrecen"
+   ],
+   "notes": "Новость дня события учитывается как современная ему газета, позднейшие обзоры — как вторичный источник.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Dehir.hu"
+  },
+  {
+   "source_id": "hu_nemzetisport",
+   "name": "Nemzeti Sport Online",
+   "publisher": "Nemzeti Sport",
+   "country": "HU",
+   "url": "https://www.nemzetisport.hu/",
+   "historical_coverage": {
+    "from": 2005,
+    "to": 2005
+   },
+   "geographic_coverage": [
+    "HU"
+   ],
+   "categories": [
+    "sport"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Открытая лицензия не установлена. В игре только собственный пересказ фактов; сканы, фото и цитаты не воспроизводятся.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "news",
+   "languages": [
+    "hu"
+   ],
+   "location_ids": [
+    "hu-debrecen"
+   ],
+   "notes": "",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Nemzeti Sport"
+  },
+  {
+   "source_id": "hu_szegedma",
+   "name": "Szeged Ma: новости Сегеда",
+   "publisher": "Szeged Ma",
+   "country": "HU",
+   "url": "https://szegedma.hu/kozelet",
+   "historical_coverage": {
+    "from": 2010,
+    "to": 2020
+   },
+   "geographic_coverage": [
+    "HU"
+   ],
+   "categories": [
+    "culture_leisure",
+    "public_health",
+    "infrastructure_transport"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Открытая лицензия не установлена. В игре только собственный пересказ фактов; сканы, фото и цитаты не воспроизводятся.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "news",
+   "languages": [
+    "hu"
+   ],
+   "location_ids": [
+    "hu-szeged"
+   ],
+   "notes": "Новость дня события учитывается как современная ему газета. Рубрики и оценочные заголовки портала в запись не переносятся.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Szeged Ma"
+  },
+  {
+   "source_id": "hu_szeged365",
+   "name": "Szeged365: новости Сегеда",
+   "publisher": "Szeged365",
+   "country": "HU",
+   "url": "https://szeged365.hu/",
+   "historical_coverage": {
+    "from": 2020,
+    "to": 2020
+   },
+   "geographic_coverage": [
+    "HU"
+   ],
+   "categories": [
+    "culture_leisure"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Открытая лицензия не установлена. В игре только собственный пересказ фактов; сканы, фото и цитаты не воспроизводятся.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "news",
+   "languages": [
+    "hu"
+   ],
+   "location_ids": [
+    "hu-szeged"
+   ],
+   "notes": "",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Szeged365"
+  },
+  {
+   "source_id": "hu_degob",
+   "name": "DEGOB: протоколы показаний венгерских евреев, вернувшихся из лагерей (1945–1946)",
+   "publisher": "Deportáltakat Gondozó Országos Bizottság, публикация degob.hu",
+   "country": "HU",
+   "url": "https://degob.hu/",
+   "historical_coverage": {
+    "from": 1944,
+    "to": 1946
+   },
+   "geographic_coverage": [
+    "HU"
+   ],
+   "categories": [
+    "repression"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Открытая лицензия не установлена. В игре только собственный пересказ фактов; сканы, фото и цитаты не воспроизводятся.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "archive",
+   "languages": [
+    "hu",
+    "en"
+   ],
+   "location_ids": [
+    "hu-szeged"
+   ],
+   "notes": "Показания свидетелей, записанные в 1945–1946 годах. Адрес degob.org не открывался, прочитан degob.hu. Имена свидетелей сокращены в самом архиве и в игру не переносятся.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Deportáltakat Gondozó Országos Bizottság, публикация degob.hu"
+  },
+  {
+   "source_id": "hu_epa_stat_yearbook",
+   "name": "Magyar statisztikai évkönyv (ежегодник Центрального статистического управления, 1905–1947)",
+   "publisher": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)",
+   "country": "HU",
+   "url": "https://epa.oszk.hu/05200/05299",
+   "historical_coverage": {
+    "from": 1905,
+    "to": 1947
+   },
+   "geographic_coverage": [
+    "HU"
+   ],
+   "categories": [
+    "demography",
+    "prices_spending",
+    "housing",
+    "education",
+    "women_employment"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Открытая лицензия не установлена. В игре только собственный пересказ фактов; сканы, фото и цитаты не воспроизводятся.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "statistics",
+   "languages": [
+    "hu"
+   ],
+   "location_ids": [
+    "hu",
+    "hu-budapest",
+    "hu-debrecen",
+    "hu-szeged"
+   ],
+   "notes": "Прочитаны таблицы томов за 1911, 1931 и 1942 годы, числа сверены с изображением страницы. Город означает самоуправляемый город (törvényhatósági jogú város) в его тогдашних границах, вместе с хуторами. Том за 1942 год охватывает территорию с присоединёнными в 1938–1941 годах землями.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Magyar Királyi Központi Statisztikai Hivatal; Országos Széchényi Könyvtár, Elektronikus Periodika Archívum (EPA)"
+  },
+  {
+   "source_id": "hu_ksh_census_2011",
+   "name": "Népszámlálás 2011: территориальные таблицы с рядами 1970–2011",
+   "publisher": "Központi Statisztikai Hivatal",
+   "country": "HU",
+   "url": "https://www.ksh.hu/nepszamlalas/tablak_teruleti_00",
+   "historical_coverage": {
+    "from": 1870,
+    "to": 2011
+   },
+   "geographic_coverage": [
+    "HU"
+   ],
+   "categories": [
+    "demography",
+    "housing",
+    "fertility_childlessness"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Открытая лицензия не установлена. В игре только собственный пересказ фактов; сканы, фото и цитаты не воспроизводятся.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "statistics",
+   "languages": [
+    "hu"
+   ],
+   "location_ids": [
+    "hu",
+    "hu-budapest",
+    "hu-debrecen",
+    "hu-szeged",
+    "hu-csongrad",
+    "hu-hajdu-bihar"
+   ],
+   "notes": "Таблицы XLS скачаны и прочитаны по строкам. Ряды прошлых переписей пересчитаны ведомством на территорию 2011 года, поэтому они не совпадают с тогдашними числами города.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Központi Statisztikai Hivatal"
+  },
+  {
+   "source_id": "hu_na_hungaricana",
+   "name": "Hungaricana: библиотека и архивы (протоколы Будапешта, Fővárosi Közlöny, областные газеты)",
+   "publisher": "Magyar Nemzeti Levéltár / Országgyűlési Könyvtár",
+   "country": "HU",
+   "url": "https://library.hungaricana.hu/",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "HU"
+   ],
+   "categories": [
+    "history"
+   ],
+   "access_method": "not_accessible",
+   "bulk_download": false,
+   "license": "Материалы не извлекались.",
+   "attribution_required": true,
+   "access_restrictions": [
+    "Ответ 403 на обычный запрос; библиотека library и раздел archives. Проверено в декабре 2026 года."
+   ],
+   "status": "inaccessible",
+   "accessed": "2026-12-26",
+   "source_type": "digital_library",
+   "languages": [
+    "hu"
+   ],
+   "location_ids": [],
+   "notes": "Ответ 403 на обычный запрос; библиотека library и раздел archives. Проверено в декабре 2026 года. В записях не используется.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Magyar Nemzeti Levéltár / Országgyűlési Könyvtár"
+  },
+  {
+   "source_id": "hu_na_mnl",
+   "name": "Magyar Nemzeti Levéltár: страницы документов",
+   "publisher": "Magyar Nemzeti Levéltár",
+   "country": "HU",
+   "url": "https://mnl.gov.hu/",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "HU"
+   ],
+   "categories": [
+    "history"
+   ],
+   "access_method": "not_accessible",
+   "bulk_download": false,
+   "license": "Материалы не извлекались.",
+   "attribution_required": true,
+   "access_restrictions": [
+    "Ответ 403 на обычный запрос."
+   ],
+   "status": "inaccessible",
+   "accessed": "2026-12-26",
+   "source_type": "archive",
+   "languages": [
+    "hu"
+   ],
+   "location_ids": [],
+   "notes": "Ответ 403 на обычный запрос. В записях не используется.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Magyar Nemzeti Levéltár"
+  },
+  {
+   "source_id": "hu_na_bfl",
+   "name": "Budapest Főváros Levéltára",
+   "publisher": "Budapest Főváros Levéltára",
+   "country": "HU",
+   "url": "https://archiv.budapest.hu/",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "HU"
+   ],
+   "categories": [
+    "history"
+   ],
+   "access_method": "not_accessible",
+   "bulk_download": false,
+   "license": "Материалы не извлекались.",
+   "attribution_required": true,
+   "access_restrictions": [
+    "Адрес не открывается (ошибка DNS)."
+   ],
+   "status": "inaccessible",
+   "accessed": "2026-12-26",
+   "source_type": "archive",
+   "languages": [
+    "hu"
+   ],
+   "location_ids": [],
+   "notes": "Адрес не открывается (ошибка DNS). В записях не используется.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Budapest Főváros Levéltára"
+  },
+  {
+   "source_id": "hu_na_ksh_konyvtar",
+   "name": "KSH Könyvtár: оцифрованные статистические издания",
+   "publisher": "KSH Könyvtár",
+   "country": "HU",
+   "url": "https://library.ksh.hu/",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "HU"
+   ],
+   "categories": [
+    "history"
+   ],
+   "access_method": "not_accessible",
+   "bulk_download": false,
+   "license": "Материалы не извлекались.",
+   "attribution_required": true,
+   "access_restrictions": [
+    "Сервер не отвечает; ежегодники прочитаны в EPA/OSZK."
+   ],
+   "status": "inaccessible",
+   "accessed": "2026-12-26",
+   "source_type": "statistical_office",
+   "languages": [
+    "hu"
+   ],
+   "location_ids": [],
+   "notes": "Сервер не отвечает; ежегодники прочитаны в EPA/OSZK. В записях не используется.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "KSH Könyvtár"
+  },
+  {
+   "source_id": "hu_na_delmagyar",
+   "name": "Délmagyarország: современный сайт",
+   "publisher": "Mediaworks",
+   "country": "HU",
+   "url": "https://www.delmagyar.hu/",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "HU"
+   ],
+   "categories": [
+    "history"
+   ],
+   "access_method": "not_accessible",
+   "bulk_download": false,
+   "license": "Материалы не извлекались.",
+   "attribution_required": true,
+   "access_restrictions": [
+    "Ответ 403; номера 1910–2010 годов прочитаны в хранилище университета Сегеда."
+   ],
+   "status": "inaccessible",
+   "accessed": "2026-12-26",
+   "source_type": "newspaper",
+   "languages": [
+    "hu"
+   ],
+   "location_ids": [],
+   "notes": "Ответ 403; номера 1910–2010 годов прочитаны в хранилище университета Сегеда. В записях не используется.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Mediaworks"
+  },
+  {
+   "source_id": "hu_na_haon",
+   "name": "Hajdú-Bihari Napló: современный сайт",
+   "publisher": "Mediaworks",
+   "country": "HU",
+   "url": "https://www.haon.hu/",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "HU"
+   ],
+   "categories": [
+    "history"
+   ],
+   "access_method": "not_accessible",
+   "bulk_download": false,
+   "license": "Материалы не извлекались.",
+   "attribution_required": true,
+   "access_restrictions": [
+    "Ответ 403; после 1991 года открытого полного текста не найдено."
+   ],
+   "status": "inaccessible",
+   "accessed": "2026-12-26",
+   "source_type": "newspaper",
+   "languages": [
+    "hu"
+   ],
+   "location_ids": [],
+   "notes": "Ответ 403; после 1991 года открытого полного текста не найдено. В записях не используется.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Mediaworks"
+  },
+  {
+   "source_id": "hu_na_dea",
+   "name": "Debreceni Egyetem elektronikus Archívum (DEA)",
+   "publisher": "Debreceni Egyetem",
+   "country": "HU",
+   "url": "https://dea.lib.unideb.hu/",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "HU"
+   ],
+   "categories": [
+    "history"
+   ],
+   "access_method": "not_accessible",
+   "bulk_download": false,
+   "license": "Материалы не извлекались.",
+   "attribution_required": true,
+   "access_restrictions": [
+    "Файл robots.txt запрещает доступ автоматическим программам, запрет соблюдён."
+   ],
+   "status": "inaccessible",
+   "accessed": "2026-12-26",
+   "source_type": "university",
+   "languages": [
+    "hu"
+   ],
+   "location_ids": [],
+   "notes": "Файл robots.txt запрещает доступ автоматическим программам, запрет соблюдён. В записях не используется.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Debreceni Egyetem"
+  },
+  {
+   "source_id": "hu_na_anno",
+   "name": "ANNO: австрийские газеты (Pester Lloyd)",
+   "publisher": "Österreichische Nationalbibliothek",
+   "country": "HU",
+   "url": "https://anno.onb.ac.at/",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "HU"
+   ],
+   "categories": [
+    "history"
+   ],
+   "access_method": "not_accessible",
+   "bulk_download": false,
+   "license": "Материалы не извлекались.",
+   "attribution_required": true,
+   "access_restrictions": [
+    "Проверка «вы не робот», обход запрещён правилами."
+   ],
+   "status": "inaccessible",
+   "accessed": "2026-12-26",
+   "source_type": "newspaper",
+   "languages": [
+    "hu"
+   ],
+   "location_ids": [],
+   "notes": "Проверка «вы не робот», обход запрещён правилами. В записях не используется.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Österreichische Nationalbibliothek"
+  },
+  {
+   "source_id": "hu_na_osa",
+   "name": "Каталог архива OSA (Blinken OSA)",
+   "publisher": "Vera and Donald Blinken Open Society Archives",
+   "country": "HU",
+   "url": "https://catalog.osaarchivum.org/",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "HU"
+   ],
+   "categories": [
+    "history"
+   ],
+   "access_method": "not_accessible",
+   "bulk_download": false,
+   "license": "Материалы не извлекались.",
+   "attribution_required": true,
+   "access_restrictions": [
+    "Каталог отвечает 403; открытые страницы archivum.org использованы отдельно."
+   ],
+   "status": "inaccessible",
+   "accessed": "2026-12-26",
+   "source_type": "archive",
+   "languages": [
+    "hu"
+   ],
+   "location_ids": [],
+   "notes": "Каталог отвечает 403; открытые страницы archivum.org использованы отдельно. В записях не используется.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Vera and Donald Blinken Open Society Archives"
+  },
+  {
+   "source_id": "hu_na_njt",
+   "name": "Nemzeti Jogszabálytár (старый адрес)",
+   "publisher": "Magyarország Kormánya",
+   "country": "HU",
+   "url": "https://njt.hu/",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "HU"
+   ],
+   "categories": [
+    "history"
+   ],
+   "access_method": "not_accessible",
+   "bulk_download": false,
+   "license": "Материалы не извлекались.",
+   "attribution_required": true,
+   "access_restrictions": [
+    "Сервер не отвечает; законы прочитаны на njt.jog.gov.hu и mkogy.jogtar.hu."
+   ],
+   "status": "inaccessible",
+   "accessed": "2026-12-26",
+   "source_type": "government",
+   "languages": [
+    "hu"
+   ],
+   "location_ids": [],
+   "notes": "Сервер не отвечает; законы прочитаны на njt.jog.gov.hu и mkogy.jogtar.hu. В записях не используется.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Magyarország Kormánya"
+  }
+ ]
+}

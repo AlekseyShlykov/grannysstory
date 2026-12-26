@@ -1,4 +1,4 @@
-const CACHE = "babushka-v0.42";
+const CACHE = "babushka-v0.43";
 const scopedUrl = (path) => new URL(path, self.registration.scope).toString();
 const SHELL = [
   scopedUrl("./"),
