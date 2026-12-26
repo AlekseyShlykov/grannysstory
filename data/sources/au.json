@@ -1,0 +1,1158 @@
+{
+ "sources": [
+  {
+   "source_id": "au_geonames",
+   "name": "GeoNames: Australia",
+   "publisher": "GeoNames",
+   "country": "AU",
+   "url": "https://www.geonames.org/2077456/australia.html",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "AU"
+   ],
+   "categories": [
+    "geography"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "GeoNames CC BY 4.0. Только координаты и современные названия.",
+   "attribution_required": true,
+   "access_restrictions": [
+    "Данные as-is; исторические границы не подтверждают."
+   ],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "gazetteer",
+   "languages": [
+    "en"
+   ],
+   "location_ids": [
+    "au-sydney",
+    "au-melbourne",
+    "au-brisbane"
+   ],
+   "notes": "",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "GeoNames"
+  },
+  {
+   "source_id": "au_frl",
+   "name": "Federal Register of Legislation (Acts as made)",
+   "publisher": "Office of Parliamentary Counsel, Commonwealth of Australia",
+   "country": "AU",
+   "url": "https://www.legislation.gov.au/",
+   "historical_coverage": {
+    "from": 1901,
+    "to": 2020
+   },
+   "geographic_coverage": [
+    "AU"
+   ],
+   "categories": [
+    "law",
+    "politics",
+    "social_policy"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "CC BY 4.0 (https://www.legislation.gov.au/terms-of-use)",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "government",
+   "languages": [
+    "en"
+   ],
+   "location_ids": [],
+   "notes": "Тексты законов Союза в редакции на день принятия. API api.prod.legislation.gov.au использовался для поиска номеров и дат.",
+   "api": {
+    "available": true,
+    "verified": true,
+    "note": "Открыт ответ https://api.prod.legislation.gov.au/v1/titles (OData JSON)."
+   },
+   "repository": "Office of Parliamentary Counsel, Commonwealth of Australia"
+  },
+  {
+   "source_id": "au_cbcs_yearbook",
+   "name": "Official Year Book of the Commonwealth of Australia / Year Book Australia",
+   "publisher": "Commonwealth Bureau of Census and Statistics / Australian Bureau of Statistics",
+   "country": "AU",
+   "url": "https://archive.org/details/australian-statistics",
+   "historical_coverage": {
+    "from": 1908,
+    "to": 2012
+   },
+   "geographic_coverage": [
+    "AU"
+   ],
+   "categories": [
+    "statistics",
+    "demography",
+    "economy"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Официальное издание; скан Internet Archive (коллекция australian-statistics, метка CC BY-NC-ND 4.0 у загрузчика). В игре только пересказ фактов.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "statistics",
+   "languages": [
+    "en"
+   ],
+   "location_ids": [],
+   "notes": "",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Internet Archive, Australian Statistics collection (CBCS/ABS)"
+  },
+  {
+   "source_id": "au_nsw_yearbook",
+   "name": "Official Year Book of New South Wales",
+   "publisher": "Bureau of Statistics, New South Wales / Australian Bureau of Statistics",
+   "country": "AU",
+   "url": "https://archive.org/details/13001-nswyr-book-1919",
+   "historical_coverage": {
+    "from": 1904,
+    "to": 2004
+   },
+   "geographic_coverage": [
+    "AU"
+   ],
+   "categories": [
+    "statistics",
+    "demography",
+    "transport"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Официальное издание; скан Internet Archive (коллекция australian-statistics, метка CC BY-NC-ND 4.0 у загрузчика). В игре только пересказ фактов.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "statistics",
+   "languages": [
+    "en"
+   ],
+   "location_ids": [
+    "au-nsw",
+    "au-sydney"
+   ],
+   "notes": "",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Internet Archive, Australian Statistics collection (NSW)"
+  },
+  {
+   "source_id": "au_vic_yearbook",
+   "name": "Victorian Year Book",
+   "publisher": "Government Statist, Victoria / Australian Bureau of Statistics",
+   "country": "AU",
+   "url": "https://archive.org/details/13012-vic-yr-book-1919-20",
+   "historical_coverage": {
+    "from": 1902,
+    "to": 2002
+   },
+   "geographic_coverage": [
+    "AU"
+   ],
+   "categories": [
+    "statistics",
+    "demography",
+    "transport"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Официальное издание; скан Internet Archive (коллекция australian-statistics, метка CC BY-NC-ND 4.0 у загрузчика). В игре только пересказ фактов.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "statistics",
+   "languages": [
+    "en"
+   ],
+   "location_ids": [
+    "au-vic",
+    "au-melbourne"
+   ],
+   "notes": "",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Internet Archive, Australian Statistics collection (Victoria)"
+  },
+  {
+   "source_id": "au_qld_yearbook",
+   "name": "Queensland Year Book",
+   "publisher": "Government Statistician, Queensland / Australian Bureau of Statistics",
+   "country": "AU",
+   "url": "https://archive.org/details/13013-qld-yr-book-1941",
+   "historical_coverage": {
+    "from": 1901,
+    "to": 2001
+   },
+   "geographic_coverage": [
+    "AU"
+   ],
+   "categories": [
+    "statistics",
+    "demography",
+    "transport"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Официальное издание; скан Internet Archive (коллекция australian-statistics, метка CC BY-NC-ND 4.0 у загрузчика). В игре только пересказ фактов.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "statistics",
+   "languages": [
+    "en"
+   ],
+   "location_ids": [
+    "au-qld",
+    "au-brisbane"
+   ],
+   "notes": "",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Internet Archive, Australian Statistics collection (Queensland)"
+  },
+  {
+   "source_id": "au_smh_ia",
+   "name": "The Sydney Morning Herald, 1900–1918 (scans)",
+   "publisher": "John Fairfax & Sons",
+   "country": "AU",
+   "url": "https://archive.org/details/The_Sydney_Morning_Herald_06_08_1906",
+   "historical_coverage": {
+    "from": 1900,
+    "to": 1918
+   },
+   "geographic_coverage": [
+    "AU"
+   ],
+   "categories": [
+    "news"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Издания до 1919 года; скан Internet Archive. В игре только пересказ фактов.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "newspaper",
+   "languages": [
+    "en"
+   ],
+   "location_ids": [
+    "au-sydney",
+    "au-nsw"
+   ],
+   "notes": "",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Internet Archive"
+  },
+  {
+   "source_id": "au_hansard_hist",
+   "name": "Historic Hansard: Commonwealth of Australia Parliamentary Debates, 1901–1980",
+   "publisher": "Parliament of Australia; edition by Tim Sherratt",
+   "country": "AU",
+   "url": "https://historichansard.net/",
+   "historical_coverage": {
+    "from": 1901,
+    "to": 1980
+   },
+   "geographic_coverage": [
+    "AU"
+   ],
+   "categories": [
+    "politics",
+    "law"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "CC BY-NC-ND 3.0 AU (Parliament of Australia)",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "government",
+   "languages": [
+    "en"
+   ],
+   "location_ids": [],
+   "notes": "",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Parliament of Australia; edition by Tim Sherratt"
+  },
+  {
+   "source_id": "au_pmtranscripts",
+   "name": "PM Transcripts: speeches and media releases of Australian Prime Ministers",
+   "publisher": "Department of the Prime Minister and Cabinet",
+   "country": "AU",
+   "url": "https://pmtranscripts.pmc.gov.au/",
+   "historical_coverage": {
+    "from": 1945,
+    "to": 2018
+   },
+   "geographic_coverage": [
+    "AU"
+   ],
+   "categories": [
+    "politics"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "CC BY 4.0, кроме отмеченного (https://pmtranscripts.pmc.gov.au/copyright)",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "government",
+   "languages": [
+    "en"
+   ],
+   "location_ids": [],
+   "notes": "",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Department of the Prime Minister and Cabinet"
+  },
+  {
+   "source_id": "au_trove",
+   "name": "Trove: newspapers and gazettes",
+   "publisher": "National Library of Australia",
+   "country": "AU",
+   "url": "https://trove.nla.gov.au/",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "AU"
+   ],
+   "categories": [
+    "news"
+   ],
+   "access_method": "not_accessible",
+   "bulk_download": false,
+   "license": "не проверялась: содержание не открывалось",
+   "attribution_required": true,
+   "access_restrictions": [
+    "на автоматический запрос показывает проверку «making sure you're not a bot»."
+   ],
+   "status": "inaccessible",
+   "accessed": "2026-12-26",
+   "source_type": "newspaper",
+   "languages": [
+    "en"
+   ],
+   "location_ids": [],
+   "notes": "26.12.2026: на автоматический запрос показывает проверку «making sure you're not a bot». Не обходилось, как источник записей не использовано.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "National Library of Australia"
+  },
+  {
+   "source_id": "au_papers_past",
+   "name": "Papers Past",
+   "publisher": "National Library of New Zealand",
+   "country": "AU",
+   "url": "https://paperspast.natlib.govt.nz/",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "AU"
+   ],
+   "categories": [
+    "news"
+   ],
+   "access_method": "not_accessible",
+   "bulk_download": false,
+   "license": "не проверялась: содержание не открывалось",
+   "attribution_required": true,
+   "access_restrictions": [
+    "страница защиты Incapsula вместо содержания."
+   ],
+   "status": "inaccessible",
+   "accessed": "2026-12-26",
+   "source_type": "newspaper",
+   "languages": [
+    "en"
+   ],
+   "location_ids": [],
+   "notes": "26.12.2026: страница защиты Incapsula вместо содержания. Не обходилось, как источник записей не использовано.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "National Library of New Zealand"
+  },
+  {
+   "source_id": "au_austlii",
+   "name": "AustLII",
+   "publisher": "Australasian Legal Information Institute",
+   "country": "AU",
+   "url": "https://www.austlii.edu.au/",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "AU"
+   ],
+   "categories": [
+    "law"
+   ],
+   "access_method": "not_accessible",
+   "bulk_download": false,
+   "license": "не проверялась: содержание не открывалось",
+   "attribution_required": true,
+   "access_restrictions": [
+    "ответ 403."
+   ],
+   "status": "inaccessible",
+   "accessed": "2026-12-26",
+   "source_type": "government",
+   "languages": [
+    "en"
+   ],
+   "location_ids": [],
+   "notes": "26.12.2026: ответ 403. Не обходилось, как источник записей не использовано.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Australasian Legal Information Institute"
+  },
+  {
+   "source_id": "au_parlinfo",
+   "name": "ParlInfo / Parliament of Australia",
+   "publisher": "Parliament of Australia",
+   "country": "AU",
+   "url": "https://parlinfo.aph.gov.au/",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "AU"
+   ],
+   "categories": [
+    "politics",
+    "law"
+   ],
+   "access_method": "not_accessible",
+   "bulk_download": false,
+   "license": "не проверялась: содержание не открывалось",
+   "attribution_required": true,
+   "access_restrictions": [
+    "ответ 403; дебаты до 1980 года читались в Historic Hansard."
+   ],
+   "status": "inaccessible",
+   "accessed": "2026-12-26",
+   "source_type": "government",
+   "languages": [
+    "en"
+   ],
+   "location_ids": [],
+   "notes": "26.12.2026: ответ 403; дебаты до 1980 года читались в Historic Hansard. Не обходилось, как источник записей не использовано.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Parliament of Australia"
+  },
+  {
+   "source_id": "au_fwc",
+   "name": "Fair Work Commission: historical decisions",
+   "publisher": "Fair Work Commission",
+   "country": "AU",
+   "url": "https://www.fwc.gov.au/",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "AU"
+   ],
+   "categories": [
+    "labour",
+    "law"
+   ],
+   "access_method": "not_accessible",
+   "bulk_download": false,
+   "license": "не проверялась: содержание не открывалось",
+   "attribution_required": true,
+   "access_restrictions": [
+    "ответ 403; решения арбитража взяты из ежегодников."
+   ],
+   "status": "inaccessible",
+   "accessed": "2026-12-26",
+   "source_type": "government",
+   "languages": [
+    "en"
+   ],
+   "location_ids": [],
+   "notes": "26.12.2026: ответ 403; решения арбитража взяты из ежегодников. Не обходилось, как источник записей не использовано.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Fair Work Commission"
+  },
+  {
+   "source_id": "au_naa",
+   "name": "National Archives of Australia: RecordSearch",
+   "publisher": "National Archives of Australia",
+   "country": "AU",
+   "url": "https://recordsearch.naa.gov.au/",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "AU"
+   ],
+   "categories": [
+    "archives"
+   ],
+   "access_method": "not_accessible",
+   "bulk_download": false,
+   "license": "не проверялась: содержание не открывалось",
+   "attribution_required": true,
+   "access_restrictions": [
+    "ответ 403."
+   ],
+   "status": "inaccessible",
+   "accessed": "2026-12-26",
+   "source_type": "archive",
+   "languages": [
+    "en"
+   ],
+   "location_ids": [],
+   "notes": "26.12.2026: ответ 403. Не обходилось, как источник записей не использовано.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "National Archives of Australia"
+  },
+  {
+   "source_id": "au_abs_site",
+   "name": "Australian Bureau of Statistics (website)",
+   "publisher": "Australian Bureau of Statistics",
+   "country": "AU",
+   "url": "https://www.abs.gov.au/",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "AU"
+   ],
+   "categories": [
+    "statistics"
+   ],
+   "access_method": "not_accessible",
+   "bulk_download": false,
+   "license": "не проверялась: содержание не открывалось",
+   "attribution_required": true,
+   "access_restrictions": [
+    "сайт закрыт на обслуживание (503) до 4.01.2027; ежегодники ABS читались в Internet Archive."
+   ],
+   "status": "inaccessible",
+   "accessed": "2026-12-26",
+   "source_type": "statistics",
+   "languages": [
+    "en"
+   ],
+   "location_ids": [],
+   "notes": "26.12.2026: сайт закрыт на обслуживание (503) до 4.01.2027; ежегодники ABS читались в Internet Archive. Не обходилось, как источник записей не использовано.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Australian Bureau of Statistics"
+  },
+  {
+   "source_id": "au_hreoc",
+   "name": "Australian Human Rights Commission (Bringing Them Home)",
+   "publisher": "Australian Human Rights Commission",
+   "country": "AU",
+   "url": "https://humanrights.gov.au/",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "AU"
+   ],
+   "categories": [
+    "indigenous_peoples"
+   ],
+   "access_method": "not_accessible",
+   "bulk_download": false,
+   "license": "не проверялась: содержание не открывалось",
+   "attribution_required": true,
+   "access_restrictions": [
+    "ответ 403; доклад 1997 года напрямую не прочитан."
+   ],
+   "status": "inaccessible",
+   "accessed": "2026-12-26",
+   "source_type": "government",
+   "languages": [
+    "en"
+   ],
+   "location_ids": [],
+   "notes": "26.12.2026: ответ 403; доклад 1997 года напрямую не прочитан. Не обходилось, как источник записей не использовано.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Australian Human Rights Commission"
+  },
+  {
+   "source_id": "au_aiatsis",
+   "name": "AIATSIS",
+   "publisher": "Australian Institute of Aboriginal and Torres Strait Islander Studies",
+   "country": "AU",
+   "url": "https://aiatsis.gov.au/",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "AU"
+   ],
+   "categories": [
+    "indigenous_peoples"
+   ],
+   "access_method": "not_accessible",
+   "bulk_download": false,
+   "license": "не проверялась: содержание не открывалось",
+   "attribution_required": true,
+   "access_restrictions": [
+    "ответ 403."
+   ],
+   "status": "inaccessible",
+   "accessed": "2026-12-26",
+   "source_type": "archive",
+   "languages": [
+    "en"
+   ],
+   "location_ids": [],
+   "notes": "26.12.2026: ответ 403. Не обходилось, как источник записей не использовано.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Australian Institute of Aboriginal and Torres Strait Islander Studies"
+  },
+  {
+   "source_id": "au_nsw_legislation",
+   "name": "NSW legislation",
+   "publisher": "Parliamentary Counsel's Office, NSW",
+   "country": "AU",
+   "url": "https://legislation.nsw.gov.au/",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "AU"
+   ],
+   "categories": [
+    "law"
+   ],
+   "access_method": "not_accessible",
+   "bulk_download": false,
+   "license": "не проверялась: содержание не открывалось",
+   "attribution_required": true,
+   "access_restrictions": [
+    "ответ 403."
+   ],
+   "status": "inaccessible",
+   "accessed": "2026-12-26",
+   "source_type": "government",
+   "languages": [
+    "en"
+   ],
+   "location_ids": [
+    "au-nsw"
+   ],
+   "notes": "26.12.2026: ответ 403. Не обходилось, как источник записей не использовано.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Parliamentary Counsel's Office, NSW"
+  },
+  {
+   "source_id": "au_nsw_parliament",
+   "name": "Parliament of New South Wales",
+   "publisher": "Parliament of New South Wales",
+   "country": "AU",
+   "url": "https://www.parliament.nsw.gov.au/",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "AU"
+   ],
+   "categories": [
+    "politics"
+   ],
+   "access_method": "not_accessible",
+   "bulk_download": false,
+   "license": "не проверялась: содержание не открывалось",
+   "attribution_required": true,
+   "access_restrictions": [
+    "ответ 403."
+   ],
+   "status": "inaccessible",
+   "accessed": "2026-12-26",
+   "source_type": "government",
+   "languages": [
+    "en"
+   ],
+   "location_ids": [
+    "au-nsw"
+   ],
+   "notes": "26.12.2026: ответ 403. Не обходилось, как источник записей не использовано.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Parliament of New South Wales"
+  },
+  {
+   "source_id": "au_sydney_city_archives",
+   "name": "City of Sydney Archives & History Resources",
+   "publisher": "City of Sydney",
+   "country": "AU",
+   "url": "https://archives.cityofsydney.nsw.gov.au/",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "AU"
+   ],
+   "categories": [
+    "archives"
+   ],
+   "access_method": "not_accessible",
+   "bulk_download": false,
+   "license": "не проверялась: содержание не открывалось",
+   "attribution_required": true,
+   "access_restrictions": [
+    "ответ 403."
+   ],
+   "status": "inaccessible",
+   "accessed": "2026-12-26",
+   "source_type": "municipal",
+   "languages": [
+    "en"
+   ],
+   "location_ids": [
+    "au-sydney"
+   ],
+   "notes": "26.12.2026: ответ 403. Не обходилось, как источник записей не использовано.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "City of Sydney"
+  },
+  {
+   "source_id": "au_melbourne_city",
+   "name": "City of Melbourne (website and archives)",
+   "publisher": "City of Melbourne",
+   "country": "AU",
+   "url": "https://www.melbourne.vic.gov.au/",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "AU"
+   ],
+   "categories": [
+    "archives"
+   ],
+   "access_method": "not_accessible",
+   "bulk_download": false,
+   "license": "не проверялась: содержание не открывалось",
+   "attribution_required": true,
+   "access_restrictions": [
+    "пустой ответ 202 вместо страницы."
+   ],
+   "status": "inaccessible",
+   "accessed": "2026-12-26",
+   "source_type": "municipal",
+   "languages": [
+    "en"
+   ],
+   "location_ids": [
+    "au-melbourne"
+   ],
+   "notes": "26.12.2026: пустой ответ 202 вместо страницы. Не обходилось, как источник записей не использовано.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "City of Melbourne"
+  },
+  {
+   "source_id": "au_qld_parliament",
+   "name": "Queensland Parliament (Hansard, tabled papers)",
+   "publisher": "Queensland Parliament",
+   "country": "AU",
+   "url": "https://www.parliament.qld.gov.au/",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "AU"
+   ],
+   "categories": [
+    "politics"
+   ],
+   "access_method": "not_accessible",
+   "bulk_download": false,
+   "license": "не проверялась: содержание не открывалось",
+   "attribution_required": true,
+   "access_restrictions": [
+    "ответ 403."
+   ],
+   "status": "inaccessible",
+   "accessed": "2026-12-26",
+   "source_type": "government",
+   "languages": [
+    "en"
+   ],
+   "location_ids": [
+    "au-qld"
+   ],
+   "notes": "26.12.2026: ответ 403. Не обходилось, как источник записей не использовано.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Queensland Parliament"
+  },
+  {
+   "source_id": "au_slq",
+   "name": "State Library of Queensland (catalogue)",
+   "publisher": "State Library of Queensland",
+   "country": "AU",
+   "url": "https://www.slq.qld.gov.au/",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "AU"
+   ],
+   "categories": [
+    "photographs"
+   ],
+   "access_method": "not_accessible",
+   "bulk_download": false,
+   "license": "не проверялась: содержание не открывалось",
+   "attribution_required": true,
+   "access_restrictions": [
+    "ответ 403."
+   ],
+   "status": "inaccessible",
+   "accessed": "2026-12-26",
+   "source_type": "archive",
+   "languages": [
+    "en"
+   ],
+   "location_ids": [
+    "au-qld",
+    "au-brisbane"
+   ],
+   "notes": "26.12.2026: ответ 403. Не обходилось, как источник записей не использовано.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "State Library of Queensland"
+  },
+  {
+   "source_id": "au_bom",
+   "name": "Bureau of Meteorology: historical floods and storms",
+   "publisher": "Bureau of Meteorology",
+   "country": "AU",
+   "url": "http://www.bom.gov.au/",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "AU"
+   ],
+   "categories": [
+    "environment"
+   ],
+   "access_method": "not_accessible",
+   "bulk_download": false,
+   "license": "не проверялась: содержание не открывалось",
+   "attribution_required": true,
+   "access_restrictions": [
+    "ответ 403."
+   ],
+   "status": "inaccessible",
+   "accessed": "2026-12-26",
+   "source_type": "government",
+   "languages": [
+    "en"
+   ],
+   "location_ids": [],
+   "notes": "26.12.2026: ответ 403. Не обходилось, как источник записей не использовано.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Bureau of Meteorology"
+  },
+  {
+   "source_id": "au_hathitrust",
+   "name": "HathiTrust Digital Library",
+   "publisher": "HathiTrust",
+   "country": "AU",
+   "url": "https://babel.hathitrust.org/",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "AU"
+   ],
+   "categories": [
+    "books"
+   ],
+   "access_method": "not_accessible",
+   "bulk_download": false,
+   "license": "не проверялась: содержание не открывалось",
+   "attribution_required": true,
+   "access_restrictions": [
+    "ответ 403."
+   ],
+   "status": "inaccessible",
+   "accessed": "2026-12-26",
+   "source_type": "archive",
+   "languages": [
+    "en"
+   ],
+   "location_ids": [],
+   "notes": "26.12.2026: ответ 403. Не обходилось, как источник записей не использовано.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "HathiTrust"
+  },
+  {
+   "source_id": "au_abc_news",
+   "name": "ABC News (Australia), archived daily reports",
+   "publisher": "Australian Broadcasting Corporation",
+   "country": "AU",
+   "url": "https://www.abc.net.au/news/",
+   "historical_coverage": {
+    "from": 2003,
+    "to": 2020
+   },
+   "geographic_coverage": [
+    "AU"
+   ],
+   "categories": [
+    "news"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "© ABC. В игре только пересказ факта, без цитат и изображений.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "newspaper",
+   "languages": [
+    "en"
+   ],
+   "location_ids": [],
+   "notes": "Читались отдельные открытые страницы с датой публикации.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Australian Broadcasting Corporation"
+  },
+  {
+   "source_id": "au_plague_reports",
+   "name": "Official reports on plague at Sydney (1900) and in Queensland (1900–1907)",
+   "publisher": "Department of Public Health, New South Wales; Department of Public Health, Queensland",
+   "country": "AU",
+   "url": "https://archive.org/details/b32183021",
+   "historical_coverage": {
+    "from": 1900,
+    "to": 1907
+   },
+   "geographic_coverage": [
+    "AU"
+   ],
+   "categories": [
+    "public_health"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Wellcome Collection / Internet Archive; документ до 1910 года. В игре только собственный пересказ фактов.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "government",
+   "languages": [
+    "en"
+   ],
+   "location_ids": [
+    "au-sydney",
+    "au-brisbane"
+   ],
+   "notes": "",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Wellcome Collection / Internet Archive"
+  },
+  {
+   "source_id": "au_port_sydney",
+   "name": "The Port of Sydney: Official Handbook (1919)",
+   "publisher": "Sydney Harbour Trust Commissioners",
+   "country": "AU",
+   "url": "https://archive.org/details/portofsydneyoffi00sydn",
+   "historical_coverage": {
+    "from": 1901,
+    "to": 1919
+   },
+   "geographic_coverage": [
+    "AU"
+   ],
+   "categories": [
+    "transport",
+    "economy"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Издание 1919 года. В игре только пересказ фактов.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "administrative",
+   "languages": [
+    "en"
+   ],
+   "location_ids": [
+    "au-sydney"
+   ],
+   "notes": "",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Internet Archive"
+  },
+  {
+   "source_id": "au_qld_statements",
+   "name": "Queensland Ministerial Media Statements",
+   "publisher": "Queensland Government",
+   "country": "AU",
+   "url": "https://statements.qld.gov.au/",
+   "historical_coverage": {
+    "from": 1996,
+    "to": 2020
+   },
+   "geographic_coverage": [
+    "AU"
+   ],
+   "categories": [
+    "politics",
+    "transport",
+    "public_health"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "© The State of Queensland, CC BY 4.0 по условиям сайта. В игре только пересказ факта.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "government",
+   "languages": [
+    "en"
+   ],
+   "location_ids": [
+    "au-qld",
+    "au-brisbane"
+   ],
+   "notes": "Каждая страница содержит дату и время публикации. Парламент штата (parliament.qld.gov.au) отвечает 403.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Queensland Government"
+  },
+  {
+   "source_id": "au_awm",
+   "name": "Australian War Memorial: collection records",
+   "publisher": "Australian War Memorial",
+   "country": "AU",
+   "url": "https://www.awm.gov.au/collection/",
+   "historical_coverage": {
+    "from": 1939,
+    "to": 1945
+   },
+   "geographic_coverage": [
+    "AU"
+   ],
+   "categories": [
+    "war",
+    "photographs"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Карточки коллекции; часть снимков помечена как Public Domain. Изображения не используются.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "archive",
+   "languages": [
+    "en"
+   ],
+   "location_ids": [
+    "au-brisbane"
+   ],
+   "notes": "",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Australian War Memorial"
+  }
+ ]
+}

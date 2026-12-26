@@ -1,0 +1,3582 @@
+{
+ "records": [
+  {
+   "id": "au-sydney-plague-1900",
+   "title": "Чума в припортовых кварталах Сиднея",
+   "title_en": "Plague in Sydney’s waterfront streets",
+   "title_original": "Report on the outbreak of plague at Sydney, 1900",
+   "start_date": "1900-01-19",
+   "end_date": "1900-08-09",
+   "date_precision": "day",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "public_health",
+   "subcategory": "plague",
+   "historical_summary": "С 19 января по 9 августа 1900 года в Сиднее чумой заболели 303 человека, 103 из них умерли. Больных увозили в карантин у входа в гавань, а в городе уничтожали крыс и чистили кварталы у причалов.",
+   "historical_summary_en": "Between 19 January and 9 August 1900 plague struck 303 people in Sydney, and 103 of them died. The sick were taken to the quarantine station at the harbour mouth, while rats were destroyed and the streets near the wharves were cleaned.",
+   "affected_groups": [
+    "all_residents",
+    "dock_workers",
+    "tenants"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": true,
+   "source_ids": [
+    "au_plague_reports"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_plague_reports",
+     "repository": "Wellcome Collection / Internet Archive",
+     "url": "https://archive.org/details/b32183021/page/n7/mode/1up",
+     "title": "Report on the outbreak of plague at Sydney, 1900",
+     "record_identifier": "Internet Archive b32183021, scan n7",
+     "document_date": "1900-11-13",
+     "language": "en",
+     "evidence_type": "government_document",
+     "supports": "Число заболевших и умерших с 19 января по 9 августа 1900 года",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Wellcome Collection / Internet Archive; документ до 1910 года. В игре только собственный пересказ фактов.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "сопроводительное письмо; скан n7"
+    },
+    {
+     "source_id": "au_plague_reports",
+     "repository": "Wellcome Collection / Internet Archive",
+     "url": "https://archive.org/details/b32183021/page/n17/mode/1up",
+     "title": "Report on the outbreak of plague at Sydney, 1900",
+     "record_identifier": "Internet Archive b32183021, scan n17",
+     "document_date": "1900-11-13",
+     "language": "en",
+     "evidence_type": "government_document",
+     "supports": "Перевозка больных на карантинную станцию",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Wellcome Collection / Internet Archive; документ до 1910 года. В игре только собственный пересказ фактов.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "Table VII; скан n17"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-harbour-trust-1901",
+   "title": "Причалы переходят в руки государства",
+   "title_en": "The wharves pass into public hands",
+   "title_original": "The Port of Sydney: Official Handbook",
+   "start_date": "1901",
+   "end_date": null,
+   "date_precision": "year",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "infrastructure_transport",
+   "subcategory": "port",
+   "historical_summary": "До 1901 года почти все причалы Сиднея были частными и строились как придётся. Затем власти выкупили набережные Дарлинг-Харбора и передали порт в ведение Портового треста.",
+   "historical_summary_en": "Until 1901 nearly all of Sydney’s wharves were private and had been built without a plan. The government then bought out the Darling Harbour waterfront and put the port under a Harbour Trust.",
+   "affected_groups": [
+    "dock_workers",
+    "all_residents"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_port_sydney",
+    "au_nsw_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_port_sydney",
+     "repository": "Internet Archive",
+     "url": "https://archive.org/details/portofsydneyoffi00sydn/page/n30/mode/1up",
+     "title": "The Port of Sydney: Official Handbook",
+     "record_identifier": "Internet Archive portofsydneyoffi00sydn, scan n30",
+     "document_date": "1919",
+     "language": "en",
+     "evidence_type": "administrative_report",
+     "supports": "Частные причалы до 1901 года и создание Портового треста",
+     "is_primary": false,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "Genesis of the Harbour Trust; скан n30"
+    },
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-nswyr-book-1905-06/page/n43/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 15, 1905-06",
+     "record_identifier": "Internet Archive 13001-nswyr-book-1905-06, scan n43",
+     "document_date": "1907",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Выкуп причалов Дарлинг-Харбора и передача порта Тресту",
+     "is_primary": false,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "p. 36; скан n43"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-federation-festivities-1901",
+   "title": "Город празднует рождение Союза",
+   "title_en": "The city celebrates the new Commonwealth",
+   "title_original": "The Sydney Morning Herald, 2 January 1901, p. 9",
+   "start_date": "1901-01-01",
+   "end_date": null,
+   "date_precision": "day",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "culture_leisure",
+   "subcategory": "federation",
+   "historical_summary": "1 января 1901 года через центр Сиднея к Сентенниал-парку прошла праздничная процессия, а вечером улицы осветили огнями. Торжества продолжались несколько дней, в них участвовали войска из Британии и Индии.",
+   "historical_summary_en": "On 1 January 1901 a procession wound through the middle of Sydney to Centennial Park, and in the evening the streets were lit up. The festivities went on for several days, with troops from Britain and India taking part.",
+   "affected_groups": [
+    "all_residents"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_smh_ia",
+    "au_nsw_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_smh_ia",
+     "repository": "Internet Archive",
+     "url": "https://archive.org/details/The_Sydney_Morning_Herald_02_01_1901/page/n8/mode/1up",
+     "title": "The Sydney Morning Herald, 2 January 1901, p. 9",
+     "record_identifier": "Internet Archive The_Sydney_Morning_Herald_02_01_1901, scan n8",
+     "document_date": "1901-01-02",
+     "language": "en",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "Процессия по улицам Сиднея и вечерняя иллюминация 1 января 1901 года",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "p. 9; скан n8"
+    },
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-nswyr-book-1905-06/page/n43/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 15, 1905-06",
+     "record_identifier": "Internet Archive 13001-nswyr-book-1905-06, scan n43",
+     "document_date": "1907",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Празднества в течение нескольких дней и войска из Британии и Индии",
+     "is_primary": false,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "p. 36; скан n43"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-electric-trams-1906",
+   "title": "Паровые и канатные трамваи сменяются электрическими",
+   "title_en": "Electric trams take over from steam and cable",
+   "title_original": "Official Year Book of New South Wales, No. 15, 1905-06",
+   "start_date": "1906-06",
+   "end_date": null,
+   "date_precision": "month",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "infrastructure_transport",
+   "subcategory": "trams",
+   "historical_summary": "К 1906 году большую часть трамвайных линий Сиднея перевели на электричество, хотя сама электрическая тяга пришла в центр города только в конце 1899 года. Канатную линию по Кинг-стрит до Вуллары тоже переделали.",
+   "historical_summary_en": "By 1906 most of Sydney’s tram lines ran on electricity, which had reached the city centre only at the end of 1899. The cable line along King Street to Woollahra had been converted too.",
+   "affected_groups": [
+    "commuters"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_nsw_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-nswyr-book-1905-06/page/n202/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 15, 1905-06",
+     "record_identifier": "Internet Archive 13001-nswyr-book-1905-06, scan n202",
+     "document_date": "1907",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Перевод паровых и канатных трамвайных линий на электрическую тягу",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "глава Railways and Tramways; скан n202"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "medium",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-central-station-1906",
+   "title": "Открыт Центральный вокзал",
+   "title_en": "Central Station opens",
+   "title_original": "The Sydney Morning Herald, 6 August 1906, p. 7",
+   "start_date": "1906-08-04",
+   "end_date": null,
+   "date_precision": "day",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "infrastructure_transport",
+   "subcategory": "railway",
+   "historical_summary": "4 августа 1906 года премьер штата открыл новый вокзал золотым ключом. За ночь движение перевели сюда со старой станции в Редферне, и пассажиров стали привозить ближе к центру.",
+   "historical_summary_en": "On 4 August 1906 the state premier opened the new station with a golden key. Overnight the traffic was moved from the old terminus at Redfern, and passengers arrived closer to the middle of the city.",
+   "affected_groups": [
+    "commuters",
+    "all_residents"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_smh_ia"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_smh_ia",
+     "repository": "Internet Archive",
+     "url": "https://archive.org/details/The_Sydney_Morning_Herald_06_08_1906/page/n6/mode/1up",
+     "title": "The Sydney Morning Herald, 6 August 1906, p. 7",
+     "record_identifier": "Internet Archive The_Sydney_Morning_Herald_06_08_1906, scan n6",
+     "document_date": "1906-08-06",
+     "language": "en",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "Открытие Центрального вокзала 4 августа 1906 года и перевод движения из Редферна",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "p. 7; скан n6"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-smallpox-1913",
+   "title": "Лёгкая форма оспы расходится по городу",
+   "title_en": "A mild smallpox spreads through the city",
+   "title_original": "Official Year Book of New South Wales, No. 21, 1913",
+   "start_date": "1913",
+   "end_date": null,
+   "date_precision": "year",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "public_health",
+   "subcategory": "smallpox",
+   "historical_summary": "В 1913 году в Сиднее началась эпидемия оспы в очень лёгкой форме. Из-за слабых симптомов её заметили только тогда, когда она уже разошлась по всей агломерации.",
+   "historical_summary_en": "In 1913 an epidemic of very mild smallpox broke out in Sydney. The symptoms were so slight that it was not noticed until it had spread through the whole metropolitan area.",
+   "affected_groups": [
+    "all_residents"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": true,
+   "source_ids": [
+    "au_nsw_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-nswyr-book-1913/page/n19/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 21, 1913",
+     "record_identifier": "Internet Archive 13001-nswyr-book-1913, scan n19",
+     "document_date": "1914-07-01",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Запись об эпидемии лёгкой оспы в Сиднее в 1913 году",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "хронология; скан n19"
+    },
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-nswyr-book-1917/page/n104/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 25, 1917",
+     "record_identifier": "Internet Archive 13001-nswyr-book-1917, scan n104",
+     "document_date": "1918-10-01",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Ход эпидемии оспы 1913 года",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "Vital Statistics, Smallpox; скан n104"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-fleet-arrives-1913",
+   "title": "В гавань входят первые корабли австралийского флота",
+   "title_en": "The first Australian fleet sails into the harbour",
+   "title_original": "Official Year Book of New South Wales, No. 21, 1913",
+   "start_date": "1913-10-04",
+   "end_date": null,
+   "date_precision": "day",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "culture_leisure",
+   "subcategory": "navy",
+   "historical_summary": "4 октября 1913 года в сиднейскую гавань вошёл новый австралийский флот во главе с крейсером «Австралия».",
+   "historical_summary_en": "On 4 October 1913 the new Australian fleet, led by the battle cruiser Australia, entered Sydney Harbour.",
+   "affected_groups": [
+    "all_residents"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_nsw_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-nswyr-book-1913/page/n19/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 21, 1913",
+     "record_identifier": "Internet Archive 13001-nswyr-book-1913, scan n19",
+     "document_date": "1914-07-01",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Прибытие австралийского флота в Сидней 4 октября 1913 года",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "хронология; скан n19"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-railway-strike-1917",
+   "title": "Забастовка в железнодорожных мастерских",
+   "title_en": "A strike in the railway workshops",
+   "title_original": "Official Year Book of New South Wales, No. 27, 1919",
+   "start_date": "1917-08",
+   "end_date": null,
+   "date_precision": "month",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "labor",
+   "subcategory": "strike",
+   "historical_summary": "В августе 1917 года забастовали рабочие железнодорожных мастерских, и стачка распространилась на другие отрасли. Официальный ежегодник отметил, что она снизила промышленное производство всего штата.",
+   "historical_summary_en": "In August 1917 workers in the railway workshops went on strike. The official year book noted that it cut industrial output across the state that year.",
+   "affected_groups": [
+    "industrial_workers",
+    "commuters"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_nsw_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-nswyr-book-1919/page/n525/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 27, 1919",
+     "record_identifier": "Internet Archive 13001-nswyr-book-1919, scan n525",
+     "document_date": "1920-12-08",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Забастовка, начавшаяся в железнодорожных мастерских в августе 1917 года, и её влияние на производство",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "глава Manufacturing Industry; скан n525"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "medium",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-schools-closed-influenza-1919",
+   "title": "Школы закрыты четверть года из-за гриппа",
+   "title_en": "Influenza shuts the schools for a quarter of the year",
+   "title_original": "Official Year Book of New South Wales, No. 27, 1919",
+   "start_date": "1919",
+   "end_date": null,
+   "date_precision": "year",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "education",
+   "subcategory": "influenza",
+   "historical_summary": "В 1919 году из-за эпидемии гриппа школы Нового Южного Уэльса, в том числе сиднейские, не работали около четверти учебного года. На борьбу с эпидемией штат потратил 218 892 фунта.",
+   "historical_summary_en": "Because of the influenza epidemic, schools in New South Wales, Sydney’s among them, were closed for about a quarter of the 1919 school year. The state spent 218,892 pounds on fighting the outbreak.",
+   "affected_groups": [
+    "school_pupils",
+    "parents"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": true,
+   "source_ids": [
+    "au_nsw_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-nswyr-book-1919/page/n627/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 27, 1919",
+     "record_identifier": "Internet Archive 13001-nswyr-book-1919, scan n627",
+     "document_date": "1920-12-08",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Закрытие школ на четверть учебного года",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "p. 621; скан n627"
+    },
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-nswyr-book-1919/page/n616/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 27, 1919",
+     "record_identifier": "Internet Archive 13001-nswyr-book-1919, scan n616",
+     "document_date": "1920-12-08",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Расходы штата на борьбу с эпидемией",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "p. 610; скан n616"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "medium",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-electric-trains-1926",
+   "title": "Первые электрички на Иллаваррской линии",
+   "title_en": "The first electric trains run on the Illawarra line",
+   "title_original": "Official Year Book of New South Wales, No. 34, 1926-27",
+   "start_date": "1926-03-01",
+   "end_date": null,
+   "date_precision": "day",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "infrastructure_transport",
+   "subcategory": "railway",
+   "historical_summary": "1 марта 1926 года на южной, Иллаваррской, линии сиднейских пригородов пошли электрические поезда. Остальные пригородные линии ещё переделывали.",
+   "historical_summary_en": "On 1 March 1926 electric trains began to run on the Illawarra line to Sydney’s southern suburbs. The other suburban lines were still being converted.",
+   "affected_groups": [
+    "commuters"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_nsw_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-nswyr-book-1926-27/page/n190/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 34, 1926-27",
+     "record_identifier": "Internet Archive 13001-nswyr-book-1926-27, scan n190",
+     "document_date": "1928",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Начало движения электропоездов 1 марта 1926 года",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "p. 183; скан n190"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-underground-1926",
+   "title": "Поезда идут под центром города до Сент-Джеймс",
+   "title_en": "Trains go under the city to St James",
+   "title_original": "Official Year Book of New South Wales, No. 34, 1926-27",
+   "start_date": "1926-12",
+   "end_date": null,
+   "date_precision": "month",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "infrastructure_transport",
+   "subcategory": "railway",
+   "historical_summary": "В декабре 1926 года открылась первая очередь городской подземной железной дороги, от Редферна вдоль восточной стороны центра до станции Сент-Джеймс.",
+   "historical_summary_en": "In December 1926 the first part of the city railway opened, running underground along the eastern side of the centre to St James station.",
+   "affected_groups": [
+    "commuters",
+    "office_workers"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_nsw_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-nswyr-book-1926-27/page/n190/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 34, 1926-27",
+     "record_identifier": "Internet Archive 13001-nswyr-book-1926-27, scan n190",
+     "document_date": "1928",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Открытие восточной части городской линии до Сент-Джеймс в декабре 1926 года",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "p. 183; скан n190"
+    },
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-nswyr-book-1926-27/page/n37/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 34, 1926-27",
+     "record_identifier": "Internet Archive 13001-nswyr-book-1926-27, scan n37",
+     "document_date": "1928",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Открытие первой очереди подземной дороги",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "исторический очерк; скан n37"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-harbour-bridge-1932",
+   "title": "Открыт мост через гавань",
+   "title_en": "The Harbour Bridge opens",
+   "title_original": "Official Year Book of New South Wales, No. 39, 1931-32",
+   "start_date": "1932-03-19",
+   "end_date": null,
+   "date_precision": "day",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "infrastructure_transport",
+   "subcategory": "harbour_bridge",
+   "historical_summary": "19 марта 1932 года открыли арочный мост от Доус-Пойнт до Милсонс-Пойнт. По нему пошли поезда, трамваи, машины и пешеходы, а часть паромов через гавань отменили.",
+   "historical_summary_en": "On 19 March 1932 the arch bridge from Dawes Point to Milsons Point was opened. It carried trains, trams, cars and people on foot, and some of the harbour ferries stopped running.",
+   "affected_groups": [
+    "all_residents",
+    "commuters"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_nsw_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-nswyr-book-1931-32/page/n211/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 39, 1931-32",
+     "record_identifier": "Internet Archive 13001-nswyr-book-1931-32, scan n211",
+     "document_date": "1933-12-08",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Открытие моста 19 марта 1932 года и виды движения по нему",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "глава Shipping; скан n211"
+    },
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-nswyr-book-1931-32/page/n215/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 39, 1931-32",
+     "record_identifier": "Internet Archive 13001-nswyr-book-1931-32, scan n215",
+     "document_date": "1933-12-08",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Отмена части паромных линий после открытия моста",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "Harbour Ferry Services; скан n215"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-housing-improvement-board-1937",
+   "title": "Комиссия осматривает тесные кварталы у центра",
+   "title_en": "A board looks at crowded inner suburbs",
+   "title_original": "Official Year Book of New South Wales, No. 45, 1937-38",
+   "start_date": "1937-02",
+   "end_date": null,
+   "date_precision": "month",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "housing_urban",
+   "subcategory": "slum_clearance",
+   "historical_summary": "В феврале 1937 года власти штата создали Совет по улучшению жилья. Он обследовал тесные рабочие пригороды у центра Сиднея и подготовил планы перестройки, но с муниципалитетами договориться не удалось.",
+   "historical_summary_en": "In February 1937 the state set up a Housing Improvement Board. It surveyed crowded inner industrial suburbs of Sydney and drew up plans to rebuild them, but no council would agree to one.",
+   "affected_groups": [
+    "tenants",
+    "industrial_workers"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_nsw_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-nswyr-book-1937-38/page/n224/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 45, 1937-38",
+     "record_identifier": "Internet Archive 13001-nswyr-book-1937-38, scan n224",
+     "document_date": "1939-09-19",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Создание совета и обследование внутренних промышленных пригородов",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "p. 219, Housing Improvement; скан n224"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-empire-games-1938",
+   "title": "В городе проходят Игры Британской империи",
+   "title_en": "The city hosts the British Empire Games",
+   "title_original": "Official Year Book of New South Wales, No. 50, 1945-46",
+   "start_date": "1938",
+   "end_date": null,
+   "date_precision": "year",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "sport",
+   "subcategory": "empire_games",
+   "historical_summary": "В 1938 году, когда Новый Южный Уэльс отмечал сто пятьдесят лет британского поселения, в Сиднее провели Игры Британской империи.",
+   "historical_summary_en": "In 1938, as New South Wales marked a hundred and fifty years of British settlement, Sydney held the British Empire Games.",
+   "affected_groups": [
+    "all_residents"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_nsw_yearbook",
+    "au_cbcs_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-nswyr-book-1945-46/page/n27/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 50, 1945-46",
+     "record_identifier": "Internet Archive 13001-nswyr-book-1945-46, scan n27",
+     "document_date": "1948-12-01",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Запись 1938 года об Играх Британской империи в Сиднее",
+     "is_primary": false,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "хронологическая таблица (History); скан n27"
+    },
+    {
+     "source_id": "au_cbcs_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (CBCS/ABS)",
+     "url": "https://archive.org/details/13010-1940/page/n29/mode/1up",
+     "title": "Official Year Book of the Commonwealth of Australia, No. 33, 1940",
+     "record_identifier": "Internet Archive 13010-1940, scan n29",
+     "document_date": "1940",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Запись о праздновании 150-летия Нового Южного Уэльса",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "хронологическая таблица; скан n29"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-milk-zoning-1942",
+   "title": "У каждого квартала теперь один молочник",
+   "title_en": "One milkman for each district",
+   "title_original": "Official Year Book of New South Wales, No. 50, 1945-46",
+   "start_date": "1942-05",
+   "end_date": null,
+   "date_precision": "month",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "consumer_life",
+   "subcategory": "milk_delivery",
+   "historical_summary": "В мае 1942 года Сидней разделили на участки: молоко по домам в каждом мог развозить только один продавец. Порядок сохранился и после войны.",
+   "historical_summary_en": "In May 1942 Sydney was divided into zones, and only one vendor could deliver milk to the homes in each. The arrangement stayed in force after the war.",
+   "affected_groups": [
+    "homeowners",
+    "tenants",
+    "shop_workers"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_nsw_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-nswyr-book-1945-46/page/n730/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 50, 1945-46",
+     "record_identifier": "Internet Archive 13001-nswyr-book-1945-46, scan n730",
+     "document_date": "1948-12-01",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Участки доставки молока, введённые в мае 1942 года и действующие дальше",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "Food and Prices, Milk; скан n730"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-submarine-attack-1942",
+   "title": "Японские подводные лодки в гавани",
+   "title_en": "Japanese submarines in the harbour",
+   "title_original": "Commonwealth Parliamentary Debates: House of Representatives, 2 June 1942",
+   "start_date": "1942-05-31",
+   "end_date": null,
+   "date_precision": "day",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "war_conflict",
+   "subcategory": "second_world_war",
+   "historical_summary": "В ночь на 1 июня 1942 года в сиднейскую гавань проникли японские подводные лодки малых размеров. 2 июня министр флота рассказал об атаке в парламенте.",
+   "historical_summary_en": "On the night of 31 May 1942 small Japanese submarines got into Sydney Harbour. On 2 June the Navy Minister gave Parliament an account of the attack.",
+   "affected_groups": [
+    "all_residents"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": true,
+   "source_ids": [
+    "au_hansard_hist",
+    "au_nsw_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_hansard_hist",
+     "repository": "Parliament of Australia; edition by Tim Sherratt",
+     "url": "https://historichansard.net/hofreps/1942/19420602_reps_16_171/",
+     "title": "Commonwealth Parliamentary Debates: House of Representatives, 2 June 1942",
+     "record_identifier": "hofreps/1942/19420602_reps_16_171",
+     "document_date": "1942-06-02",
+     "language": "en",
+     "evidence_type": "government_document",
+     "supports": "Сообщение министра флота об атаке подводных лодок в сиднейской гавани",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "CC BY-NC-ND 3.0 AU (Parliament of Australia). В игре только собственный пересказ фактов.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "p. 1824"
+    },
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-nswyr-book-1941-42-1942-43/page/n46/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 48, 1941-42 and 1942-43",
+     "record_identifier": "Internet Archive 13001-nswyr-book-1941-42-1942-43, scan n46",
+     "document_date": "1944",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Запись об уничтожении японских подводных лодок в гавани 31 мая",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "хронологическая таблица (History); скан n46"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-county-plan-1951",
+   "title": "Утверждён общий план роста Большого Сиднея",
+   "title_en": "A master plan for the growth of Greater Sydney",
+   "title_original": "Official Year Book of New South Wales, No. 57, 1961",
+   "start_date": "1951",
+   "end_date": null,
+   "date_precision": "year",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "housing_urban",
+   "subcategory": "town_planning",
+   "historical_summary": "В 1951 году парламент штата принял генеральный план графства Камберленд, куда входили Сидней, ещё 34 муниципалитета и шесть графств с населением больше двух миллионов человек. План определял, где строить жильё, а где дороги и промышленность.",
+   "historical_summary_en": "In 1951 the state parliament passed the master plan for the County of Cumberland, which took in the City of Sydney and forty other local areas with more than two million people. Councils then drew up their own detailed plans within it.",
+   "affected_groups": [
+    "all_residents",
+    "homeowners"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_nsw_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-nswyr-book-1961/page/n296/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 57, 1961",
+     "record_identifier": "Internet Archive 13001-nswyr-book-1961, scan n296",
+     "document_date": "1964-01",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Принятие генерального плана в 1951 году и территория совета",
+     "is_primary": false,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "p. 289; скан n296"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-circular-quay-station-1956",
+   "title": "Городское железнодорожное кольцо замкнулось у Серкулар-Ки",
+   "title_en": "The city railway loop is closed at Circular Quay",
+   "title_original": "Official Year Book of New South Wales, No. 57, 1961",
+   "start_date": "1956",
+   "end_date": null,
+   "date_precision": "year",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "infrastructure_transport",
+   "subcategory": "railway",
+   "historical_summary": "В 1956 году открылась недостающая часть подземной дороги между станциями Сент-Джеймс и Уиньярд со станцией Серкулар-Ки. Станция стояла прямо у паромных причалов.",
+   "historical_summary_en": "In 1956 the missing link of the city railway opened between St James and Wynyard, with a station at Circular Quay beside the ferry wharves.",
+   "affected_groups": [
+    "commuters"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_nsw_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-nswyr-book-1961/page/n390/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 57, 1961",
+     "record_identifier": "Internet Archive 13001-nswyr-book-1961, scan n390",
+     "document_date": "1964-01",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Открытие участка Сент-Джеймс — Уиньярд со станцией Серкулар-Ки в 1956 году",
+     "is_primary": false,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "глава Railways; скан n390"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-first-television-1956",
+   "title": "Из Сиднея выходит первая регулярная телепередача страны",
+   "title_en": "The country’s first regular telecast comes from Sydney",
+   "title_original": "Official Year Book of the Commonwealth of Australia, No. 43, 1957",
+   "start_date": "1956-09-16",
+   "end_date": null,
+   "date_precision": "day",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "media_communication",
+   "subcategory": "television",
+   "historical_summary": "Ежегодник штата отметил, что первая в Австралии регулярная телевизионная передача вышла из Сиднея в 1956 году.",
+   "historical_summary_en": "The state year book records that Australia’s first regular television broadcast came from Sydney in 1956.",
+   "affected_groups": [
+    "television_owners",
+    "all_residents"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_cbcs_yearbook",
+    "au_nsw_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_cbcs_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (CBCS/ABS)",
+     "url": "https://archive.org/details/13010-1957/page/n1151/mode/1up",
+     "title": "Official Year Book of the Commonwealth of Australia, No. 43, 1957",
+     "record_identifier": "Internet Archive 13010-1957, scan n1151",
+     "document_date": "1957-10",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Начало регулярных телепередач 16 сентября 1956 года",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "хронологическая таблица; скан n1151"
+    },
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-nswyr-book-1961/page/n32/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 57, 1961",
+     "record_identifier": "Internet Archive 13001-nswyr-book-1961, scan n32",
+     "document_date": "1964-01",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Первая регулярная телепередача Австралии из Сиднея",
+     "is_primary": false,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "хронологическая таблица (History); скан n32"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-last-trams-1961",
+   "title": "Уходят последние трамваи",
+   "title_en": "The last trams are withdrawn",
+   "title_original": "Official Year Book of New South Wales, No. 57, 1961",
+   "start_date": "1961-02",
+   "end_date": null,
+   "date_precision": "month",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "infrastructure_transport",
+   "subcategory": "trams",
+   "historical_summary": "В феврале 1961 года в Сиднее сняли с линий последние трамваи, их заменили автобусы. Ещё в 1949 году трамвайная сеть тянулась на 134 мили.",
+   "historical_summary_en": "In February 1961 the last trams were taken out of service in Sydney and buses replaced them. In 1949 the network had still been 134 miles long.",
+   "affected_groups": [
+    "commuters"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_nsw_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-nswyr-book-1961/page/n400/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 57, 1961",
+     "record_identifier": "Internet Archive 13001-nswyr-book-1961, scan n400",
+     "document_date": "1964-01",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Прекращение трамвайного движения в феврале 1961 года и длина сети",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "глава Tramways and Omnibuses; скан n400"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-third-university-1964",
+   "title": "Учреждён третий университет города",
+   "title_en": "The city gets a third university",
+   "title_original": "Official Year Book of New South Wales, No. 63, 1974",
+   "start_date": "1964",
+   "end_date": null,
+   "date_precision": "year",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "education",
+   "subcategory": "university",
+   "historical_summary": "В 1964 году в северных пригородах Сиднея учредили университет Маккуори, третий в городе.",
+   "historical_summary_en": "In 1964 Macquarie University, Sydney’s third, was established.",
+   "affected_groups": [
+    "students",
+    "young_adults"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_nsw_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-nswyr-book-1974/page/n1134/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 63, 1974",
+     "record_identifier": "Internet Archive 13001-nswyr-book-1974, scan n1134",
+     "document_date": "1975-06",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Запись 1964 года об учреждении университета Маккуори",
+     "is_primary": false,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "хронологическая таблица (History); скан n1134"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-air-terminal-1970",
+   "title": "Новый международный аэровокзал и первый «джамбо»",
+   "title_en": "A new international terminal and the first jumbo jet",
+   "title_original": "Official Year Book of New South Wales, No. 63, 1974",
+   "start_date": "1970",
+   "end_date": null,
+   "date_precision": "year",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "infrastructure_transport",
+   "subcategory": "airport",
+   "historical_summary": "В 1970 году в аэропорту Сиднея открыли новый международный терминал, и в том же году сюда прилетел первый «Боинг-747».",
+   "historical_summary_en": "In 1970 Sydney opened a new international air terminal, and the first Boeing 747 landed the same year.",
+   "affected_groups": [
+    "all_residents",
+    "migrants"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_nsw_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-nswyr-book-1974/page/n1135/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 63, 1974",
+     "record_identifier": "Internet Archive 13001-nswyr-book-1974, scan n1135",
+     "document_date": "1975-06",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Записи 1970 года о новом терминале и первом Boeing 747",
+     "is_primary": false,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "хронологическая таблица (History); скан n1135"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-opera-house-1973",
+   "title": "Королева открывает Оперный театр",
+   "title_en": "The Queen opens the Opera House",
+   "title_original": "Official Year Book of New South Wales, No. 63, 1974",
+   "start_date": "1973-10",
+   "end_date": null,
+   "date_precision": "month",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "culture_leisure",
+   "subcategory": "opera_house",
+   "historical_summary": "В октябре 1973 года Елизавета II открыла Сиднейский оперный театр. Деньги на него собирали ещё с пятидесятых годов, в том числе по подписке среди жителей.",
+   "historical_summary_en": "In 1973 Queen Elizabeth II opened the Sydney Opera House. Money for it had been raised since the 1950s, partly through a public appeal.",
+   "affected_groups": [
+    "all_residents"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_nsw_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-nswyr-book-1974/page/n1135/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 63, 1974",
+     "record_identifier": "Internet Archive 13001-nswyr-book-1974, scan n1135",
+     "document_date": "1975-06",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Запись 1973 года об открытии театра королевой",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "хронологическая таблица (History); скан n1135"
+    },
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-nswyr-book-1961/page/n32/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 57, 1961",
+     "record_identifier": "Internet Archive 13001-nswyr-book-1961, scan n32",
+     "document_date": "1964-01",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Публичный сбор средств на строительство",
+     "is_primary": false,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "хронологическая таблица (History); скан n32"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-markets-move-1975",
+   "title": "Овощной рынок переезжает из Хеймаркета во Флемингтон",
+   "title_en": "The fruit and vegetable markets leave Haymarket for Flemington",
+   "title_original": "Official Year Book of New South Wales, No. 66, 1981",
+   "start_date": "1975",
+   "end_date": null,
+   "date_precision": "year",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "consumer_life",
+   "subcategory": "markets",
+   "historical_summary": "В 1975 году старые овощные и фруктовые рынки в Хеймаркете, у самого центра, закрылись, а новые открылись во Флемингтоне, на западе города.",
+   "historical_summary_en": "In 1975 the old fruit and vegetable markets at Haymarket, next to the city centre, closed and new ones opened at Flemington in the west.",
+   "affected_groups": [
+    "consumers",
+    "industrial_workers"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_nsw_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-nswyr-book-1981/page/n719/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 66, 1981",
+     "record_identifier": "Internet Archive 13001-nswyr-book-1981, scan n719",
+     "document_date": "1981-01",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Запись 1975 года о закрытии рынков в Хеймаркете и открытии во Флемингтоне",
+     "is_primary": false,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "хронологическая таблица (History); скан n719"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-freeways-dropped-1977",
+   "title": "Власти отказываются от автострад через старые кварталы",
+   "title_en": "Plans for freeways through old suburbs are dropped",
+   "title_original": "Official Year Book of New South Wales, No. 66, 1981",
+   "start_date": "1977",
+   "end_date": null,
+   "date_precision": "year",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "housing_urban",
+   "subcategory": "roads",
+   "historical_summary": "В 1977 году правительство штата решило не строить большую часть задуманных скоростных дорог через внутренние пригороды Сиднея.",
+   "historical_summary_en": "In 1977 the state government decided to give up most of the freeways planned through Sydney’s inner suburbs.",
+   "affected_groups": [
+    "tenants",
+    "homeowners",
+    "all_residents"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_nsw_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-nswyr-book-1981/page/n720/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 66, 1981",
+     "record_identifier": "Internet Archive 13001-nswyr-book-1981, scan n720",
+     "document_date": "1981-01",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Запись 1977 года об отказе от строительства внутригородских автострад",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "хронологическая таблица (History); скан n720"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-granville-1977",
+   "title": "Крушение поезда в Гранвилле",
+   "title_en": "The Granville train disaster",
+   "title_original": "Official Year Book of New South Wales, No. 65, 1979",
+   "start_date": "1977-01-18",
+   "end_date": null,
+   "date_precision": "day",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "disaster",
+   "subcategory": "railway_accident",
+   "historical_summary": "18 января 1977 года утренний поезд, шедший в центр, сошёл с рельсов и сбил опоры моста в пригороде Гранвилл. Мост рухнул на вагоны: погибли 83 человека, 213 были ранены.",
+   "historical_summary_en": "On 18 January 1977 a train bound for the city left the rails at Granville and knocked away the supports of a bridge. It fell on the carriages; 83 people were killed and 213 injured.",
+   "affected_groups": [
+    "commuters"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": true,
+   "source_ids": [
+    "au_nsw_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-nswyr-book-1979/page/n390/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 65, 1979",
+     "record_identifier": "Internet Archive 13001-nswyr-book-1979, scan n390",
+     "document_date": "1979-10",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Причина крушения, число погибших и раненых",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "глава Railways; скан n390"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-hottest-summer-1978",
+   "title": "Самое жаркое лето с начала наблюдений",
+   "title_en": "The hottest summer on record",
+   "title_original": "Official Year Book of New South Wales, No. 66, 1981",
+   "start_date": "1978-02",
+   "end_date": null,
+   "date_precision": "month",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "environment",
+   "subcategory": "heat",
+   "historical_summary": "Лето 1977–78 года стало в Сиднее самым жарким с 1859 года, когда начались наблюдения. Средняя дневная температура составила 27,2 градуса.",
+   "historical_summary_en": "The summer of 1977–78 was the hottest in Sydney since records began in 1859. The average daytime high was 27.2 degrees.",
+   "affected_groups": [
+    "all_residents"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_nsw_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-nswyr-book-1981/page/n720/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 66, 1981",
+     "record_identifier": "Internet Archive 13001-nswyr-book-1981, scan n720",
+     "document_date": "1981-01",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Запись 1978 года о самом жарком лете с 1859 года",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "хронологическая таблица (History); скан n720"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "medium",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-eastern-suburbs-railway-1979",
+   "title": "Открыта железная дорога до Бондай-Джанкшен",
+   "title_en": "The railway to Bondi Junction opens",
+   "title_original": "Official Year Book of New South Wales, No. 66, 1981",
+   "start_date": "1979-06-23",
+   "end_date": null,
+   "date_precision": "day",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "infrastructure_transport",
+   "subcategory": "railway",
+   "historical_summary": "23 июня 1979 года открылась Восточная линия: поезда пошли под городом от Центрального вокзала через Мартин-Плейс и Кингс-Кросс до Бондай-Джанкшен. Строительство обошлось в 168 миллионов долларов.",
+   "historical_summary_en": "On 23 June 1979 the Eastern Suburbs Railway opened. Trains ran underground from Central through Martin Place and Kings Cross to Bondi Junction. It had cost 168 million dollars.",
+   "affected_groups": [
+    "commuters"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_nsw_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-nswyr-book-1981/page/n393/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 66, 1981",
+     "record_identifier": "Internet Archive 13001-nswyr-book-1981, scan n393",
+     "document_date": "1981-01",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Открытие линии 23 июня 1979 года, маршрут и стоимость",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "p. 373; скан n393"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-multicultural-television-1980",
+   "title": "Начинает работать многоязычное телевидение",
+   "title_en": "Multicultural television goes on air",
+   "title_original": "Official Year Book of New South Wales, No. 71, 1988",
+   "start_date": "1980",
+   "end_date": null,
+   "date_precision": "year",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "media_communication",
+   "subcategory": "television",
+   "historical_summary": "В 1980 году в эфир вышел «Канал 0», который показывал передачи и фильмы на языках переселенцев.",
+   "historical_summary_en": "In 1980 Channel 0 went on air with multicultural television.",
+   "affected_groups": [
+    "migrants",
+    "television_owners"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_nsw_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-1988-new-south-wales-year-book-no.-71-1988/page/n677/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 71, 1988",
+     "record_identifier": "Internet Archive 13001-1988-new-south-wales-year-book-no.-71-1988, scan n677",
+     "document_date": "1988-03",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Запись 1980 года о начале вещания Channel 0",
+     "is_primary": false,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "Principal Events; скан n677"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "medium",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-inner-hospitals-1982",
+   "title": "Больницы в центре сокращают, на западе открывают новую",
+   "title_en": "Inner hospitals are cut and one opens in the west",
+   "title_original": "Official Year Book of New South Wales, No. 71, 1988",
+   "start_date": "1982",
+   "end_date": null,
+   "date_precision": "year",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "healthcare",
+   "subcategory": "hospitals",
+   "historical_summary": "В 1982 году власти объявили о закрытии палат и больниц во внутренних районах, включая женскую больницу на Краун-стрит. На западе города, в Маунт-Друитт, открылась новая больница.",
+   "historical_summary_en": "In 1982 the government announced the closure of beds and hospitals in inner Sydney, among them the Crown Street Women’s Hospital. In the west a new hospital opened at Mount Druitt.",
+   "affected_groups": [
+    "all_residents",
+    "women"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_nsw_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-1988-new-south-wales-year-book-no.-71-1988/page/n677/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 71, 1988",
+     "record_identifier": "Internet Archive 13001-1988-new-south-wales-year-book-no.-71-1988, scan n677",
+     "document_date": "1988-03",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Запись 1982 года о закрытии больниц в центре и открытии больницы в Маунт-Друитт",
+     "is_primary": false,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "Principal Events; скан n677"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-queen-victoria-building-1986",
+   "title": "Старый рынок в центре снова открыт как торговая галерея",
+   "title_en": "The old market hall reopens as a shopping arcade",
+   "title_original": "Official Year Book of New South Wales, No. 71, 1988",
+   "start_date": "1986",
+   "end_date": null,
+   "date_precision": "year",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "housing_urban",
+   "subcategory": "heritage",
+   "historical_summary": "В 1986 году после реставрации за 75 миллионов долларов снова открылось здание Королевы Виктории, бывший городской рынок. В нём разместились магазины и рестораны.",
+   "historical_summary_en": "In 1986 the Queen Victoria Building, once the city market, reopened after a 75 million dollar restoration, with specialist shops and restaurants.",
+   "affected_groups": [
+    "consumers",
+    "all_residents"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_nsw_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-1988-new-south-wales-year-book-no.-71-1988/page/n678/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 71, 1988",
+     "record_identifier": "Internet Archive 13001-1988-new-south-wales-year-book-no.-71-1988, scan n678",
+     "document_date": "1988-03",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Запись 1986 года о повторном открытии здания Королевы Виктории",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "Principal Events; скан n678"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-record-rain-1986",
+   "title": "За сутки выпало 328 миллиметров дождя",
+   "title_en": "328 millimetres of rain in a day",
+   "title_original": "Official Year Book of New South Wales, No. 71, 1988",
+   "start_date": "1986-08",
+   "end_date": null,
+   "date_precision": "month",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "environment",
+   "subcategory": "rain",
+   "historical_summary": "В августе 1986 года за двадцать четыре часа в Сиднее выпало 328 миллиметров дождя, рекорд для агломерации.",
+   "historical_summary_en": "In August 1986 Sydney had 328 millimetres of rain in twenty-four hours, a record for the metropolitan area.",
+   "affected_groups": [
+    "all_residents"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_nsw_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-1988-new-south-wales-year-book-no.-71-1988/page/n678/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 71, 1988",
+     "record_identifier": "Internet Archive 13001-1988-new-south-wales-year-book-no.-71-1988, scan n678",
+     "document_date": "1988-03",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Запись 1986 года о рекордном суточном дожде",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "Principal Events; скан n678"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-vietnam-welcome-home-1987",
+   "title": "Ветеранов Вьетнама встречают парадом",
+   "title_en": "A welcome home parade for Vietnam veterans",
+   "title_original": "Official Year Book of New South Wales, No. 71, 1988",
+   "start_date": "1987",
+   "end_date": null,
+   "date_precision": "year",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "war_conflict",
+   "subcategory": "vietnam_war",
+   "historical_summary": "В 1987 году больше двадцати тысяч ветеранов вьетнамской войны прошли по улицам Сиднея. Ежегодник назвал этот парад запоздалой встречей.",
+   "historical_summary_en": "In 1987 more than twenty thousand veterans of the Vietnam war marched through Sydney. The year book called it a belated welcome home.",
+   "affected_groups": [
+    "veterans",
+    "soldiers_families"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_nsw_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-1988-new-south-wales-year-book-no.-71-1988/page/n679/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 71, 1988",
+     "record_identifier": "Internet Archive 13001-1988-new-south-wales-year-book-no.-71-1988, scan n679",
+     "document_date": "1988-03",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Запись 1987 года о марше ветеранов Вьетнама",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "Principal Events; скан n679"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-bicentenary-1988",
+   "title": "Парусники в гавани и новый Дарлинг-Харбор",
+   "title_en": "Sailing ships in the harbour and a new Darling Harbour",
+   "title_original": "Official Year Book of New South Wales, No. 71, 1988",
+   "start_date": "1988-01-26",
+   "end_date": null,
+   "date_precision": "day",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "culture_leisure",
+   "subcategory": "bicentenary",
+   "historical_summary": "26 января 1988 года в гавань вошли парусники, повторившие путь Первого флота. К двухсотлетию на месте старых складов и пустырей открыли Дарлинг-Харбор с парками, музеями и монорельсом.",
+   "historical_summary_en": "On 26 January 1988 sailing ships that had retraced the voyage of the First Fleet came into the harbour. For the bicentenary Darling Harbour opened on former industrial land, with parks, museums and a monorail.",
+   "affected_groups": [
+    "all_residents"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_nsw_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-1988-new-south-wales-year-book-no.-71-1988/page/n1/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 71, 1988",
+     "record_identifier": "Internet Archive 13001-1988-new-south-wales-year-book-no.-71-1988, scan n1",
+     "document_date": "1988-03",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Приход судов First Fleet Re-enactment 26 января 1988 года",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "суперобложка, подпись; скан n1"
+    },
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-1988-new-south-wales-year-book-no.-71-1988/page/n215/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 71, 1988",
+     "record_identifier": "Internet Archive 13001-1988-new-south-wales-year-book-no.-71-1988, scan n215",
+     "document_date": "1988-03",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Преобразование Дарлинг-Харбора к двухсотлетию",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "Darling Harbour; скан n215"
+    },
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-1993-new-south-wales-year-book-no.-73-1993/page/n22/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 73, 1993",
+     "record_identifier": "Internet Archive 13001-1993-new-south-wales-year-book-no.-73-1993, scan n22",
+     "document_date": "1993-03",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Записи 1988 года о торжествах и монорельсе",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "History; скан n22"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-harbour-tunnel-1992",
+   "title": "Открыт автомобильный туннель под гаванью",
+   "title_en": "A road tunnel under the harbour opens",
+   "title_original": "Official Year Book of New South Wales, No. 73, 1993",
+   "start_date": "1992-08-30",
+   "end_date": null,
+   "date_precision": "day",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "infrastructure_transport",
+   "subcategory": "roads",
+   "historical_summary": "30 августа 1992 года открылся туннель под сиднейской гаванью длиной 2,3 километра. В день открытия жителям разрешили пройти по нему пешком.",
+   "historical_summary_en": "On 30 August 1992 the 2.3-kilometre road tunnel under Sydney Harbour opened. On opening day the public were allowed to walk through it.",
+   "affected_groups": [
+    "commuters",
+    "all_residents"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_nsw_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-1993-new-south-wales-year-book-no.-73-1993/page/n139/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 73, 1993",
+     "record_identifier": "Internet Archive 13001-1993-new-south-wales-year-book-no.-73-1993, scan n139",
+     "document_date": "1993-03",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Открытие туннеля 30 августа 1992 года и его длина",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "глава Transport; скан n139"
+    },
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-1993-new-south-wales-year-book-no.-73-1993/page/n135/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 73, 1993",
+     "record_identifier": "Internet Archive 13001-1993-new-south-wales-year-book-no.-73-1993, scan n135",
+     "document_date": "1993-03",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Пешеходный проход в день открытия",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "подпись к фотографии; скан n135"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-redfern-speech-1992",
+   "title": "Речь премьер-министра в Редферне",
+   "title_en": "The prime minister’s speech in Redfern",
+   "title_original": "Speech at the Australian launch of the International Year for the World’s Indigenous People, Redfern, 10 December 1992",
+   "start_date": "1992-12-10",
+   "end_date": null,
+   "date_precision": "day",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "political_change",
+   "subcategory": "aboriginal_policy",
+   "historical_summary": "10 декабря 1992 года в парке Редферна премьер-министр Китинг сказал, что землю отняли и детей забрали у матерей белые поселенцы, и призвал это признать.",
+   "historical_summary_en": "On 10 December 1992, in Redfern Park, Prime Minister Keating said that it was the settlers who took the land and took children from their mothers, and that this had to be recognised.",
+   "affected_groups": [
+    "ethnic_minorities",
+    "all_residents"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": true,
+   "source_ids": [
+    "au_pmtranscripts"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_pmtranscripts",
+     "repository": "Department of the Prime Minister and Cabinet",
+     "url": "https://pmtranscripts.pmc.gov.au/release/transcript-8765",
+     "title": "Speech at the Australian launch of the International Year for the World’s Indigenous People, Redfern, 10 December 1992",
+     "record_identifier": "Transcript 8765",
+     "document_date": "1992-12-10",
+     "language": "en",
+     "evidence_type": "government_document",
+     "supports": "Слова Китинга об отнятой земле и детях",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "CC BY 4.0, кроме отмеченного. В игре только собственный пересказ фактов.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "full text"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-trams-return-1997",
+   "title": "Трамвай возвращается после тридцати шести лет",
+   "title_en": "Trams come back after thirty-six years",
+   "title_original": "Official Year Book of New South Wales, No. 83, 2003",
+   "start_date": "1997",
+   "end_date": null,
+   "date_precision": "year",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "infrastructure_transport",
+   "subcategory": "trams",
+   "historical_summary": "В 1997 году между Центральным вокзалом и Уэнтуорт-Парком пошёл новый трамвай. Прежние сиднейские трамваи исчезли с улиц ещё в 1961 году.",
+   "historical_summary_en": "In 1997 a light rail line opened between Central and Wentworth Park. Sydney’s old trams had gone from the streets in 1961.",
+   "affected_groups": [
+    "commuters"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_nsw_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-2003/page/n41/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 83, 2003",
+     "record_identifier": "Internet Archive 13001-2003, scan n41",
+     "document_date": "2003-05-20",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Запись 1997 года об открытии легкорельсовой линии",
+     "is_primary": false,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "History, p. 24; скан n41"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-hailstorm-1999",
+   "title": "Град размером с крикетный мяч",
+   "title_en": "Hailstones the size of cricket balls",
+   "title_original": "Official Year Book of New South Wales, No. 83, 2003",
+   "start_date": "1999-04",
+   "end_date": null,
+   "date_precision": "month",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "disaster",
+   "subcategory": "hailstorm",
+   "historical_summary": "В апреле 1999 года на восточные пригороды Сиднея обрушился град, отдельные градины были размером с крикетный мяч. Повреждены оказались больше двадцати тысяч домов.",
+   "historical_summary_en": "In April 1999 a hailstorm hit the eastern suburbs of Sydney, with some stones as big as cricket balls. More than twenty thousand homes were badly damaged.",
+   "affected_groups": [
+    "homeowners",
+    "tenants"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": true,
+   "source_ids": [
+    "au_nsw_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-2003/page/n42/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 83, 2003",
+     "record_identifier": "Internet Archive 13001-2003, scan n42",
+     "document_date": "2003-05-20",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Град апреля 1999 года и ущерб",
+     "is_primary": false,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "History, p. 25; скан n42"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-walk-for-reconciliation-2000",
+   "title": "Четверть миллиона человек идут по мосту за примирение",
+   "title_en": "A quarter of a million walk the bridge for reconciliation",
+   "title_original": "Official Year Book of New South Wales, No. 83, 2003",
+   "start_date": "2000-05",
+   "end_date": null,
+   "date_precision": "month",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "political_change",
+   "subcategory": "reconciliation",
+   "historical_summary": "В мае 2000 года до 250 тысяч человек прошли по мосту через гавань в знак примирения с коренными народами Австралии.",
+   "historical_summary_en": "In May 2000 up to 250,000 people walked across the Harbour Bridge in support of reconciliation with Indigenous Australians.",
+   "affected_groups": [
+    "all_residents",
+    "ethnic_minorities"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_nsw_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-2003/page/n42/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 83, 2003",
+     "record_identifier": "Internet Archive 13001-2003, scan n42",
+     "document_date": "2003-05-20",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Запись мая 2000 года о шествии по мосту",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "History, p. 25; скан n42"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-olympics-2000",
+   "title": "Олимпийские игры в Сиднее",
+   "title_en": "The Olympic Games in Sydney",
+   "title_original": "Official Year Book of New South Wales, No. 83, 2003",
+   "start_date": "2000-09-15",
+   "end_date": "2000-10-01",
+   "date_precision": "day",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "sport",
+   "subcategory": "olympic_games",
+   "historical_summary": "С 15 сентября по 1 октября 2000 года Сидней принимал Олимпийские игры. Приехали больше 10 300 спортсменов из 199 стран, австралийцы завоевали 58 медалей.",
+   "historical_summary_en": "From 15 September to 1 October 2000 Sydney held the Olympic Games. More than 10,300 athletes came from 199 countries, and Australians won 58 medals.",
+   "affected_groups": [
+    "all_residents"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_nsw_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-2003/page/n42/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 83, 2003",
+     "record_identifier": "Internet Archive 13001-2003, scan n42",
+     "document_date": "2003-05-20",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Даты Игр, число участников и медалей",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "History, p. 25; скан n42"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-m5-east-2001",
+   "title": "Скоростная дорога связывает восток города с дальним западом",
+   "title_en": "A motorway joins the east to the far west",
+   "title_original": "Official Year Book of New South Wales, No. 83, 2003",
+   "start_date": "2001-12",
+   "end_date": null,
+   "date_precision": "month",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "infrastructure_transport",
+   "subcategory": "roads",
+   "historical_summary": "В декабре 2001 года открылась автострада M5 East. Вместе с построенным раньше участком она связала восточные пригороды Сиднея с дальними западными.",
+   "historical_summary_en": "In December 2001 the M5 East motorway opened. With the section built earlier it linked Sydney’s eastern suburbs to the outer west.",
+   "affected_groups": [
+    "commuters"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_nsw_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-2003/page/n42/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 83, 2003",
+     "record_identifier": "Internet Archive 13001-2003, scan n42",
+     "document_date": "2003-05-20",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Запись декабря 2001 года об открытии M5 East",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "History, p. 25; скан n42"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-house-prices-2002",
+   "title": "Цены на дома растут вопреки прогнозам",
+   "title_en": "House prices keep rising against the forecasts",
+   "title_original": "Official Year Book of New South Wales, No. 83, 2003",
+   "start_date": "2002",
+   "end_date": null,
+   "date_precision": "year",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "housing_urban",
+   "subcategory": "house_prices",
+   "historical_summary": "В 2002 году цены на жильё и число разрешений на строительство продолжали расти, и ежегодник штата писал об опасениях, что надувается пузырь. В ноябре город принял шестые Гей-игры.",
+   "historical_summary_en": "In 2002 house prices and building approvals kept rising, and the state year book noted fears of a bubble. In November the city hosted the sixth Gay Games.",
+   "affected_groups": [
+    "homeowners",
+    "tenants",
+    "young_adults"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_nsw_yearbook"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_nsw_yearbook",
+     "repository": "Internet Archive, Australian Statistics collection (NSW)",
+     "url": "https://archive.org/details/13001-2003/page/n43/mode/1up",
+     "title": "Official Year Book of New South Wales, No. 83, 2003",
+     "record_identifier": "Internet Archive 13001-2003, scan n43",
+     "document_date": "2003-05-20",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Записи 2002 года о ценах на жильё и Гей-играх",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Официальная публикация; открытая лицензия на скан не проверялась. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "History, p. 26; скан n43"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "medium",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-cronulla-riot-2005",
+   "title": "Погром на пляже Кронулла",
+   "title_en": "The Cronulla riot",
+   "title_original": "ABC News: The World Today: New texts circulating inciting race riots",
+   "start_date": "2005-12-11",
+   "end_date": null,
+   "date_precision": "day",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "repression",
+   "subcategory": "racist_violence",
+   "historical_summary": "11 декабря 2005 года толпа на пляже Кронулла нападала на людей ближневосточной внешности. Её подогрели сообщения, разосланные на мобильные телефоны. В следующие ночи полиция вывела на улицы города сотни дополнительных сотрудников.",
+   "historical_summary_en": "On 11 December 2005 a crowd at Cronulla Beach attacked people of Middle Eastern appearance. Messages sent to mobile phones had stirred it up. On the following nights police put hundreds of extra officers on the city’s streets.",
+   "affected_groups": [
+    "ethnic_minorities",
+    "migrants",
+    "all_residents"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": true,
+   "source_ids": [
+    "au_abc_news"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_abc_news",
+     "repository": "Australian Broadcasting Corporation",
+     "url": "https://www.abc.net.au/listen/programs/worldtoday/new-texts-circulating-inciting-race-riots/761500",
+     "title": "ABC News: The World Today: New texts circulating inciting race riots",
+     "record_identifier": "761500",
+     "document_date": "2005-12-14",
+     "language": "en",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "Нападения на людей ближневосточной внешности на пляже Кронулла и роль рассылок",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Авторские права издателя. В игре только собственный пересказ факта, без цитат и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "текст статьи"
+    },
+    {
+     "source_id": "au_abc_news",
+     "repository": "Australian Broadcasting Corporation",
+     "url": "https://www.abc.net.au/news/2005-12-14/heavy-police-presence-continues-in-sydney/761638",
+     "title": "ABC News: Heavy police presence continues in Sydney",
+     "record_identifier": "761638",
+     "document_date": "2005-12-14",
+     "language": "en",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "Сотни дополнительных полицейских на улицах Сиднея",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Авторские права издателя. В игре только собственный пересказ факта, без цитат и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "текст статьи"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-harbour-bridge-75-2007",
+   "title": "Мосту семьдесят пять лет, по нему идут пешком",
+   "title_en": "The Harbour Bridge turns seventy-five",
+   "title_original": "ABC News: Sydney Harbour Bridge turns 75",
+   "start_date": "2007-03-18",
+   "end_date": null,
+   "date_precision": "day",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "culture_leisure",
+   "subcategory": "anniversary",
+   "historical_summary": "18 марта 2007 года Харбор-Бридж закрыли для машин, и в честь его семидесятипятилетия по мосту прошли около двухсот тысяч человек.",
+   "historical_summary_en": "On 18 March 2007 the Harbour Bridge was closed to traffic and about 200,000 people walked across it for its seventy-fifth birthday.",
+   "affected_groups": [
+    "all_residents"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_abc_news"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_abc_news",
+     "repository": "Australian Broadcasting Corporation",
+     "url": "https://www.abc.net.au/news/2007-03-19/sydney-harbour-bridge-turns-75/2220550",
+     "title": "ABC News: Sydney Harbour Bridge turns 75",
+     "record_identifier": "2220550",
+     "document_date": "2007-03-19",
+     "language": "en",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "Число прошедших по мосту",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Авторские права издателя. В игре только собственный пересказ факта, без цитат и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "текст статьи"
+    },
+    {
+     "source_id": "au_abc_news",
+     "repository": "Australian Broadcasting Corporation",
+     "url": "https://www.abc.net.au/news/2007-03-18/sydneysiders-turn-out-for-harbour-bridge/2219358",
+     "title": "ABC News: Sydneysiders turn out for Harbour Bridge celebrations",
+     "record_identifier": "2219358",
+     "document_date": "2007-03-18",
+     "language": "en",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "Мост без машин и проход пешком",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Авторские права издателя. В игре только собственный пересказ факта, без цитат и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "текст статьи"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-red-dust-storm-2009",
+   "title": "Красный рассвет: пыльная буря",
+   "title_en": "A red dawn: the dust storm",
+   "title_original": "ABC News: Dust storm chokes Sydney",
+   "start_date": "2009-09-23",
+   "end_date": null,
+   "date_precision": "day",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "environment",
+   "subcategory": "dust_storm",
+   "historical_summary": "23 сентября 2009 года сиднейцы проснулись при красном свете: ночью ветер принёс на город огромное облако пыли. Врачи советовали людям с астмой и больным сердцем сидеть дома, а всем остальным избегать тяжёлой нагрузки.",
+   "historical_summary_en": "On 23 September 2009 Sydney woke to a red dawn: overnight the wind had carried a huge cloud of dust over the city. People with asthma and heart disease were told to stay indoors, and everyone else to avoid heavy exercise.",
+   "affected_groups": [
+    "all_residents"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_abc_news"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_abc_news",
+     "repository": "Australian Broadcasting Corporation",
+     "url": "https://www.abc.net.au/news/2009-09-23/dust-storm-chokes-sydney/1438510",
+     "title": "ABC News: Dust storm chokes Sydney",
+     "record_identifier": "1438510",
+     "document_date": "2009-09-23",
+     "language": "en",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "Красный рассвет, облако пыли и советы врачей",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Авторские права издателя. В игре только собственный пересказ факта, без цитат и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "текст статьи"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-lockout-laws-2014",
+   "title": "Ночью в бары больше не пускают",
+   "title_en": "The night-time lockout",
+   "title_original": "ABC News: Lockout laws begin aimed at reducing alcohol-related violence in Sydney’s CBD and Kings Cross",
+   "start_date": "2014-02-24",
+   "end_date": null,
+   "date_precision": "day",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "social_policy",
+   "subcategory": "trading_hours",
+   "historical_summary": "С 24 февраля 2014 года в центре Сиднея и в Кингс-Кросс тех, кто вышел из бара после половины второго ночи, обратно не впускали. После трёх спиртное не наливали, а винные магазины закрывались в десять вечера.",
+   "historical_summary_en": "From 24 February 2014 anyone who left a bar in central Sydney or Kings Cross after half past one at night could not go back in. No alcohol was served after three, and bottle shops shut at ten.",
+   "affected_groups": [
+    "young_adults",
+    "all_residents"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_abc_news"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_abc_news",
+     "repository": "Australian Broadcasting Corporation",
+     "url": "https://www.abc.net.au/news/2014-02-24/new-alcohol-rules-start-in-sydney/5278606",
+     "title": "ABC News: Lockout laws begin aimed at reducing alcohol-related violence in Sydney’s CBD and Kings Cross",
+     "record_identifier": "5278606",
+     "document_date": "2014-02-24",
+     "language": "en",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "Правила lockout, конец продажи спиртного и районы действия",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Авторские права издателя. В игре только собственный пересказ факта, без цитат и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "текст статьи"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-millers-point-sale-2014",
+   "title": "Дома у гавани продают, жильцов выселяют",
+   "title_en": "Harbourside public housing is put up for sale",
+   "title_original": "ABC News: Public housing tenants to lose their Sydney Harbour homes in NSW Government sell-off",
+   "start_date": "2014-03-19",
+   "end_date": null,
+   "date_precision": "day",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "housing_urban",
+   "subcategory": "public_housing",
+   "historical_summary": "19 марта 2014 года власти штата объявили о продаже 293 объектов государственного жилья в Миллерс-Пойнт и Рокс, включая башню Сириус. Четыремстам жильцам дали на переезд два года.",
+   "historical_summary_en": "On 19 March 2014 the state government announced the sale of 293 public housing properties in Millers Point and The Rocks, including the Sirius tower. Four hundred tenants were given two years to move.",
+   "affected_groups": [
+    "tenants",
+    "elderly"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_abc_news"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_abc_news",
+     "repository": "Australian Broadcasting Corporation",
+     "url": "https://www.abc.net.au/news/2014-03-19/public-housing-homes-on-sydney-harbour-to-be-sold/5331482",
+     "title": "ABC News: Public housing tenants to lose their Sydney Harbour homes in NSW Government sell-off",
+     "record_identifier": "5331482",
+     "document_date": "2014-03-19",
+     "language": "en",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "Число объектов и жильцов, срок переезда",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Авторские права издателя. В игре только собственный пересказ факта, без цитат и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "текст статьи"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-lindt-cafe-siege-2014",
+   "title": "Захват заложников в кафе на Мартин-плейс",
+   "title_en": "The siege at the Martin Place cafe",
+   "title_original": "ABC News: Sydney siege: Two hostages and gunman dead after heavily armed police storm Lindt cafe in Martin Place",
+   "start_date": "2014-12-15",
+   "end_date": "2014-12-16",
+   "date_precision": "day",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "war_conflict",
+   "subcategory": "siege",
+   "historical_summary": "15 декабря 2014 года вооружённый человек захватил заложников в кафе на Мартин-плейс. Через шестнадцать часов полиция пошла на штурм; погибли двое заложников и сам нападавший. Потом тысячи людей приходили на площадь почтить погибших.",
+   "historical_summary_en": "On 15 December 2014 a gunman took hostages in a cafe in Martin Place. After sixteen hours police stormed it; two hostages and the gunman died. Thousands of people later came to the square to honour the dead.",
+   "affected_groups": [
+    "all_residents"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": true,
+   "source_ids": [
+    "au_abc_news"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_abc_news",
+     "repository": "Australian Broadcasting Corporation",
+     "url": "https://www.abc.net.au/news/2014-12-16/sydney-siege-gunman-two-hostages-dead/5969162",
+     "title": "ABC News: Sydney siege: Two hostages and gunman dead after heavily armed police storm Lindt cafe in Martin Place",
+     "record_identifier": "5969162",
+     "document_date": "2014-12-16",
+     "language": "en",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "Продолжительность захвата и погибшие",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Авторские права издателя. В игре только собственный пересказ факта, без цитат и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "текст статьи"
+    },
+    {
+     "source_id": "au_abc_news",
+     "repository": "Australian Broadcasting Corporation",
+     "url": "https://www.abc.net.au/news/2014-12-18/families-of-siege-victims-visit-martin-place/5974646",
+     "title": "ABC News: Sydney siege: families of victims Tori Johnson and Katrina Dawson visit Martin Place shrine",
+     "record_identifier": "5974646",
+     "document_date": "2014-12-18",
+     "language": "en",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "Тысячи людей у стихийного мемориала",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Авторские права издателя. В игре только собственный пересказ факта, без цитат и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "текст статьи"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-house-price-million-2015",
+   "title": "Дом в Сиднее стоит уже миллион",
+   "title_en": "A Sydney house now costs a million",
+   "title_original": "ABC News: Sydney house price median cracks a million dollars, leaves other capitals behind",
+   "start_date": "2015-07-23",
+   "end_date": null,
+   "date_precision": "day",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "housing_urban",
+   "subcategory": "house_prices",
+   "historical_summary": "В июле 2015 года компания Domain сообщила, что средний по цене дом в Сиднее стоит 1 000 616 долларов, на 22,9 процента больше, чем год назад. Бюро статистики считало иначе и называло за первый квартал 786 тысяч.",
+   "historical_summary_en": "In July 2015 the property company Domain reported a median Sydney house price of $1,000,616, up 22.9 per cent in a year. The Bureau of Statistics, using another method, gave a median of $786,000 for the March quarter.",
+   "affected_groups": [
+    "homeowners",
+    "tenants",
+    "young_adults"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_abc_news"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_abc_news",
+     "repository": "Australian Broadcasting Corporation",
+     "url": "https://www.abc.net.au/news/2015-07-23/sydney-house-prices-crack-a-million-leave-other-capitals-behind/6642152",
+     "title": "ABC News: Sydney house price median cracks a million dollars, leaves other capitals behind",
+     "record_identifier": "6642152",
+     "document_date": "2015-07-23",
+     "language": "en",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "Медианная цена дома по Domain и по Бюро статистики",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Авторские права издателя. В игре только собственный пересказ факта, без цитат и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "текст статьи"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-barangaroo-reserve-2015",
+   "title": "Портовый берег становится парком",
+   "title_en": "The old docks become a park",
+   "title_original": "ABC News: Barangaroo Reserve opens in Sydney; Paul Keating hails site’s importance to local Indigenous history",
+   "start_date": "2015-08-22",
+   "end_date": null,
+   "date_precision": "day",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "housing_urban",
+   "subcategory": "waterfront",
+   "historical_summary": "22 августа 2015 года открылся парк Барангару на месте старой портовой зоны у западного края центра. Этот кусок берега гавани был закрыт для публики сто лет.",
+   "historical_summary_en": "On 22 August 2015 Barangaroo Reserve opened on old port land at the western edge of the city centre. That stretch of the harbour foreshore had been closed for a hundred years.",
+   "affected_groups": [
+    "all_residents"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_abc_news"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_abc_news",
+     "repository": "Australian Broadcasting Corporation",
+     "url": "https://www.abc.net.au/news/2015-08-22/mike-baird-declares-sydneys-barangaroo-reserve-open-to-the-world/6716998",
+     "title": "ABC News: Barangaroo Reserve opens in Sydney; Paul Keating hails site’s importance to local Indigenous history",
+     "record_identifier": "6716998",
+     "document_date": "2015-08-22",
+     "language": "en",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "Открытие парка на берегу, закрытом сто лет",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Авторские права издателя. В игре только собственный пересказ факта, без цитат и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "текст статьи"
+    },
+    {
+     "source_id": "au_abc_news",
+     "repository": "Australian Broadcasting Corporation",
+     "url": "https://www.abc.net.au/news/2015-08-20/barangaroo-point-reserve-sydneys-newest-harbourside-park-ready/6711360",
+     "title": "ABC News: Barangaroo Point Reserve: Sydney’s newest harbourside park ready to open to the public",
+     "record_identifier": "6711360",
+     "document_date": "2015-08-20",
+     "language": "en",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "Превращение портовой площадки в парк",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Авторские права издателя. В игре только собственный пересказ факта, без цитат и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "текст статьи"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-opal-card-only-2016",
+   "title": "Бумажных билетов больше нет",
+   "title_en": "No more paper tickets",
+   "title_original": "ABC News: Opal card: No paper tickets to be used on NSW public transport, concerns for homeless population",
+   "start_date": "2016-08-01",
+   "end_date": null,
+   "date_precision": "day",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "infrastructure_transport",
+   "subcategory": "ticketing",
+   "historical_summary": "С 1 августа 2016 года в городском транспорте перестали продавать и принимать бумажные билеты. Ездить можно было только по карте Opal; по словам правительства, она уже была у 95 процентов пассажиров.",
+   "historical_summary_en": "From 1 August 2016 paper tickets were no longer sold or accepted on public transport. The Opal card was the only option; the government said 95 per cent of passengers already had one.",
+   "affected_groups": [
+    "commuters",
+    "pensioners"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_abc_news"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_abc_news",
+     "repository": "Australian Broadcasting Corporation",
+     "url": "https://www.abc.net.au/news/2016-08-01/opal-card-only-option-on-sydney-public-transport-from-today/7676698",
+     "title": "ABC News: Opal card: No paper tickets to be used on NSW public transport, concerns for homeless population",
+     "record_identifier": "7676698",
+     "document_date": "2016-08-01",
+     "language": "en",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "Отмена бумажных билетов и доля пассажиров с картой",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Авторские права издателя. В игре только собственный пересказ факта, без цитат и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "текст статьи"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-metro-northwest-2019",
+   "title": "Первые поезда без машиниста",
+   "title_en": "The first driverless trains",
+   "title_original": "ABC News: Sydney’s driverless Metro train opens, but delays come as doors fail to open",
+   "start_date": "2019-05-26",
+   "end_date": null,
+   "date_precision": "day",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "infrastructure_transport",
+   "subcategory": "metro",
+   "historical_summary": "26 мая 2019 года на северо-западе Сиднея открылась линия метро от Таллавонга до Чатсвуда, первая в стране с поездами без машиниста. В первый день возили бесплатно, и на станциях стояли длинные очереди.",
+   "historical_summary_en": "On 26 May 2019 the metro line from Tallawong to Chatswood opened in Sydney’s north-west, the first in the country with driverless trains. Travel was free on the first day and there were long queues at the stations.",
+   "affected_groups": [
+    "commuters"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_abc_news"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_abc_news",
+     "repository": "Australian Broadcasting Corporation",
+     "url": "https://www.abc.net.au/news/2019-05-26/sydney-metro-driverless-train-opens-but-delays-occur/11150794",
+     "title": "ABC News: Sydney’s driverless Metro train opens, but delays come as doors fail to open",
+     "record_identifier": "11150794",
+     "document_date": "2019-05-26",
+     "language": "en",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "Открытие линии, бесплатный проезд и очереди",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Авторские права издателя. В игре только собственный пересказ факта, без цитат и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "текст статьи"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-water-restrictions-2019",
+   "title": "Воду снова велят беречь",
+   "title_en": "Water restrictions return",
+   "title_original": "ABC News: Sydney to get water restrictions this Saturday for first time in a decade",
+   "start_date": "2019-05-28",
+   "end_date": null,
+   "date_precision": "day",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "everyday_life",
+   "subcategory": "water",
+   "historical_summary": "28 мая 2019 года объявили, что с субботы, 1 июня, в Сиднее впервые за десять лет ограничат расход воды. Сад разрешалось поливать только утром и к вечеру, а на шланг полагалось ставить насадку, которая сразу перекрывает воду. Нарушителей ждал штраф в 220 долларов.",
+   "historical_summary_en": "On 28 May 2019 it was announced that from Saturday, 1 June, Sydney would have water restrictions for the first time in ten years. Gardens could be watered only in the morning and late in the day, and hoses had to have a nozzle that shut off at once. The fine for residents was 220 dollars.",
+   "affected_groups": [
+    "homeowners",
+    "all_residents"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_abc_news"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_abc_news",
+     "repository": "Australian Broadcasting Corporation",
+     "url": "https://www.abc.net.au/news/2019-05-28/sydney-to-get-water-restructions-this-saturday/11155654",
+     "title": "ABC News: Sydney to get water restrictions this Saturday for first time in a decade",
+     "record_identifier": "11155654",
+     "document_date": "2019-05-28",
+     "language": "en",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "Правила полива, насадки на шланги и штраф",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Авторские права издателя. В игре только собственный пересказ факта, без цитат и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "текст статьи"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-bushfire-smoke-2019",
+   "title": "Город задыхается от дыма пожаров",
+   "title_en": "The city chokes on bushfire smoke",
+   "title_original": "ABC News: Sydney smoke at its ‘worst ever’ with air pollution in some areas 12 times ‘hazardous’ threshold",
+   "start_date": "2019-12-10",
+   "end_date": null,
+   "date_precision": "day",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "environment",
+   "subcategory": "air_pollution",
+   "historical_summary": "10 декабря 2019 года густой дым лесных пожаров накрыл Сидней. Кое-где загрязнение воздуха в двенадцать раз превысило опасный уровень. Паромы не ходили большую часть дня, из многих зданий людей выводили: срабатывала дымовая сигнализация.",
+   "historical_summary_en": "On 10 December 2019 thick bushfire smoke covered Sydney. In places the air was twelve times worse than the hazardous level. Ferries were cancelled for most of the day, and smoke alarms emptied buildings.",
+   "affected_groups": [
+    "all_residents",
+    "commuters",
+    "elderly"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_abc_news"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_abc_news",
+     "repository": "Australian Broadcasting Corporation",
+     "url": "https://www.abc.net.au/news/2019-12-10/sydney-smoke-returns-to-worst-ever-levels/11782892",
+     "title": "ABC News: Sydney smoke at its ‘worst ever’ with air pollution in some areas 12 times ‘hazardous’ threshold",
+     "record_identifier": "11782892",
+     "document_date": "2019-12-10",
+     "language": "en",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "Уровень загрязнения, отмена паромов и эвакуация зданий",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Авторские права издателя. В игре только собственный пересказ факта, без цитат и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "текст статьи"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-light-rail-2019",
+   "title": "По Джордж-стрит снова ходит трамвай",
+   "title_en": "Trams return to George Street",
+   "title_original": "ABC News: Sydney light rail opens and takes passengers down George Street again after 58 years",
+   "start_date": "2019-12-14",
+   "end_date": null,
+   "date_precision": "day",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "infrastructure_transport",
+   "subcategory": "tram",
+   "historical_summary": "14 декабря 2019 года трамвай снова повёз пассажиров по Джордж-стрит, впервые за пятьдесят восемь лет. Линия от Сёркулар-Ки к восточным пригородам обошлась в 2,96 миллиарда долларов вместо обещанных поначалу 1,6 миллиарда.",
+   "historical_summary_en": "On 14 December 2019 trams carried passengers along George Street again, for the first time in fifty-eight years. The line from Circular Quay towards the eastern suburbs cost 2.96 billion dollars instead of the 1.6 billion first announced.",
+   "affected_groups": [
+    "commuters"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_abc_news"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_abc_news",
+     "repository": "Australian Broadcasting Corporation",
+     "url": "https://www.abc.net.au/news/2019-12-14/sydney-light-rail-opens-after-delays-and-cost-blowouts/11766132",
+     "title": "ABC News: Sydney light rail opens and takes passengers down George Street again after 58 years",
+     "record_identifier": "11766132",
+     "document_date": "2019-12-14",
+     "language": "en",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "Открытие линии и её стоимость",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Авторские права издателя. В игре только собственный пересказ факта, без цитат и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "текст статьи"
+    },
+    {
+     "source_id": "au_abc_news",
+     "repository": "Australian Broadcasting Corporation",
+     "url": "https://www.abc.net.au/news/2019-12-05/sydney-light-rail-open-date-announced-by-nsw-government/11768150",
+     "title": "ABC News: Sydney light rail open to public on December 14, NSW Government announces",
+     "record_identifier": "11768150",
+     "document_date": "2019-12-05",
+     "language": "en",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "Маршрут от Circular Quay до Randwick",
+     "is_primary": true,
+     "claim_coverage": "partial",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Авторские права издателя. В игре только собственный пересказ факта, без цитат и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "текст статьи"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-bondi-beach-closed-2020",
+   "title": "Пляж Бондай закрыт",
+   "title_en": "Bondi Beach is closed",
+   "title_original": "ABC News: Bondi Beach closed over crowds amid coronavirus pandemic",
+   "start_date": "2020-03-21",
+   "end_date": null,
+   "date_precision": "day",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "public_health",
+   "subcategory": "covid19",
+   "historical_summary": "21 марта 2020 года власти закрыли пляж Бондай: накануне там собралось больше пятисот человек, а такие скопления под открытым небом уже запретили из-за коронавируса. В апреле пляж всё ещё был закрыт, и местный совет обсуждал, как открыть его хотя бы для купания и серфинга.",
+   "historical_summary_en": "On 21 March 2020 the government closed Bondi Beach: the day before, more than five hundred people had gathered there, and outdoor crowds of that size were already banned because of the coronavirus. In April it was still closed, and the local council was discussing reopening it for swimmers and surfers.",
+   "affected_groups": [
+    "all_residents"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_abc_news"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_abc_news",
+     "repository": "Australian Broadcasting Corporation",
+     "url": "https://www.abc.net.au/news/2020-03-21/bondi-beach-closed-over-crowds-amid-coronavirus-pandemic/12077618",
+     "title": "ABC News: Bondi Beach closed over crowds amid coronavirus pandemic",
+     "record_identifier": "12077618",
+     "document_date": "2020-03-21",
+     "language": "en",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "Причина и день закрытия пляжа",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Авторские права издателя. В игре только собственный пересказ факта, без цитат и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "текст статьи"
+    },
+    {
+     "source_id": "au_abc_news",
+     "repository": "Australian Broadcasting Corporation",
+     "url": "https://www.abc.net.au/news/2020-04-21/sydney-news-tuesday-morning-briefing-april-21/12165606",
+     "title": "ABC News: Sydney news: Waverley Council in talks with NSW Government, police about reopening Bondi Beach amid coronavirus outbreak",
+     "record_identifier": "12165606",
+     "document_date": "2020-04-21",
+     "language": "en",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "Пляж закрыт в апреле, переговоры об открытии",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Авторские права издателя. В игре только собственный пересказ факта, без цитат и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "текст статьи"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "au-sydney-schools-reopen-2020",
+   "title": "Школьники возвращаются на один день в неделю",
+   "title_en": "Pupils return one day a week",
+   "title_original": "ABC News: Sydney news: Students begin return to classrooms as coronavirus restrictions wound back",
+   "start_date": "2020-05-11",
+   "end_date": null,
+   "date_precision": "day",
+   "approximate": false,
+   "country_codes": [
+    "AU"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "au-sydney"
+   ],
+   "category": "education",
+   "subcategory": "covid19",
+   "historical_summary": "С 11 мая 2020 года, после недель учёбы дома из-за коронавируса, школьники снова пошли в школу, пока хотя бы на один день в неделю. 18 мая объявили, что с 25-го государственные школы вернутся к полным занятиям.",
+   "historical_summary_en": "From 11 May 2020, after weeks of learning at home because of the coronavirus, pupils went back to school, at first for at least one day a week. On 18 May it was announced that public schools would return to full-time classes from the 25th.",
+   "affected_groups": [
+    "school_pupils",
+    "parents"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "au_abc_news"
+   ],
+   "evidence": [
+    {
+     "source_id": "au_abc_news",
+     "repository": "Australian Broadcasting Corporation",
+     "url": "https://www.abc.net.au/news/2020-05-11/sydney-morning-briefing-monday-may-11/12232616",
+     "title": "ABC News: Sydney news: Students begin return to classrooms as coronavirus restrictions wound back",
+     "record_identifier": "12232616",
+     "document_date": "2020-05-11",
+     "language": "en",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "Возвращение на один день в неделю с 11 мая",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Авторские права издателя. В игре только собственный пересказ факта, без цитат и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "текст статьи"
+    },
+    {
+     "source_id": "au_abc_news",
+     "repository": "Australian Broadcasting Corporation",
+     "url": "https://www.abc.net.au/news/2020-05-18/nsw-school-students-to-return-full-time-on-monday/12260252",
+     "title": "ABC News: NSW public school students to return to classrooms full time after coronavirus shutdown",
+     "record_identifier": "12260252",
+     "document_date": "2020-05-18",
+     "language": "en",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "Объявление о полных занятиях с 25 мая",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-26",
+     "rights": "Авторские права издателя. В игре только собственный пересказ факта, без цитат и изображений.",
+     "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+     "locator": "текст статьи"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  }
+ ]
+}
