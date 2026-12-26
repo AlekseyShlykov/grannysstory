@@ -69,6 +69,23 @@ describe("accessible vertical slice", () => {
     expect(screen.getByRole("heading", { name: "Granny's Story" })).toBeInTheDocument();
   });
 
+  it("asks which South African story to tell, and only there", () => {
+    render(<App />);
+    const place = screen.getByLabelText("Где она родилась?");
+    fireEvent.change(place, { target: { value: "za-durban" } });
+    const choice = screen.getByRole("group", { name: "Из какой она семьи?" });
+    const [black, white] = [...choice.querySelectorAll("input")];
+    expect(black).not.toBeChecked();
+    expect(white).not.toBeChecked();
+    fireEvent.click(screen.getByRole("button", { name: "Начать с выбранными данными" }));
+    expect(screen.getByRole("alert")).toHaveTextContent("Сначала выберите, чью историю слушать.");
+    fireEvent.click(screen.getByLabelText("Темнокожая семья"));
+    expect(black).toBeChecked();
+    expect(screen.queryByRole("alert")).toBeNull();
+    fireEvent.change(place, { target: { value: "tver" } });
+    expect(screen.queryByRole("group", { name: "Из какой она семьи?" })).toBeNull();
+  });
+
   it("switches an active conversation to English without starting it again", async () => {
     localStorage.setItem("babushka.locale", "ru");
     render(<I18nProvider><App /></I18nProvider>);

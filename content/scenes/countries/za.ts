@@ -1,4 +1,5 @@
 import type { CountryContent } from "./types";
+import { origins } from "./za-origins";
 
 // South Africa (world-1.3). Facts come only from verified records in data/historical/south-africa; every line is
 // original fiction in the grandmother's voice. English: src/i18n/en/za.json.
@@ -23,6 +24,9 @@ import type { CountryContent } from "./types";
 
 export const content: CountryContent = {
   country: "ZA",
+  // Chosen on the opening screen since D-046. The shared texts below are what saves from before the choice keep hearing,
+  // and what both stories say where their lives did not differ.
+  origins,
   regionNarratives: {
     "za-johannesburg": {
       openingObject: "монетка в три пенса",
@@ -504,6 +508,10 @@ export const content: CountryContent = {
     }
   ],
   historicalVoice: {
+    "za-1925-afrikaans": {
+      lived: "Парламент разъяснил: где в законе написано «голландский язык», там читать надо и «африкаанс». Говорить-то на нём давно говорили, а в бумагах его будто не было.",
+      heard: "Когда я была маленькая, африкаанс признали в законах, а до того там стоял один голландский. Взрослые шутили: говорили, говорили, и вдруг оказалось, что на настоящем языке."
+    },
     "za-johannesburg-1923-radio": {
       lived: "В Йоханнесбурге передали первую настоящую радиопередачу. Я стояла под чужим окном, слушала треск и уверяла всех, что различаю музыку.",
       heard: "Первую радиопередачу в Йоханнесбурге дали, когда я была совсем маленькая. Взрослых больше всего удивило, что кто-то кашлянул неизвестно где, а слышно было в комнате."

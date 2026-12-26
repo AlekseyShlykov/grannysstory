@@ -1,6 +1,7 @@
 import type { MilestoneDefinition } from "../historical/milestoneSchema";
 import { yearsCount } from "../language/russian";
 import { historicalVoice, speakableSentence } from "./historicalVoice";
+import type { HistoricalVoice } from "./historicalVoice";
 
 // How verified history becomes her speech. The fact is the verified record (layer A); the life it is told
 // from is fiction (layer B); these phrases are her voice (layer C). A passage moves from how she perceived
@@ -243,6 +244,8 @@ export interface NarratableRecord {
   eventId: string;
   summary: string;
   category?: string;
+  /** Her own wording where the chosen life story has one. */
+  voice?: HistoricalVoice;
 }
 
 /**
@@ -250,7 +253,7 @@ export interface NarratableRecord {
  * change + tie. Null when the record has no sentence she could say; the caller then says nothing about it.
  */
 export function narrateRecord(record: NarratableRecord, ctx: NarrationContext): string | null {
-  const voice = historicalVoice[record.eventId];
+  const voice = record.voice ?? historicalVoice[record.eventId];
   if (voice) {
     // Hand-written lines are complete passages; a generic line after them could contradict their detail.
     const main = !ctx.wasPresent && voice.away ? voice.away : ctx.age < 6 ? voice.heard : voice.lived;
@@ -323,8 +326,13 @@ export const milestoneFollowUpQuestions = [
   "Если не трудно, расскажи об этом ещё немного."
 ] as const;
 
-export function milestoneFollowUpQuestionAt(order: number): string {
+/** Nobody asks a woman of forty-seven what the grown-ups were saying. */
+export const adultFollowUpQuestions: Readonly<Record<string, string>> = {
+  "Что тогда рассказывали взрослые?": "Что об этом рассказывали знакомые?"
+};
+
+export function milestoneFollowUpQuestionAt(order: number, toldAsAdult: boolean): string {
   const question = milestoneFollowUpQuestions[order];
   if (!question) throw new Error(`No historical follow-up question for order ${order}`);
-  return question;
+  return toldAsAdult ? adultFollowUpQuestions[question] ?? question : question;
 }

@@ -11,7 +11,7 @@ import { lifeTimelinePoints, type LifeTimelinePoint } from "./lifeTimeline";
 import { partnershipSpan, personById, workSpan } from "./memory/lifeFacts";
 import { seededRandom } from "./random";
 import { currentOccupation } from "./work";
-import { climateLine } from "./climate";
+import { sharedLine } from "./sharedLines";
 
 export const REFLECTION_EVENT_ID = "life:late-reflection";
 
@@ -85,7 +85,7 @@ export function tellReflection(state: GameSessionState, questionIndex: number, p
   const archetype = locked ? regretArchetypes.find((candidate) => candidate.id === locked.archetypeId)! : chooseArchetype(state, facts);
   const random = seededRandom(`${state.selection.runSeed}:late-life-voice:${questionIndex}`);
   const openings = reflectionOpenings[questionIndex] ?? reflectionOpenings[1]!;
-  const speech = [random.pick(openings), climateLine(state, archetype.speech(facts)), random.pick(reflectionClosings)].join(" ");
+  const speech = [random.pick(openings), sharedLine(state, archetype.speech(facts)), random.pick(reflectionClosings)].join(" ");
   if (locked) return { state, speech };
   const { omittedReason } = reflectionPoint(state);
   const known = new Set(state.biography.lifeEvents.map((event) => event.id));
@@ -97,7 +97,7 @@ export function tellReflection(state: GameSessionState, questionIndex: number, p
     age: point.age,
     relatedEventIds: archetype.relatedEventIds(facts).filter((id) => known.has(id)),
     qualities: archetype.qualities,
-    summary: archetype.summary(facts),
+    summary: sharedLine(state, archetype.summary(facts)),
     ...(omittedReason ? { omittedReason } : {})
   };
   const residence = state.biography.residenceHistory.find((period) => point.year >= period.fromYear && point.year <= period.toYear) ?? state.biography.residenceHistory.at(-1)!;

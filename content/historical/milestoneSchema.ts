@@ -41,6 +41,11 @@ export interface MilestoneDefinition {
   includeLegalMilestone?: boolean;
   voice: MilestoneVoice;
   /**
+   * Told even when the five years before already brought history, though still one per interval and never instead of a
+   * war or a change of state. For lives in which such records follow one another (South Africa of the 1950s).
+   */
+  insistent?: true;
+  /**
    * Places (world location ids) where the record is true but these lines are not: a resident whose chain on the
    * event date contains one of them does not hear this milestone. Example: Finns lived in the Russian Empire but
    * were not conscripted into the tsarist army, so the 1914 mobilisation lines do not fit a Finnish life.

@@ -50,6 +50,8 @@ const overrides: Record<string, string> = {
   "Случайная история": "Random story",
   "Загружаем местный пакет…": "Loading local history…",
   "Не удалось начать историю.": "The story could not be started.",
+  "Сначала выберите, чью историю слушать.": "First choose whose story to listen to.",
+  "Такой истории для этого места нет.": "There is no such story for this place.",
   "Для случайной истории пока нет доступных данных.": "There is not enough data for a random story yet.",
   "История создается на основании архивов": "This story is created from archival sources",
   "Архивы и официальные источники": "Archives and official sources",

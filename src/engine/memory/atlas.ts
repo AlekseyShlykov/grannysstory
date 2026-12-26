@@ -15,7 +15,7 @@ import type {
   PersonalSignificance,
   ThemeId
 } from "../../data/types";
-import { climateLine } from "../climate";
+import { sharedLine } from "../sharedLines";
 import { earlyLifeThreadForState } from "../earlyLifeThread";
 import { seededRandom } from "../random";
 import { getLocation } from "../world/geography";
@@ -221,15 +221,15 @@ function realise(state: GameSessionState, record: AtlasRecord, annotation: Atlas
   const significance = Math.min(3, random.int(0, 2) + bump + affinity);
   const impact = Math.min(3, annotation.impact + (relatedChoices.length ? 1 : 0));
   const vividness = band.ageFrom < 5 ? 0 : Math.max(1, Math.min(3, significance + random.int(-1, 1)));
-  const now = fill(climateLine(state, variant.now), state, band);
+  const now = fill(sharedLine(state, variant.now), state, band);
   const birthPlace = state.biography.residenceHistory[0]?.placeId;
   const country = birthPlace ? getLocation(worldData(), birthPlace)?.country : null;
-  const scene = countryMemoryScenes[country ?? ""]?.[`${annotation.key}:${annotation.variants.indexOf(variant)}`] ?? climateLine(state, variant.scene);
+  const scene = countryMemoryScenes[country ?? ""]?.[`${annotation.key}:${annotation.variants.indexOf(variant)}`] ?? sharedLine(state, variant.scene);
   return {
     record,
     annotation,
     scene: fill(scene, state, band),
-    feeling: fill(climateLine(state, variant.feeling), state, band),
+    feeling: fill(sharedLine(state, variant.feeling), state, band),
     now,
     themes: annotation.themes,
     properties: {

@@ -1,8 +1,10 @@
-import { occupations, retirementAge } from "../../content/scenes/occupations";
+import { occupationById, occupationsFor, retirementAge } from "../../content/scenes/occupations";
 import type { Occupation, WorkKind } from "../../content/scenes/occupations";
+import type { CountryOrigin } from "../../content/scenes/countries/types";
 import { branchCatalog } from "../../content/scenes/branchCatalog";
 import { worldData } from "../data/worldStore";
 import type { BranchDefinition, GameSessionState, LifeEvent, StartSelection, WorkState } from "../data/types";
+import { originOf } from "./origin";
 import { seededRandom } from "./random";
 import { getLocation, resolveLocationId } from "./world/geography";
 
@@ -31,6 +33,8 @@ interface OccupationFilter {
   trained?: boolean;
   /** Excluded when she may move away from the place the workplace is named after. */
   allowPlaceSpecific: boolean;
+  /** Jobs of the life story she was given at the start; absent when the country offers one story. */
+  origin: CountryOrigin | null;
 }
 
 /**
@@ -40,7 +44,7 @@ interface OccupationFilter {
 const LAST_FIRST_JOB_YEAR = 1965;
 
 function eligible(place: PlaceFacts, year: number, filter: OccupationFilter): Occupation[] {
-  const base = occupations.filter((occupation) => occupation.countries.includes(place.country)
+  const base = occupationsFor(filter.origin).filter((occupation) => (filter.origin || occupation.countries.includes(place.country))
     && occupation.settlement === place.settlement
     && year >= occupation.from && Math.min(year, LAST_FIRST_JOB_YEAR) <= occupation.to
     && (!occupation.closure || occupation.closure.year > year)
@@ -71,18 +75,19 @@ export function planWork(
   destinationPlaceId: string | null
 ): WorkState | undefined {
   const random = seededRandom(`${selection.runSeed}:occupation`);
+  const origin = originOf(selection);
   const startYear = selection.birthYear + 18;
   const placeAfter = (moves: boolean | undefined) => placeFacts(moves && destinationPlaceId ? destinationPlaceId : birthPlaceId);
   if (branch.type === "profession" || branch.type === "education") {
     const filters: [OccupationFilter, OccupationFilter] = branch.type === "profession"
-      ? [{ kind: "craft", allowPlaceSpecific: !branch.movesOnA }, { kind: "office", allowPlaceSpecific: !branch.movesOnB }]
-      : [{ trained: true, allowPlaceSpecific: !branch.movesOnA }, { trained: false, allowPlaceSpecific: !branch.movesOnB }];
+      ? [{ kind: "craft", allowPlaceSpecific: !branch.movesOnA, origin }, { kind: "office", allowPlaceSpecific: !branch.movesOnB, origin }]
+      : [{ trained: true, allowPlaceSpecific: !branch.movesOnA, origin }, { trained: false, allowPlaceSpecific: !branch.movesOnB, origin }];
     const pathA = pickOccupation(placeAfter(branch.movesOnA), branchYear, filters[0], random);
     const pathB = pickOccupation(placeAfter(branch.movesOnB), branchYear, filters[1], random);
     return pathA && pathB ? { startYear: branchYear, byOutcome: { pathA, pathB } } : undefined;
   }
   const mayMove = Boolean(branch.movesOnA || branch.movesOnB);
-  const occupationId = pickOccupation(placeFacts(birthPlaceId), startYear, { allowPlaceSpecific: !mayMove }, random);
+  const occupationId = pickOccupation(placeFacts(birthPlaceId), startYear, { allowPlaceSpecific: !mayMove, origin }, random);
   return occupationId ? { startYear, occupationId } : undefined;
 }
 
@@ -98,7 +103,7 @@ export function workAfterProfessionChoice(state: GameSessionState, placeId: stri
   if (outcomeId === "pathB" && current?.kind === kind) return work;
   const mayStillMove = state.biography.branches.some((branch) => !branch.resolved
     && branchCatalog.some((definition) => definition.type === branch.type && (definition.movesOnA || definition.movesOnB)));
-  const pool = eligible(placeFacts(placeId), year, { kind, allowPlaceSpecific: !mayStillMove })
+  const pool = eligible(placeFacts(placeId), year, { kind, allowPlaceSpecific: !mayStillMove, origin: originOf(state.selection) })
     .filter((occupation) => occupation.kind === kind && occupation.id !== current?.id);
   if (!pool.length) return work;
   return { startYear: work.startYear, occupationId: seededRandom(`${state.selection.runSeed}:later-profession`).pick(pool).id };
@@ -114,7 +119,7 @@ export function currentOccupation(state: GameSessionState): Occupation | null {
     if (!branch?.resolved || !branch.outcome) return null;
     id = work.byOutcome[branch.outcome.id];
   }
-  return occupations.find((occupation) => occupation.id === id) ?? null;
+  return occupationById.get(id ?? "") ?? null;
 }
 
 export function workFactId(stage: WorkStage): string {

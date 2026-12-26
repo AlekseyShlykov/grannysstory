@@ -1,17 +1,19 @@
 import { earlyLifeThreads } from "../../content/scenes/earlyLifeThreads";
 import type { EarlyBeatAge, EarlyLifeThread } from "../../content/scenes/earlyLifeThreads";
+import type { CountryOrigin } from "../../content/scenes/countries/types";
 import type { LifeCourseFragment, LifePhase } from "../../content/scenes/lifeCourse";
 import { coldClimateThreadIds } from "../../content/scenes/mildClimate";
 import type { GameSessionState } from "../data/types";
-import { hasMildWinters } from "./climate";
+import { hasMildWinters } from "./sharedLines";
 import { seededRandom } from "./random";
 
-export function earlyLifeThreadForSeed(runSeed: string, birthCountry?: string | null): EarlyLifeThread {
-  const threads = hasMildWinters(birthCountry) ? earlyLifeThreads.filter((thread) => !coldClimateThreadIds.has(thread.id)) : earlyLifeThreads;
+export function earlyLifeThreadForSeed(runSeed: string, birthCountry?: string | null, origin?: CountryOrigin | null): EarlyLifeThread {
+  const threads = earlyLifeThreads.filter((thread) => !(hasMildWinters(birthCountry) && coldClimateThreadIds.has(thread.id))
+    && !origin?.silentThreadIds.includes(thread.id));
   return threads[seededRandom(`${runSeed}:early-life-thread`).int(0, threads.length - 1)]!;
 }
 
-export function earlyLifeThreadForState(state: GameSessionState): EarlyLifeThread | null {
+export function earlyLifeThreadForState(state: Pick<GameSessionState, "biography">): EarlyLifeThread | null {
   const id = state.biography.narrativeThreadId;
   return id ? earlyLifeThreads.find((thread) => thread.id === id) ?? null : null;
 }

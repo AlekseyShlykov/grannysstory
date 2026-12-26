@@ -4,20 +4,26 @@ import type { GameSessionState } from "../src/data/types";
 import { worldManifest } from "../src/data/worldStore";
 import { atlasRoute, historicalBackdrop, knownAtlasEvents } from "../src/engine/atlas";
 import { biographyIssues, generateSession } from "../src/engine/biography";
+import { originChoice } from "../src/engine/origin";
 import { chooseOption, currentScene } from "../src/engine/dialogue";
 import { lifeMilestones, milestoneByEventId } from "../src/engine/history/milestones";
 import { LOCAL_SHARE, timelineBackgrounds } from "../src/engine/lifeTimeline";
 import { currentOccupation } from "../src/engine/work";
 import { parseSave, serializeSave } from "../src/engine/persistence";
-import { worldRegionOptions } from "../src/engine/setup";
+import { menuRegions, validateSelection, worldRegionOptions } from "../src/engine/setup";
 import { getLocation, historyChainAt, sovereignAt } from "../src/engine/world/geography";
 import { relevantEvents } from "../src/engine/world/events";
 import { checkMove } from "../src/engine/world/migration";
 import { branchCatalog } from "../content/scenes/branchCatalog";
 import { occupations } from "../content/scenes/occupations";
 import { countryContent } from "../content/scenes/countries";
+import { originById } from "../content/scenes/origins";
 import { mildClimateLines, mildWinterCountries, tropicalCountries, tropicalLines } from "../content/scenes/mildClimate";
 import { translateText } from "../src/i18n";
+import { atlasPatterns } from "../content/memory/atlasPatterns";
+import { earlyLifeThreads } from "../content/scenes/earlyLifeThreads";
+import { lifeCourseFragments } from "../content/scenes/lifeCourse";
+import { regretArchetypes } from "../content/scenes/regretArchetypes";
 import { selection } from "./helpers";
 import { loadWholeWorld, packFor } from "./worldHelpers";
 
@@ -131,6 +137,111 @@ describe.each(RELEASED)("release of $code", ({ code, cities, sovereigns, neverHe
     const content = countryContent.find((entry) => entry.country === code)!;
     const text = JSON.stringify([content.regionNarratives, content.occupations, content.milestones.map((row) => row.voice), content.historicalVoice]);
     expect(text).not.toMatch(/(^|[^а-яё])ты [а-яё]+(л|ла|лся|лась)([^а-яё]|$)/i);
+  });
+});
+
+describe("two life stories of South Africa", () => {
+  const CITIES = ["za-johannesburg", "za-cape-town", "za-durban"];
+  /** What only the other story may say. */
+  const FOREIGN_TO: Record<string, RegExp> = {
+    "za-black": /у нас работала|голосовала не первый раз|Мне оно ничем не мешало|Меня это не касалось/,
+    "za-white": /носила эту книжку|первый раз в жизни|для таких, как мы, разрешили|без разрешения таким, как мы|и нам\. Я не поехала/
+  };
+  const life = (originId: string | undefined, city: string, year: number, seed: string) =>
+    generateSession({ ...selection(city, year, seed), ...(originId ? { originId } : {}) }, packFor(city));
+  function playAsking(state: GameSessionState, outcome: "pathA" | "pathB"): GameSessionState {
+    for (let guard = 0; guard < 120 && state.screen !== "atlas"; guard += 1) {
+      const options = currentScene(state).options;
+      const next = options.find((option) => option.id === "history-more") ?? options.find((option) => option.id === outcome) ?? options[guard % options.length]!;
+      state = chooseOption(state, next.id);
+    }
+    return state;
+  }
+
+  it("asks only where the player is born in South Africa", () => {
+    expect([...originById.keys()].sort()).toEqual(["za-black", "za-white"]);
+    for (const region of menuRegions()) {
+      expect(originChoice(region.id as never)?.options.map((option) => option.id) ?? [], region.id)
+        .toEqual(CITIES.includes(region.id) ? ["za-black", "za-white"] : []);
+    }
+  });
+
+  it("accepts a save from before the choice and rejects a story of another place", () => {
+    const old = selection("za-durban", 1920, "origin-old");
+    expect(validateSelection(old)).toEqual([]);
+    expect(validateSelection({ ...old, originId: "za-white" })).toEqual([]);
+    expect(validateSelection({ ...old, originId: "nobody" })).toEqual(["Такой истории для этого места нет."]);
+    expect(validateSelection({ ...selection("au-sydney", 1920, "origin-old"), originId: "za-black" })).toEqual(["Такой истории для этого места нет."]);
+    const played = playAsking(life(undefined, "za-durban", 1920, "origin-old"), "pathA");
+    const spoken = played.dialogue.transcript.map((row) => row.text).join("\n");
+    for (const foreign of Object.values(FOREIGN_TO)) expect(spoken).not.toMatch(foreign);
+  });
+
+  it.each(["za-black", "za-white"].flatMap((origin) => CITIES.map((city) => [origin, city] as const)))("plays whole lives of %s in %s through a save", (origin, city) => {
+    const story = originById.get(origin)!;
+    for (const year of YEARS) for (const outcome of ["pathA", "pathB"] as const) {
+      const label = `${origin}/${city}/${year}/${outcome}`;
+      const start = life(origin, city, year, `origin-${year}-${outcome}`);
+      expect(biographyIssues(start), label).toEqual([]);
+      const ended = playAsking(parseSave(serializeSave(start))!, outcome);
+      expect(ended.screen, label).toBe("atlas");
+      expect(biographyIssues(ended), label).toEqual([]);
+      const reloaded = parseSave(serializeSave(ended))!;
+      expect(reloaded.selection.originId, label).toBe(origin);
+      expect(reloaded.biography, label).toEqual(ended.biography);
+      const [firstName, ...surname] = ended.biography.people[0]!.name.split(" ");
+      expect(story.names.some((group) => group.firstNames.includes(firstName!) && group.surnames.includes(surname.join(" "))), `${label}: ${ended.biography.people[0]!.name}`).toBe(true);
+      const job = currentOccupation(ended);
+      if (job) expect(story.occupationIds, label).toContain(job.id);
+      const lines = ended.dialogue.transcript.map((row) => row.text);
+      const spoken = lines.join("\n");
+      expect(spoken, label).not.toMatch(FOREIGN);
+      expect(spoken, label).not.toMatch(SNOW);
+      expect(spoken, label).not.toMatch(FOREIGN_TO[origin]!);
+      expect(spoken, label).not.toMatch(/туземц|кафр|банту/i);
+      expect(lines.map((line) => translateText(line, "en")).filter((line) => /[А-Яа-яЁё]/.test(line)), label).toEqual([]);
+      const atlas = [...knownAtlasEvents(ended), ...historicalBackdrop(ended)];
+      expect(atlas.map((row) => translateText(row.title, "en")).filter((line) => /[А-Яа-яЁё]/.test(line)), label).toEqual([]);
+    }
+  });
+
+  it("tells one life in two really different ways", () => {
+    for (const city of CITIES) {
+      const [black, white] = ["za-black", "za-white"].map((origin) =>
+        new Set(playAsking(life(origin, city, 1920, "origin-pair"), "pathA").dialogue.transcript.map((row) => row.text)));
+      const shared = [...black!].filter((line) => white!.has(line));
+      expect(shared.length / black!.size, city).toBeLessThan(0.8);
+    }
+  });
+
+  it("brings the women's march and the removals into many lives", () => {
+    const told = new Map<string, number>();
+    for (const city of CITIES) for (let seed = 0; seed < 12; seed += 1) {
+      const ended = playAsking(life("za-black", city, 1905 + seed * 3, `origin-told-${seed}`), seed % 2 ? "pathA" : "pathB");
+      const facts = ended.discovery.facts.map((fact) => fact.id);
+      if (facts.includes("fact:milestone:za-1956-womens-march")) told.set("march", (told.get("march") ?? 0) + 1);
+      if (facts.some((id) => /^fact:milestone:za-black-(johannesburg-1955|cape-town-1959|durban-1958)/.test(id))) told.set("removals", (told.get("removals") ?? 0) + 1);
+    }
+    expect(told.get("march") ?? 0).toBeGreaterThan(8);
+    expect(told.get("removals") ?? 0).toBeGreaterThan(5);
+  });
+
+  it("replaces only lines that really exist, and changes only milestones the country tells", () => {
+    const said = JSON.stringify([atlasPatterns, lifeCourseFragments, earlyLifeThreads, regretArchetypes.map((row) => [String(row.summary), String(row.speech)])]);
+    const shared = countryContent.find((content) => content.country === "ZA")!;
+    for (const story of originById.values()) {
+      for (const line of Object.keys(story.lines)) expect(said.includes(JSON.stringify(line).slice(1, -1)) || said.includes(line), `${story.id}: ${line}`).toBe(true);
+      for (const id of Object.keys(story.milestoneChanges)) expect(shared.milestones.some((row) => row.id === id), id).toBe(true);
+      for (const id of story.silentThreadIds) expect(earlyLifeThreads.some((thread) => thread.id === id), id).toBe(true);
+      const known = new Set([...occupations, ...story.occupations].map((job) => job.id));
+      for (const id of story.occupationIds) expect(known.has(id), id).toBe(true);
+    }
+  });
+
+  it("speaks to the player without assuming a gender", () => {
+    // The questions of the turning points are the player's: there «ты» is the grandmother.
+    const hers = [...originById.values()].map((story) => ({ ...story, branches: story.branches.map(({ text }) => ({ ...text, questionA: "", questionB: "" })) }));
+    expect(JSON.stringify(hers)).not.toMatch(/(^|[^а-яё])ты [а-яё]+(л|ла|лся|лась)([^а-яё]|$)/i);
   });
 });
 

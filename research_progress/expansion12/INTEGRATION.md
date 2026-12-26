@@ -4,6 +4,8 @@
 
 1. **Аудит исследования.** Каждая первичная ссылка есть в журнале открытых страниц исследователя; выборочно сверить даты, числа и имена с текстом страниц. Просмотреть список событий: главное для жителей есть, мелочи не вытесняют его, национальное не повторяется в городах.
 2. **Тексты** по `docs/COUNTRY_CONTENT_BRIEF.md`: `content/scenes/countries/<cc>.ts` и `src/i18n/en/<cc>.json`. Прочитать целиком. Затем `narrative_review: "verified"` у городов.
+   Если закон страны делил людей на разные жизни, общий рассказ не должен молча выбирать одну из них. Механизм выбора на старте есть (`origins`, образец `content/scenes/countries/za-origins.ts`, D-046), но включать его для новой страны решает владелец.
+   Важную веху, которую заглушают соседние громкие годы, можно пометить `insistent: true`.
 3. **Подключение:** `content/scenes/countries/index.ts`; палитра имён в `content/scenes/names.ts` и перевод в `src/i18n/en/names.json`; `COUNTRY_IDS` в `src/engine/setup.ts`; `countries.<slug>` в `content/historical/archiveCatalog.json` (3 источника).
 4. **Климат:** если страны нет в `mildWinterCountries`, а снежных зим нет, добавить. Для Нигерии, Таиланда и Филиппин общие строки про осень, весну и пальто уже заменяются (`tropicalLines` в `content/scenes/mildClimate.ts`).
 5. **Данные:** `python3 scripts/historical-data/run_pipeline.py` (0 ошибок; «Preservation audit failed» относится к чужому журналу).

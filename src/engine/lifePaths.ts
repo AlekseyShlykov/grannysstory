@@ -1,6 +1,7 @@
-import { climateLine } from "./climate";
+import { sharedLine } from "./sharedLines";
 import type { BranchType, GameSessionState } from "../data/types";
-import { branchDefinition, branchOutcomeLockForHistory } from "./biography";
+import { branchOutcomeLockForHistory } from "./biography";
+import { branchFor } from "./origin";
 
 export type LifePathNodeKind = "birth" | "choice";
 export type LifePathStatus = "selected" | "alternative" | "locked";
@@ -50,10 +51,10 @@ function selectedOutcomes(state: GameSessionState): Map<BranchType, "pathA" | "p
 }
 
 function outcomeCopy(state: GameSessionState, type: BranchType, outcomeId: "pathA" | "pathB", selected: boolean, lockedReason: string | null) {
-  const definition = branchDefinition(type);
+  const definition = branchFor(state, type);
   const title = outcomeId === "pathA" ? definition.titleA : definition.titleB;
   const question = outcomeId === "pathA" ? definition.questionA : definition.questionB;
-  const answer = climateLine(state, outcomeId === "pathA" ? definition.answerA : definition.answerB);
+  const answer = sharedLine(state, outcomeId === "pathA" ? definition.answerA : definition.answerB);
   const consequence = outcomeId === "pathA" ? definition.consequenceA : definition.consequenceB;
   return {
     label: title,

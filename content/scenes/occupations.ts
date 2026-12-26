@@ -10,6 +10,7 @@
 // `from`/`to` bound the year she could START the job there; lines are first person, original fiction.
 
 import { countryContent } from "./countries";
+import type { CountryOrigin } from "./countries/types";
 
 export type WorkKind = "craft" | "office" | "service";
 
@@ -474,6 +475,17 @@ export const occupations: readonly Occupation[] = [
   }),
   ...countryContent.flatMap((country) => country.occupations)
 ];
+
+/** Every job that can stand in a save, those of the separate life stories included. */
+export const occupationById: ReadonlyMap<string, Occupation> = new Map(
+  [...occupations, ...countryContent.flatMap((country) => country.origins?.options.flatMap((origin) => origin.occupations) ?? [])]
+    .map((occupation) => [occupation.id, occupation])
+);
+
+/** The jobs open to her: the chosen life story names them all, otherwise every shared one is considered. */
+export function occupationsFor(origin: CountryOrigin | null): readonly Occupation[] {
+  return origin ? origin.occupationIds.map((id) => occupationById.get(id)!) : occupations;
+}
 
 /**
  * Age at which she leaves work in the late line. Soviet and Russian women retired at 55; a general 60 for the

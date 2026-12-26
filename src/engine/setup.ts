@@ -3,6 +3,7 @@ import { worldData, worldManifest } from "../data/worldStore";
 import { getLocation, isSettlement, worldNameAt } from "./world/geography";
 import { reviewedWorldRegionIds } from "../../content/scenes/regions";
 import type { RegionId, StartSelection } from "../data/types";
+import { originChoice } from "./origin";
 
 export function allowedYears(): number[] {
   const years: number[] = [];
@@ -116,6 +117,11 @@ export function validateSelection(selection: StartSelection): string[] {
   const errors: string[] = [];
   const region = regionOption(selection.birthRegionId);
   if (!region?.enabled) errors.push("Этот регион пока недоступен.");
+  const { originId } = selection;
+  // A save from before the choice existed has none and stays valid; an unknown or foreign one is not a life we can tell.
+  if (originId !== undefined && !originChoice(selection.birthRegionId)?.options.some((option) => option.id === originId)) {
+    errors.push("Такой истории для этого места нет.");
+  }
   if (region?.locationId && !region.pack && !worldManifest.coverage[region.locationId]?.meetsCoverageGate) {
     errors.push("Для этого места пока недостаточно проверенных исторических данных.");
   }

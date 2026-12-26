@@ -42,6 +42,8 @@ export interface StartSelection {
   runSeed: string;
   datasetVersion: string;
   conversationYear: number;
+  /** The life story chosen where a country's law divided people into separate lives (D-046); absent elsewhere. */
+  originId?: string;
 }
 
 export interface HistoricalEvent {

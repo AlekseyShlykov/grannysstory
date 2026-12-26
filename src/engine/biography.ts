@@ -1,4 +1,5 @@
 import { branchCatalog } from "../../content/scenes/branchCatalog";
+import type { CountryOrigin } from "../../content/scenes/countries/types";
 import { namePalettes } from "../../content/scenes/names";
 import { retirementAge } from "../../content/scenes/occupations";
 import { genericRegionNarrative, regionNarratives } from "../../content/scenes/regions";
@@ -18,7 +19,7 @@ import type {
   StartSelection
 } from "../data/types";
 import { seededRandom } from "./random";
-import { earlyLifeThreadForSeed } from "./earlyLifeThread";
+import { earlyLifeThreadForSeed, earlyLifeThreadForState } from "./earlyLifeThread";
 import { narrativeHeadline } from "./eventTitles";
 import { narrativeRegionId, validateSelection } from "./setup";
 import { branchAnchorCandidates, chooseBranchWithHistory, lifeProfile, lifeResidences } from "./world/biographyLink";
@@ -28,7 +29,8 @@ import { unreviewedMigrationWindows } from "../../content/historical/migrationLi
 import { migrationCorridors } from "../../content/historical/migrationCorridors";
 import { annotatePartitions, placeAtYear, undecidedPartition } from "./world/partition";
 import { dividedCitySides } from "../../content/scenes/dividedCity";
-import { climateLine } from "./climate";
+import { sharedLine } from "./sharedLines";
+import { branchFor, originOf } from "./origin";
 import { planWork, workAfterProfessionChoice } from "./work";
 import { childhoodFamily, planCanon } from "./memory/lifeFacts";
 
@@ -86,15 +88,8 @@ export function anchorAsLifeEvent(anchor: HistoricalAnchor, placeId: string): Li
 
 export function activeBranchDefinition(state: GameSessionState): BranchDefinition {
   const active = nextUnresolvedBranch(state) ?? state.biography.branches.at(-1);
-  const definition = branchCatalog.find((candidate) => candidate.type === active?.type);
-  if (!definition) throw new Error("Active branch definition is missing");
-  return definition;
-}
-
-export function branchDefinition(type: BranchDefinition["type"]): BranchDefinition {
-  const definition = branchCatalog.find((candidate) => candidate.type === type);
-  if (!definition) throw new Error(`Branch definition is missing: ${type}`);
-  return definition;
+  if (!active) throw new Error("Active branch definition is missing");
+  return branchFor(state, active.type);
 }
 
 export function nextUnresolvedBranch(state: GameSessionState) {
@@ -173,8 +168,10 @@ interface GeneratedFamily {
   familyEvent: Pick<LifeEvent, "year" | "title" | "text" | "peopleIds">;
 }
 
-function grandmotherName(country: string, random: ReturnType<typeof seededRandom>): string {
-  const palette = namePalettes[country] ?? namePalettes.RU!;
+function grandmotherName(country: string, random: ReturnType<typeof seededRandom>, origin: CountryOrigin | null): string {
+  const palette = origin
+    ? { firstNames: origin.names.flatMap((group) => group.firstNames), surnames: origin.names.flatMap((group) => group.surnames), groups: origin.names }
+    : namePalettes[country] ?? namePalettes.RU!;
   const first = random.pick(palette.firstNames);
   // Three draws regardless of palette, so the rest of the generated life does not depend on the naming culture.
   const patronymic = random.pick(namePalettes.RU!.patronymics!);
@@ -190,7 +187,7 @@ function createFamily(selection: StartSelection, random: ReturnType<typeof seede
   const parentIsDaughter = random.next() < 0.62;
   const grandmother: Person = {
     id: "grandmother",
-    name: grandmotherName(country, random),
+    name: grandmotherName(country, random, originOf(selection)),
     birthYear: selection.birthYear,
     parentIds: []
   };
@@ -307,7 +304,8 @@ function initialBiography(selection: StartSelection, pack: RegionPack): Biograph
   const random = seededRandom(selection.runSeed);
   const birthPlaceId = random.pick(pack.birthPlaces);
   const country = getLocation(worldData(), birthPlaceId)?.country ?? "RU";
-  const earlyThread = earlyLifeThreadForSeed(selection.runSeed, country);
+  const origin = originOf(selection);
+  const earlyThread = earlyLifeThreadForSeed(selection.runSeed, country, origin);
   const family = createFamily(selection, random, country);
   const people = [...family.people, ...childhoodFamily(selection, family.relationship, family.people)];
   const branch = random.pick(branchCatalog);
@@ -346,7 +344,7 @@ function initialBiography(selection: StartSelection, pack: RegionPack): Biograph
     id: "life:ordinary",
     year: ordinaryYear,
     title: "Обычный день, который остался",
-    text: narrative.ordinaryText,
+    text: origin?.ordinaryTexts[birthPlaceId] ?? narrative.ordinaryText,
     placeId: birthPlaceId,
     peopleIds: people.filter((person) => person.id === "grandmother" || (person.birthYear <= ordinaryYear && person.id === family.relationship.familyAnchorId)).map((person) => person.id),
     provenance: "FICTIONAL_PERSONAL",
@@ -448,7 +446,7 @@ export function generateSession(selection: StartSelection, pack: RegionPack): Ga
     dialogue: {
       sceneId: "timeline",
       step: 0,
-      transcript: [{ speaker: "grandmother", text: earlyLifeThreadForSeed(selection.runSeed, getLocation(worldData(), biography.residenceHistory[0]?.placeId ?? "")?.country).opening }]
+      transcript: [{ speaker: "grandmother", text: earlyLifeThreadForState({ biography })!.opening }]
     },
     discovery: { facts: [{ id: "fact:birth", learnedAtStep: 0, lifeEventIds: ["life:birth"] }] },
     screen: "conversation",
@@ -467,7 +465,7 @@ export function commitBranch(state: GameSessionState, outcomeId: "pathA" | "path
   }
   const lockedReason = branchOutcomeLock(state, active.id, outcomeId);
   if (lockedReason) throw new Error(`Branch outcome is unavailable: ${lockedReason}`);
-  const definition = branchDefinition(active.type);
+  const definition = branchFor(state, active.type);
   const birthPlaceId = state.biography.residenceHistory[0]?.placeId;
   if (!birthPlaceId) throw new Error("Birth residence is missing");
   let destination = active.destinationPlaceId === undefined ? regionNarratives[narrativeRegionId(state.selection.birthRegionId)]?.destinationPlaceId ?? null : active.destinationPlaceId;
@@ -489,7 +487,7 @@ export function commitBranch(state: GameSessionState, outcomeId: "pathA" | "path
     id: `life:${active.type}:decision`,
     year: active.year,
     title: outcomeId === "pathA" ? definition.titleA : definition.titleB,
-    text: climateLine(state, outcomeId === "pathA" ? definition.answerA : definition.answerB),
+    text: sharedLine(state, outcomeId === "pathA" ? definition.answerA : definition.answerB),
     placeId,
     peopleIds: ["grandmother"],
     provenance: "FICTIONAL_PERSONAL",

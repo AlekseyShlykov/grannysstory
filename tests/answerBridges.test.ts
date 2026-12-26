@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { followUpAnswerBridges, timelineAnswerBridges } from "../content/scenes/answerBridges";
-import { milestoneFollowUpQuestions } from "../content/scenes/historicalNarration";
+import { adultFollowUpQuestions, milestoneFollowUpQuestions } from "../content/scenes/historicalNarration";
 import { finalQuestionForms, lifeCourseFragments, questionForms } from "../content/scenes/lifeCourse";
 import { regionPacks } from "../src/data/catalog";
 import { generateSession } from "../src/engine/biography";
@@ -16,7 +16,7 @@ describe("answer bridges", () => {
     for (const question of [...Object.values(questionForms).flat(), ...Object.values(finalQuestionForms)]) {
       expect(timelineAnswerBridges[question], question).toBeDefined();
     }
-    for (const question of milestoneFollowUpQuestions) expect(followUpAnswerBridges[question], question).toBeDefined();
+    for (const question of [...milestoneFollowUpQuestions, ...Object.values(adultFollowUpQuestions)]) expect(followUpAnswerBridges[question], question).toBeDefined();
     expect(new Set(allBridges).size).toBe(allBridges.length);
   });
 

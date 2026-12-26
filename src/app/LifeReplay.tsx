@@ -3,7 +3,7 @@ import { placeLocative } from "../../content/scenes/regions";
 import type { GameSessionState } from "../data/types";
 import { placeLocativeAt, placeNameAt } from "../data/world";
 import { knownAtlasEvents } from "../engine/atlas";
-import { branchDefinition } from "../engine/biography";
+import { branchFor } from "../engine/origin";
 import { concreteEventTitle } from "../engine/eventTitles";
 import { useI18n, yearsLabel, type Locale } from "../i18n";
 
@@ -69,7 +69,7 @@ export function LifeReplay({ state }: { state: GameSessionState }) {
   const decisions = useMemo(() => new Map<string, ReplayDecision>(state.biography.branches
     .filter((branch) => branch.resolved && branch.outcome)
     .map((branch) => {
-      const definition = branchDefinition(branch.type);
+      const definition = branchFor(state, branch.type);
       const selectedA = branch.outcome!.id === "pathA";
       const selectedMoves = selectedA ? definition.movesOnA : definition.movesOnB;
       const moved = Boolean(selectedMoves && state.biography.residenceHistory.some((residence) => residence.fromYear === branch.year));
@@ -79,7 +79,7 @@ export function LifeReplay({ state }: { state: GameSessionState }) {
         selectedSide: selectedA ? "left" : "right",
         type: branch.type
       }] as const;
-    })), [state.biography.branches, state.biography.residenceHistory, t]);
+    })), [state, t]);
   const steps = useMemo<ReplayStep[]>(() => [
     ...knownAtlasEvents(state)
       .filter((event) => event.provenance !== "VERIFIED_HISTORICAL" || event.peopleIds.includes("grandmother"))

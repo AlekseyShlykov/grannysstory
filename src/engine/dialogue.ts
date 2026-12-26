@@ -11,7 +11,7 @@ import { placeLocative } from "../../content/scenes/regions";
 import { placeLocativeAt, placeNameAt } from "../data/world";
 import type { EmotionalQualities, GameSessionState, LifeEvent, MemoryState } from "../data/types";
 import { hasWorldPacks, worldData } from "../data/worldStore";
-import { activeBranchDefinition, anchorAsLifeEvent, branchDefinition, branchOutcomeLock, commitBranch, nextUnresolvedBranch, pendingDividedCitySide, settleDividedCitySide } from "./biography";
+import { activeBranchDefinition, anchorAsLifeEvent, branchOutcomeLock, commitBranch, nextUnresolvedBranch, pendingDividedCitySide, settleDividedCitySide } from "./biography";
 import {
   backgroundAsLifeEvent,
   fragmentForPoint,
@@ -26,7 +26,8 @@ import { followUpAnswerBridges, timelineAnswerBridges } from "../../content/scen
 import type { TimelineBackground } from "./lifeTimeline";
 import { earlyBeatForState, threadClosingFor, threadEchoFor } from "./earlyLifeThread";
 import { narrativeHeadline } from "./eventTitles";
-import { milestoneById, occupiedAfter } from "./history/milestones";
+import { milestoneBook, occupiedAfter } from "./history/milestones";
+import { branchFor, originOf } from "./origin";
 import { atlasMemoriesForBand, atlasMemorySpeech } from "./memory/atlas";
 import type { AtlasMemory } from "./memory/atlas";
 import { motherAliveIn } from "./memory/lifeFacts";
@@ -35,7 +36,7 @@ import { getLocation, resolveLocationId } from "./world/geography";
 import { seededRandom } from "./random";
 import { currentOccupation, nextWorkStage, workFactId, workLifeEvent, workLine } from "./work";
 import type { WorkStage } from "./work";
-import { climateLine } from "./climate";
+import { sharedLine } from "./sharedLines";
 
 export interface DialogueOption {
   id: string;
@@ -221,7 +222,7 @@ function tellWork(state: GameSessionState, stage: WorkStage): { state: GameSessi
 /** Her first words to the question actually asked; the seed and the moment pick one of two openings. */
 function answerBridge(state: GameSessionState, bridges: Readonly<Record<string, readonly [string, string]>>, question: string | null, salt: string): string | null {
   const pair = question ? bridges[question] : undefined;
-  return pair ? climateLine(state, pair[seededRandom(`${state.selection.runSeed}:bridge:${salt}`).int(0, 1)]!) : null;
+  return pair ? sharedLine(state, pair[seededRandom(`${state.selection.runSeed}:bridge:${salt}`).int(0, 1)]!) : null;
 }
 
 function withBridge(bridge: string | null, answer: string): string {
@@ -240,7 +241,7 @@ export function currentScene(state: GameSessionState): DialogueSceneView {
   if (side) return { options: side.map((part) => ({ id: `side:${part}`, text: dividedCitySides[part]!.question })) };
   if (isBranchChoiceReady(state)) {
     const active = nextUnresolvedBranch(state)!;
-    const branch = branchDefinition(active.type);
+    const branch = branchFor(state, active.type);
     return {
       options: [
         { id: "pathA", text: branch.questionA },
@@ -253,7 +254,7 @@ export function currentScene(state: GameSessionState): DialogueSceneView {
   }
   const followUp = pendingMilestoneFollowUp(state);
   const followUpOrder = state.discovery.facts.filter((fact) => fact.id.startsWith("fact:milestone-more:")).length;
-  return { options: [...questionsForPoint(state, point), ...(followUp ? [{ id: "history-more", text: milestoneFollowUpQuestionAt(followUpOrder) }] : [])] };
+  return { options: [...questionsForPoint(state, point), ...(followUp ? [{ id: "history-more", text: milestoneFollowUpQuestionAt(followUpOrder, toldAsAdult(state, followUp)) }] : [])] };
 }
 
 const milestoneFactPrefix = "fact:milestone:";
@@ -263,9 +264,15 @@ function pendingMilestoneFollowUp(state: GameSessionState): string | null {
   const fact = state.discovery.facts.find((candidate) => candidate.id.startsWith(milestoneFactPrefix) && candidate.learnedAtStep === state.dialogue.step);
   const id = fact?.id.slice(milestoneFactPrefix.length);
   if (!id || state.discovery.facts.some((candidate) => candidate.id === `fact:milestone-more:${id}`)) return null;
-  const voice = milestoneById.get(id)?.voice;
+  const voice = milestoneBook(state.selection).byId.get(id)?.voice;
   const lastAnswer = state.dialogue.transcript.at(-1)?.text ?? "";
   return voice && [voice.heard, voice.young, voice.lived].some((line) => lastAnswer.includes(line)) ? id : null;
+}
+
+/** She has just told the milestone as someone who lived it grown up, not as a child or from hearsay. */
+function toldAsAdult(state: GameSessionState, milestoneId: string): boolean {
+  const lived = milestoneBook(state.selection).byId.get(milestoneId)?.voice.lived;
+  return Boolean(lived && state.dialogue.transcript.at(-1)?.text.includes(lived));
 }
 
 function addAtlasMemory(state: GameSessionState, memory: AtlasMemory, year: number, told: boolean): { state: GameSessionState; eventId: string } {
@@ -315,9 +322,10 @@ function placeOccupied(state: GameSessionState, background: TimelineBackground):
 function historySpeech(state: GameSessionState, background: TimelineBackground, wasPresent: boolean, order: number): string | null {
   const age = Math.max(0, background.year - state.selection.birthYear);
   const ctx = { age, wasPresent, placeOccupied: placeOccupied(state, background), runSeed: state.selection.runSeed, order };
-  const milestone = background.milestoneId ? milestoneById.get(background.milestoneId) : undefined;
+  const milestone = background.milestoneId ? milestoneBook(state.selection).byId.get(background.milestoneId) : undefined;
   if (milestone) return narrateMilestone(milestone, ctx);
-  return narrateRecord({ eventId: background.id.replace(/^context:(national:|world:)?/, ""), summary: background.text, category: background.category }, ctx);
+  const eventId = background.id.replace(/^context:(national:|world:)?/, "");
+  return narrateRecord({ eventId, summary: background.text, category: background.category, voice: originOf(state.selection)?.historicalVoice[eventId] }, ctx);
 }
 
 export function chooseOption(state: GameSessionState, optionId: string): GameSessionState {
@@ -337,7 +345,7 @@ export function chooseOption(state: GameSessionState, optionId: string): GameSes
       discovery: { facts: [...state.discovery.facts, { id: `fact:milestone-more:${milestoneId}`, learnedAtStep: state.dialogue.step, lifeEventIds: [] }] }
     };
     const bridge = answerBridge(state, followUpAnswerBridges, option.text, milestoneId);
-    return withTurn(answered, option.text, withBridge(bridge, milestoneById.get(milestoneId)!.voice.deeper), false, false);
+    return withTurn(answered, option.text, withBridge(bridge, milestoneBook(state.selection).byId.get(milestoneId)!.voice.deeper), false, false);
   }
   if (optionId.startsWith("reflect-")) {
     const told = tellReflection(state, Number(optionId.slice(8)), point);
@@ -353,12 +361,12 @@ export function chooseOption(state: GameSessionState, optionId: string): GameSes
   const branchChoice = isBranchChoiceReady(state);
   const introducesBranch = hasBranchInPoint(state) && !branchChoice;
   const choosingBranch = branchChoice ? nextUnresolvedBranch(state) : undefined;
-  const choosingDefinition = choosingBranch ? branchDefinition(choosingBranch.type) : undefined;
+  const choosingDefinition = choosingBranch ? branchFor(state, choosingBranch.type) : undefined;
   let next = branchChoice && choosingBranch ? commitBranch(state, optionId as "pathA" | "pathB", choosingBranch.id) : state;
 
   if (branchChoice && choosingBranch && choosingDefinition) {
     const branch = choosingDefinition;
-    const answer = climateLine(state, optionId === "pathA" ? branch.answerA : branch.answerB);
+    const answer = sharedLine(state, optionId === "pathA" ? branch.answerA : branch.answerB);
     const decision = next.biography.lifeEvents.find((event) => event.id === `life:${branch.type}:decision`);
     if (decision) next = addKnownEvent(next, decision, { pride: true, regret: true, gratitude: false, acceptance: false });
     // When the turning point decides her work, the concrete job follows the decision in the same answer.
@@ -377,7 +385,7 @@ export function chooseOption(state: GameSessionState, optionId: string): GameSes
     ? `${birthAnswer(next, angle)} ${fragment.detail}`
     : primaryAtlas ? atlasMemorySpeech(primaryAtlas, angle, state.selection.runSeed) : personalAnswer(fragment, angle);
   const echo = threadEchoFor(next, point.age, phaseAtAge(point.age));
-  const threadEcho = echo && climateLine(next, echo);
+  const threadEcho = echo && sharedLine(next, echo);
   const linkedAnswer = threadEcho ? `${threadEcho} ${mainAnswer}` : mainAnswer;
 
   if (primaryAtlas) {
@@ -462,8 +470,8 @@ export function chooseOption(state: GameSessionState, optionId: string): GameSes
       .filter((branch): branch is NonNullable<typeof branch> => Boolean(branch?.resolved && branch.outcome))
       .filter((branch, index, all) => all.findIndex((candidate) => candidate.id === branch.id) === index);
     for (const branch of remembered) {
-      const definition = branchDefinition(branch.type);
-      speech.push(climateLine(state, branch.outcome!.id === "pathA" ? definition.lateA : definition.lateB));
+      const definition = branchFor(state, branch.type);
+      speech.push(sharedLine(state, branch.outcome!.id === "pathA" ? definition.lateA : definition.lateB));
     }
     const closing = threadClosingFor(next);
     if (closing) speech.push(closing);

@@ -14,6 +14,7 @@ import { generateSession } from "../engine/biography";
 import { chooseOption, currentScene } from "../engine/dialogue";
 import { clearSave, loadGame, saveGame } from "../engine/persistence";
 import { freshSeed } from "../engine/random";
+import { originChoice } from "../engine/origin";
 import { allowedYears, interviewYearForBirthYear, menuRegions, regionOption } from "../engine/setup";
 import { useI18n, yearsLabel } from "../i18n";
 import { storyAudio } from "./audio";
@@ -101,10 +102,14 @@ function StartScreen({ onStart }: { onStart: (selection: StartSelection) => Prom
   // Each visit opens on a different supported place and year, so the first choice already feels open.
   const [birthRegionId, setBirthRegionId] = useState<RegionId>(() => regions[cryptoIndex(regions.length)]!.id as RegionId);
   const [birthYear, setBirthYear] = useState(() => years[cryptoIndex(years.length)]!);
+  // Where the law divided people into separate lives, the story is chosen by the player and never preselected.
+  const [originId, setOriginId] = useState<string | null>(null);
+  const origins = originChoice(birthRegionId);
+  const chosenOrigin = origins?.options.find((option) => option.id === originId);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
 
-  const startSelection = async (regionId: RegionId, year: number) => {
+  const startSelection = async (regionId: RegionId, year: number, storyId?: string) => {
     setLoading(true);
     setError("");
     try {
@@ -113,7 +118,8 @@ function StartScreen({ onStart }: { onStart: (selection: StartSelection) => Prom
         birthYear: year,
         runSeed: freshSeed(),
         datasetVersion: manifest.datasetVersion,
-        conversationYear: interviewYearForBirthYear(year)
+        conversationYear: interviewYearForBirthYear(year),
+        ...(storyId ? { originId: storyId } : {})
       });
     } catch (cause) {
       setError(cause instanceof Error ? cause.message : "Не удалось начать историю.");
@@ -128,7 +134,16 @@ function StartScreen({ onStart }: { onStart: (selection: StartSelection) => Prom
       setError("Для случайной истории пока нет доступных данных.");
       return;
     }
-    void startSelection(region.id as RegionId, year);
+    const stories = originChoice(region.id as RegionId)?.options ?? [];
+    void startSelection(region.id as RegionId, year, stories.length ? stories[cryptoIndex(stories.length)]!.id : undefined);
+  };
+
+  const startChosen = () => {
+    if (origins && !chosenOrigin) {
+      setError("Сначала выберите, чью историю слушать.");
+      return;
+    }
+    void startSelection(birthRegionId, birthYear, chosenOrigin?.id);
   };
 
   const selectedRegion = regions.find((region) => region.id === birthRegionId);
@@ -178,9 +193,24 @@ function StartScreen({ onStart }: { onStart: (selection: StartSelection) => Prom
               {years.map((year) => <option key={year} value={year}>{year}</option>)}
             </select>
           </label>
+          {origins && (
+            <fieldset className="origin-choice" disabled={loading}>
+              <legend>{t(origins.question)}</legend>
+              <p id="origin-hint">{t(origins.hint)}</p>
+              <div className="origin-options">
+                {origins.options.map((option) => (
+                  <label key={option.id}>
+                    <input type="radio" name="origin" value={option.id} checked={originId === option.id} aria-describedby="origin-hint"
+                      onChange={() => { setOriginId(option.id); setError(""); }} />
+                    <span>{t(option.label)}</span>
+                  </label>
+                ))}
+              </div>
+            </fieldset>
+          )}
         </div>
         <div className="start-actions">
-          <button className="primary" type="button" onClick={() => void startSelection(birthRegionId, birthYear)} disabled={loading}>{t(loading ? "Загружаем местный пакет…" : "Начать с выбранными данными")}</button>
+          <button className="primary" type="button" onClick={startChosen} disabled={loading}>{t(loading ? "Загружаем местный пакет…" : "Начать с выбранными данными")}</button>
           <button className="secondary" type="button" onClick={startRandom} disabled={loading}>{t("Случайная история")}</button>
         </div>
         <footer className="start-footer">

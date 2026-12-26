@@ -13,8 +13,9 @@ import { earlyBeatForState, threadAffinity } from "./earlyLifeThread";
 import { lifeProfile, lifeResidences } from "./world/biographyLink";
 import { eventEndYear, isLocalLevel, relevantEvents } from "./world/events";
 import { getLocation, isoDay, resolveLocationId, sharesBundledHistory } from "./world/geography";
-import { milestoneByEventId, milestoneById } from "./history/milestones";
-import { climateLine } from "./climate";
+import { milestoneBook } from "./history/milestones";
+import { originOf } from "./origin";
+import { sharedLine } from "./sharedLines";
 
 export interface LifeTimelinePoint {
   year: number;
@@ -85,9 +86,12 @@ export function phaseAtAge(age: number): LifePhase {
 
 export function fragmentForPoint(state: GameSessionState, point: LifeTimelinePoint): LifeCourseFragment {
   const fragment = drawnFragment(state, point);
-  const detail = climateLine(state, fragment.detail);
-  const feeling = climateLine(state, fragment.feeling);
-  return detail === fragment.detail && feeling === fragment.feeling ? fragment : { ...fragment, detail, feeling };
+  return {
+    ...fragment,
+    detail: sharedLine(state, fragment.detail),
+    feeling: sharedLine(state, fragment.feeling),
+    meaning: sharedLine(state, fragment.meaning)
+  };
 }
 
 function drawnFragment(state: GameSessionState, point: LifeTimelinePoint): LifeCourseFragment {
@@ -145,10 +149,11 @@ function overlaps(startYear: number, endYear: number, point: LifeTimelinePoint):
 
 function legacyNationalCandidates(state: GameSessionState): BackgroundCandidate[] {
   const present = new Set(nationalEvents.map((event) => event.id));
+  const { byEventId } = milestoneBook(state.selection);
   return nationalEvents.filter((event) => {
     const year = Number(event.startDate.slice(0, 4));
     if (!sharesBundledHistory(worldData(), residenceAt(state, Math.max(year, state.selection.birthYear)), isoDay(year))) return false;
-    const milestone = milestoneByEventId.get(event.id);
+    const milestone = byEventId.get(event.id);
     return !milestone || milestone.eventIds.find((id) => present.has(id)) === event.id;
   }).map((event) => {
     const startYear = Number(event.startDate.slice(0, 4));
@@ -161,7 +166,7 @@ function legacyNationalCandidates(state: GameSessionState): BackgroundCandidate[
       endYear,
       significance: historicalSignificance(event.id, event.title),
       speakable: Boolean(historicalVoice[event.id] || spokenFactSentence(event.historicalContext)),
-      background: { id, title: event.title, year: startYear, text: event.historicalContext, sourceIds: [event.sourceId], placeId: "", scope: "national", milestoneId: milestoneByEventId.get(event.id)?.id }
+      background: { id, title: event.title, year: startYear, text: event.historicalContext, sourceIds: [event.sourceId], placeId: "", scope: "national", milestoneId: byEventId.get(event.id)?.id }
     };
   });
 }
@@ -174,6 +179,8 @@ function worldCandidates(state: GameSessionState): BackgroundCandidate[] | null 
   if (!hasWorldPacks()) return null;
   const world = worldData();
   if (!state.biography.residenceHistory.every((residence) => resolveLocationId(world, residence.placeId))) return null;
+  const { byEventId } = milestoneBook(state.selection);
+  const ownVoice = originOf(state.selection)?.historicalVoice ?? {};
   const reserved = new Set(state.biography.branches.map((branch) => branch.historicalAnchor?.id).filter(Boolean));
   const ownLifeEvents = new Set(state.biography.lifeEvents.map((event) => event.id));
   const profile = lifeProfile(state.selection.birthYear, world, state.biography);
@@ -183,7 +190,7 @@ function worldCandidates(state: GameSessionState): BackgroundCandidate[] | null 
   const reachedIds = new Set(reachable.map((item) => item.event.id));
   const tellsMilestone = (eventId: string, milestoneEventIds: readonly string[]) => milestoneEventIds.find((id) => reachedIds.has(id)) === eventId;
   const candidates = reachable
-    .map((item) => ({ item, milestone: milestoneByEventId.get(item.event.id) }))
+    .map((item) => ({ item, milestone: byEventId.get(item.event.id) }))
     .filter(({ item, milestone }) => !milestone || tellsMilestone(item.event.id, milestone.eventIds))
     // Sensitive records are spoken only through a milestone's hand-written lines, never from their summary.
     .filter(({ item, milestone }) => (milestone?.includeLegalMilestone || isNarrativeHistoricalEvent(item.event.title))
@@ -199,7 +206,7 @@ function worldCandidates(state: GameSessionState): BackgroundCandidate[] | null 
         startDate: item.event.start,
         endYear: Math.max(item.year, eventEndYear(item.event)),
         significance: historicalSignificance(item.event.id, item.event.title, item.event.category),
-        speakable: Boolean(milestone || historicalVoice[item.event.id] || spokenFactSentence(item.event.summary)),
+        speakable: Boolean(milestone || ownVoice[item.event.id] || historicalVoice[item.event.id] || spokenFactSentence(item.event.summary)),
         background: {
           id: key,
           title: item.event.title,
@@ -270,6 +277,7 @@ function relevantCategories(state: GameSessionState, age: number): Set<string> {
  */
 export function timelineBackgrounds(state: GameSessionState): Map<number, TimelineBackground> {
   const reflectionYear = reflectionPointYear(state);
+  const { byId } = milestoneBook(state.selection);
   const points = lifeTimelinePoints(state.selection).filter((point) => !point.final && point.year !== reflectionYear);
   const existing: BackgroundCandidate[] = state.biography.lifeEvents
     .filter((event) => event.provenance === "VERIFIED_HISTORICAL" && event.id.startsWith("context:") && !event.id.startsWith("context:national:") && !event.id.startsWith("context:world:"))
@@ -319,18 +327,19 @@ export function timelineBackgrounds(state: GameSessionState): Map<number, Timeli
       const tied = list.filter((candidate) => candidate.significance === top);
       return tied[random.int(0, tied.length - 1)];
     };
-    const isUrgent = (candidate: BackgroundCandidate) => URGENT_KINDS.has(milestoneById.get(candidate.background.milestoneId ?? "")?.kind ?? "");
+    const isUrgent = (candidate: BackgroundCandidate) => URGENT_KINDS.has(byId.get(candidate.background.milestoneId ?? "")?.kind ?? "");
     const milestones = matches.filter((candidate) => candidate.background.milestoneId);
     // Two war-class milestones in one interval (occupation, then liberation) are told in order, not one of them.
     const urgentPair = milestones.filter(isUrgent).sort((a, b) => a.startYear - b.startYear
       || (a.startDate ?? String(a.startYear)).localeCompare(b.startDate ?? String(b.startYear))).slice(0, 2);
-    const milestone = urgentPair[0] ?? best(milestones);
+    const insistent = milestones.filter((candidate) => byId.get(candidate.background.milestoneId!)?.insistent);
+    const milestone = urgentPair[0] ?? (insistent.length ? insistent[random.int(0, insistent.length - 1)] : best(milestones));
     return {
       second: urgentPair[1],
       point,
       personal: matches.find((candidate) => candidate.background.scope === "personal"),
       milestone,
-      urgent: Boolean(milestone && URGENT_KINDS.has(milestoneById.get(milestone.background.milestoneId!)?.kind ?? "")),
+      urgent: Boolean(milestone && (isUrgent(milestone) || insistent.includes(milestone))),
       national: best(matches.filter((candidate) => candidate.background.scope === "national" && !candidate.background.milestoneId)),
       local: best(matches.filter((candidate) => candidate.background.scope === "local"))
     };

@@ -40,13 +40,14 @@ describe("country content of world-1.2 and world-1.3", () => {
   for (const content of countryContent) {
     describe(content.country, () => {
       it("cites only verified records of its own country", () => {
-        for (const milestone of content.milestones) {
+        for (const milestone of [...content.milestones, ...(content.origins?.options ?? []).flatMap((origin) => origin.milestones)]) {
           expect(milestone.country).toBe(content.country);
           const present = milestone.eventIds.filter((id) => verified.has(id));
           expect(present, `${milestone.id} has no verified record`).not.toEqual([]);
           for (const id of present) expect(verified.get(id)!.countries, `${milestone.id} → ${id}`).toContain(content.country);
         }
-        for (const id of Object.keys(content.historicalVoice)) expect(verified.has(id), `historicalVoice ${id}`).toBe(true);
+        const voices = [content.historicalVoice, ...(content.origins?.options ?? []).map((origin) => origin.historicalVoice)];
+        for (const id of voices.flatMap((voice) => Object.keys(voice))) expect(verified.has(id), `historicalVoice ${id}`).toBe(true);
       });
 
       it("names real places of its own country", () => {

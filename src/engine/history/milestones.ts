@@ -2,9 +2,10 @@ import nationalJson from "../../../content/historical/national.json";
 import { milestones } from "../../../content/historical/milestones";
 import type { MilestoneDefinition } from "../../../content/historical/milestoneSchema";
 import { isNarrativeHistoricalEvent } from "../../../content/historical/significance";
-import type { GameSessionState, NationalHistoricalEvent } from "../../data/types";
+import type { GameSessionState, NationalHistoricalEvent, StartSelection } from "../../data/types";
 import type { WorldData } from "../../data/worldTypes";
 import { worldData } from "../../data/worldStore";
+import { originOf } from "../origin";
 import { lifeProfile, lifeResidences } from "../world/biographyLink";
 import { eventEndYear, relevantEvents } from "../world/events";
 import { ancestorsAt, isoDay, occupationAt, resolveLocationId, sharesBundledHistory } from "../world/geography";
@@ -52,7 +53,7 @@ export function occupiedAfter(world: WorldData, placeId: string, start: string):
  * 1930 the Free City, and an emigrant changes country at the move). Without packs only the bundled v0.4
  * national layer (Russia) is available, and only for the years she lived in that state.
  */
-export function lifeMilestones(state: GameSessionState, definitions: MilestoneDefinition[] = milestones, world: WorldData = worldData()): LifeMilestone[] {
+export function lifeMilestones(state: GameSessionState, definitions: readonly MilestoneDefinition[] = milestoneBook(state.selection).list, world: WorldData = worldData()): LifeMilestone[] {
   const toldIds = new Set(state.biography.lifeEvents.filter((event) => event.known).map((event) => event.id.replace(/^context:(national:|world:)?/, "")));
   const birth = state.selection.birthYear;
   const last = state.selection.conversationYear;
@@ -115,5 +116,40 @@ export function lifeMilestones(state: GameSessionState, definitions: MilestoneDe
   return result.sort((a, b) => a.year - b.year);
 }
 
-export const milestoneById = new Map(milestones.map((definition) => [definition.id, definition]));
-export const milestoneByEventId = new Map(milestones.flatMap((definition) => definition.eventIds.map((id) => [id, definition] as const)));
+export interface MilestoneBook {
+  list: readonly MilestoneDefinition[];
+  byId: ReadonlyMap<string, MilestoneDefinition>;
+  byEventId: ReadonlyMap<string, MilestoneDefinition>;
+}
+
+function bookOf(list: readonly MilestoneDefinition[]): MilestoneBook {
+  return {
+    list,
+    byId: new Map(list.map((definition) => [definition.id, definition])),
+    byEventId: new Map(list.flatMap((definition) => definition.eventIds.map((id) => [id, definition] as const)))
+  };
+}
+
+const sharedBook = bookOf(milestones);
+const originBooks = new Map<string, MilestoneBook>();
+
+/** The registry as this life tells it: the shared milestones in her own words, and those only her story has. */
+export function milestoneBook(selection: Pick<StartSelection, "originId">): MilestoneBook {
+  const origin = originOf(selection);
+  if (!origin) return sharedBook;
+  let book = originBooks.get(origin.id);
+  if (!book) {
+    book = bookOf([
+      ...milestones.map((definition) => {
+        const own = origin.milestoneChanges[definition.id];
+        return own ? { ...definition, ...own, voice: { ...definition.voice, ...own.voice } } : definition;
+      }),
+      ...origin.milestones
+    ]);
+    originBooks.set(origin.id, book);
+  }
+  return book;
+}
+
+/** The shared registry, for checks that do not concern one life. */
+export const milestoneByEventId = sharedBook.byEventId;
