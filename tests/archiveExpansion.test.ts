@@ -27,7 +27,7 @@ const PLANNED_GROUPS = [
   ["ma-casablanca", "ma-rabat", "ma-marrakech"],
   ["ar-buenos-aires", "ar-cordoba", "ar-rosario"],
   ["hu-budapest", "hu-debrecen", "hu-szeged"],
-  ["at-vienna", "at-graz", "at-innsbruck"],
+  ["at-wien", "at-graz", "at-innsbruck"],
   ["cl-santiago", "cl-valparaiso", "cl-concepcion"],
   ["ir-tehran", "ir-isfahan", "ir-shiraz"],
   ["ru-tomsk", "ru-vladivostok"],

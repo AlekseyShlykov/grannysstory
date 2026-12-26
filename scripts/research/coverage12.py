@@ -23,7 +23,7 @@ PLAN = {
     'AR': ('Аргентина', ['ar-buenos-aires', 'ar-cordoba', 'ar-rosario']),
     'ZA': ('ЮАР', ['za-johannesburg', 'za-cape-town', 'za-durban']),
     'HU': ('Венгрия', ['hu-budapest', 'hu-debrecen', 'hu-szeged']),
-    'AT': ('Австрия', ['at-vienna', 'at-graz', 'at-innsbruck']),
+    'AT': ('Австрия', ['at-wien', 'at-graz', 'at-innsbruck']),
     'CL': ('Чили', ['cl-santiago', 'cl-valparaiso', 'cl-concepcion']),
     'IR': ('Иран', ['ir-tehran', 'ir-isfahan', 'ir-shiraz']),
     'RU': ('Россия', ['ru-tomsk', 'ru-vladivostok']),
