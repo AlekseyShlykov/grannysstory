@@ -1,5 +1,5 @@
 import type { GeoLevel, WorldData, WorldEvent } from "../../data/worldTypes";
-import { ancestorsAt, isoDay, levelOf, periodEnd, periodStart, resolveLocationId } from "./geography";
+import { historyChainAt, isoDay, levelOf, periodEnd, periodStart, resolveLocationId } from "./geography";
 
 export interface ResidencePeriod {
   placeId: string;
@@ -68,8 +68,8 @@ function eventsReachableFrom(world: WorldData, placeId: string, fromYear: number
   // Collect packs for every node the residence belonged to during the period (hierarchies change over time).
   const nodes = new Set<string>();
   for (let year = fromYear; year <= toYear; year += 1) {
-    for (const node of ancestorsAt(world, placeId, isoDay(year, 1, 1))) nodes.add(node);
-    for (const node of ancestorsAt(world, placeId, isoDay(year, 12, 31))) nodes.add(node);
+    for (const node of historyChainAt(world, placeId, isoDay(year, 1, 1))) nodes.add(node);
+    for (const node of historyChainAt(world, placeId, isoDay(year, 12, 31))) nodes.add(node);
   }
   const events = new Map<string, WorldEvent>();
   for (const node of nodes) for (const event of world.packs.get(node)?.events ?? []) events.set(event.id, event);
@@ -102,7 +102,7 @@ export function relevantEvents(
       const eventEnd = periodEnd(event.end ?? event.start);
       if (eventEnd < stayStart || eventStart > stayEnd) continue;
       const probe = eventStart > stayStart ? eventStart : stayStart;
-      const chain = ancestorsAt(world, residenceId, probe);
+      const chain = historyChainAt(world, residenceId, probe);
       const matched = chain.find((node) => event.locationIds.includes(node));
       if (!matched || result.has(event.id)) continue;
       if (event.notIn?.some((node) => chain.includes(node))) continue;

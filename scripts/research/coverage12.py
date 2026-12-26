@@ -44,7 +44,7 @@ def decades_of(event):
 
 def ancestors(data, place):
     """The chain above the city for every year: a colonial power counts only while it governed."""
-    return {year: set(data.ancestors_at(place, dt.date(year, 7, 1))) - {place, 'world'} for year in range(1900, 2021)}
+    return {year: set(data.history_chain_at(place, dt.date(year, 7, 1))) - {place, 'world'} for year in range(1900, 2021)}
 
 
 def reaches(event, chain, wanted):

@@ -1,5 +1,5 @@
 import type { GeoLevel, WorldContext, WorldData } from "../../data/worldTypes";
-import { ancestorsAt, isoDay, levelOf } from "./geography";
+import { historyChainAt, isoDay, levelOf } from "./geography";
 
 export interface ContextAnswer {
   context: WorldContext;
@@ -13,7 +13,7 @@ export interface ContextAnswer {
  * then the country; the caller is told how far it had to go, so it never presents national data as local.
  */
 export function contextsAt(world: WorldData, placeId: string, year: number, type?: string): ContextAnswer[] {
-  const chain = ancestorsAt(world, placeId, isoDay(year));
+  const chain = historyChainAt(world, placeId, isoDay(year));
   const answers: ContextAnswer[] = [];
   chain.forEach((node, index) => {
     for (const context of world.packs.get(node)?.contexts ?? []) {

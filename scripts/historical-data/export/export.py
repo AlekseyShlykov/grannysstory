@@ -154,14 +154,14 @@ def inherited_events(data: Dataset, location_id: str, start_year: int, end_year:
         if end.year < start_year or start.year > end_year:
             continue
         probe = max(start, dt.date(start_year, 1, 1))
-        chain = set(data.ancestors_at(location_id, probe))
+        chain = set(data.history_chain_at(location_id, probe))
         if chain & set(event["location_ids"]):
             result.append(event)
     return result
 
 
 def matched_level(data: Dataset, location_id: str, event: dict, year: int) -> str:
-    chain = data.ancestors_at(location_id, max(event_span(event)[0], dt.date(year, 1, 1)))
+    chain = data.history_chain_at(location_id, max(event_span(event)[0], dt.date(year, 1, 1)))
     hits = [node for node in chain if node in event["location_ids"]]
     return (data.level(hits[0]) or "?") if hits else "?"
 
@@ -207,7 +207,7 @@ def coverage(data: Dataset, events: list) -> dict:
             levels = Counter(matched_level(data, worst["_place"], event, decade) for event in matched)
             usable = [event for event in matched if not event.get("sensitive")]
             context_count = sum(1 for context in data.contexts if int(context["period_start"]) <= decade + 9 and int(context["period_end"]) >= decade
-                                and context["location_id"] in set(data.ancestors_at(location["id"], dt.date(decade, 6, 30))))
+                                and context["location_id"] in set(data.history_chain_at(location["id"], dt.date(decade, 6, 30))))
             decades[str(decade)] = {"events": len(matched), "usable": len(usable), "levels": dict(levels), "contexts": context_count}
         local = [event for event in events if location["id"] in event["location_ids"]]
         gate_ok = (location["id"] not in parts and len(local) >= GATE_MIN_LOCAL_EVENTS
@@ -463,7 +463,7 @@ def readiness(data: Dataset, events: list, contexts: list, cover: dict) -> dict:
         review = [event for event in data.events if location["id"] in event.get("location_ids", []) and event.get("verification_status") == "needs_review"]
         primary = [event for event in own if has_archive_link(event, data.sources)]
         eras = {index for index, (first, last) in enumerate(ERAS_1_3) for event in own if first <= event_span(event)[0].year <= last}
-        chain = set(data.ancestors_at(location["id"], dt.date(1970, 7, 1))) | set(data.ancestors_at(location["id"], dt.date(2010, 7, 1)))
+        chain = set(data.history_chain_at(location["id"], dt.date(1970, 7, 1))) | set(data.history_chain_at(location["id"], dt.date(2010, 7, 1)))
         context_count = sum(1 for context in contexts if context["location_id"] in chain)
         share = len(primary) / len(own) if own else 0.0
         checks = {

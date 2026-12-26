@@ -277,6 +277,14 @@ class Dataset:
             current = self.parent_at(current, day)
         return chain
 
+    def history_chain_at(self, location_id: str, day: dt.date) -> List[str]:
+        """Same rule as historyChainAt in the game: a colony or protectorate does not inherit the ruling state's records."""
+        chain = self.ancestors_at(location_id, day)
+        for index, node in enumerate(chain):
+            if self.locations.get(node, {}).get("type") in {"colony", "protectorate"}:
+                return chain[:index + 1] + [top for top in chain[index + 1:] if self.locations.get(top, {}).get("type") == "world"]
+        return chain
+
     def level(self, location_id: str) -> Optional[str]:
         location = self.locations.get(location_id)
         return LEVEL_BY_TYPE.get(location.get("type")) if location else None

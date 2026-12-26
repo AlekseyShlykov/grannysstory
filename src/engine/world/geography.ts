@@ -51,6 +51,19 @@ export function ancestorsAt(world: WorldData, id: string, day: string): string[]
   return chain;
 }
 
+/**
+ * The chain through which history reaches a place. A colony or protectorate had its own laws, schools and politics:
+ * the ruling state's domestic record (British rationing, an American election) is not the everyday history of Lagos
+ * or Manila, so the chain skips everything between the governed territory and the world. Sovereignty and names still
+ * use ancestorsAt. Events of the ruling state that did reach the territory are recorded on the territory itself.
+ */
+export function historyChainAt(world: WorldData, id: string, day: string): string[] {
+  const chain = ancestorsAt(world, id, day);
+  const governed = chain.findIndex((node) => ["colony", "protectorate"].includes(world.locations.get(node)?.type ?? ""));
+  if (governed < 0) return chain;
+  return chain.filter((node, index) => index <= governed || world.locations.get(node)?.type === "world");
+}
+
 /** Topmost state in the chain: a Tver resident in 1950 lives in the USSR, in 2000 in the Russian Federation. */
 export function sovereignAt(world: WorldData, id: string, day: string): string | null {
   const states = ancestorsAt(world, id, day).filter((node) => world.locations.get(node)?.type === "state");
