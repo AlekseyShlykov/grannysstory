@@ -43,10 +43,14 @@ def decades_of(event):
 
 
 def ancestors(data, place):
-    found = set()
-    for year in range(1900, 2021):
-        found |= set(data.ancestors_at(place, dt.date(year, 7, 1)))
-    return found - {place, 'world'}
+    """The chain above the city for every year: a colonial power counts only while it governed."""
+    return {year: set(data.ancestors_at(place, dt.date(year, 7, 1))) - {place, 'world'} for year in range(1900, 2021)}
+
+
+def reaches(event, chain, wanted):
+    first, last = event_span(event)
+    places = set(event.get('location_ids', [])) & wanted
+    return any(places & chain[year] for year in range(max(first.year, 1900), min(last.year, 2020) + 1))
 
 
 def city_row(data, city, manifest):
@@ -56,11 +60,12 @@ def city_row(data, city, manifest):
     own = [event for event in data.events if city in event.get('location_ids', []) and applies(event)]
     verified = [event for event in own if event.get('verification_status') == 'verified']
     chain = ancestors(data, city)
-    states = {key for key in chain if data.locations[key]['type'] in {'state', 'colony', 'protectorate', 'vassal_state'}}
+    above = set().union(*chain.values())
+    states = {key for key in above if data.locations[key]['type'] in {'state', 'colony', 'protectorate', 'vassal_state'}}
     regional = [event for event in data.events if event.get('verification_status') == 'verified' and applies(event)
-                and set(event.get('location_ids', [])) & (chain - states)]
+                and reaches(event, chain, above - states)]
     national = [event for event in data.events if event.get('verification_status') == 'verified'
-                and set(event.get('location_ids', [])) & states]
+                and reaches(event, chain, states)]
     contexts = [row for row in data.contexts if row.get('location_id') == city and row.get('verification_status') == 'verified']
     covered = {index for index, (first, last) in enumerate(PERIODS) for event in verified if first <= event_span(event)[0].year <= last}
     usable = {decade: len({event['id'] for event in verified + regional + national if not event.get('sensitive') and decade in decades_of(event)})
