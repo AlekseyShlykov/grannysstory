@@ -1,0 +1,469 @@
+{
+ "locations": [
+  {
+   "id": "cl",
+   "type": "state",
+   "country": "CL",
+   "wikidata": null,
+   "codes": {},
+   "names": [
+    {
+     "name": "República de Chile",
+     "lang": "es",
+     "from": null,
+     "to": null
+    }
+   ],
+   "names_ru": [
+    {
+     "name": "Чили",
+     "name_en": "Chile",
+     "locative": "в Чили",
+     "from": null,
+     "to": null
+    }
+   ],
+   "alt_names": [],
+   "coordinates": null,
+   "parents": [
+    {
+     "id": "world",
+     "from": null,
+     "to": null
+    }
+   ],
+   "occupations": [],
+   "source_ids": [
+    "cl_geonames"
+   ],
+   "valid_from": null,
+   "valid_to": null,
+   "batch": "world-1.3",
+   "geography_review": "verified",
+   "geography_note": "Государство одно на весь период 1900–2020. Модель ограничена тремя городами, их провинциями (до 1975) и регионами (с 1976); остальная страна узлов не имеет."
+  },
+  {
+   "id": "cl-prov-santiago",
+   "type": "province",
+   "country": "CL",
+   "wikidata": null,
+   "codes": {},
+   "names": [
+    {
+     "name": "Provincia de Santiago",
+     "lang": "es",
+     "from": null,
+     "to": null
+    }
+   ],
+   "names_ru": [
+    {
+     "name": "Провинция Сантьяго",
+     "name_en": "Santiago Province",
+     "locative": "в провинции Сантьяго",
+     "from": null,
+     "to": null
+    }
+   ],
+   "alt_names": [],
+   "coordinates": null,
+   "parents": [
+    {
+     "id": "cl",
+     "from": null,
+     "to": null
+    }
+   ],
+   "occupations": [],
+   "source_ids": [
+    "cl_geonames",
+    "cl_dl575"
+   ],
+   "valid_from": null,
+   "valid_to": "1975-12-31",
+   "batch": "world-1.3",
+   "geography_review": "verified",
+   "geography_note": "Провинция прежнего деления (до 31.12.1975). Декрет-закон № 575 от 10.07.1974 (опубликован 13.07.1974) разделил страну на регионы; по статье 10 декрета-закона № 1230 регионы, ещё не переведённые на новый порядок, вошли в него с 1.01.1976, эту дату модель берёт для всех трёх городов. Провинции как вторая ступень существуют и позже, отдельно не показаны."
+  },
+  {
+   "id": "cl-prov-valparaiso",
+   "type": "province",
+   "country": "CL",
+   "wikidata": null,
+   "codes": {},
+   "names": [
+    {
+     "name": "Provincia de Valparaíso",
+     "lang": "es",
+     "from": null,
+     "to": null
+    }
+   ],
+   "names_ru": [
+    {
+     "name": "Провинция Вальпараисо",
+     "name_en": "Valparaíso Province",
+     "locative": "в провинции Вальпараисо",
+     "from": null,
+     "to": null
+    }
+   ],
+   "alt_names": [],
+   "coordinates": null,
+   "parents": [
+    {
+     "id": "cl",
+     "from": null,
+     "to": null
+    }
+   ],
+   "occupations": [],
+   "source_ids": [
+    "cl_geonames",
+    "cl_dl575"
+   ],
+   "valid_from": null,
+   "valid_to": "1975-12-31",
+   "batch": "world-1.3",
+   "geography_review": "verified",
+   "geography_note": "Провинция прежнего деления (до 31.12.1975). Декрет-закон № 575 от 10.07.1974 (опубликован 13.07.1974) разделил страну на регионы; по статье 10 декрета-закона № 1230 регионы, ещё не переведённые на новый порядок, вошли в него с 1.01.1976, эту дату модель берёт для всех трёх городов. Провинции как вторая ступень существуют и позже, отдельно не показаны. Упрощение: после реформы 1927–1928 годов и до 1936 года город был центром укрупнённой провинции Аконкагуа; отдельного узла нет."
+  },
+  {
+   "id": "cl-prov-concepcion",
+   "type": "province",
+   "country": "CL",
+   "wikidata": null,
+   "codes": {},
+   "names": [
+    {
+     "name": "Provincia de Concepción",
+     "lang": "es",
+     "from": null,
+     "to": null
+    }
+   ],
+   "names_ru": [
+    {
+     "name": "Провинция Консепсьон",
+     "name_en": "Concepción Province",
+     "locative": "в провинции Консепсьон",
+     "from": null,
+     "to": null
+    }
+   ],
+   "alt_names": [],
+   "coordinates": null,
+   "parents": [
+    {
+     "id": "cl",
+     "from": null,
+     "to": null
+    }
+   ],
+   "occupations": [],
+   "source_ids": [
+    "cl_geonames",
+    "cl_dl575"
+   ],
+   "valid_from": null,
+   "valid_to": "1975-12-31",
+   "batch": "world-1.3",
+   "geography_review": "verified",
+   "geography_note": "Провинция прежнего деления (до 31.12.1975). Декрет-закон № 575 от 10.07.1974 (опубликован 13.07.1974) разделил страну на регионы; по статье 10 декрета-закона № 1230 регионы, ещё не переведённые на новый порядок, вошли в него с 1.01.1976, эту дату модель берёт для всех трёх городов. Провинции как вторая ступень существуют и позже, отдельно не показаны. В провинцию входили порт Талькауано, угольные Лота и Коронель, текстильный Томе."
+  },
+  {
+   "id": "cl-region-metropolitana",
+   "type": "region",
+   "country": "CL",
+   "wikidata": null,
+   "codes": {},
+   "names": [
+    {
+     "name": "Región Metropolitana de Santiago",
+     "lang": "es",
+     "from": null,
+     "to": null
+    }
+   ],
+   "names_ru": [
+    {
+     "name": "Столичный регион Сантьяго",
+     "name_en": "Santiago Metropolitan Region",
+     "locative": "в Столичном регионе",
+     "from": null,
+     "to": null
+    }
+   ],
+   "alt_names": [],
+   "coordinates": null,
+   "parents": [
+    {
+     "id": "cl",
+     "from": null,
+     "to": null
+    }
+   ],
+   "occupations": [],
+   "source_ids": [
+    "cl_geonames",
+    "cl_dl575"
+   ],
+   "valid_from": "1976-01-01",
+   "valid_to": null,
+   "batch": "world-1.3",
+   "geography_review": "verified",
+   "geography_note": "Регион с 1.01.1976 по декрету-закону № 575 (1974) и статье 10 декрета-закона № 1230 (1975). Имена вместо номеров закрепил декрет-закон № 2339 (1978)."
+  },
+  {
+   "id": "cl-region-valparaiso",
+   "type": "region",
+   "country": "CL",
+   "wikidata": null,
+   "codes": {},
+   "names": [
+    {
+     "name": "Región de Valparaíso",
+     "lang": "es",
+     "from": null,
+     "to": null
+    }
+   ],
+   "names_ru": [
+    {
+     "name": "Регион Вальпараисо",
+     "name_en": "Valparaíso Region",
+     "locative": "в регионе Вальпараисо",
+     "from": null,
+     "to": null
+    }
+   ],
+   "alt_names": [],
+   "coordinates": null,
+   "parents": [
+    {
+     "id": "cl",
+     "from": null,
+     "to": null
+    }
+   ],
+   "occupations": [],
+   "source_ids": [
+    "cl_geonames",
+    "cl_dl575"
+   ],
+   "valid_from": "1976-01-01",
+   "valid_to": null,
+   "batch": "world-1.3",
+   "geography_review": "verified",
+   "geography_note": "Регион с 1.01.1976 по декрету-закону № 575 (1974) и статье 10 декрета-закона № 1230 (1975). Имена вместо номеров закрепил декрет-закон № 2339 (1978). Пятый регион, центр Вальпараисо."
+  },
+  {
+   "id": "cl-region-biobio",
+   "type": "region",
+   "country": "CL",
+   "wikidata": null,
+   "codes": {},
+   "names": [
+    {
+     "name": "Región del Biobío",
+     "lang": "es",
+     "from": null,
+     "to": null
+    }
+   ],
+   "names_ru": [
+    {
+     "name": "Регион Био-Био",
+     "name_en": "Biobío Region",
+     "locative": "в регионе Био-Био",
+     "from": null,
+     "to": null
+    }
+   ],
+   "alt_names": [],
+   "coordinates": null,
+   "parents": [
+    {
+     "id": "cl",
+     "from": null,
+     "to": null
+    }
+   ],
+   "occupations": [],
+   "source_ids": [
+    "cl_geonames",
+    "cl_dl575"
+   ],
+   "valid_from": "1976-01-01",
+   "valid_to": null,
+   "batch": "world-1.3",
+   "geography_review": "verified",
+   "geography_note": "Регион с 1.01.1976 по декрету-закону № 575 (1974) и статье 10 декрета-закона № 1230 (1975). Имена вместо номеров закрепил декрет-закон № 2339 (1978). Восьмой регион, центр Консепсьон. Ньюбле выделен из него в 2018 году; границы в модели не уточняются."
+  },
+  {
+   "id": "cl-santiago",
+   "type": "city",
+   "country": "CL",
+   "wikidata": null,
+   "codes": {},
+   "names": [
+    {
+     "name": "Santiago",
+     "lang": "es",
+     "from": null,
+     "to": null
+    }
+   ],
+   "names_ru": [
+    {
+     "name": "Сантьяго",
+     "name_en": "Santiago",
+     "locative": "в Сантьяго",
+     "from": null,
+     "to": null
+    }
+   ],
+   "alt_names": [],
+   "coordinates": {
+    "lat": -33.45694,
+    "lon": -70.64827,
+    "source_id": "cl_geonames"
+   },
+   "parents": [
+    {
+     "id": "cl-prov-santiago",
+     "from": null,
+     "to": "1975-12-31"
+    },
+    {
+     "id": "cl-region-metropolitana",
+     "from": "1976-01-01",
+     "to": null
+    }
+   ],
+   "occupations": [],
+   "source_ids": [
+    "cl_geonames",
+    "cl_dl575"
+   ],
+   "valid_from": null,
+   "valid_to": null,
+   "batch": "world-1.3",
+   "geography_review": "verified",
+   "geography_note": "Город вместе с прилегающими коммунами (Большой Сантьяго). Если запись относится к одной коммуне, это сказано в тексте.",
+   "settlement_class": "capital",
+   "coordinate_evidence_url": "https://www.geonames.org/3871336/santiago.html",
+   "narrative_review": "verified"
+  },
+  {
+   "id": "cl-valparaiso",
+   "type": "city",
+   "country": "CL",
+   "wikidata": null,
+   "codes": {},
+   "names": [
+    {
+     "name": "Valparaíso",
+     "lang": "es",
+     "from": null,
+     "to": null
+    }
+   ],
+   "names_ru": [
+    {
+     "name": "Вальпараисо",
+     "name_en": "Valparaíso",
+     "locative": "в Вальпараисо",
+     "from": null,
+     "to": null
+    }
+   ],
+   "alt_names": [],
+   "coordinates": {
+    "lat": -33.036,
+    "lon": -71.62963,
+    "source_id": "cl_geonames"
+   },
+   "parents": [
+    {
+     "id": "cl-prov-valparaiso",
+     "from": null,
+     "to": "1975-12-31"
+    },
+    {
+     "id": "cl-region-valparaiso",
+     "from": "1976-01-01",
+     "to": null
+    }
+   ],
+   "occupations": [],
+   "source_ids": [
+    "cl_geonames",
+    "cl_dl575"
+   ],
+   "valid_from": null,
+   "valid_to": null,
+   "batch": "world-1.3",
+   "geography_review": "verified",
+   "geography_note": "Коммуна Вальпараисо. Винья-дель-Мар, Кильпуэ и Вилья-Алемана отдельные города, их события сюда не относятся.",
+   "settlement_class": "large_city",
+   "coordinate_evidence_url": "https://www.geonames.org/3868626/valparaiso.html",
+   "narrative_review": "verified"
+  },
+  {
+   "id": "cl-concepcion",
+   "type": "city",
+   "country": "CL",
+   "wikidata": null,
+   "codes": {},
+   "names": [
+    {
+     "name": "Concepción",
+     "lang": "es",
+     "from": null,
+     "to": null
+    }
+   ],
+   "names_ru": [
+    {
+     "name": "Консепсьон",
+     "name_en": "Concepción",
+     "locative": "в Консепсьоне",
+     "from": null,
+     "to": null
+    }
+   ],
+   "alt_names": [],
+   "coordinates": {
+    "lat": -36.82699,
+    "lon": -73.04977,
+    "source_id": "cl_geonames"
+   },
+   "parents": [
+    {
+     "id": "cl-prov-concepcion",
+     "from": null,
+     "to": "1975-12-31"
+    },
+    {
+     "id": "cl-region-biobio",
+     "from": "1976-01-01",
+     "to": null
+    }
+   ],
+   "occupations": [],
+   "source_ids": [
+    "cl_geonames",
+    "cl_dl575"
+   ],
+   "valid_from": null,
+   "valid_to": null,
+   "batch": "world-1.3",
+   "geography_review": "verified",
+   "geography_note": "Коммуна Консепсьон. Талькауано, Лота, Коронель и Томе отдельные города; события оттуда записаны на провинцию или регион.",
+   "settlement_class": "large_city",
+   "coordinate_evidence_url": "https://www.geonames.org/3893894/concepcion.html",
+   "narrative_review": "verified"
+  }
+ ]
+}

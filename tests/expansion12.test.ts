@@ -56,6 +56,13 @@ const RELEASED: { code: string; cities: string[]; sovereigns: [day: string, city
     // 1938 is neither a rescue nor a triumph in her mouth, and the country is not only a victim.
     neverHeard: /мы прятали|я прятала|наш фюрер|воссоединени|мы были первой жертвой/i,
     coldWinters: true
+  },
+  {
+    code: "CL",
+    cities: ["cl-santiago", "cl-valparaiso", "cl-concepcion"],
+    sovereigns: [["1900-01-01", "cl-santiago", "cl"], ["1925-09-18", "cl-valparaiso", "cl"], ["1973-09-11", "cl-concepcion", "cl"], ["2020-01-01", "cl-santiago", "cl"]],
+    // She never says how she voted, loses nobody of her own to 1973-1990, and never excuses it.
+    neverHeard: /мой сын пропал|моего сына (увели|забрали)|я голосовала (за|против)|наш генерал|значит, было за что/i
   }
 ];
 const YEARS = [1900, 1908, 1920, 1931, 1940];
@@ -398,5 +405,15 @@ describe("history of colonies and protectorates", () => {
     expect(reached.map((event) => event.id)).toContain("test-colony-event");
     expect(reached.filter((event) => event.locationIds.includes("gb"))).toEqual([]);
     expect(colonial.packs.get("gb")!.events.length).toBeGreaterThan(0);
+  });
+});
+
+describe("what is told about Chile after the coup", () => {
+  it("tells of the relatives of the disappeared in lives that lived through the coup", () => {
+    const voice = countryContent.find((entry) => entry.country === "CL")!.milestones.find((row) => row.id === "cl-1977-names")!.voice;
+    for (const city of ["cl-santiago", "cl-valparaiso", "cl-concepcion"]) for (const year of [1903, 1917, 1929, 1938]) {
+      const text = play(generateSession(selection(city, year, `names-${year}`), packFor(city)), "pathA").dialogue.transcript.map((row) => row.text).join("\n");
+      expect(text.includes(voice.lived), `${city}/${year}`).toBe(true);
+    }
   });
 });

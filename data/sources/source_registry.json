@@ -13155,6 +13155,1446 @@
       "accessed": "2026-11-13"
     },
     {
+      "source_id": "cl_geonames",
+      "name": "GeoNames: Chile",
+      "publisher": "GeoNames",
+      "country": "CL",
+      "url": "https://www.geonames.org/3871336/santiago.html",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "CL"
+      ],
+      "categories": [
+        "geography"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "GeoNames CC BY 4.0. Только координаты и современные названия.",
+      "attribution_required": true,
+      "access_restrictions": [
+        "Исторические границы не подтверждает."
+      ],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "gazetteer",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "cl-santiago",
+        "cl-valparaiso",
+        "cl-concepcion"
+      ],
+      "notes": "",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "GeoNames"
+    },
+    {
+      "source_id": "cl_dl575",
+      "name": "Decreto Ley 575 (1974), Regionalización del país: текст с изменениями",
+      "publisher": "Ministerio del Interior de Chile",
+      "country": "CL",
+      "url": "https://www.interior.gob.cl/transparencia/doc/MarcoNormativoAplicable/200/7965750.pdf",
+      "historical_coverage": {
+        "from": 1974,
+        "to": 2002
+      },
+      "geographic_coverage": [
+        "CL"
+      ],
+      "categories": [
+        "administration"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Официальный текст закона.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "es"
+      ],
+      "location_ids": [
+        "cl-santiago",
+        "cl-valparaiso",
+        "cl-concepcion"
+      ],
+      "notes": "",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Ministerio del Interior de Chile"
+    },
+    {
+      "source_id": "cl_bnd_diario_ilustrado",
+      "name": "El Diario Ilustrado (Santiago), 1902–1908",
+      "publisher": "Biblioteca Nacional de Chile, Biblioteca Nacional Digital",
+      "country": "CL",
+      "url": "https://www.bibliotecanacionaldigital.gob.cl/visor/BND:660145",
+      "historical_coverage": {
+        "from": 1902,
+        "to": 1908
+      },
+      "geographic_coverage": [
+        "CL"
+      ],
+      "categories": [
+        "news"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на оцифрованные издания отдельно не проверялись; используются только факты в собственном пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "es"
+      ],
+      "location_ids": [
+        "cl-santiago"
+      ],
+      "notes": "Ежедневная газета, номера по дням с 31.03.1902 по 29.02.1908, открытые PDF с распознанным текстом.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Biblioteca Nacional de Chile, Biblioteca Nacional Digital"
+    },
+    {
+      "source_id": "cl_bnd_la_nacion",
+      "name": "La Nación (Santiago), 1917–1927 и 1970–1973",
+      "publisher": "Biblioteca Nacional de Chile, Biblioteca Nacional Digital",
+      "country": "CL",
+      "url": "https://www.bibliotecanacionaldigital.gob.cl/visor/BND:624424",
+      "historical_coverage": {
+        "from": 1917,
+        "to": 1973
+      },
+      "geographic_coverage": [
+        "CL"
+      ],
+      "categories": [
+        "news"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на оцифрованные издания отдельно не проверялись; используются только факты в собственном пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "es"
+      ],
+      "location_ids": [
+        "cl-santiago",
+        "cl-valparaiso",
+        "cl-concepcion"
+      ],
+      "notes": "Оцифровка CENFOTO-UDP. Номера по дням 14.01.1917–31.12.1927 и 1.01.1970–11.09.1973. До 1927 года частная либеральная газета, с июля 1927 года правительственная; в 1970–1973 годах выражала позицию правительства Народного единства, это учитывалось при пересказе.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Biblioteca Nacional de Chile, Biblioteca Nacional Digital"
+    },
+    {
+      "source_id": "cl_bnd_mercurio_valparaiso",
+      "name": "El Mercurio (Valparaíso), апрель–июнь 1903",
+      "publisher": "Biblioteca Nacional de Chile, Biblioteca Nacional Digital",
+      "country": "CL",
+      "url": "https://www.bibliotecanacionaldigital.gob.cl/visor/BND:636453",
+      "historical_coverage": {
+        "from": 1903,
+        "to": 1903
+      },
+      "geographic_coverage": [
+        "CL"
+      ],
+      "categories": [
+        "news"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на оцифрованные издания отдельно не проверялись; используются только факты в собственном пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "es"
+      ],
+      "location_ids": [
+        "cl-valparaiso"
+      ],
+      "notes": "",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Biblioteca Nacional de Chile, Biblioteca Nacional Digital"
+    },
+    {
+      "source_id": "cl_bnd_chilian_times",
+      "name": "The Chilian Times, The Star of Chile, The Anglo-Chilian Times (Valparaíso), 1900–1908",
+      "publisher": "Biblioteca Nacional de Chile, Biblioteca Nacional Digital",
+      "country": "CL",
+      "url": "https://www.bibliotecanacionaldigital.gob.cl/visor/BND:664978",
+      "historical_coverage": {
+        "from": 1900,
+        "to": 1908
+      },
+      "geographic_coverage": [
+        "CL"
+      ],
+      "categories": [
+        "news"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на оцифрованные издания отдельно не проверялись; используются только факты в собственном пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "cl-valparaiso"
+      ],
+      "notes": "Газеты английской общины порта; взгляд торговой колонии, не всех жителей.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Biblioteca Nacional de Chile, Biblioteca Nacional Digital"
+    },
+    {
+      "source_id": "cl_bnd_south_pacific_mail",
+      "name": "The South Pacific Mail (1909–1910) и The Chilian News (1913–1915), Valparaíso",
+      "publisher": "Biblioteca Nacional de Chile, Biblioteca Nacional Digital",
+      "country": "CL",
+      "url": "https://www.bibliotecanacionaldigital.gob.cl/visor/BND:665002",
+      "historical_coverage": {
+        "from": 1909,
+        "to": 1915
+      },
+      "geographic_coverage": [
+        "CL"
+      ],
+      "categories": [
+        "news"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на оцифрованные издания отдельно не проверялись; используются только факты в собственном пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "cl-valparaiso"
+      ],
+      "notes": "Газеты английской общины порта.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Biblioteca Nacional de Chile, Biblioteca Nacional Digital"
+    },
+    {
+      "source_id": "cl_mc_sucesos",
+      "name": "Sucesos (Valparaíso), еженедельник, 1902–1927",
+      "publisher": "Biblioteca Nacional de Chile, Memoria Chilena",
+      "country": "CL",
+      "url": "https://www.memoriachilena.gob.cl/602/w3-article-100809.html",
+      "historical_coverage": {
+        "from": 1902,
+        "to": 1927
+      },
+      "geographic_coverage": [
+        "CL"
+      ],
+      "categories": [
+        "news",
+        "culture"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на оцифрованные издания отдельно не проверялись; используются только факты в собственном пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "es"
+      ],
+      "location_ids": [
+        "cl-valparaiso",
+        "cl-santiago"
+      ],
+      "notes": "",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Biblioteca Nacional de Chile, Memoria Chilena"
+    },
+    {
+      "source_id": "cl_memoria_chilena",
+      "name": "Memoria Chilena: оцифрованные издания и документы эпохи",
+      "publisher": "Biblioteca Nacional de Chile",
+      "country": "CL",
+      "url": "https://www.memoriachilena.gob.cl/602/w3-channel.html",
+      "historical_coverage": {
+        "from": 1900,
+        "to": 2000
+      },
+      "geographic_coverage": [
+        "CL"
+      ],
+      "categories": [
+        "news",
+        "government",
+        "culture"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на оцифрованные издания отдельно не проверялись; используются только факты в собственном пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "library",
+      "languages": [
+        "es"
+      ],
+      "location_ids": [
+        "cl-santiago",
+        "cl-valparaiso",
+        "cl-concepcion"
+      ],
+      "notes": "Используются только сканы самих документов; современные статьи портала первичными не помечаются.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Biblioteca Nacional de Chile"
+    },
+    {
+      "source_id": "cl_eap_la_patria",
+      "name": "La Patria (Concepción), ноябрь 1930 – декабрь 1939",
+      "publisher": "British Library, Endangered Archives Programme",
+      "country": "CL",
+      "url": "https://eap.bl.uk/collection/EAP1532-1",
+      "historical_coverage": {
+        "from": 1930,
+        "to": 1939
+      },
+      "geographic_coverage": [
+        "CL"
+      ],
+      "categories": [
+        "news"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "CC BY-NC 4.0 по IIIF-манифесту",
+      "attribution_required": true,
+      "access_restrictions": [
+        "HTML-страницы eap.bl.uk отвечают автоматическим клиентам проверкой WAF; её не проходили. Читались только открытые манифесты и изображения IIIF, которые сервер отдаёт без проверки."
+      ],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "es"
+      ],
+      "location_ids": [
+        "cl-concepcion"
+      ],
+      "notes": "Хранится в библиотеке Университета Консепсьона; проект EAP1532.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "British Library, Endangered Archives Programme"
+    },
+    {
+      "source_id": "cl_bnd_small_press",
+      "name": "Небольшие газеты и бюллетени Вальпараисо, Консепсьона и Сантьяго, 1931–1981",
+      "publisher": "Biblioteca Nacional de Chile, Biblioteca Nacional Digital",
+      "country": "CL",
+      "url": "https://www.bibliotecanacionaldigital.gob.cl/visor/BND:155816",
+      "historical_coverage": {
+        "from": 1931,
+        "to": 1981
+      },
+      "geographic_coverage": [
+        "CL"
+      ],
+      "categories": [
+        "news",
+        "education",
+        "labor"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на оцифрованные издания отдельно не проверялись; используются только факты в собственном пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "es"
+      ],
+      "location_ids": [
+        "cl-santiago",
+        "cl-valparaiso",
+        "cl-concepcion"
+      ],
+      "notes": "Школьные, профсоюзные, районные и общественные листки, открытые PDF. Каждый говорит от имени своей организации.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Biblioteca Nacional de Chile, Biblioteca Nacional Digital"
+    },
+    {
+      "source_id": "cl_mc_estadio",
+      "name": "Estadio (Santiago), спортивный еженедельник, 1941–1982",
+      "publisher": "Biblioteca Nacional de Chile, Memoria Chilena",
+      "country": "CL",
+      "url": "https://www.memoriachilena.gob.cl/602/w3-article-126307.html",
+      "historical_coverage": {
+        "from": 1941,
+        "to": 1982
+      },
+      "geographic_coverage": [
+        "CL"
+      ],
+      "categories": [
+        "news",
+        "culture",
+        "sport"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на оцифрованные издания отдельно не проверялись; используются только факты в собственном пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "es"
+      ],
+      "location_ids": [
+        "cl-santiago",
+        "cl-valparaiso",
+        "cl-concepcion"
+      ],
+      "notes": "Полугодовые подшивки с распознанным текстом; репортажи о матчах и соревнованиях во всех трёх городах.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Biblioteca Nacional de Chile, Memoria Chilena"
+    },
+    {
+      "source_id": "cl_mc_solidaridad",
+      "name": "Solidaridad, журнал Викариата солидарности архиепископства Сантьяго, 1976–1990",
+      "publisher": "Biblioteca Nacional de Chile, Memoria Chilena",
+      "country": "CL",
+      "url": "https://www.memoriachilena.gob.cl/602/w3-article-80745.html",
+      "historical_coverage": {
+        "from": 1976,
+        "to": 1990
+      },
+      "geographic_coverage": [
+        "CL"
+      ],
+      "categories": [
+        "news",
+        "labor",
+        "housing_urban",
+        "religion"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на оцифрованные издания отдельно не проверялись; используются только факты в собственном пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "es"
+      ],
+      "location_ids": [
+        "cl-santiago",
+        "cl-valparaiso",
+        "cl-concepcion"
+      ],
+      "notes": "Церковное издание правозащитного викариата, критичное к правительству. Числа и оценки приводятся с указанием источника; распознанный текст с ошибками, номера страниц по PDF-подшивке.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Biblioteca Nacional de Chile, Memoria Chilena"
+    },
+    {
+      "source_id": "cl_cooperativa",
+      "name": "Radio Cooperativa: архив новостей, 2002–2020",
+      "publisher": "Compañía Chilena de Comunicaciones",
+      "country": "CL",
+      "url": "https://www.cooperativa.cl/noticias/",
+      "historical_coverage": {
+        "from": 2002,
+        "to": 2020
+      },
+      "geographic_coverage": [
+        "CL"
+      ],
+      "categories": [
+        "news"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Авторские права издателя; в игре только собственный пересказ фактов.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "es"
+      ],
+      "location_ids": [
+        "cl-santiago",
+        "cl-valparaiso",
+        "cl-concepcion"
+      ],
+      "notes": "Датированные заметки радиостанции, открытые страницы; рубрики по городам и областям листаются до 2005 года. Боковые блоки страниц содержат более поздние новости и не используются.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Compañía Chilena de Comunicaciones"
+    },
+    {
+      "source_id": "cl_diario_concepcion",
+      "name": "Diario Concepción: статьи 2018–2020",
+      "publisher": "Diario Concepción",
+      "country": "CL",
+      "url": "https://www.diarioconcepcion.cl/",
+      "historical_coverage": {
+        "from": 2018,
+        "to": 2020
+      },
+      "geographic_coverage": [
+        "CL"
+      ],
+      "categories": [
+        "news"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Авторские права издателя; в игре только собственный пересказ фактов.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "es"
+      ],
+      "location_ids": [
+        "cl-concepcion"
+      ],
+      "notes": "Местная ежедневная газета, открытые страницы с датами.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Diario Concepción"
+    },
+    {
+      "source_id": "cl_biobiochile",
+      "name": "Radio Bío-Bío, BioBioChile: заметки 2013–2020",
+      "publisher": "Bío-Bío Comunicaciones",
+      "country": "CL",
+      "url": "https://www.biobiochile.cl/",
+      "historical_coverage": {
+        "from": 2013,
+        "to": 2020
+      },
+      "geographic_coverage": [
+        "CL"
+      ],
+      "categories": [
+        "news"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Авторские права издателя; в игре только собственный пересказ фактов.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "es"
+      ],
+      "location_ids": [
+        "cl-santiago",
+        "cl-valparaiso",
+        "cl-concepcion"
+      ],
+      "notes": "Радиостанция из Консепсьона, открытые страницы с датой в адресе.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Bío-Bío Comunicaciones"
+    },
+    {
+      "source_id": "cl_elmostrador",
+      "name": "El Mostrador (Santiago): статьи 2003–2020",
+      "publisher": "El Mostrador",
+      "country": "CL",
+      "url": "https://www.elmostrador.cl/",
+      "historical_coverage": {
+        "from": 2003,
+        "to": 2020
+      },
+      "geographic_coverage": [
+        "CL"
+      ],
+      "categories": [
+        "news"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Авторские права издателя; в игре только собственный пересказ фактов.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "es"
+      ],
+      "location_ids": [
+        "cl-santiago",
+        "cl-valparaiso",
+        "cl-concepcion"
+      ],
+      "notes": "Сетевая газета, открытые страницы с датой в адресе.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "El Mostrador"
+    },
+    {
+      "source_id": "cl_uah_aylwin",
+      "name": "Архив президента Патрисио Айлвина: письма граждан и организаций, речи, 1990–1994",
+      "publisher": "Archivo Patrimonial, Universidad Alberto Hurtado",
+      "country": "CL",
+      "url": "https://archivopatrimonial.uahurtado.cl/",
+      "historical_coverage": {
+        "from": 1990,
+        "to": 1994
+      },
+      "geographic_coverage": [
+        "CL"
+      ],
+      "categories": [
+        "labor",
+        "housing_urban",
+        "social_policy"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Скан открыт без регистрации; права на текст отдельно не проверялись.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "archive",
+      "languages": [
+        "es"
+      ],
+      "location_ids": [
+        "cl-santiago",
+        "cl-valparaiso",
+        "cl-concepcion"
+      ],
+      "notes": "Письма соседских советов, профсоюзов и пенсионеров президенту, ответы канцелярии и тексты речей. Каждое письмо говорит от имени авторов; обвинения и имена частных лиц в игру не переносятся.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Archivo Patrimonial, Universidad Alberto Hurtado"
+    },
+    {
+      "source_id": "cl_mc_analisis",
+      "name": "Análisis (Santiago), еженедельник, 1988 и 1990",
+      "publisher": "Biblioteca Nacional de Chile, Memoria Chilena",
+      "country": "CL",
+      "url": "https://www.memoriachilena.gob.cl/602/w3-article-124109.html",
+      "historical_coverage": {
+        "from": 1988,
+        "to": 1990
+      },
+      "geographic_coverage": [
+        "CL"
+      ],
+      "categories": [
+        "news",
+        "political_change"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на оцифрованные издания отдельно не проверялись; используются только факты в собственном пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "es"
+      ],
+      "location_ids": [
+        "cl-santiago",
+        "cl-valparaiso",
+        "cl-concepcion"
+      ],
+      "notes": "Журнал, критичный к военному правительству. Итоги голосования приводятся по подсчёту самого правительства, как он напечатан в журнале; оценки журнала в тексты не переносятся.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Biblioteca Nacional de Chile, Memoria Chilena"
+    },
+    {
+      "source_id": "cl_frus_v21",
+      "name": "Foreign Relations of the United States, 1969–1976, том XXI, Chile, 1969–1973",
+      "publisher": "Office of the Historian, U.S. Department of State",
+      "country": "CL",
+      "url": "https://history.state.gov/historicaldocuments/frus1969-76v21",
+      "historical_coverage": {
+        "from": 1969,
+        "to": 1973
+      },
+      "geographic_coverage": [
+        "CL"
+      ],
+      "categories": [
+        "political_change"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Публикация правительства США; в игре только собственный пересказ фактов.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "cl"
+      ],
+      "notes": "Рассекреченные служебные записки. Взгляд американского правительства, имевшего свои интересы в Чили; сведения дня переворота проверены по докладу Комиссии 1991 года.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Office of the Historian, U.S. Department of State"
+    },
+    {
+      "source_id": "cl_informe_verdad_1991",
+      "name": "Доклад Национальной комиссии правды и примирения (доклад Реттига), 1991",
+      "publisher": "Comisión Nacional de Verdad y Reconciliación; Instituto Nacional de Derechos Humanos, Biblioteca Digital",
+      "country": "CL",
+      "url": "https://bibliotecadigital.indh.cl/items/edb83a4d-9121-48ee-8e66-09fe31e926fe",
+      "historical_coverage": {
+        "from": 1973,
+        "to": 1991
+      },
+      "geographic_coverage": [
+        "CL"
+      ],
+      "categories": [
+        "political_change",
+        "repression"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Официальный доклад; лицензия на скан отдельно не проверялась. В игре только собственный пересказ фактов.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "es"
+      ],
+      "location_ids": [
+        "cl"
+      ],
+      "notes": "Три тома, открытые PDF. Во втором томе напечатано обращение президента Айлвина 4 марта 1991 года. Имена погибших и описания насилия в тексты не переносятся.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Comisión Nacional de Verdad y Reconciliación; Instituto Nacional de Derechos Humanos, Biblioteca Digital"
+    },
+    {
+      "source_id": "cl_mc_mensaje_1976",
+      "name": "Mensaje Presidencial, 11 сентября 1975 – 11 сентября 1976",
+      "publisher": "Biblioteca Nacional de Chile, Memoria Chilena",
+      "country": "CL",
+      "url": "https://www.memoriachilena.gob.cl/602/w3-article-82402.html",
+      "historical_coverage": {
+        "from": 1975,
+        "to": 1976
+      },
+      "geographic_coverage": [
+        "CL"
+      ],
+      "categories": [
+        "economy",
+        "administration"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на оцифрованные издания отдельно не проверялись; используются только факты в собственном пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "es"
+      ],
+      "location_ids": [
+        "cl"
+      ],
+      "notes": "Годовой отчёт военного правительства. Используется только для даты введения нового песо.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Biblioteca Nacional de Chile, Memoria Chilena"
+    },
+    {
+      "source_id": "cl_cmf_educa",
+      "name": "CMF Educa: история денежных единиц Чили",
+      "publisher": "Comisión para el Mercado Financiero",
+      "country": "CL",
+      "url": "https://www.cmfchile.cl/educa/621/w3-article-27157.html",
+      "historical_coverage": {
+        "from": 1960,
+        "to": 1975
+      },
+      "geographic_coverage": [
+        "CL"
+      ],
+      "categories": [
+        "consumer_life"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Авторские права издателя; в игре только собственный пересказ фактов.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "es"
+      ],
+      "location_ids": [
+        "cl"
+      ],
+      "notes": "Современная справка государственного регулятора, не документ эпохи: соотношение песо и эскудо.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Comisión para el Mercado Financiero"
+    },
+    {
+      "source_id": "cl_mc_hoy_paula",
+      "name": "Журналы Hoy и Paula (Santiago), 1977",
+      "publisher": "Biblioteca Nacional de Chile, Memoria Chilena",
+      "country": "CL",
+      "url": "https://www.memoriachilena.gob.cl/602/w3-article-124135.html",
+      "historical_coverage": {
+        "from": 1977,
+        "to": 1977
+      },
+      "geographic_coverage": [
+        "CL"
+      ],
+      "categories": [
+        "news",
+        "education",
+        "women"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на оцифрованные издания отдельно не проверялись; используются только факты в собственном пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "es"
+      ],
+      "location_ids": [
+        "cl-santiago",
+        "cl-region-valparaiso"
+      ],
+      "notes": "Сканы подшивок с распознанным текстом; использованы страницы о вечерних школах для взрослых.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Biblioteca Nacional de Chile, Memoria Chilena"
+    },
+    {
+      "source_id": "cl_suseso",
+      "name": "Superintendencia de Seguridad Social: циркуляр 661 от 25 апреля 1979 года и текст статьи 37 закона 10.383",
+      "publisher": "Superintendencia de Seguridad Social (SUSESO), Gobierno de Chile",
+      "country": "CL",
+      "url": "https://www.suseso.gob.cl/612/w3-article-9641.html",
+      "historical_coverage": {
+        "from": 1952,
+        "to": 1979
+      },
+      "geographic_coverage": [
+        "CL"
+      ],
+      "categories": [
+        "social_policy",
+        "legislation"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Авторские права издателя; в игре только собственный пересказ фактов.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "es"
+      ],
+      "location_ids": [
+        "cl"
+      ],
+      "notes": "Официальный сайт ведомства социального страхования. Циркуляр 1979 года — документ эпохи (скан с текстовым слоем, 18 страниц). Статья 37 закона 10.383 приведена на сайте без даты редакции, поэтому используется только для 1952 года и помечена как не первичная. Зеркало www-cloud.suseso.cl закрыто robots.txt и не использовалось.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Superintendencia de Seguridad Social (SUSESO), Gobierno de Chile"
+    },
+    {
+      "source_id": "cl_na_bcn",
+      "name": "Biblioteca del Congreso Nacional: Ley Chile и история законов",
+      "publisher": "Biblioteca del Congreso Nacional de Chile",
+      "country": "CL",
+      "url": "https://www.bcn.cl/leychile/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "CL"
+      ],
+      "categories": [
+        "legislation"
+      ],
+      "access_method": "not_accessible",
+      "bulk_download": false,
+      "license": "Материалы не использованы.",
+      "attribution_required": true,
+      "access_restrictions": [
+        "Сервер отвечает 401 на обычный запрос."
+      ],
+      "status": "inaccessible",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "es"
+      ],
+      "location_ids": [
+        "cl"
+      ],
+      "notes": "Проверено в декабре 2026 года. Обход ограничения не предпринимался, материалы не использованы.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Biblioteca del Congreso Nacional de Chile"
+    },
+    {
+      "source_id": "cl_na_diario_oficial",
+      "name": "Diario Oficial de la República de Chile",
+      "publisher": "Ministerio del Interior, Chile",
+      "country": "CL",
+      "url": "https://www.diariooficial.interior.gob.cl/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "CL"
+      ],
+      "categories": [
+        "legislation"
+      ],
+      "access_method": "not_accessible",
+      "bulk_download": false,
+      "license": "Материалы не использованы.",
+      "attribution_required": true,
+      "access_restrictions": [
+        "Сервер отвечает 403."
+      ],
+      "status": "inaccessible",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "es"
+      ],
+      "location_ids": [
+        "cl"
+      ],
+      "notes": "Проверено в декабре 2026 года. Обход ограничения не предпринимался, материалы не использованы.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Ministerio del Interior, Chile"
+    },
+    {
+      "source_id": "cl_na_senado",
+      "name": "Senado de Chile: сообщения и дневники заседаний",
+      "publisher": "Senado de Chile",
+      "country": "CL",
+      "url": "https://www.senado.cl/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "CL"
+      ],
+      "categories": [
+        "legislation"
+      ],
+      "access_method": "not_accessible",
+      "bulk_download": false,
+      "license": "Материалы не использованы.",
+      "attribution_required": true,
+      "access_restrictions": [
+        "Сервер отвечает 403."
+      ],
+      "status": "inaccessible",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "es"
+      ],
+      "location_ids": [
+        "cl"
+      ],
+      "notes": "Проверено в декабре 2026 года. Обход ограничения не предпринимался, материалы не использованы.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Senado de Chile"
+    },
+    {
+      "source_id": "cl_na_gob",
+      "name": "Gobierno de Chile: gob.cl",
+      "publisher": "Gobierno de Chile",
+      "country": "CL",
+      "url": "https://www.gob.cl/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "CL"
+      ],
+      "categories": [
+        "administration"
+      ],
+      "access_method": "not_accessible",
+      "bulk_download": false,
+      "license": "Материалы не использованы.",
+      "attribution_required": true,
+      "access_restrictions": [
+        "Сервер отвечает 403."
+      ],
+      "status": "inaccessible",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "es"
+      ],
+      "location_ids": [
+        "cl"
+      ],
+      "notes": "Проверено в декабре 2026 года. Обход ограничения не предпринимался, материалы не использованы.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Gobierno de Chile"
+    },
+    {
+      "source_id": "cl_na_minsal",
+      "name": "Ministerio de Salud de Chile",
+      "publisher": "Ministerio de Salud",
+      "country": "CL",
+      "url": "https://www.minsal.cl/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "CL"
+      ],
+      "categories": [
+        "healthcare"
+      ],
+      "access_method": "not_accessible",
+      "bulk_download": false,
+      "license": "Материалы не использованы.",
+      "attribution_required": true,
+      "access_restrictions": [
+        "robots.txt закрывает сайт для автоматического чтения этим инструментом."
+      ],
+      "status": "inaccessible",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "es"
+      ],
+      "location_ids": [
+        "cl"
+      ],
+      "notes": "Проверено в декабре 2026 года. Обход ограничения не предпринимался, материалы не использованы.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Ministerio de Salud"
+    },
+    {
+      "source_id": "cl_na_munistgo",
+      "name": "Municipalidad de Santiago",
+      "publisher": "Municipalidad de Santiago",
+      "country": "CL",
+      "url": "https://www.munistgo.cl/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "CL"
+      ],
+      "categories": [
+        "municipal"
+      ],
+      "access_method": "not_accessible",
+      "bulk_download": false,
+      "license": "Материалы не использованы.",
+      "attribution_required": true,
+      "access_restrictions": [
+        "Сервер отвечает 403."
+      ],
+      "status": "inaccessible",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "es"
+      ],
+      "location_ids": [
+        "cl-santiago"
+      ],
+      "notes": "Проверено в декабре 2026 года. Обход ограничения не предпринимался, материалы не использованы.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Municipalidad de Santiago"
+    },
+    {
+      "source_id": "cl_na_mercurio_valparaiso",
+      "name": "El Mercurio de Valparaíso и La Estrella: электронный архив",
+      "publisher": "Empresa El Mercurio de Valparaíso",
+      "country": "CL",
+      "url": "https://www.mercuriovalpo.cl/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "CL"
+      ],
+      "categories": [
+        "news"
+      ],
+      "access_method": "not_accessible",
+      "bulk_download": false,
+      "license": "Материалы не использованы.",
+      "attribution_required": true,
+      "access_restrictions": [
+        "robots.txt закрывает сайт полностью."
+      ],
+      "status": "inaccessible",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "es"
+      ],
+      "location_ids": [
+        "cl-valparaiso"
+      ],
+      "notes": "Проверено в декабре 2026 года. Обход ограничения не предпринимался, материалы не использованы.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Empresa El Mercurio de Valparaíso"
+    },
+    {
+      "source_id": "cl_na_municipio_concepcion",
+      "name": "Municipalidad de Concepción",
+      "publisher": "Municipalidad de Concepción",
+      "country": "CL",
+      "url": "https://www.concepcion.cl/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "CL"
+      ],
+      "categories": [
+        "municipal"
+      ],
+      "access_method": "not_accessible",
+      "bulk_download": false,
+      "license": "Материалы не использованы.",
+      "attribution_required": true,
+      "access_restrictions": [
+        "Соединение не устанавливается."
+      ],
+      "status": "inaccessible",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "es"
+      ],
+      "location_ids": [
+        "cl-concepcion"
+      ],
+      "notes": "Проверено в декабре 2026 года. Обход ограничения не предпринимался, материалы не использованы.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Municipalidad de Concepción"
+    },
+    {
+      "source_id": "cl_na_udec",
+      "name": "Universidad de Concepción: сайт и цифровой архив",
+      "publisher": "Universidad de Concepción",
+      "country": "CL",
+      "url": "https://www.udec.cl/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "CL"
+      ],
+      "categories": [
+        "education"
+      ],
+      "access_method": "not_accessible",
+      "bulk_download": false,
+      "license": "Материалы не использованы.",
+      "attribution_required": true,
+      "access_restrictions": [
+        "Соединение не устанавливается."
+      ],
+      "status": "inaccessible",
+      "accessed": "2026-12-26",
+      "source_type": "archive",
+      "languages": [
+        "es"
+      ],
+      "location_ids": [
+        "cl-concepcion"
+      ],
+      "notes": "Проверено в декабре 2026 года. Обход ограничения не предпринимался, материалы не использованы.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Universidad de Concepción"
+    },
+    {
+      "source_id": "cl_na_latercera_emol",
+      "name": "La Tercera и Emol: статьи и архивы",
+      "publisher": "Copesa; El Mercurio S.A.P.",
+      "country": "CL",
+      "url": "https://www.latercera.com/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "CL"
+      ],
+      "categories": [
+        "news"
+      ],
+      "access_method": "not_accessible",
+      "bulk_download": false,
+      "license": "Материалы не использованы.",
+      "attribution_required": true,
+      "access_restrictions": [
+        "robots.txt запрещает чтение этим инструментом."
+      ],
+      "status": "inaccessible",
+      "accessed": "2026-12-26",
+      "source_type": "newspaper",
+      "languages": [
+        "es"
+      ],
+      "location_ids": [
+        "cl"
+      ],
+      "notes": "Проверено в декабре 2026 года. Обход ограничения не предпринимался, материалы не использованы.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Copesa; El Mercurio S.A.P."
+    },
+    {
+      "source_id": "cl_na_suseso_cloud",
+      "name": "Superintendencia de Seguridad Social: сборник документов на www-cloud.suseso.cl",
+      "publisher": "Superintendencia de Seguridad Social",
+      "country": "CL",
+      "url": "https://www-cloud.suseso.cl/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "CL"
+      ],
+      "categories": [
+        "social_policy"
+      ],
+      "access_method": "not_accessible",
+      "bulk_download": false,
+      "license": "Материалы не использованы.",
+      "attribution_required": true,
+      "access_restrictions": [
+        "robots.txt закрывает сайт полностью; прочитаны только открытые страницы suseso.gob.cl."
+      ],
+      "status": "inaccessible",
+      "accessed": "2026-12-26",
+      "source_type": "government",
+      "languages": [
+        "es"
+      ],
+      "location_ids": [
+        "cl"
+      ],
+      "notes": "Проверено в декабре 2026 года. Обход ограничения не предпринимался, материалы не использованы.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Superintendencia de Seguridad Social"
+    },
+    {
+      "source_id": "cl_na_foreign_press",
+      "name": "Papers Past, Trove, Delpher, NewspaperSG: зарубежные газеты о Чили",
+      "publisher": "National Library of New Zealand; National Library of Australia; Koninklijke Bibliotheek; National Library Board Singapore",
+      "country": "CL",
+      "url": "https://paperspast.natlib.govt.nz/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "CL"
+      ],
+      "categories": [
+        "news"
+      ],
+      "access_method": "not_accessible",
+      "bulk_download": false,
+      "license": "Материалы не использованы.",
+      "attribution_required": true,
+      "access_restrictions": [
+        "Защита от автоматических запросов или запрет в robots.txt."
+      ],
+      "status": "inaccessible",
+      "accessed": "2026-12-26",
+      "source_type": "archive",
+      "languages": [
+        "en",
+        "nl"
+      ],
+      "location_ids": [
+        "cl"
+      ],
+      "notes": "Проверено в декабре 2026 года. Обход ограничения не предпринимался, материалы не использованы.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "National Library of New Zealand; National Library of Australia; Koninklijke Bibliotheek; National Library Board Singapore"
+    },
+    {
       "source_id": "cn_en_wikipedia",
       "name": "Wikipedia (английская)",
       "publisher": "Wikimedia Foundation",

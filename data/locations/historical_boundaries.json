@@ -559,6 +559,141 @@
       "valid_from": null,
       "valid_to": null
     },
+    "cl": {
+      "parents": [
+        {
+          "id": "world",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "cl-prov-santiago": {
+      "parents": [
+        {
+          "id": "cl",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": "1975-12-31"
+    },
+    "cl-prov-valparaiso": {
+      "parents": [
+        {
+          "id": "cl",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": "1975-12-31"
+    },
+    "cl-prov-concepcion": {
+      "parents": [
+        {
+          "id": "cl",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": "1975-12-31"
+    },
+    "cl-region-metropolitana": {
+      "parents": [
+        {
+          "id": "cl",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1976-01-01",
+      "valid_to": null
+    },
+    "cl-region-valparaiso": {
+      "parents": [
+        {
+          "id": "cl",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1976-01-01",
+      "valid_to": null
+    },
+    "cl-region-biobio": {
+      "parents": [
+        {
+          "id": "cl",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1976-01-01",
+      "valid_to": null
+    },
+    "cl-santiago": {
+      "parents": [
+        {
+          "id": "cl-prov-santiago",
+          "from": null,
+          "to": "1975-12-31"
+        },
+        {
+          "id": "cl-region-metropolitana",
+          "from": "1976-01-01",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "cl-valparaiso": {
+      "parents": [
+        {
+          "id": "cl-prov-valparaiso",
+          "from": null,
+          "to": "1975-12-31"
+        },
+        {
+          "id": "cl-region-valparaiso",
+          "from": "1976-01-01",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "cl-concepcion": {
+      "parents": [
+        {
+          "id": "cl-prov-concepcion",
+          "from": null,
+          "to": "1975-12-31"
+        },
+        {
+          "id": "cl-region-biobio",
+          "from": "1976-01-01",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
     "state-cn-qing": {
       "parents": [
         {

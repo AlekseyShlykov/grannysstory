@@ -1147,6 +1147,333 @@
       "abolished": []
     },
     {
+      "id": "cl",
+      "type": "state",
+      "level": "national",
+      "country": "CL",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Чили",
+          "locative": "в Чили",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "world",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "cl-concepcion",
+      "type": "city",
+      "level": "municipal",
+      "country": "CL",
+      "settlementClass": "large_city",
+      "wikidata": null,
+      "coordinates": {
+        "lat": -36.82699,
+        "lon": -73.04977
+      },
+      "names": [
+        {
+          "name": "Консепсьон",
+          "locative": "в Консепсьоне",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "cl-prov-concepcion",
+          "from": null,
+          "to": "1975-12-31"
+        },
+        {
+          "id": "cl-region-biobio",
+          "from": "1976-01-01",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
+      "id": "cl-prov-concepcion",
+      "type": "province",
+      "level": "regional",
+      "country": "CL",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Провинция Консепсьон",
+          "locative": "в провинции Консепсьон",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "cl",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": "1975-12-31",
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "cl-prov-santiago",
+      "type": "province",
+      "level": "regional",
+      "country": "CL",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Провинция Сантьяго",
+          "locative": "в провинции Сантьяго",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "cl",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": "1975-12-31",
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "cl-prov-valparaiso",
+      "type": "province",
+      "level": "regional",
+      "country": "CL",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Провинция Вальпараисо",
+          "locative": "в провинции Вальпараисо",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "cl",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": "1975-12-31",
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "cl-region-biobio",
+      "type": "region",
+      "level": "regional",
+      "country": "CL",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Регион Био-Био",
+          "locative": "в регионе Био-Био",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "cl",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1976-01-01",
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "cl-region-metropolitana",
+      "type": "region",
+      "level": "regional",
+      "country": "CL",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Столичный регион Сантьяго",
+          "locative": "в Столичном регионе",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "cl",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1976-01-01",
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "cl-region-valparaiso",
+      "type": "region",
+      "level": "regional",
+      "country": "CL",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Регион Вальпараисо",
+          "locative": "в регионе Вальпараисо",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "cl",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1976-01-01",
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "cl-santiago",
+      "type": "city",
+      "level": "municipal",
+      "country": "CL",
+      "settlementClass": "capital",
+      "wikidata": null,
+      "coordinates": {
+        "lat": -33.45694,
+        "lon": -70.64827
+      },
+      "names": [
+        {
+          "name": "Сантьяго",
+          "locative": "в Сантьяго",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "cl-prov-santiago",
+          "from": null,
+          "to": "1975-12-31"
+        },
+        {
+          "id": "cl-region-metropolitana",
+          "from": "1976-01-01",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
+      "id": "cl-valparaiso",
+      "type": "city",
+      "level": "municipal",
+      "country": "CL",
+      "settlementClass": "large_city",
+      "wikidata": null,
+      "coordinates": {
+        "lat": -33.036,
+        "lon": -71.62963
+      },
+      "names": [
+        {
+          "name": "Вальпараисо",
+          "locative": "в Вальпараисо",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "cl-prov-valparaiso",
+          "from": null,
+          "to": "1975-12-31"
+        },
+        {
+          "id": "cl-region-valparaiso",
+          "from": "1976-01-01",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
       "id": "cn",
       "type": "state",
       "level": "national",
