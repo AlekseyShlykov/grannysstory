@@ -34,6 +34,7 @@ const COUNTRY_IDS: Record<string, string> = {
   ZA: "south-africa",
   HU: "hungary",
   AT: "austria",
+  NG: "nigeria",
   PH: "philippines",
   AR: "argentina",
   CL: "chile",
@@ -58,6 +59,12 @@ const COUNTRY_IDS: Record<string, string> = {
 };
 
 /**
+ * A town that gave its name away is offered under the name it had when she was born: old Abuja has been called Suleja
+ * since its name went to the new capital, and nobody born in 1900–1940 would look for it under that name.
+ */
+const MENU_LABELS: Record<string, string> = { "ng-suleja": "Абуджа, старый город" };
+
+/**
  * World-dataset settlements are public only after passing both gates: historical coverage and a reviewed
  * regional narrative. The archive country is explicit so the opening screen never guesses it from an id.
  */
@@ -75,7 +82,7 @@ export function worldRegionOptions(): RegionOption[] {
     .filter((location): location is NonNullable<typeof location> => Boolean(location && isSettlement(location) && location.coordinates))
     .map((location) => ({
       id: location.id,
-      label: worldNameAt(world, location.id, "2020-12-31"),
+      label: MENU_LABELS[location.id] ?? worldNameAt(world, location.id, "2020-12-31"),
       coverage: `${worldManifest.coverage[location.id]!.localEvents} проверенных местных записей; вступление и бытовые воспоминания вычитаны для этой локации.`,
       enabled: true,
       countryId: location.country ? COUNTRY_IDS[location.country] : undefined,

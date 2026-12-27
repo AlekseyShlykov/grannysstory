@@ -1,0 +1,909 @@
+{
+ "locations": [
+  {
+   "id": "ng-lagos-colony",
+   "type": "colony",
+   "country": "NG",
+   "wikidata": null,
+   "codes": {},
+   "names": [
+    {
+     "name": "Colony and Protectorate of Lagos",
+     "lang": "en",
+     "from": null,
+     "to": "1906-04-30"
+    }
+   ],
+   "names_ru": [
+    {
+     "name": "Колония и протекторат Лагос",
+     "name_en": "Colony and Protectorate of Lagos",
+     "locative": "в колонии Лагос",
+     "from": null,
+     "to": "1906-04-30"
+    }
+   ],
+   "alt_names": [],
+   "coordinates": null,
+   "parents": [
+    {
+     "id": "gb",
+     "from": null,
+     "to": "1906-04-30"
+    }
+   ],
+   "occupations": [],
+   "source_ids": [
+    "ng_ia"
+   ],
+   "valid_from": null,
+   "valid_to": "1906-04-30",
+   "batch": "world-1.3",
+   "geography_review": "verified",
+   "geography_note": "Британская колония Лагос с окружающим её протекторатом. Ибадан находился в протекторате, а не в самой колонии. В мае 1906 года управление соединили с Южной Нигерией (The Nigeria Handbook, 1922, с. 12). Внутренняя жизнь Великобритании сюда не переносится."
+  },
+  {
+   "id": "ng-southern-nigeria",
+   "type": "protectorate",
+   "country": "NG",
+   "wikidata": null,
+   "codes": {},
+   "names": [
+    {
+     "name": "Protectorate of Southern Nigeria",
+     "lang": "en",
+     "from": "1900-01-01",
+     "to": "1906-04-30"
+    },
+    {
+     "name": "Colony and Protectorate of Southern Nigeria",
+     "lang": "en",
+     "from": "1906-05-01",
+     "to": "1913-12-31"
+    }
+   ],
+   "names_ru": [
+    {
+     "name": "протекторат Южная Нигерия",
+     "name_en": "Protectorate of Southern Nigeria",
+     "locative": "в Южной Нигерии",
+     "from": "1900-01-01",
+     "to": "1906-04-30"
+    },
+    {
+     "name": "Колония и протекторат Южная Нигерия",
+     "name_en": "Colony and Protectorate of Southern Nigeria",
+     "locative": "в Южной Нигерии",
+     "from": "1906-05-01",
+     "to": "1913-12-31"
+    }
+   ],
+   "alt_names": [],
+   "coordinates": null,
+   "parents": [
+    {
+     "id": "gb",
+     "from": "1900-01-01",
+     "to": "1913-12-31"
+    }
+   ],
+   "occupations": [],
+   "source_ids": [
+    "ng_ia"
+   ],
+   "valid_from": "1900-01-01",
+   "valid_to": "1913-12-31",
+   "batch": "world-1.3",
+   "geography_review": "verified",
+   "geography_note": "Создан 1 января 1900 года из протектората Берега Нигера. С мая 1906 года включал и Лагос с Ибаданом, которые составили Западную провинцию (The Nigeria Handbook, 1922, с. 12). До мая 1906 года события этого узла до Лагоса и Ибадана не доходят."
+  },
+  {
+   "id": "ng-northern-nigeria",
+   "type": "protectorate",
+   "country": "NG",
+   "wikidata": null,
+   "codes": {},
+   "names": [
+    {
+     "name": "Protectorate of Northern Nigeria",
+     "lang": "en",
+     "from": "1900-01-01",
+     "to": "1913-12-31"
+    }
+   ],
+   "names_ru": [
+    {
+     "name": "протекторат Северная Нигерия",
+     "name_en": "Protectorate of Northern Nigeria",
+     "locative": "в Северной Нигерии",
+     "from": "1900-01-01",
+     "to": "1913-12-31"
+    }
+   ],
+   "alt_names": [],
+   "coordinates": null,
+   "parents": [
+    {
+     "id": "gb",
+     "from": null,
+     "to": "1913-12-31"
+    }
+   ],
+   "occupations": [],
+   "source_ids": [
+    "ng_ia"
+   ],
+   "valid_from": null,
+   "valid_to": "1913-12-31",
+   "batch": "world-1.3",
+   "geography_review": "verified",
+   "geography_note": "Провозглашён британской стороной 1 января 1900 года (The Nigeria Handbook, 1922, с. 12). Провозглашение не означало власти на местах: старый город Абуджа подчинился только в августе 1902 года."
+  },
+  {
+   "id": "ng-colony",
+   "type": "colony",
+   "country": "NG",
+   "wikidata": null,
+   "codes": {},
+   "names": [
+    {
+     "name": "Colony and Protectorate of Nigeria",
+     "lang": "en",
+     "from": "1914-01-01",
+     "to": "1954-09-30"
+    },
+    {
+     "name": "Federation of Nigeria",
+     "lang": "en",
+     "from": "1954-10-01",
+     "to": "1960-09-30"
+    }
+   ],
+   "names_ru": [
+    {
+     "name": "Колония и протекторат Нигерия",
+     "name_en": "Colony and Protectorate of Nigeria",
+     "locative": "в Нигерии",
+     "from": "1914-01-01",
+     "to": "1954-09-30"
+    },
+    {
+     "name": "Федерация Нигерия",
+     "name_en": "Federation of Nigeria",
+     "locative": "в Нигерии",
+     "from": "1954-10-01",
+     "to": "1960-09-30"
+    }
+   ],
+   "alt_names": [],
+   "coordinates": null,
+   "parents": [
+    {
+     "id": "gb",
+     "from": "1914-01-01",
+     "to": "1960-09-30"
+    }
+   ],
+   "occupations": [],
+   "source_ids": [
+    "ng_ia"
+   ],
+   "valid_from": "1914-01-01",
+   "valid_to": "1960-09-30",
+   "batch": "world-1.3",
+   "geography_review": "verified",
+   "geography_note": "С 1 января 1914 года общее британское управление бывшими Южной и Северной Нигерией (The Nigeria Handbook, 1922, с. 13). События всей Нигерии до независимости записаны на этом узле, британские внутренние события сюда не относятся."
+  },
+  {
+   "id": "ng",
+   "type": "state",
+   "country": "NG",
+   "wikidata": null,
+   "codes": {},
+   "names": [
+    {
+     "name": "Federation of Nigeria",
+     "lang": "en",
+     "from": "1960-10-01",
+     "to": "1963-09-30"
+    },
+    {
+     "name": "Federal Republic of Nigeria",
+     "lang": "en",
+     "from": "1963-10-01",
+     "to": null
+    }
+   ],
+   "names_ru": [
+    {
+     "name": "Нигерия",
+     "name_en": "Nigeria",
+     "locative": "в Нигерии",
+     "from": "1960-10-01",
+     "to": null
+    }
+   ],
+   "alt_names": [],
+   "coordinates": null,
+   "parents": [
+    {
+     "id": "world",
+     "from": "1960-10-01",
+     "to": null
+    }
+   ],
+   "occupations": [],
+   "source_ids": [
+    "ng_ia"
+   ],
+   "valid_from": "1960-10-01",
+   "valid_to": null,
+   "batch": "world-1.3",
+   "geography_review": "verified",
+   "geography_note": "Независимое государство с 1 октября 1960 года, республика с 1 октября 1963 года. Провозглашённая 30 мая 1967 года Биафра записана как событие войны, а не как отдельное государство: ни один из трёх городов в неё не входил."
+  },
+  {
+   "id": "ng-western",
+   "type": "region",
+   "country": "NG",
+   "wikidata": null,
+   "codes": {},
+   "names": [
+    {
+     "name": "Western Provinces",
+     "lang": "en",
+     "from": "1939-04-01",
+     "to": "1946-12-31"
+    },
+    {
+     "name": "Western Region",
+     "lang": "en",
+     "from": "1947-01-01",
+     "to": "1967-05-26"
+    },
+    {
+     "name": "Western State",
+     "lang": "en",
+     "from": "1967-05-27",
+     "to": "1976-02-02"
+    }
+   ],
+   "names_ru": [
+    {
+     "name": "Западные провинции",
+     "name_en": "Western Provinces",
+     "locative": "в Западных провинциях",
+     "from": "1939-04-01",
+     "to": "1946-12-31"
+    },
+    {
+     "name": "Западная область",
+     "name_en": "Western Region",
+     "locative": "в Западной области",
+     "from": "1947-01-01",
+     "to": "1967-05-26"
+    },
+    {
+     "name": "Западный штат",
+     "name_en": "Western State",
+     "locative": "в Западном штате",
+     "from": "1967-05-27",
+     "to": "1976-02-02"
+    }
+   ],
+   "alt_names": [],
+   "coordinates": null,
+   "parents": [
+    {
+     "id": "ng-colony",
+     "from": "1939-04-01",
+     "to": "1960-09-30"
+    },
+    {
+     "id": "ng",
+     "from": "1960-10-01",
+     "to": "1976-02-02"
+    }
+   ],
+   "occupations": [],
+   "source_ids": [
+    "ng_ia"
+   ],
+   "valid_from": "1939-04-01",
+   "valid_to": "1976-02-02",
+   "batch": "world-1.3",
+   "geography_review": "verified",
+   "geography_note": "Западная часть Нигерии с центром в Ибадане. Границы менялись: в 1952–1954 годах в область входил и Лагос, в 1963 году отделился Средний Запад, в 1967 году округа вокруг Лагоса отошли штату Лагос."
+  },
+  {
+   "id": "ng-oyo-state",
+   "type": "region",
+   "country": "NG",
+   "wikidata": null,
+   "codes": {},
+   "names": [
+    {
+     "name": "Oyo State",
+     "lang": "en",
+     "from": "1976-02-03",
+     "to": null
+    }
+   ],
+   "names_ru": [
+    {
+     "name": "штат Ойо",
+     "name_en": "Oyo State",
+     "locative": "в штате Ойо",
+     "from": "1976-02-03",
+     "to": null
+    }
+   ],
+   "alt_names": [],
+   "coordinates": null,
+   "parents": [
+    {
+     "id": "ng",
+     "from": "1976-02-03",
+     "to": null
+    }
+   ],
+   "occupations": [],
+   "source_ids": [
+    "ng_ia"
+   ],
+   "valid_from": "1976-02-03",
+   "valid_to": null,
+   "batch": "world-1.3",
+   "geography_review": "verified",
+   "geography_note": "Выделен из Западного штата в феврале 1976 года, столица Ибадан. В 1991 году от него отделился штат Осун."
+  },
+  {
+   "id": "ng-lagos-state",
+   "type": "region",
+   "country": "NG",
+   "wikidata": null,
+   "codes": {},
+   "names": [
+    {
+     "name": "Lagos State",
+     "lang": "en",
+     "from": "1967-05-27",
+     "to": null
+    }
+   ],
+   "names_ru": [
+    {
+     "name": "штат Лагос",
+     "name_en": "Lagos State",
+     "locative": "в штате Лагос",
+     "from": "1967-05-27",
+     "to": null
+    }
+   ],
+   "alt_names": [],
+   "coordinates": null,
+   "parents": [
+    {
+     "id": "ng",
+     "from": "1967-05-27",
+     "to": null
+    }
+   ],
+   "occupations": [],
+   "source_ids": [
+    "ng_ia"
+   ],
+   "valid_from": "1967-05-27",
+   "valid_to": null,
+   "batch": "world-1.3",
+   "geography_review": "verified",
+   "geography_note": "Создан 27 мая 1967 года из Федеральной территории Лагос и бывших округов Западной области (Икеджа, Бадагри, Эпе, Икороду). Мушин и Икеджа до этого дня относились к Западной области, а не к столице."
+  },
+  {
+   "id": "ng-northern",
+   "type": "region",
+   "country": "NG",
+   "wikidata": null,
+   "codes": {},
+   "names": [
+    {
+     "name": "Northern Provinces",
+     "lang": "en",
+     "from": "1914-01-01",
+     "to": "1946-12-31"
+    },
+    {
+     "name": "Northern Region",
+     "lang": "en",
+     "from": "1947-01-01",
+     "to": "1967-05-26"
+    }
+   ],
+   "names_ru": [
+    {
+     "name": "Северные провинции",
+     "name_en": "Northern Provinces",
+     "locative": "в Северных провинциях",
+     "from": "1914-01-01",
+     "to": "1946-12-31"
+    },
+    {
+     "name": "Северная область",
+     "name_en": "Northern Region",
+     "locative": "в Северной области",
+     "from": "1947-01-01",
+     "to": "1967-05-26"
+    }
+   ],
+   "alt_names": [],
+   "coordinates": null,
+   "parents": [
+    {
+     "id": "ng-colony",
+     "from": "1914-01-01",
+     "to": "1960-09-30"
+    },
+    {
+     "id": "ng",
+     "from": "1960-10-01",
+     "to": "1967-05-26"
+    }
+   ],
+   "occupations": [],
+   "source_ids": [
+    "ng_ia"
+   ],
+   "valid_from": "1914-01-01",
+   "valid_to": "1967-05-26",
+   "batch": "world-1.3",
+   "geography_review": "verified",
+   "geography_note": "Север Нигерии после объединения 1914 года. Старый город Абуджа сначала относился к провинции Насарава, затем к провинции Нигер."
+  },
+  {
+   "id": "ng-north-western-state",
+   "type": "region",
+   "country": "NG",
+   "wikidata": null,
+   "codes": {},
+   "names": [
+    {
+     "name": "North-Western State",
+     "lang": "en",
+     "from": "1967-05-27",
+     "to": "1976-02-02"
+    }
+   ],
+   "names_ru": [
+    {
+     "name": "Северо-Западный штат",
+     "name_en": "North-Western State",
+     "locative": "в Северо-Западном штате",
+     "from": "1967-05-27",
+     "to": "1976-02-02"
+    }
+   ],
+   "alt_names": [],
+   "coordinates": null,
+   "parents": [
+    {
+     "id": "ng",
+     "from": "1967-05-27",
+     "to": "1976-02-02"
+    }
+   ],
+   "occupations": [],
+   "source_ids": [
+    "ng_ia"
+   ],
+   "valid_from": "1967-05-27",
+   "valid_to": "1976-02-02",
+   "batch": "world-1.3",
+   "geography_review": "verified",
+   "geography_note": "Один из двенадцати штатов 1967 года, в него вошли бывшие провинции Сокото и Нигер."
+  },
+  {
+   "id": "ng-niger-state",
+   "type": "region",
+   "country": "NG",
+   "wikidata": null,
+   "codes": {},
+   "names": [
+    {
+     "name": "Niger State",
+     "lang": "en",
+     "from": "1976-02-03",
+     "to": null
+    }
+   ],
+   "names_ru": [
+    {
+     "name": "штат Нигер",
+     "name_en": "Niger State",
+     "locative": "в штате Нигер",
+     "from": "1976-02-03",
+     "to": null
+    }
+   ],
+   "alt_names": [],
+   "coordinates": null,
+   "parents": [
+    {
+     "id": "ng",
+     "from": "1976-02-03",
+     "to": null
+    }
+   ],
+   "occupations": [],
+   "source_ids": [
+    "ng_ia"
+   ],
+   "valid_from": "1976-02-03",
+   "valid_to": null,
+   "batch": "world-1.3",
+   "geography_review": "verified",
+   "geography_note": "Создан в феврале 1976 года. Старый город Абуджа, теперь Суледжа, остался в этом штате, а не в столичной территории."
+  },
+  {
+   "id": "ng-fct",
+   "type": "region",
+   "country": "NG",
+   "wikidata": null,
+   "codes": {},
+   "names": [
+    {
+     "name": "Federal Capital Territory",
+     "lang": "en",
+     "from": "1976-02-05",
+     "to": null
+    }
+   ],
+   "names_ru": [
+    {
+     "name": "Федеральная столичная территория",
+     "name_en": "Federal Capital Territory",
+     "locative": "на Федеральной столичной территории",
+     "from": "1976-02-05",
+     "to": null
+    }
+   ],
+   "alt_names": [],
+   "coordinates": null,
+   "parents": [
+    {
+     "id": "ng",
+     "from": "1976-02-05",
+     "to": null
+    }
+   ],
+   "occupations": [],
+   "source_ids": [
+    "ng_ia"
+   ],
+   "valid_from": "1976-02-05",
+   "valid_to": null,
+   "batch": "world-1.3",
+   "geography_review": "verified",
+   "geography_note": "Территория выделена указом от 5 февраля 1976 года (о переносе объявили 3 февраля) из земель штатов Нигер, Плато и Квара. До этого большей частью входила в эмират Абуджа, здесь жили гбагьи, коро, гаде, ганагана, хауса и другие."
+  },
+  {
+   "id": "ng-abuja-emirate",
+   "type": "district",
+   "country": "NG",
+   "wikidata": null,
+   "codes": {},
+   "names": [
+    {
+     "name": "Abuja Emirate",
+     "lang": "en",
+     "from": null,
+     "to": "1976-02-02"
+    }
+   ],
+   "names_ru": [
+    {
+     "name": "эмират Абуджа",
+     "name_en": "Abuja Emirate",
+     "locative": "в эмирате Абуджа",
+     "from": null,
+     "to": "1976-02-02"
+    }
+   ],
+   "alt_names": [],
+   "coordinates": null,
+   "parents": [
+    {
+     "id": "ng-northern-nigeria",
+     "from": null,
+     "to": "1913-12-31"
+    },
+    {
+     "id": "ng-northern",
+     "from": "1914-01-01",
+     "to": "1967-05-26"
+    },
+    {
+     "id": "ng-north-western-state",
+     "from": "1967-05-27",
+     "to": "1976-02-02"
+    }
+   ],
+   "occupations": [],
+   "source_ids": [
+    "ng_ia"
+   ],
+   "valid_from": null,
+   "valid_to": "1976-02-02",
+   "batch": "world-1.3",
+   "geography_review": "verified",
+   "geography_note": "Округ вокруг старого города Абуджа. В него входили селения, которые позднее оказались на столичной территории: Бвари, Кудже, Квали, Гарки, Абаджи (A Chronicle of Abuja, 1952). Узел нужен для событий деревень эмирата, это не город и не столица."
+  },
+  {
+   "id": "ng-lagos",
+   "type": "city",
+   "country": "NG",
+   "wikidata": null,
+   "codes": {},
+   "names": [
+    {
+     "name": "Lagos",
+     "lang": "en",
+     "from": null,
+     "to": null
+    }
+   ],
+   "names_ru": [
+    {
+     "name": "Лагос",
+     "name_en": "Lagos",
+     "locative": "в Лагосе",
+     "from": null,
+     "to": null
+    }
+   ],
+   "alt_names": [],
+   "coordinates": {
+    "lat": 6.45407,
+    "lon": 3.39467,
+    "source_id": "ng_geo"
+   },
+   "parents": [
+    {
+     "id": "ng-lagos-colony",
+     "from": null,
+     "to": "1906-04-30"
+    },
+    {
+     "id": "ng-southern-nigeria",
+     "from": "1906-05-01",
+     "to": "1913-12-31"
+    },
+    {
+     "id": "ng-colony",
+     "from": "1914-01-01",
+     "to": "1951-12-31"
+    },
+    {
+     "id": "ng-western",
+     "from": "1952-01-01",
+     "to": "1954-09-30"
+    },
+    {
+     "id": "ng-colony",
+     "from": "1954-10-01",
+     "to": "1960-09-30"
+    },
+    {
+     "id": "ng",
+     "from": "1960-10-01",
+     "to": "1967-05-26"
+    },
+    {
+     "id": "ng-lagos-state",
+     "from": "1967-05-27",
+     "to": null
+    }
+   ],
+   "occupations": [],
+   "source_ids": [
+    "ng_geo",
+    "ng_ia"
+   ],
+   "valid_from": null,
+   "valid_to": null,
+   "batch": "world-1.3",
+   "geography_review": "verified",
+   "geography_note": "Остров Лагос и присоединённые к городу Эбуте-Метта, Яба, Апапа, Сурулере. Икеджа, Мушин и Агеге до 27 мая 1967 года были за городской чертой, в Западной области, это указано в записях. Столица до 12 декабря 1991 года.",
+   "coordinate_evidence_url": "https://www.geonames.org/2332459/lagos.html",
+   "settlement_class": "capital",
+   "narrative_review": "verified"
+  },
+  {
+   "id": "ng-ibadan",
+   "type": "city",
+   "country": "NG",
+   "wikidata": null,
+   "codes": {},
+   "names": [
+    {
+     "name": "Ibadan",
+     "lang": "en",
+     "from": null,
+     "to": null
+    }
+   ],
+   "names_ru": [
+    {
+     "name": "Ибадан",
+     "name_en": "Ibadan",
+     "locative": "в Ибадане",
+     "from": null,
+     "to": null
+    }
+   ],
+   "alt_names": [],
+   "coordinates": {
+    "lat": 7.37756,
+    "lon": 3.90591,
+    "source_id": "ng_geo"
+   },
+   "parents": [
+    {
+     "id": "ng-lagos-colony",
+     "from": null,
+     "to": "1906-04-30"
+    },
+    {
+     "id": "ng-southern-nigeria",
+     "from": "1906-05-01",
+     "to": "1913-12-31"
+    },
+    {
+     "id": "ng-colony",
+     "from": "1914-01-01",
+     "to": "1939-03-31"
+    },
+    {
+     "id": "ng-western",
+     "from": "1939-04-01",
+     "to": "1976-02-02"
+    },
+    {
+     "id": "ng-oyo-state",
+     "from": "1976-02-03",
+     "to": null
+    }
+   ],
+   "occupations": [],
+   "source_ids": [
+    "ng_geo",
+    "ng_ia"
+   ],
+   "valid_from": null,
+   "valid_to": null,
+   "batch": "world-1.3",
+   "geography_review": "verified",
+   "geography_note": "До 1906 года в протекторате Лагоса. Центр Западных провинций, Западной области, Западного штата, с февраля 1976 года столица штата Ойо.",
+   "coordinate_evidence_url": "https://www.geonames.org/2339354/ibadan.html",
+   "settlement_class": "large_city",
+   "narrative_review": "verified"
+  },
+  {
+   "id": "ng-suleja",
+   "type": "town",
+   "country": "NG",
+   "wikidata": null,
+   "codes": {},
+   "names": [
+    {
+     "name": "Abuja",
+     "lang": "en",
+     "from": null,
+     "to": "1979-09-18"
+    },
+    {
+     "name": "Suleja",
+     "lang": "en",
+     "from": "1979-09-19",
+     "to": null
+    }
+   ],
+   "names_ru": [
+    {
+     "name": "Абуджа",
+     "name_en": "Abuja",
+     "locative": "в старой Абудже",
+     "from": null,
+     "to": "1979-09-18"
+    },
+    {
+     "name": "Суледжа",
+     "name_en": "Suleja",
+     "locative": "в Суледже",
+     "from": "1979-09-19",
+     "to": null
+    }
+   ],
+   "alt_names": [],
+   "coordinates": {
+    "lat": 9.18059,
+    "lon": 7.17939,
+    "source_id": "ng_geo"
+   },
+   "parents": [
+    {
+     "id": "ng-abuja-emirate",
+     "from": null,
+     "to": "1976-02-02"
+    },
+    {
+     "id": "ng-niger-state",
+     "from": "1976-02-03",
+     "to": null
+    }
+   ],
+   "occupations": [],
+   "source_ids": [
+    "ng_geo",
+    "ng_ia"
+   ],
+   "valid_from": null,
+   "valid_to": null,
+   "batch": "world-1.3",
+   "geography_review": "verified",
+   "geography_note": "Старый город Абуджа, центр эмирата, основанного в XIX веке. После передачи имени новой столице назван Суледжа и остался в штате Нигер. Акт о переименовании не найден. В мае 1977 года посольство США ещё пишет об эмире Абуджи и городе Абуджа на северном краю столичной территории, 19 сентября 1979 года газета Daily Times уже пишет о Суледже и эмире Суледжи. Дата смены имени в узле взята по этому первому документу. Это другой город, а не ранняя часть столицы. От центра новой столицы его отделяет около 37 км по прямой (расчёт по координатам GeoNames).",
+   "coordinate_evidence_url": "https://www.geonames.org/2322794/suleja.html",
+   "settlement_class": "small_town",
+   "narrative_review": "verified"
+  },
+  {
+   "id": "ng-abuja",
+   "type": "city",
+   "country": "NG",
+   "wikidata": null,
+   "codes": {},
+   "names": [
+    {
+     "name": "Abuja",
+     "lang": "en",
+     "from": "1976-02-05",
+     "to": null
+    }
+   ],
+   "names_ru": [
+    {
+     "name": "Абуджа",
+     "name_en": "Abuja",
+     "locative": "в Абудже",
+     "from": "1976-02-05",
+     "to": null
+    }
+   ],
+   "alt_names": [],
+   "coordinates": {
+    "lat": 9.05785,
+    "lon": 7.49508,
+    "source_id": "ng_geo"
+   },
+   "parents": [
+    {
+     "id": "ng-fct",
+     "from": "1976-02-05",
+     "to": null
+    }
+   ],
+   "occupations": [],
+   "source_ids": [
+    "ng_geo",
+    "ng_ia"
+   ],
+   "valid_from": "1976-02-05",
+   "valid_to": null,
+   "batch": "world-1.3",
+   "geography_review": "verified",
+   "geography_note": "Новая столица. До указа от 5 февраля 1976 года такого города не было, на его месте стояли деревни. Правительство переехало 12 декабря 1991 года. Родиться здесь в 1900–1940 годах было нельзя: город с этим именем был тогда в другом месте, см. узел ng-suleja.",
+   "coordinate_evidence_url": "https://www.geonames.org/2352778/abuja.html",
+   "settlement_class": "capital",
+   "narrative_review": "verified"
+  }
+ ]
+}

@@ -4364,6 +4364,285 @@
       "valid_from": null,
       "valid_to": null
     },
+    "ng-lagos-colony": {
+      "parents": [
+        {
+          "id": "gb",
+          "from": null,
+          "to": "1906-04-30"
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": "1906-04-30"
+    },
+    "ng-southern-nigeria": {
+      "parents": [
+        {
+          "id": "gb",
+          "from": "1900-01-01",
+          "to": "1913-12-31"
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1900-01-01",
+      "valid_to": "1913-12-31"
+    },
+    "ng-northern-nigeria": {
+      "parents": [
+        {
+          "id": "gb",
+          "from": null,
+          "to": "1913-12-31"
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": "1913-12-31"
+    },
+    "ng-colony": {
+      "parents": [
+        {
+          "id": "gb",
+          "from": "1914-01-01",
+          "to": "1960-09-30"
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1914-01-01",
+      "valid_to": "1960-09-30"
+    },
+    "ng": {
+      "parents": [
+        {
+          "id": "world",
+          "from": "1960-10-01",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1960-10-01",
+      "valid_to": null
+    },
+    "ng-western": {
+      "parents": [
+        {
+          "id": "ng-colony",
+          "from": "1939-04-01",
+          "to": "1960-09-30"
+        },
+        {
+          "id": "ng",
+          "from": "1960-10-01",
+          "to": "1976-02-02"
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1939-04-01",
+      "valid_to": "1976-02-02"
+    },
+    "ng-oyo-state": {
+      "parents": [
+        {
+          "id": "ng",
+          "from": "1976-02-03",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1976-02-03",
+      "valid_to": null
+    },
+    "ng-lagos-state": {
+      "parents": [
+        {
+          "id": "ng",
+          "from": "1967-05-27",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1967-05-27",
+      "valid_to": null
+    },
+    "ng-northern": {
+      "parents": [
+        {
+          "id": "ng-colony",
+          "from": "1914-01-01",
+          "to": "1960-09-30"
+        },
+        {
+          "id": "ng",
+          "from": "1960-10-01",
+          "to": "1967-05-26"
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1914-01-01",
+      "valid_to": "1967-05-26"
+    },
+    "ng-north-western-state": {
+      "parents": [
+        {
+          "id": "ng",
+          "from": "1967-05-27",
+          "to": "1976-02-02"
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1967-05-27",
+      "valid_to": "1976-02-02"
+    },
+    "ng-niger-state": {
+      "parents": [
+        {
+          "id": "ng",
+          "from": "1976-02-03",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1976-02-03",
+      "valid_to": null
+    },
+    "ng-fct": {
+      "parents": [
+        {
+          "id": "ng",
+          "from": "1976-02-05",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1976-02-05",
+      "valid_to": null
+    },
+    "ng-abuja-emirate": {
+      "parents": [
+        {
+          "id": "ng-northern-nigeria",
+          "from": null,
+          "to": "1913-12-31"
+        },
+        {
+          "id": "ng-northern",
+          "from": "1914-01-01",
+          "to": "1967-05-26"
+        },
+        {
+          "id": "ng-north-western-state",
+          "from": "1967-05-27",
+          "to": "1976-02-02"
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": "1976-02-02"
+    },
+    "ng-lagos": {
+      "parents": [
+        {
+          "id": "ng-lagos-colony",
+          "from": null,
+          "to": "1906-04-30"
+        },
+        {
+          "id": "ng-southern-nigeria",
+          "from": "1906-05-01",
+          "to": "1913-12-31"
+        },
+        {
+          "id": "ng-colony",
+          "from": "1914-01-01",
+          "to": "1951-12-31"
+        },
+        {
+          "id": "ng-western",
+          "from": "1952-01-01",
+          "to": "1954-09-30"
+        },
+        {
+          "id": "ng-colony",
+          "from": "1954-10-01",
+          "to": "1960-09-30"
+        },
+        {
+          "id": "ng",
+          "from": "1960-10-01",
+          "to": "1967-05-26"
+        },
+        {
+          "id": "ng-lagos-state",
+          "from": "1967-05-27",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "ng-ibadan": {
+      "parents": [
+        {
+          "id": "ng-lagos-colony",
+          "from": null,
+          "to": "1906-04-30"
+        },
+        {
+          "id": "ng-southern-nigeria",
+          "from": "1906-05-01",
+          "to": "1913-12-31"
+        },
+        {
+          "id": "ng-colony",
+          "from": "1914-01-01",
+          "to": "1939-03-31"
+        },
+        {
+          "id": "ng-western",
+          "from": "1939-04-01",
+          "to": "1976-02-02"
+        },
+        {
+          "id": "ng-oyo-state",
+          "from": "1976-02-03",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "ng-suleja": {
+      "parents": [
+        {
+          "id": "ng-abuja-emirate",
+          "from": null,
+          "to": "1976-02-02"
+        },
+        {
+          "id": "ng-niger-state",
+          "from": "1976-02-03",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "ng-abuja": {
+      "parents": [
+        {
+          "id": "ng-fct",
+          "from": "1976-02-05",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1976-02-05",
+      "valid_to": null
+    },
     "ph-colony": {
       "parents": [
         {

@@ -9196,6 +9196,643 @@
       "abolished": []
     },
     {
+      "id": "ng",
+      "type": "state",
+      "level": "national",
+      "country": "NG",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Нигерия",
+          "locative": "в Нигерии",
+          "from": "1960-10-01",
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "world",
+          "from": "1960-10-01",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1960-10-01",
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "ng-abuja",
+      "type": "city",
+      "level": "municipal",
+      "country": "NG",
+      "settlementClass": "capital",
+      "wikidata": null,
+      "coordinates": {
+        "lat": 9.05785,
+        "lon": 7.49508
+      },
+      "names": [
+        {
+          "name": "Абуджа",
+          "locative": "в Абудже",
+          "from": "1976-02-05",
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "ng-fct",
+          "from": "1976-02-05",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1976-02-05",
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": true
+    },
+    {
+      "id": "ng-abuja-emirate",
+      "type": "district",
+      "level": "district",
+      "country": "NG",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "эмират Абуджа",
+          "locative": "в эмирате Абуджа",
+          "from": null,
+          "to": "1976-02-02"
+        }
+      ],
+      "parents": [
+        {
+          "id": "ng-northern-nigeria",
+          "from": null,
+          "to": "1913-12-31"
+        },
+        {
+          "id": "ng-northern",
+          "from": "1914-01-01",
+          "to": "1967-05-26"
+        },
+        {
+          "id": "ng-north-western-state",
+          "from": "1967-05-27",
+          "to": "1976-02-02"
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": "1976-02-02",
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "ng-colony",
+      "type": "colony",
+      "level": "constituent",
+      "country": "NG",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Колония и протекторат Нигерия",
+          "locative": "в Нигерии",
+          "from": "1914-01-01",
+          "to": "1954-09-30"
+        },
+        {
+          "name": "Федерация Нигерия",
+          "locative": "в Нигерии",
+          "from": "1954-10-01",
+          "to": "1960-09-30"
+        }
+      ],
+      "parents": [
+        {
+          "id": "gb",
+          "from": "1914-01-01",
+          "to": "1960-09-30"
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1914-01-01",
+      "validTo": "1960-09-30",
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "ng-fct",
+      "type": "region",
+      "level": "regional",
+      "country": "NG",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Федеральная столичная территория",
+          "locative": "на Федеральной столичной территории",
+          "from": "1976-02-05",
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "ng",
+          "from": "1976-02-05",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1976-02-05",
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "ng-ibadan",
+      "type": "city",
+      "level": "municipal",
+      "country": "NG",
+      "settlementClass": "large_city",
+      "wikidata": null,
+      "coordinates": {
+        "lat": 7.37756,
+        "lon": 3.90591
+      },
+      "names": [
+        {
+          "name": "Ибадан",
+          "locative": "в Ибадане",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "ng-lagos-colony",
+          "from": null,
+          "to": "1906-04-30"
+        },
+        {
+          "id": "ng-southern-nigeria",
+          "from": "1906-05-01",
+          "to": "1913-12-31"
+        },
+        {
+          "id": "ng-colony",
+          "from": "1914-01-01",
+          "to": "1939-03-31"
+        },
+        {
+          "id": "ng-western",
+          "from": "1939-04-01",
+          "to": "1976-02-02"
+        },
+        {
+          "id": "ng-oyo-state",
+          "from": "1976-02-03",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
+      "id": "ng-lagos",
+      "type": "city",
+      "level": "municipal",
+      "country": "NG",
+      "settlementClass": "capital",
+      "wikidata": null,
+      "coordinates": {
+        "lat": 6.45407,
+        "lon": 3.39467
+      },
+      "names": [
+        {
+          "name": "Лагос",
+          "locative": "в Лагосе",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "ng-lagos-colony",
+          "from": null,
+          "to": "1906-04-30"
+        },
+        {
+          "id": "ng-southern-nigeria",
+          "from": "1906-05-01",
+          "to": "1913-12-31"
+        },
+        {
+          "id": "ng-colony",
+          "from": "1914-01-01",
+          "to": "1951-12-31"
+        },
+        {
+          "id": "ng-western",
+          "from": "1952-01-01",
+          "to": "1954-09-30"
+        },
+        {
+          "id": "ng-colony",
+          "from": "1954-10-01",
+          "to": "1960-09-30"
+        },
+        {
+          "id": "ng",
+          "from": "1960-10-01",
+          "to": "1967-05-26"
+        },
+        {
+          "id": "ng-lagos-state",
+          "from": "1967-05-27",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
+      "id": "ng-lagos-colony",
+      "type": "colony",
+      "level": "constituent",
+      "country": "NG",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Колония и протекторат Лагос",
+          "locative": "в колонии Лагос",
+          "from": null,
+          "to": "1906-04-30"
+        }
+      ],
+      "parents": [
+        {
+          "id": "gb",
+          "from": null,
+          "to": "1906-04-30"
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": "1906-04-30",
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "ng-lagos-state",
+      "type": "region",
+      "level": "regional",
+      "country": "NG",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "штат Лагос",
+          "locative": "в штате Лагос",
+          "from": "1967-05-27",
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "ng",
+          "from": "1967-05-27",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1967-05-27",
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "ng-niger-state",
+      "type": "region",
+      "level": "regional",
+      "country": "NG",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "штат Нигер",
+          "locative": "в штате Нигер",
+          "from": "1976-02-03",
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "ng",
+          "from": "1976-02-03",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1976-02-03",
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "ng-north-western-state",
+      "type": "region",
+      "level": "regional",
+      "country": "NG",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Северо-Западный штат",
+          "locative": "в Северо-Западном штате",
+          "from": "1967-05-27",
+          "to": "1976-02-02"
+        }
+      ],
+      "parents": [
+        {
+          "id": "ng",
+          "from": "1967-05-27",
+          "to": "1976-02-02"
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1967-05-27",
+      "validTo": "1976-02-02",
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "ng-northern",
+      "type": "region",
+      "level": "regional",
+      "country": "NG",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Северные провинции",
+          "locative": "в Северных провинциях",
+          "from": "1914-01-01",
+          "to": "1946-12-31"
+        },
+        {
+          "name": "Северная область",
+          "locative": "в Северной области",
+          "from": "1947-01-01",
+          "to": "1967-05-26"
+        }
+      ],
+      "parents": [
+        {
+          "id": "ng-colony",
+          "from": "1914-01-01",
+          "to": "1960-09-30"
+        },
+        {
+          "id": "ng",
+          "from": "1960-10-01",
+          "to": "1967-05-26"
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1914-01-01",
+      "validTo": "1967-05-26",
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "ng-northern-nigeria",
+      "type": "protectorate",
+      "level": "constituent",
+      "country": "NG",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "протекторат Северная Нигерия",
+          "locative": "в Северной Нигерии",
+          "from": "1900-01-01",
+          "to": "1913-12-31"
+        }
+      ],
+      "parents": [
+        {
+          "id": "gb",
+          "from": null,
+          "to": "1913-12-31"
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": "1913-12-31",
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "ng-oyo-state",
+      "type": "region",
+      "level": "regional",
+      "country": "NG",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "штат Ойо",
+          "locative": "в штате Ойо",
+          "from": "1976-02-03",
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "ng",
+          "from": "1976-02-03",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1976-02-03",
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "ng-southern-nigeria",
+      "type": "protectorate",
+      "level": "constituent",
+      "country": "NG",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "протекторат Южная Нигерия",
+          "locative": "в Южной Нигерии",
+          "from": "1900-01-01",
+          "to": "1906-04-30"
+        },
+        {
+          "name": "Колония и протекторат Южная Нигерия",
+          "locative": "в Южной Нигерии",
+          "from": "1906-05-01",
+          "to": "1913-12-31"
+        }
+      ],
+      "parents": [
+        {
+          "id": "gb",
+          "from": "1900-01-01",
+          "to": "1913-12-31"
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1900-01-01",
+      "validTo": "1913-12-31",
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "ng-suleja",
+      "type": "town",
+      "level": "municipal",
+      "country": "NG",
+      "settlementClass": "small_town",
+      "wikidata": null,
+      "coordinates": {
+        "lat": 9.18059,
+        "lon": 7.17939
+      },
+      "names": [
+        {
+          "name": "Абуджа",
+          "locative": "в старой Абудже",
+          "from": null,
+          "to": "1979-09-18"
+        },
+        {
+          "name": "Суледжа",
+          "locative": "в Суледже",
+          "from": "1979-09-19",
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "ng-abuja-emirate",
+          "from": null,
+          "to": "1976-02-02"
+        },
+        {
+          "id": "ng-niger-state",
+          "from": "1976-02-03",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
+      "id": "ng-western",
+      "type": "region",
+      "level": "regional",
+      "country": "NG",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Западные провинции",
+          "locative": "в Западных провинциях",
+          "from": "1939-04-01",
+          "to": "1946-12-31"
+        },
+        {
+          "name": "Западная область",
+          "locative": "в Западной области",
+          "from": "1947-01-01",
+          "to": "1967-05-26"
+        },
+        {
+          "name": "Западный штат",
+          "locative": "в Западном штате",
+          "from": "1967-05-27",
+          "to": "1976-02-02"
+        }
+      ],
+      "parents": [
+        {
+          "id": "ng-colony",
+          "from": "1939-04-01",
+          "to": "1960-09-30"
+        },
+        {
+          "id": "ng",
+          "from": "1960-10-01",
+          "to": "1976-02-02"
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1939-04-01",
+      "validTo": "1976-02-02",
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
       "id": "ph",
       "type": "state",
       "level": "national",

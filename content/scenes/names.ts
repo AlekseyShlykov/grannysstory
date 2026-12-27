@@ -13,6 +13,8 @@ export interface NamePalette {
    * naturally. Mixed families existed; this is a simplification of naming, not a statement about anyone's life.
    */
   groups?: readonly { firstNames: readonly string[]; surnames: readonly string[] }[];
+  /** Birth places whose naming differs from the rest of the country (old Abuja and the Yoruba-speaking cities). */
+  byPlace?: Readonly<Record<string, { firstNames: readonly string[]; surnames: readonly string[] }>>;
 }
 
 export const namePalettes: Record<string, NamePalette> = {
@@ -60,6 +62,14 @@ export const namePalettes: Record<string, NamePalette> = {
   PH: {
     firstNames: ["Мария", "Роса", "Коразон", "Пас", "Ремедиос", "Лурдес", "Симплисия", "Консоласьон", "Пилар", "Эсперанса"],
     surnames: ["Сантос", "Рейес", "Крус", "Баутиста", "Мендоса", "Вильянуэва", "Кастильо", "Окампо", "Сальвадор", "Толентино"]
+  },
+  // Fictional Nigerian palettes: names in use by 1913-1921 (research notes) and ordinary second names, not measured frequencies. Names that tell of a birth (twins, the child after them) are left out. A name says nothing of origin or faith.
+  NG: {
+    firstNames: ["Аканке", "Асаби", "Амоке", "Абеби", "Айока", "Моренике", "Алаке", "Грейс", "Сара", "Маргарет"],
+    surnames: ["Адейеми", "Огунлейе", "Акинола", "Оладипо", "Аджайи", "Балогун", "Адебайо", "Оджо"],
+    byPlace: {
+      "ng-suleja": { firstNames: ["Лади", "Лараба", "Амина", "Зайнабу", "Рамату", "Фацума", "Айшату"], surnames: ["Гарба", "Муса", "Ибрахим", "Шеху", "Бала", "Сани"] }
+    }
   },
   // Fictional Japanese palette for the supported cohorts, not measured regional name frequencies.
   JP: {

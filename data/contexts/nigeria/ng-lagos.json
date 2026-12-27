@@ -1,0 +1,998 @@
+{
+ "records": [
+  {
+   "id": "ng-lagos-rooms-1930s",
+   "country_code": "NG",
+   "location_id": "ng-lagos",
+   "period_start": 1931,
+   "period_end": 1937,
+   "context_type": "housing",
+   "attribute": "rented_rooms",
+   "title": "Одна комната на семью",
+   "title_en": "One room for a family",
+   "description": "В тридцатых годах семья рабочего в Лагосе обычно снимала одну комнату за два-четыре шиллинга в месяц. Одинокие мужчины жили по четверо и больше. Мебели было мало, её приносили свою.",
+   "description_en": "In the thirties a labourer’s family in Lagos usually rented one room for two to four shillings a month. Single men lived four or more to a room. There was little furniture and tenants brought their own.",
+   "statistics": [
+    {
+     "indicator": "rent_single_room_married_labourer",
+     "value": "2-4",
+     "unit": "shillings per month",
+     "year": 1932,
+     "area_id": "ng-lagos",
+     "population": "женатые рабочие Лагоса",
+     "method_note": "Среднее по годовому отчёту",
+     "source_id": "ng_ia"
+    }
+   ],
+   "sensitive": false,
+   "source_ids": [
+    "ng_ia"
+   ],
+   "evidence": [
+    {
+     "source_id": "ng_ia",
+     "repository": "Internet Archive",
+     "url": "https://archive.org/details/b31411125/page/n55/mode/1up",
+     "title": "Annual Report on the Social and Economic Progress of the People of Nigeria, 1932",
+     "record_identifier": "Colonial Reports, Annual No. 1625",
+     "document_date": "1933",
+     "language": "en",
+     "evidence_type": "administrative_report",
+     "supports": "В тридцатых годах семья рабочего в Лагосе обычно снимала одну комнату за два-четыре шиллинга в месяц. Одинокие мужчины жили по четверо и больше. Мебели было мало, её приносили свою.",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-27",
+     "rights": "Только собственный пересказ фактов. Права на воспроизведение не проверялись.",
+     "access_conditions": "Открыто без регистрации. Прочитан указанный фрагмент.",
+     "locator": "p. 50, para. 164"
+    },
+    {
+     "source_id": "ng_ia",
+     "repository": "Internet Archive",
+     "url": "https://archive.org/details/b31411174/page/n62/mode/1up",
+     "title": "Annual Report on the Social and Economic Progress of the People of Nigeria, 1937",
+     "record_identifier": "Colonial Reports, Annual No. 1886",
+     "document_date": "1938",
+     "language": "en",
+     "evidence_type": "administrative_report",
+     "supports": "В тридцатых годах семья рабочего в Лагосе обычно снимала одну комнату за два-четыре шиллинга в месяц. Одинокие мужчины жили по четверо и больше. Мебели было мало, её приносили свою.",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-27",
+     "rights": "Только собственный пересказ фактов. Права на воспроизведение не проверялись.",
+     "access_conditions": "Открыто без регистрации. Прочитан указанный фрагмент.",
+     "locator": "p. 57, para. 174"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "ng-lagos-compounds",
+   "country_code": "NG",
+   "location_id": "ng-lagos",
+   "period_start": 1900,
+   "period_end": 1939,
+   "context_type": "housing",
+   "attribute": "compound",
+   "title": "Двор большой семьи",
+   "title_en": "The family compound",
+   "description": "Старый лагосский дом был двором, где вокруг открытой середины жила вся родня. Потом дворы делили между наследниками и пускали жильцов, и свободного места не осталось.",
+   "description_en": "The old Lagos home was a compound where the whole family lived around an open space. Later the compounds were split among heirs and let to lodgers until no free space was left.",
+   "statistics": [],
+   "sensitive": false,
+   "source_ids": [
+    "ng_ia"
+   ],
+   "evidence": [
+    {
+     "source_id": "ng_ia",
+     "repository": "Internet Archive",
+     "url": "https://archive.org/details/b31411125/page/n28/mode/1up",
+     "title": "Annual Report on the Social and Economic Progress of the People of Nigeria, 1932",
+     "record_identifier": "Colonial Reports, Annual No. 1625",
+     "document_date": "1933",
+     "language": "en",
+     "evidence_type": "administrative_report",
+     "supports": "Старый лагосский дом был двором, где вокруг открытой середины жила вся родня. Потом дворы делили между наследниками и пускали жильцов, и свободного места не осталось.",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-27",
+     "rights": "Только собственный пересказ фактов. Права на воспроизведение не проверялись.",
+     "access_conditions": "Открыто без регистрации. Прочитан указанный фрагмент.",
+     "locator": "p. 23, para. 80"
+    },
+    {
+     "source_id": "ng_ia",
+     "repository": "Internet Archive",
+     "url": "https://archive.org/details/b31411125/page/n29/mode/1up",
+     "title": "Annual Report on the Social and Economic Progress of the People of Nigeria, 1932",
+     "record_identifier": "Colonial Reports, Annual No. 1625",
+     "document_date": "1933",
+     "language": "en",
+     "evidence_type": "administrative_report",
+     "supports": "Старый лагосский дом был двором, где вокруг открытой середины жила вся родня. Потом дворы делили между наследниками и пускали жильцов, и свободного места не осталось.",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-27",
+     "rights": "Только собственный пересказ фактов. Права на воспроизведение не проверялись.",
+     "access_conditions": "Открыто без регистрации. Прочитан указанный фрагмент.",
+     "locator": "p. 24, para. 81"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "ng-lagos-brazilian-houses",
+   "country_code": "NG",
+   "location_id": "ng-lagos",
+   "period_start": 1900,
+   "period_end": 1939,
+   "context_type": "housing",
+   "attribute": "brazilian_houses",
+   "title": "Дома вернувшихся из Бразилии",
+   "title_en": "The houses of the returnees from Brazil",
+   "description": "На острове Лагос стояли отдельные дома семей, чьи предки вернулись из Бразилии. Они жили не двором, а каждый в своём доме, похожем на заморский.",
+   "description_en": "On Lagos Island stood the separate houses of families whose forebears had come back from Brazil. They did not live in compounds but each in a house of its own, built in an overseas style.",
+   "statistics": [],
+   "sensitive": false,
+   "source_ids": [
+    "ng_ia"
+   ],
+   "evidence": [
+    {
+     "source_id": "ng_ia",
+     "repository": "Internet Archive",
+     "url": "https://archive.org/details/b31411125/page/n29/mode/1up",
+     "title": "Annual Report on the Social and Economic Progress of the People of Nigeria, 1932",
+     "record_identifier": "Colonial Reports, Annual No. 1625",
+     "document_date": "1933",
+     "language": "en",
+     "evidence_type": "administrative_report",
+     "supports": "Репатрианты из Бразилии и других мест строили отдельные дома более или менее по европейскому образцу",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-27",
+     "rights": "Только собственный пересказ фактов. Права на воспроизведение не проверялись.",
+     "access_conditions": "Открыто без регистрации. Прочитан указанный фрагмент.",
+     "locator": "p. 24, para. 82"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "ng-lagos-street-food-1930s",
+   "country_code": "NG",
+   "location_id": "ng-lagos",
+   "period_start": 1931,
+   "period_end": 1938,
+   "context_type": "food",
+   "attribute": "street_food",
+   "title": "Еда с уличного лотка",
+   "title_en": "Food from street vendors",
+   "description": "Рабочие в Лагосе часто не готовили сами, а покупали горячее у уличных торговок. На еду уходило от трёх до пяти пенсов в день.",
+   "description_en": "Workers in Lagos often did not cook for themselves but bought hot food from street vendors. It cost from three to five pence a day.",
+   "statistics": [
+    {
+     "indicator": "minimum_food_cost_labourer",
+     "value": 3,
+     "unit": "pence per day",
+     "year": 1932,
+     "area_id": "ng-lagos",
+     "population": "мужчины на тяжёлой работе",
+     "method_note": "Минимум по отчёту, в 1931 году назывались 5 пенсов",
+     "source_id": "ng_ia"
+    }
+   ],
+   "sensitive": false,
+   "source_ids": [
+    "ng_ia"
+   ],
+   "evidence": [
+    {
+     "source_id": "ng_ia",
+     "repository": "Internet Archive",
+     "url": "https://archive.org/details/colonial-reports-1931-1568/page/n73/mode/1up",
+     "title": "Annual Report on the Social and Economic Progress of the People of Nigeria, 1931",
+     "record_identifier": "Colonial Reports, Annual No. 1569",
+     "document_date": "1932",
+     "language": "en",
+     "evidence_type": "administrative_report",
+     "supports": "Рабочие в Лагосе часто не готовили сами, а покупали горячее у уличных торговок. На еду уходило от трёх до пяти пенсов в день.",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-27",
+     "rights": "Только собственный пересказ фактов. Права на воспроизведение не проверялись.",
+     "access_conditions": "Открыто без регистрации. Прочитан указанный фрагмент.",
+     "locator": "para. 133"
+    },
+    {
+     "source_id": "ng_ia",
+     "repository": "Internet Archive",
+     "url": "https://archive.org/details/b31411125/page/n55/mode/1up",
+     "title": "Annual Report on the Social and Economic Progress of the People of Nigeria, 1932",
+     "record_identifier": "Colonial Reports, Annual No. 1625",
+     "document_date": "1933",
+     "language": "en",
+     "evidence_type": "administrative_report",
+     "supports": "Рабочие в Лагосе часто не готовили сами, а покупали горячее у уличных торговок. На еду уходило от трёх до пяти пенсов в день.",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-27",
+     "rights": "Только собственный пересказ фактов. Права на воспроизведение не проверялись.",
+     "access_conditions": "Открыто без регистрации. Прочитан указанный фрагмент.",
+     "locator": "p. 50, para. 164"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "ng-lagos-wives-traders",
+   "country_code": "NG",
+   "location_id": "ng-lagos",
+   "period_start": 1931,
+   "period_end": 1938,
+   "context_type": "women_employment",
+   "attribute": "petty_trade",
+   "title": "Жена торговала",
+   "title_en": "The wife traded",
+   "description": "В семьях рабочих Лагоса жена почти всегда чем-нибудь торговала. На этот заработок кормили детей, а мужнины деньги шли на комнату.",
+   "description_en": "In Lagos working families the wife nearly always traded in something. Her earnings fed the children, and the husband’s money went on the room.",
+   "statistics": [],
+   "sensitive": false,
+   "source_ids": [
+    "ng_ia"
+   ],
+   "evidence": [
+    {
+     "source_id": "ng_ia",
+     "repository": "Internet Archive",
+     "url": "https://archive.org/details/b31411125/page/n55/mode/1up",
+     "title": "Annual Report on the Social and Economic Progress of the People of Nigeria, 1932",
+     "record_identifier": "Colonial Reports, Annual No. 1625",
+     "document_date": "1933",
+     "language": "en",
+     "evidence_type": "administrative_report",
+     "supports": "В большинстве случаев жёны рабочих и мелких служащих торгуют, их прибыли хватает на еду им и детям",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-27",
+     "rights": "Только собственный пересказ фактов. Права на воспроизведение не проверялись.",
+     "access_conditions": "Открыто без регистрации. Прочитан указанный фрагмент.",
+     "locator": "p. 50, para. 164"
+    },
+    {
+     "source_id": "ng_ia",
+     "repository": "Internet Archive",
+     "url": "https://archive.org/details/colonial-reports-1931-1568/page/n73/mode/1up",
+     "title": "Annual Report on the Social and Economic Progress of the People of Nigeria, 1931",
+     "record_identifier": "Colonial Reports, Annual No. 1569",
+     "document_date": "1932",
+     "language": "en",
+     "evidence_type": "administrative_report",
+     "supports": "В семьях рабочих Лагоса жена почти всегда чем-нибудь торговала. На этот заработок кормили детей, а мужнины деньги шли на комнату.",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-27",
+     "rights": "Только собственный пересказ фактов. Права на воспроизведение не проверялись.",
+     "access_conditions": "Открыто без регистрации. Прочитан указанный фрагмент.",
+     "locator": "para. 134"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "ng-lagos-infant-mortality",
+   "country_code": "NG",
+   "location_id": "ng-lagos",
+   "period_start": 1900,
+   "period_end": 1932,
+   "context_type": "demography",
+   "attribute": "infant_mortality",
+   "title": "Младенцы стали реже умирать",
+   "title_en": "Fewer babies died",
+   "description": "В 1900 году в Лагосе из тысячи младенцев до года не доживали четыреста тридцать. К 1932 году не доживали сто два. Это всё равно было очень много.",
+   "description_en": "In 1900 four hundred and thirty of every thousand babies in Lagos died before their first birthday. By 1932 it was one hundred and two. That was still a great many.",
+   "statistics": [
+    {
+     "indicator": "infant_mortality",
+     "value": 430,
+     "unit": "per 1000 live births",
+     "year": 1900,
+     "area_id": "ng-lagos",
+     "population": "город Лагос с Эбуте-Меттой",
+     "method_note": "По годовому отчёту",
+     "source_id": "ng_ia"
+    },
+    {
+     "indicator": "infant_mortality",
+     "value": 102,
+     "unit": "per 1000 live births",
+     "year": 1932,
+     "area_id": "ng-lagos",
+     "population": "город Лагос с Эбуте-Меттой",
+     "method_note": "По годовому отчёту",
+     "source_id": "ng_ia"
+    }
+   ],
+   "sensitive": true,
+   "source_ids": [
+    "ng_ia"
+   ],
+   "evidence": [
+    {
+     "source_id": "ng_ia",
+     "repository": "Internet Archive",
+     "url": "https://archive.org/details/b31411137/page/n18/mode/1up",
+     "title": "Annual Report on the Social and Economic Progress of the People of Nigeria, 1933",
+     "record_identifier": "Colonial Reports, Annual No. 1668",
+     "document_date": "1934",
+     "language": "en",
+     "evidence_type": "administrative_report",
+     "supports": "В 1900 году в Лагосе из тысячи младенцев до года не доживали четыреста тридцать. К 1932 году не доживали сто два. Это всё равно было очень много.",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-27",
+     "rights": "Только собственный пересказ фактов. Права на воспроизведение не проверялись.",
+     "access_conditions": "Открыто без регистрации. Прочитан указанный фрагмент.",
+     "locator": "p. 13, para. 35"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "ng-lagos-newcomers-1931",
+   "country_code": "NG",
+   "location_id": "ng-lagos",
+   "period_start": 1931,
+   "period_end": 1931,
+   "context_type": "migration",
+   "attribute": "born_elsewhere",
+   "title": "Больше половины приехали",
+   "title_en": "More than half came from elsewhere",
+   "description": "В 1931 году больше половины жителей Лагоса родились в других местах. Приезжие держались земляков и своих церквей и мечетей.",
+   "description_en": "In 1931 more than half the people of Lagos had been born somewhere else. Newcomers kept close to people from home and to their own churches and mosques.",
+   "statistics": [
+    {
+     "indicator": "born_outside_town",
+     "value": 58,
+     "unit": "percent",
+     "year": 1931,
+     "area_id": "ng-lagos",
+     "population": "жители города Лагос",
+     "method_note": "Перепись 1931 года по годовому отчёту",
+     "source_id": "ng_ia"
+    }
+   ],
+   "sensitive": false,
+   "source_ids": [
+    "ng_ia"
+   ],
+   "evidence": [
+    {
+     "source_id": "ng_ia",
+     "repository": "Internet Archive",
+     "url": "https://archive.org/details/b31411137/page/n21/mode/1up",
+     "title": "Annual Report on the Social and Economic Progress of the People of Nigeria, 1933",
+     "record_identifier": "Colonial Reports, Annual No. 1668",
+     "document_date": "1934",
+     "language": "en",
+     "evidence_type": "administrative_report",
+     "supports": "58 процентов жителей родились вне города",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-27",
+     "rights": "Только собственный пересказ фактов. Права на воспроизведение не проверялись.",
+     "access_conditions": "Открыто без регистрации. Прочитан указанный фрагмент.",
+     "locator": "p. 16, Migration"
+    },
+    {
+     "source_id": "ng_ia",
+     "repository": "Internet Archive",
+     "url": "https://archive.org/details/b31411125/page/n60/mode/1up",
+     "title": "Annual Report on the Social and Economic Progress of the People of Nigeria, 1932",
+     "record_identifier": "Colonial Reports, Annual No. 1625",
+     "document_date": "1933",
+     "language": "en",
+     "evidence_type": "administrative_report",
+     "supports": "В 1931 году больше половины жителей Лагоса родились в других местах. Приезжие держались земляков и своих церквей и мечетей.",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-27",
+     "rights": "Только собственный пересказ фактов. Права на воспроизведение не проверялись.",
+     "access_conditions": "Открыто без регистрации. Прочитан указанный фрагмент.",
+     "locator": "p. 55, para. 188, societies of townspeople from one place"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "ng-lagos-prices-1955",
+   "country_code": "NG",
+   "location_id": "ng-lagos",
+   "period_start": 1953,
+   "period_end": 1955,
+   "context_type": "prices_spending",
+   "attribute": "food_prices",
+   "title": "Почём была еда в Лагосе",
+   "title_en": "What food cost in Lagos",
+   "description": "В начале 1955 года в Лагосе фунт говядины стоил около двадцати двух пенсов, дюжина плантанов меньше одиннадцати, пять фунтов ямса меньше девяти. Гари подорожал до двадцати трёх пенсов за мерку.",
+   "description_en": "Early in 1955 a pound of beef in Lagos cost about twenty-two pence, a dozen plantains under eleven and five pounds of yams under nine. Gari had risen to twenty-three pence a measure.",
+   "statistics": [
+    {
+     "indicator": "retail_price_beef_1lb",
+     "value": 21.9,
+     "unit": "pence",
+     "year": 1955,
+     "area_id": "ng-lagos",
+     "population": "рынки Лагоса",
+     "method_note": "Январь 1955 года",
+     "source_id": "ng_ia"
+    },
+    {
+     "indicator": "retail_price_yams_5lb",
+     "value": 8.7,
+     "unit": "pence",
+     "year": 1955,
+     "area_id": "ng-lagos",
+     "population": "рынки Лагоса",
+     "method_note": "Январь 1955 года",
+     "source_id": "ng_ia"
+    }
+   ],
+   "sensitive": false,
+   "source_ids": [
+    "ng_ia"
+   ],
+   "evidence": [
+    {
+     "source_id": "ng_ia",
+     "repository": "Internet Archive",
+     "url": "https://archive.org/details/b31411605/page/n17/mode/1up",
+     "title": "Report on Nigeria for the Year 1954",
+     "record_identifier": "Colonial Office, Annual Report on Nigeria, 1954",
+     "document_date": "1958",
+     "language": "en",
+     "evidence_type": "administrative_report",
+     "supports": "В начале 1955 года в Лагосе фунт говядины стоил около двадцати двух пенсов, дюжина плантанов меньше одиннадцати, пять фунтов ямса меньше девяти. Гари подорожал до двадцати трёх пенсов за мерку.",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-27",
+     "rights": "Только собственный пересказ фактов. Права на воспроизведение не проверялись.",
+     "access_conditions": "Открыто без регистрации. Прочитан указанный фрагмент.",
+     "locator": "p. 16, Retail Prices"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "ng-lagos-labour-wage-1946",
+   "country_code": "NG",
+   "location_id": "ng-lagos",
+   "period_start": 1946,
+   "period_end": 1947,
+   "context_type": "wages_income",
+   "attribute": "labourer",
+   "title": "Два с половиной шиллинга в день",
+   "title_en": "Two and a half shillings a day",
+   "description": "После войны чернорабочий в Лагосе получал около двух с половиной шиллингов в день, мастеровой от четырёх с половиной до восьми. За воскресенье платили вдвое.",
+   "description_en": "After the war a labourer in Lagos earned about two and a half shillings a day, a skilled craftsman between four and a half and eight. Sunday work was paid double.",
+   "statistics": [
+    {
+     "indicator": "general_labour_daily_wage",
+     "value": 30,
+     "unit": "pence",
+     "year": 1946,
+     "area_id": "ng-lagos",
+     "population": "чернорабочие на государственной службе",
+     "method_note": "2 шиллинга 6 пенсов",
+     "source_id": "ng_ia"
+    }
+   ],
+   "sensitive": false,
+   "source_ids": [
+    "ng_ia"
+   ],
+   "evidence": [
+    {
+     "source_id": "ng_ia",
+     "repository": "Internet Archive",
+     "url": "https://archive.org/details/b31411526/page/n19/mode/1up",
+     "title": "Report on Nigeria for the Year 1946",
+     "record_identifier": "Colonial Office, Annual Report on Nigeria, 1946",
+     "document_date": "1948",
+     "language": "en",
+     "evidence_type": "administrative_report",
+     "supports": "Ставка чернорабочего в Лагосе и двойная плата за воскресенье",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-27",
+     "rights": "Только собственный пересказ фактов. Права на воспроизведение не проверялись.",
+     "access_conditions": "Открыто без регистрации. Прочитан указанный фрагмент.",
+     "locator": "p. 18, Wages"
+    },
+    {
+     "source_id": "ng_ia",
+     "repository": "Internet Archive",
+     "url": "https://archive.org/details/b31411538/page/n18/mode/1up",
+     "title": "Report on Nigeria for the Year 1947",
+     "record_identifier": "Colonial Office, Annual Report on Nigeria, 1947",
+     "document_date": "1949",
+     "language": "en",
+     "evidence_type": "administrative_report",
+     "supports": "Мастеровые от 4 шиллингов 6 пенсов до 8 шиллингов",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-27",
+     "rights": "Только собственный пересказ фактов. Права на воспроизведение не проверялись.",
+     "access_conditions": "Открыто без регистрации. Прочитан указанный фрагмент.",
+     "locator": "p. 17, consolidated wages from 1 January 1946"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "ng-lagos-youth-clubs-1955",
+   "country_code": "NG",
+   "location_id": "ng-lagos",
+   "period_start": 1955,
+   "period_end": 1955,
+   "context_type": "leisure_culture",
+   "attribute": "youth_clubs",
+   "title": "Клубы для девочек и мальчиков",
+   "title_en": "Clubs for girls and boys",
+   "description": "В середине пятидесятых в Лагосе было двадцать клубов для мальчиков и двенадцать для девочек. Играли в нетбол, теннис и футбол, на Оникане танцевали и смотрели фильмы.",
+   "description_en": "In the middle fifties Lagos had twenty clubs for boys and twelve for girls. They played netball, tennis and football, and at Onikan people danced and watched films.",
+   "statistics": [],
+   "sensitive": false,
+   "source_ids": [
+    "ng_ia"
+   ],
+   "evidence": [
+    {
+     "source_id": "ng_ia",
+     "repository": "Internet Archive",
+     "url": "https://archive.org/details/b31411617/page/n127/mode/1up",
+     "title": "Report on Nigeria for the Year 1955",
+     "record_identifier": "Colonial Office, Annual Report on Nigeria, 1955",
+     "document_date": "1958",
+     "language": "en",
+     "evidence_type": "administrative_report",
+     "supports": "В середине пятидесятых в Лагосе было двадцать клубов для мальчиков и двенадцать для девочек. Играли в нетбол, теннис и футбол, на Оникане танцевали и смотрели фильмы.",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-27",
+     "rights": "Только собственный пересказ фактов. Права на воспроизведение не проверялись.",
+     "access_conditions": "Открыто без регистрации. Прочитан указанный фрагмент.",
+     "locator": "p. 122, Lagos, community centres"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "ng-lagos-water-sellers",
+   "country_code": "NG",
+   "location_id": "ng-lagos",
+   "period_start": 1981,
+   "period_end": 1990,
+   "context_type": "housing",
+   "attribute": "water",
+   "title": "Воду покупали вёдрами",
+   "title_en": "Water was bought by the bucket",
+   "description": "В середине восьмидесятых половина Лагоса жила без водопровода. Воду брали из колодцев, покупали у разносчиков вёдрами и у цистерн. В самых бедных семьях на воду уходило от трёх до семи часов в неделю.",
+   "description_en": "In the middle of the eighties half of Lagos lived without piped water. People drew it from wells or bought it from bucket sellers and tankers. The poorest families spent between three and seven hours a week fetching it.",
+   "statistics": [],
+   "sensitive": false,
+   "source_ids": [
+    "ng_wb"
+   ],
+   "evidence": [
+    {
+     "source_id": "ng_wb",
+     "repository": "World Bank Documents and Reports, Nigeria",
+     "url": "https://documents.worldbank.org/curated/en/695791468098057700/text/multi-page.txt",
+     "title": "Nigeria, Lagos Water Supply Project, Staff Appraisal Report",
+     "record_identifier": "World Bank report 6375",
+     "document_date": "1988-04-25",
+     "language": "en",
+     "evidence_type": "administrative_report",
+     "supports": "В середине восьмидесятых половина Лагоса жила без водопровода. Воду брали из колодцев, покупали у разносчиков вёдрами и у цистерн. В самых бедных семьях на воду уходило от трёх до семи часов в неделю.",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-27",
+     "rights": "Только собственный пересказ фактов. Права на воспроизведение не проверялись.",
+     "access_conditions": "Открыто без регистрации. Прочитан указанный фрагмент.",
+     "locator": "Annex on demand, social survey of 878 households in 1985"
+    },
+    {
+     "source_id": "ng_wb",
+     "repository": "World Bank Documents and Reports, Nigeria",
+     "url": "https://documents.worldbank.org/curated/en/695791468098057700/text/multi-page.txt",
+     "title": "Nigeria, Lagos Water Supply Project, Staff Appraisal Report",
+     "record_identifier": "World Bank report 6375",
+     "document_date": "1988-04-25",
+     "language": "en",
+     "evidence_type": "administrative_report",
+     "supports": "В середине восьмидесятых половина Лагоса жила без водопровода. Воду брали из колодцев, покупали у разносчиков вёдрами и у цистерн. В самых бедных семьях на воду уходило от трёх до семи часов в неделю.",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-27",
+     "rights": "Только собственный пересказ фактов. Права на воспроизведение не проверялись.",
+     "access_conditions": "Открыто без регистрации. Прочитан указанный фрагмент.",
+     "locator": "paragraph 2.23, price of water from private sellers"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "ng-lagos-danfo-molue",
+   "country_code": "NG",
+   "location_id": "ng-lagos",
+   "period_start": 1995,
+   "period_end": 2008,
+   "context_type": "transport",
+   "attribute": "minibuses",
+   "title": "Данфо и молуэ",
+   "title_en": "Danfo and molue",
+   "description": "По Лагосу ездили на данфо и молуэ. Семьдесят пять тысяч маленьких данфо держали частные хозяева, цена то и дело менялась, ехать было тесно и небезопасно. На дорогу уходила пятая часть того, что человек мог потратить.",
+   "description_en": "People got about Lagos by danfo and molue. There were seventy-five thousand small danfo in private hands, the fare kept changing, and the ride was cramped and unsafe. A fifth of what a person had to spend went on fares.",
+   "statistics": [],
+   "sensitive": false,
+   "source_ids": [
+    "ng_wb"
+   ],
+   "evidence": [
+    {
+     "source_id": "ng_wb",
+     "repository": "World Bank Documents and Reports, Nigeria",
+     "url": "https://documents.worldbank.org/curated/en/410431469427889576/text/103068-ppa-P074963-PUBLIC-IEG-r-nigeria-0716.txt",
+     "title": "Nigeria, Lagos Urban Transport Project, Project Performance Assessment Report",
+     "record_identifier": "World Bank report 103068",
+     "document_date": "2016-06-30",
+     "language": "en",
+     "evidence_type": "administrative_report",
+     "supports": "По Лагосу ездили на данфо и молуэ. Семьдесят пять тысяч маленьких данфо держали частные хозяева, цена то и дело менялась, ехать было тесно и небезопасно. На дорогу уходила пятая часть того, что человек мог потратить.",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-27",
+     "rights": "Только собственный пересказ фактов. Права на воспроизведение не проверялись.",
+     "access_conditions": "Открыто без регистрации. Прочитан указанный фрагмент.",
+     "locator": "paragraph 1.6: 75,000 danfo, variable fares, over 20 percent of disposable income"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "ng-lagos-2017-brt-women",
+   "country_code": "NG",
+   "location_id": "ng-lagos",
+   "period_start": 2015,
+   "period_end": 2017,
+   "context_type": "transport",
+   "attribute": "bus_rapid_transit",
+   "title": "Почти половина пассажиров были женщины",
+   "title_en": "Nearly half the passengers were women",
+   "description": "На быстрых автобусах Лагоса в 2017 году каждый день ездило больше семидесяти тысяч женщин. Это почти половина всех, кто на них ездил.",
+   "description_en": "In 2017 more than seventy thousand women a day rode the fast buses of Lagos. That was nearly half of everyone who used them.",
+   "statistics": [
+    {
+     "indicator": "women_brt_passengers_per_day",
+     "value": 73320,
+     "unit": "persons",
+     "year": 2017,
+     "area_id": "ng-lagos",
+     "population": "пассажирки линии BRT",
+     "method_note": "47 процентов всех пассажиров",
+     "source_id": "ng_wb"
+    }
+   ],
+   "sensitive": false,
+   "source_ids": [
+    "ng_wb"
+   ],
+   "evidence": [
+    {
+     "source_id": "ng_wb",
+     "repository": "World Bank Documents and Reports, Nigeria",
+     "url": "https://documents.worldbank.org/curated/en/741091513007889315/text/P112956-LUTP2-ICR-AFTER-QER-FINAL4-10252017.txt",
+     "title": "Nigeria, Second Lagos Urban Transport Project, Implementation Completion and Results Report",
+     "record_identifier": "World Bank report ICR4193",
+     "document_date": "2017-10-25",
+     "language": "en",
+     "evidence_type": "administrative_report",
+     "supports": "На быстрых автобусах Лагоса в 2017 году каждый день ездило больше семидесяти тысяч женщин. Это почти половина всех, кто на них ездил.",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-27",
+     "rights": "Только собственный пересказ фактов. Права на воспроизведение не проверялись.",
+     "access_conditions": "Открыто без регистрации. Прочитан указанный фрагмент.",
+     "locator": "indicator 5 and paragraph 53: 73,320 women a day, 47 percent of BRT users"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "ng-lagos-2002-one-room",
+   "country_code": "NG",
+   "location_id": "ng-lagos",
+   "period_start": 1995,
+   "period_end": 2006,
+   "context_type": "housing",
+   "attribute": "crowded_quarters",
+   "title": "Одна комната на шестерых",
+   "title_en": "One room for six",
+   "description": "В тесных кварталах вроде Аджегунле, Макоко и Бариги семья из шести человек обычно снимала одну комнату. Кухню и умывальню делили с соседями. Воду две семьи из трёх покупали у разносчиков.",
+   "description_en": "In crowded quarters such as Ajegunle, Makoko and Bariga a family of six usually rented a single room. They shared the kitchen and the washing place with neighbours. Two families in three bought their water from sellers.",
+   "statistics": [],
+   "sensitive": false,
+   "source_ids": [
+    "ng_wb"
+   ],
+   "evidence": [
+    {
+     "source_id": "ng_wb",
+     "repository": "World Bank Documents and Reports, Nigeria",
+     "url": "https://documents.worldbank.org/curated/en/142611468096552955/text/36433.txt",
+     "title": "Nigeria, Lagos Metropolitan Development and Governance Project, Project Appraisal Document",
+     "record_identifier": "World Bank report 36433",
+     "document_date": "2006-06-07",
+     "language": "en",
+     "evidence_type": "administrative_report",
+     "supports": "В тесных кварталах вроде Аджегунле, Макоко и Бариги семья из шести человек обычно снимала одну комнату. Кухню и умывальню делили с соседями. Воду две семьи из трёх покупали у разносчиков.",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-27",
+     "rights": "Только собственный пересказ фактов. Права на воспроизведение не проверялись.",
+     "access_conditions": "Открыто без регистрации. Прочитан указанный фрагмент.",
+     "locator": "Annex, survey of nine slum communities in 2002: 65 percent tenants, 82 percent share bathroom, 65 percent share cooking facilities, 65 percent depend on water vendors"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "ng-lagos-2002-budget",
+   "country_code": "NG",
+   "location_id": "ng-lagos",
+   "period_start": 2000,
+   "period_end": 2006,
+   "context_type": "prices_spending",
+   "attribute": "household_budget",
+   "title": "Больше половины денег уходило на еду",
+   "title_en": "More than half the money went on food",
+   "description": "В бедных кварталах Лагоса в 2002 году больше половины семейных денег уходило на еду. Ещё пятая часть шла на автобусы. На учёбу детей тратили вдвое больше, чем на жильё.",
+   "description_en": "In the poor quarters of Lagos in 2002 more than half of a family’s money went on food. Another fifth went on buses. They spent twice as much on schooling as on housing.",
+   "statistics": [
+    {
+     "indicator": "food_share_of_spending",
+     "value": 52,
+     "unit": "percent",
+     "year": 2002,
+     "area_id": "ng-lagos",
+     "population": "семьи девяти бедных кварталов",
+     "method_note": "месячные траты в среднем 16092 найры",
+     "source_id": "ng_wb"
+    }
+   ],
+   "sensitive": false,
+   "source_ids": [
+    "ng_wb"
+   ],
+   "evidence": [
+    {
+     "source_id": "ng_wb",
+     "repository": "World Bank Documents and Reports, Nigeria",
+     "url": "https://documents.worldbank.org/curated/en/142611468096552955/text/36433.txt",
+     "title": "Nigeria, Lagos Metropolitan Development and Governance Project, Project Appraisal Document",
+     "record_identifier": "World Bank report 36433",
+     "document_date": "2006-06-07",
+     "language": "en",
+     "evidence_type": "administrative_report",
+     "supports": "В бедных кварталах Лагоса в 2002 году больше половины семейных денег уходило на еду. Ещё пятая часть шла на автобусы. На учёбу детей тратили вдвое больше, чем на жильё.",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-27",
+     "rights": "Только собственный пересказ фактов. Права на воспроизведение не проверялись.",
+     "access_conditions": "Открыто без регистрации. Прочитан указанный фрагмент.",
+     "locator": "Annex, survey of nine slum communities in 2002: food 52, transport almost 20, education 12, housing 6 percent of monthly spending"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "ng-lagos-street-floods",
+   "country_code": "NG",
+   "location_id": "ng-lagos",
+   "period_start": 2004,
+   "period_end": 2006,
+   "context_type": "housing",
+   "attribute": "flooding",
+   "title": "Каждый год улицы стояли в воде",
+   "title_en": "Every year the streets stood in water",
+   "description": "Около 2005 года почти у половины семей Лагоса улицу заливало в дожди. К каждой шестой вода заходила в дом. Каждая третья семья потом чинила то, что испортила вода.",
+   "description_en": "Around 2005 almost half the families in Lagos had their street flooded in the rains. In one home in six the water came inside. One family in three then had to repair what it had spoiled.",
+   "statistics": [
+    {
+     "indicator": "households_flooded_in_street",
+     "value": 43,
+     "unit": "percent",
+     "year": 2005,
+     "area_id": "ng-lagos",
+     "population": "домохозяйства города",
+     "method_note": "опрос 6000 семей",
+     "source_id": "ng_wb"
+    }
+   ],
+   "sensitive": false,
+   "source_ids": [
+    "ng_wb"
+   ],
+   "evidence": [
+    {
+     "source_id": "ng_wb",
+     "repository": "World Bank Documents and Reports, Nigeria",
+     "url": "https://documents.worldbank.org/curated/en/142611468096552955/text/36433.txt",
+     "title": "Nigeria, Lagos Metropolitan Development and Governance Project, Project Appraisal Document",
+     "record_identifier": "World Bank report 36433",
+     "document_date": "2006-06-07",
+     "language": "en",
+     "evidence_type": "administrative_report",
+     "supports": "Около 2005 года почти у половины семей Лагоса улицу заливало в дожди. К каждой шестой вода заходила в дом. Каждая третья семья потом чинила то, что испортила вода.",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-27",
+     "rights": "Только собственный пересказ фактов. Права на воспроизведение не проверялись.",
+     "access_conditions": "Открыто без регистрации. Прочитан указанный фрагмент.",
+     "locator": "paragraph 8: 43 percent flooding in the street last year, 16 percent inside the home, more than 33 percent made repairs"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "ng-lagos-2016-market",
+   "country_code": "NG",
+   "location_id": "ng-lagos",
+   "period_start": 2016,
+   "period_end": 2016,
+   "context_type": "prices_spending",
+   "attribute": "market_prices",
+   "title": "Рис стали брать по полмешка",
+   "title_en": "People bought rice by the half bag",
+   "description": "В 2016 году на рынках Лагоса мешок риса за полгода подорожал с восьми до восемнадцати тысяч найр. Многие брали уже полмешка. Торговки на рынке в Аджегунле жаловались, что и лапша подорожала в полтора раза.",
+   "description_en": "In 2016 a bag of rice in the Lagos markets went from eight to eighteen thousand naira in half a year. Many now bought half a bag. A trader at the market in Ajegunle said that noodles too had gone up by half.",
+   "statistics": [
+    {
+     "indicator": "price_bag_of_rice",
+     "value": 18000,
+     "unit": "naira",
+     "year": 2016,
+     "area_id": "ng-lagos",
+     "population": "покупатели на рынках",
+     "method_note": "Со слов торговца рисом, сентябрь 2016 года, полгода назад 8000",
+     "source_id": "ng_thisday"
+    }
+   ],
+   "sensitive": false,
+   "source_ids": [
+    "ng_thisday"
+   ],
+   "evidence": [
+    {
+     "source_id": "ng_thisday",
+     "repository": "ThisDay, Lagos",
+     "url": "https://www.thisdaylive.com/2016/09/25/nigerians-rue-impact-of-harsh-economy/",
+     "title": "Nigerians Rue Impact of Harsh Economy",
+     "record_identifier": "ThisDay, 2016-09-25",
+     "document_date": "2016-09-25",
+     "language": "en",
+     "evidence_type": "contemporary_newspaper",
+     "supports": "В 2016 году на рынках Лагоса мешок риса за полгода подорожал с восьми до восемнадцати тысяч найр. Многие брали уже полмешка. Торговки на рынке в Аджегунле жаловались, что и лапша подорожала в полтора раза.",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-27",
+     "rights": "Только собственный пересказ фактов. Права на воспроизведение не проверялись.",
+     "access_conditions": "Открыто без регистрации. Прочитан указанный фрагмент.",
+     "locator": "survey of Ajah, Ajegunle and Ikorodu markets"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  }
+ ]
+}

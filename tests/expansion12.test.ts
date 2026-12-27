@@ -78,6 +78,14 @@ const RELEASED: { code: string; cities: string[]; sovereigns: [day: string, city
     sovereigns: [["1905-01-01", "ph-manila", "us"], ["1935-11-15", "ph-cebu", "us"], ["1946-07-03", "ph-davao", "us"], ["1946-07-04", "ph-manila", "ph"], ["1972-09-23", "ph-cebu", "ph"], ["2016-06-30", "ph-davao", "ph"]],
     // She never says whom she was for, never tells of a victim or a fighter in her own family, and never excuses a killing.
     neverHeard: /я голосовала за|мой (муж|сын|брат|отец) (погиб|воевал|партизанил)|при Маркосе был порядок|сами виноваты|значит, было за что|наш мэр/i
+  },
+  {
+    code: "NG",
+    cities: ["ng-lagos", "ng-ibadan", "ng-suleja"],
+    // Under Britain until 30 September 1960; "ng-suleja" is the old town of Abuja, the capital has its own later node.
+    sovereigns: [["1905-01-01", "ng-lagos", "gb"], ["1913-12-31", "ng-suleja", "gb"], ["1960-09-30", "ng-ibadan", "gb"], ["1960-10-01", "ng-lagos", "ng"], ["1968-06-01", "ng-ibadan", "ng"], ["1995-01-01", "ng-suleja", "ng"]],
+    // No side in the war of 1967-1970, no victim or soldier of her own family, no people described as "like that".
+    neverHeard: /я голосовала за|мой (муж|сын|брат|отец) (погиб|воевал)|сами виноваты|значит, было за что|(игбо|хауса|йоруба|фулани) (все|всегда|они)|при военных был порядок|языческ|туземн/i
   }
 ];
 const YEARS = [1900, 1908, 1920, 1931, 1940];
@@ -109,10 +117,11 @@ describe.each(RELEASED)("release of $code", ({ code, cities, sovereigns, neverHe
     const own = cities.map((city) => new Set(world.packs.get(city)!.events.map((event) => event.id)));
     for (const [index, ids] of own.entries()) {
       expect(ids.size, cities[index]).toBeGreaterThanOrEqual(15);
-      // One event in two cities is one record with both places (a ship that left Manila and landed in Davao); it stays rare.
+      // One event in two cities is one record with both places (a ship that left Manila and landed in Davao, the telephone
+      // line and the motorway between Lagos and Ibadan); it stays rare.
       for (const [other, otherIds] of own.entries()) if (other !== index) {
         const shared = world.packs.get(cities[index]!)!.events.filter((event) => otherIds.has(event.id));
-        expect(shared.length, `${cities[index]}/${cities[other]}: ${shared.map((event) => event.id).join()}`).toBeLessThanOrEqual(1);
+        expect(shared.length, `${cities[index]}/${cities[other]}: ${shared.map((event) => event.id).join()}`).toBeLessThanOrEqual(2);
         expect(shared.every((event) => event.locationIds.includes(cities[index]!) && event.locationIds.includes(cities[other]!))).toBe(true);
       }
     }
@@ -479,5 +488,34 @@ describe("what is told about the Philippines", () => {
       expect(translateText(bySea, "en"), bySea).not.toMatch(/[А-Яа-яЁё]/);
       expect(bySea).not.toMatch(/вокзал|в поездах|поезд /i);
     }
+  });
+});
+
+describe("what is told about Nigeria", () => {
+  const told = (city: string, year: number, seed = "ng-life") => play(generateSession(selection(city, year, seed), packFor(city)), "pathA").dialogue.transcript.map((row) => row.text).join("\n");
+  it("offers the old town under its old name and never lets a woman be born in the capital that did not exist", () => {
+    const option = worldRegionOptions().find((region) => region.id === "ng-suleja")!;
+    expect(option.label).toBe("Абуджа, старый город");
+    expect(translateText(option.label, "en")).toBe("Abuja, the old town");
+    expect(worldRegionOptions().some((region) => region.id === "ng-abuja")).toBe(false);
+    expect(validateSelection(selection("ng-abuja", 1930, "ng-no-capital")).length).toBeGreaterThan(0);
+  });
+  it("does not send anyone to the new Abuja before there was a city to live in", () => {
+    const world = loadWholeWorld();
+    for (const year of [1930, 1960, 1975]) for (const from of ["ng-lagos", "ng-ibadan", "ng-suleja"]) {
+      expect(plausibleDestinations(world, from, year).some((place) => place.id === "ng-abuja"), `${from}/${year}`).toBe(false);
+    }
+  });
+  it("calls Nigeria independent only from October 1960 and tells the move of the capital everywhere", () => {
+    const milestones = countryContent.find((entry) => entry.country === "NG")!.milestones;
+    const voice = (id: string) => milestones.find((row) => row.id === id)!.voice;
+    for (const city of ["ng-lagos", "ng-ibadan", "ng-suleja"]) {
+      expect(told(city, 1920), city).toContain(voice("ng-1960-independence").lived);
+      expect(told(city, 1930), city).toContain(voice("ng-1991-capital").lived);
+    }
+  });
+  it("tells of the plague and of Ikeja only to those who lived in Lagos", () => {
+    expect(told("ng-lagos", 1908)).toMatch(/началась чума/);
+    for (const city of ["ng-ibadan", "ng-suleja"]) expect(told(city, 1908)).not.toMatch(/началась чума/);
   });
 });

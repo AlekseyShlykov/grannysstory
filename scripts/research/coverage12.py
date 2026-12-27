@@ -17,7 +17,7 @@ from primary_evidence import PERIODS, STANDARD, applies, has_primary, share  # n
 
 PLAN = {
     'AU': ('Австралия', ['au-sydney', 'au-melbourne', 'au-brisbane']),
-    'NG': ('Нигерия', ['ng-lagos', 'ng-abuja', 'ng-ibadan']),
+    'NG': ('Нигерия', ['ng-lagos', 'ng-ibadan', 'ng-suleja', 'ng-abuja']),
     'TH': ('Таиланд', ['th-bangkok', 'th-chiang-mai', 'th-phuket']),
     'MA': ('Марокко', ['ma-casablanca', 'ma-rabat', 'ma-marrakech']),
     'AR': ('Аргентина', ['ar-buenos-aires', 'ar-cordoba', 'ar-rosario']),

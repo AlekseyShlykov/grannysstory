@@ -1,6 +1,6 @@
 import { branchCatalog } from "../../content/scenes/branchCatalog";
 import type { CountryOrigin } from "../../content/scenes/countries/types";
-import { namePalettes } from "../../content/scenes/names";
+import { namePalettes, type NamePalette } from "../../content/scenes/names";
 import { retirementAge } from "../../content/scenes/occupations";
 import { genericRegionNarrative, regionNarratives } from "../../content/scenes/regions";
 import { getPlace, placeNameAt } from "../data/world";
@@ -168,14 +168,15 @@ interface GeneratedFamily {
   familyEvent: Pick<LifeEvent, "year" | "title" | "text" | "peopleIds">;
 }
 
-function grandmotherName(country: string, random: ReturnType<typeof seededRandom>, origin: CountryOrigin | null): string {
-  const palette = origin
+function grandmotherName(country: string, birthPlaceId: string, random: ReturnType<typeof seededRandom>, origin: CountryOrigin | null): string {
+  const palette: NamePalette = origin
     ? { firstNames: origin.names.flatMap((group) => group.firstNames), surnames: origin.names.flatMap((group) => group.surnames), groups: origin.names }
     : namePalettes[country] ?? namePalettes.RU!;
-  const first = random.pick(palette.firstNames);
+  const { firstNames, surnames } = palette.byPlace?.[birthPlaceId] ?? palette;
+  const first = random.pick(firstNames);
   // Three draws regardless of palette, so the rest of the generated life does not depend on the naming culture.
   const patronymic = random.pick(namePalettes.RU!.patronymics!);
-  const surname = random.pick(palette.groups?.find((group) => group.firstNames.includes(first))?.surnames ?? palette.surnames);
+  const surname = random.pick(palette.groups?.find((group) => group.firstNames.includes(first))?.surnames ?? surnames);
   if (palette.patronymics) return `${first} ${patronymic} ${surname}`;
   return palette.surnameFirst ? `${surname} ${first}` : `${first} ${surname}`;
 }
@@ -187,7 +188,7 @@ function createFamily(selection: StartSelection, random: ReturnType<typeof seede
   const parentIsDaughter = random.next() < 0.62;
   const grandmother: Person = {
     id: "grandmother",
-    name: grandmotherName(country, random, originOf(selection)),
+    name: grandmotherName(country, selection.birthRegionId, random, originOf(selection)),
     birthYear: selection.birthYear,
     parentIds: []
   };
