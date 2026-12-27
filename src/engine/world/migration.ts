@@ -1,6 +1,6 @@
 import type { SettlementClass, WorldData, WorldLocation } from "../../data/worldTypes";
 import type { RandomSource } from "../random";
-import { existsAt, getLocation, inPeriod, isoDay, isSettlement, occupationAt, resolveLocationId, sovereignAt } from "./geography";
+import { existsAt, getLocation, governedTerritoryAt, inPeriod, isoDay, isSettlement, occupationAt, resolveLocationId, sovereignAt } from "./geography";
 import { partitionPartIds } from "./partition";
 import type { ResidencePeriod } from "./events";
 import type { MigrationCorridor } from "../../../content/historical/migrationCorridors";
@@ -33,7 +33,10 @@ export function checkMove(world: WorldData, fromId: string, toId: string, year: 
   const division = to.partitions?.find((partition) => inPeriod(day, partition.from, partition.to));
   const destinationStates = division ? division.into.map((id) => sovereignAt(world, id, day)) : [sovereignAt(world, to.id, day)];
   const sameState = destinationStates.includes(sovereignAt(world, from.id, day));
-  if (!sameState && !allowInternational) return { ok: false, reason: "crosses a state border" };
+  // One flag over two countries is not one country: Manila and Detroit were both under the United States until 1946,
+  // yet the way between them was an emigration with its own quota, never an ordinary move.
+  const overseas = from.country !== to.country && Boolean(governedTerritoryAt(world, from.id, day) ?? governedTerritoryAt(world, to.id, day));
+  if ((!sameState || overseas) && !allowInternational) return { ok: false, reason: "crosses a state border" };
   return { ok: true };
 }
 
@@ -75,7 +78,8 @@ export function residenceIssues(world: WorldData, residences: ResidencePeriod[])
 
 /** Corridors open to her that year: she lives in one of the origin states and the path is dated as open. */
 export function openCorridors(world: WorldData, fromId: string, year: number, corridors: readonly MigrationCorridor[]): MigrationCorridor[] {
-  const state = sovereignAt(world, fromId, isoDay(year));
+  // The corridors are dated for citizens of the ruling state; people of its colonies had other rules.
+  const state = governedTerritoryAt(world, fromId, isoDay(year)) ? null : sovereignAt(world, fromId, isoDay(year));
   return corridors.filter((corridor) => year >= corridor.fromYear && year <= corridor.toYear && state !== null && corridor.fromStates.includes(state));
 }
 

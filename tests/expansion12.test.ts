@@ -13,12 +13,12 @@ import { parseSave, serializeSave } from "../src/engine/persistence";
 import { menuRegions, validateSelection, worldRegionOptions } from "../src/engine/setup";
 import { getLocation, historyChainAt, sovereignAt } from "../src/engine/world/geography";
 import { relevantEvents } from "../src/engine/world/events";
-import { checkMove } from "../src/engine/world/migration";
+import { checkMove, plausibleDestinations } from "../src/engine/world/migration";
 import { branchCatalog } from "../content/scenes/branchCatalog";
 import { occupations } from "../content/scenes/occupations";
 import { countryContent } from "../content/scenes/countries";
 import { originById } from "../content/scenes/origins";
-import { mildClimateLines, mildWinterCountries, tropicalCountries, tropicalLines } from "../content/scenes/mildClimate";
+import { mildClimateLines, mildWinterCountries, seaPassageLines, tropicalCountries, tropicalLines } from "../content/scenes/mildClimate";
 import { translateText } from "../src/i18n";
 import { atlasPatterns } from "../content/memory/atlasPatterns";
 import { earlyLifeThreads } from "../content/scenes/earlyLifeThreads";
@@ -70,6 +70,14 @@ const RELEASED: { code: string; cities: string[]; sovereigns: [day: string, city
     sovereigns: [["1900-01-01", "ar-buenos-aires", "ar"], ["1955-09-20", "ar-cordoba", "ar"], ["1976-03-24", "ar-rosario", "ar"], ["2020-01-01", "ar-buenos-aires", "ar"]],
     // She never says whom she was for, never loses a child of her own to 1976–1983, and never excuses it.
     neverHeard: /мой сын пропал|моего сына (увели|забрали)|я голосовала за|наш генерал|значит, было за что/i
+  },
+  {
+    code: "PH",
+    cities: ["ph-manila", "ph-cebu", "ph-davao"],
+    // Under the United States until 3 July 1946; the Commonwealth of 1935 was not independence.
+    sovereigns: [["1905-01-01", "ph-manila", "us"], ["1935-11-15", "ph-cebu", "us"], ["1946-07-03", "ph-davao", "us"], ["1946-07-04", "ph-manila", "ph"], ["1972-09-23", "ph-cebu", "ph"], ["2016-06-30", "ph-davao", "ph"]],
+    // She never says whom she was for, never tells of a victim or a fighter in her own family, and never excuses a killing.
+    neverHeard: /я голосовала за|мой (муж|сын|брат|отец) (погиб|воевал|партизанил)|при Маркосе был порядок|сами виноваты|значит, было за что|наш мэр/i
   }
 ];
 const YEARS = [1900, 1908, 1920, 1931, 1940];
@@ -101,7 +109,12 @@ describe.each(RELEASED)("release of $code", ({ code, cities, sovereigns, neverHe
     const own = cities.map((city) => new Set(world.packs.get(city)!.events.map((event) => event.id)));
     for (const [index, ids] of own.entries()) {
       expect(ids.size, cities[index]).toBeGreaterThanOrEqual(15);
-      for (const [other, otherIds] of own.entries()) if (other !== index) expect([...ids].filter((id) => otherIds.has(id))).toEqual([]);
+      // One event in two cities is one record with both places (a ship that left Manila and landed in Davao); it stays rare.
+      for (const [other, otherIds] of own.entries()) if (other !== index) {
+        const shared = world.packs.get(cities[index]!)!.events.filter((event) => otherIds.has(event.id));
+        expect(shared.length, `${cities[index]}/${cities[other]}: ${shared.map((event) => event.id).join()}`).toBeLessThanOrEqual(1);
+        expect(shared.every((event) => event.locationIds.includes(cities[index]!) && event.locationIds.includes(cities[other]!))).toBe(true);
+      }
     }
     const titles = new Set((world.packs.get(code.toLowerCase())?.events ?? []).map((event) => event.title));
     for (const city of cities) for (const event of world.packs.get(city)!.events) expect(titles.has(event.title), event.id).toBe(false);
@@ -431,6 +444,40 @@ describe("what is told about Argentina under the generals", () => {
     for (const city of ["ar-buenos-aires", "ar-cordoba", "ar-rosario"]) for (const year of [1903, 1917, 1929, 1938]) {
       const text = play(generateSession(selection(city, year, `mothers-${year}`), packFor(city)), "pathA").dialogue.transcript.map((row) => row.text).join("\n");
       expect(text.includes(voice.lived), `${city}/${year}`).toBe(true);
+    }
+  });
+});
+
+describe("what is told about the Philippines", () => {
+  it("does not call the islands independent before July 1946 and tells of martial law in every city", () => {
+    const milestones = countryContent.find((entry) => entry.country === "PH")!.milestones;
+    const voice = (id: string) => milestones.find((row) => row.id === id)!.voice;
+    for (const city of ["ph-manila", "ph-cebu", "ph-davao"]) for (const year of [1904, 1918, 1930, 1939]) {
+      const text = play(generateSession(selection(city, year, `ph-law-${year}`), packFor(city)), "pathA").dialogue.transcript.map((row) => row.text).join("\n");
+      expect(text.includes(voice("ph-1972-martial-law").lived), `${city}/${year}`).toBe(true);
+    }
+    expect(voice("ph-1935-commonwealth").lived).toMatch(/Ещё под Америкой/);
+  });
+  it("tells the end of the war by the city she lived in", () => {
+    const told = (city: string) => play(generateSession(selection(city, 1922, "ph-1945"), packFor(city)), "pathA").dialogue.transcript.map((row) => row.text).join("\n");
+    expect(told("ph-manila")).toMatch(/за Манилу бились целый месяц/);
+    for (const city of ["ph-cebu", "ph-davao"]) {
+      expect(told(city)).toMatch(/в город вошли американцы/);
+      expect(told(city)).not.toMatch(/за Манилу бились/);
+    }
+  });
+  it("never moves her to the United States as if it were the same country, and tells no American news as hers", () => {
+    const world = loadWholeWorld();
+    for (const year of [1920, 1930, 1939, 1946]) {
+      expect(checkMove(world, "ph-cebu", "us-detroit", year).ok, String(year)).toBe(false);
+      expect(plausibleDestinations(world, "ph-cebu", year === 1946 ? 1947 : year).map((place) => place.country).every((country) => country === "PH")).toBe(true);
+    }
+  });
+  it("has wharves and ships where the shared lines have stations and trains", () => {
+    for (const [shared, bySea] of Object.entries(seaPassageLines)) {
+      expect(translateText(shared, "en"), shared).not.toMatch(/[А-Яа-яЁё]/);
+      expect(translateText(bySea, "en"), bySea).not.toMatch(/[А-Яа-яЁё]/);
+      expect(bySea).not.toMatch(/вокзал|в поездах|поезд /i);
     }
   });
 });

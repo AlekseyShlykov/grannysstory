@@ -55,7 +55,7 @@ function outcomeCopy(state: GameSessionState, type: BranchType, outcomeId: "path
   const title = outcomeId === "pathA" ? definition.titleA : definition.titleB;
   const question = outcomeId === "pathA" ? definition.questionA : definition.questionB;
   const answer = sharedLine(state, outcomeId === "pathA" ? definition.answerA : definition.answerB);
-  const consequence = outcomeId === "pathA" ? definition.consequenceA : definition.consequenceB;
+  const consequence = sharedLine(state, outcomeId === "pathA" ? definition.consequenceA : definition.consequenceB);
   return {
     label: title,
     replayText: `${title}. ${consequence}`,

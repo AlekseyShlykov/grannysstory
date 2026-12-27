@@ -56,6 +56,11 @@ export const namePalettes: Record<string, NamePalette> = {
     firstNames: ["Мария", "Роса", "Ана", "Кармен", "Хуана", "Эльба", "Нелида", "Ирма", "Амалия", "Делия"],
     surnames: ["Гарсия", "Фернандес", "Родригес", "Гомес", "Росси", "Феррари", "Лопес", "Мартинес", "Суарес", "Бруно"]
   },
+  // Fictional Philippine palette: Spanish given names and surnames common in these cohorts, not measured regional frequencies. A surname says nothing of origin.
+  PH: {
+    firstNames: ["Мария", "Роса", "Коразон", "Пас", "Ремедиос", "Лурдес", "Симплисия", "Консоласьон", "Пилар", "Эсперанса"],
+    surnames: ["Сантос", "Рейес", "Крус", "Баутиста", "Мендоса", "Вильянуэва", "Кастильо", "Окампо", "Сальвадор", "Толентино"]
+  },
   // Fictional Japanese palette for the supported cohorts, not measured regional name frequencies.
   JP: {
     firstNames: ["Хару", "Фуми", "Ёси", "Сидзу", "Умэ", "Кику", "Сатико", "Тосико"],

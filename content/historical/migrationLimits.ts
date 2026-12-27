@@ -24,5 +24,10 @@ export const unreviewedMigrationWindows = [
     country: "AT", fromYear: 1944, toYear: 1955,
     eventIds: ["at-graz-1944-03-19-bombing", "at-1945-04-27-independence", "at-1955-10-26-neutrality"],
     note: "The last year of the war, then four zones with their own rules until October 1955. People did travel between them; the permits and dates are not reviewed, so new choices move outside this window."
+  },
+  {
+    country: "PH", fromYear: 1941, toYear: 1945,
+    eventIds: ["ph-colony-1941-attack", "ph-manila-1942-occupation", "ph-manila-1945-battle", "ph-cebu-1945-liberation", "ph-davao-1945-liberation"],
+    note: "All three cities were under Japanese occupation until the spring of 1945 and lie on different islands. Wartime passages between them are not reviewed, so no move for work or love is generated in these years."
   }
 ] as const;

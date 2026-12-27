@@ -64,6 +64,11 @@ export function historyChainAt(world: WorldData, id: string, day: string): strin
   return chain.filter((node, index) => index <= governed || world.locations.get(node)?.type === "world");
 }
 
+/** The colony or protectorate a place belonged to on that day, or null where the state itself governed. */
+export function governedTerritoryAt(world: WorldData, id: string, day: string): string | null {
+  return ancestorsAt(world, id, day).find((node) => ["colony", "protectorate"].includes(world.locations.get(node)?.type ?? "")) ?? null;
+}
+
 /** Topmost state in the chain: a Tver resident in 1950 lives in the USSR, in 2000 in the Russian Federation. */
 export function sovereignAt(world: WorldData, id: string, day: string): string | null {
   const states = ancestorsAt(world, id, day).filter((node) => world.locations.get(node)?.type === "state");

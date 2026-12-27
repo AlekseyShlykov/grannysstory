@@ -9196,6 +9196,501 @@
       "abolished": []
     },
     {
+      "id": "ph",
+      "type": "state",
+      "level": "national",
+      "country": "PH",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Филиппины",
+          "locative": "на Филиппинах",
+          "from": "1946-07-04",
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "world",
+          "from": "1946-07-04",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1946-07-04",
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "ph-cebu",
+      "type": "city",
+      "level": "municipal",
+      "country": "PH",
+      "settlementClass": "large_city",
+      "wikidata": null,
+      "coordinates": {
+        "lat": 10.31672,
+        "lon": 123.89071
+      },
+      "names": [
+        {
+          "name": "Себу",
+          "locative": "в Себу",
+          "from": null,
+          "to": "1937-02-23"
+        },
+        {
+          "name": "Себу",
+          "locative": "в Себу",
+          "from": "1937-02-24",
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "ph-cebu-province",
+          "from": null,
+          "to": "1937-02-23"
+        },
+        {
+          "id": "ph-colony",
+          "from": "1937-02-24",
+          "to": "1946-07-03"
+        },
+        {
+          "id": "ph",
+          "from": "1946-07-04",
+          "to": "1973-08-20"
+        },
+        {
+          "id": "ph-vii",
+          "from": "1973-08-21",
+          "to": null
+        }
+      ],
+      "occupations": [
+        {
+          "by": "Япония",
+          "from": "1942-04",
+          "to": "1945-03-27"
+        }
+      ],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
+      "id": "ph-cebu-province",
+      "type": "province",
+      "level": "regional",
+      "country": "PH",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "провинция Себу",
+          "locative": "в провинции Себу",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "ph-colony",
+          "from": null,
+          "to": "1946-07-03"
+        },
+        {
+          "id": "ph",
+          "from": "1946-07-04",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "ph-colony",
+      "type": "colony",
+      "level": "constituent",
+      "country": "PH",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Филиппинские острова",
+          "locative": "на Филиппинских островах",
+          "from": null,
+          "to": "1935-11-14"
+        },
+        {
+          "name": "Филиппинское Содружество",
+          "locative": "в Филиппинском Содружестве",
+          "from": "1935-11-15",
+          "to": "1946-07-03"
+        }
+      ],
+      "parents": [
+        {
+          "id": "us",
+          "from": null,
+          "to": "1946-07-03"
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": "1946-07-03",
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "ph-davao",
+      "type": "city",
+      "level": "municipal",
+      "country": "PH",
+      "settlementClass": "large_city",
+      "wikidata": null,
+      "coordinates": {
+        "lat": 7.07306,
+        "lon": 125.61278
+      },
+      "names": [
+        {
+          "name": "Давао",
+          "locative": "в Давао",
+          "from": null,
+          "to": "1937-02-28"
+        },
+        {
+          "name": "Давао",
+          "locative": "в Давао",
+          "from": "1937-03-01",
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "ph-colony",
+          "from": null,
+          "to": "1903-07-14"
+        },
+        {
+          "id": "ph-moro",
+          "from": "1903-07-15",
+          "to": "1914-08-31"
+        },
+        {
+          "id": "ph-davao-province",
+          "from": "1914-09-01",
+          "to": "1937-02-28"
+        },
+        {
+          "id": "ph-colony",
+          "from": "1937-03-01",
+          "to": "1946-07-03"
+        },
+        {
+          "id": "ph",
+          "from": "1946-07-04",
+          "to": "1973-08-20"
+        },
+        {
+          "id": "ph-xi",
+          "from": "1973-08-21",
+          "to": null
+        }
+      ],
+      "occupations": [
+        {
+          "by": "Япония",
+          "from": "1941-12-20",
+          "to": "1945-05-03"
+        }
+      ],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
+      "id": "ph-davao-province",
+      "type": "province",
+      "level": "regional",
+      "country": "PH",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "провинция Давао",
+          "locative": "в провинции Давао",
+          "from": "1914-09-01",
+          "to": "1967-05-07"
+        }
+      ],
+      "parents": [
+        {
+          "id": "ph-moro",
+          "from": "1914-09-01",
+          "to": "1920-05-04"
+        },
+        {
+          "id": "ph-colony",
+          "from": "1920-05-05",
+          "to": "1946-07-03"
+        },
+        {
+          "id": "ph",
+          "from": "1946-07-04",
+          "to": "1967-05-07"
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1914-09-01",
+      "validTo": "1967-05-07",
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "ph-greater-manila",
+      "type": "region",
+      "level": "regional",
+      "country": "PH",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Большая Манила",
+          "locative": "в Большой Маниле",
+          "from": "1942-01-01",
+          "to": "1946-10-09"
+        }
+      ],
+      "parents": [
+        {
+          "id": "ph-colony",
+          "from": "1942-01-01",
+          "to": "1946-07-03"
+        },
+        {
+          "id": "ph",
+          "from": "1946-07-04",
+          "to": "1946-10-09"
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1942-01-01",
+      "validTo": "1946-10-09",
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "ph-manila",
+      "type": "city",
+      "level": "municipal",
+      "country": "PH",
+      "settlementClass": "large_city",
+      "wikidata": null,
+      "coordinates": {
+        "lat": 14.6042,
+        "lon": 120.9822
+      },
+      "names": [
+        {
+          "name": "Манила",
+          "locative": "в Маниле",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "ph-colony",
+          "from": null,
+          "to": "1941-12-31"
+        },
+        {
+          "id": "ph-greater-manila",
+          "from": "1942-01-01",
+          "to": "1946-10-09"
+        },
+        {
+          "id": "ph",
+          "from": "1946-10-10",
+          "to": "1975-11-06"
+        },
+        {
+          "id": "ph-metro",
+          "from": "1975-11-07",
+          "to": null
+        }
+      ],
+      "occupations": [
+        {
+          "by": "Япония",
+          "from": "1942-01-02",
+          "to": "1945-03-03"
+        }
+      ],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
+      "id": "ph-metro",
+      "type": "region",
+      "level": "regional",
+      "country": "PH",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Столичный регион Манилы",
+          "locative": "в столичном регионе Манилы",
+          "from": "1975-11-07",
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "ph",
+          "from": "1975-11-07",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1975-11-07",
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "ph-moro",
+      "type": "province",
+      "level": "regional",
+      "country": "PH",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "провинция Моро",
+          "locative": "в провинции Моро",
+          "from": "1903-07-15",
+          "to": "1913-12-19"
+        },
+        {
+          "name": "департамент Минданао и Сулу",
+          "locative": "в департаменте Минданао и Сулу",
+          "from": "1913-12-20",
+          "to": "1920-05-04"
+        }
+      ],
+      "parents": [
+        {
+          "id": "ph-colony",
+          "from": "1903-07-15",
+          "to": "1920-05-04"
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1903-07-15",
+      "validTo": "1920-05-04",
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "ph-vii",
+      "type": "region",
+      "level": "regional",
+      "country": "PH",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "регион VII",
+          "locative": "в регионе VII",
+          "from": "1973-08-21",
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "ph",
+          "from": "1973-08-21",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1973-08-21",
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "ph-xi",
+      "type": "region",
+      "level": "regional",
+      "country": "PH",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "регион XI",
+          "locative": "в регионе XI",
+          "from": "1973-08-21",
+          "to": "2001-09-18"
+        },
+        {
+          "name": "регион Давао",
+          "locative": "в регионе Давао",
+          "from": "2001-09-19",
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "ph",
+          "from": "1973-08-21",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1973-08-21",
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
       "id": "pl",
       "type": "state",
       "level": "national",

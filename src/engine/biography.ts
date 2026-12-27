@@ -498,7 +498,7 @@ export function commitBranch(state: GameSessionState, outcomeId: "pathA" | "path
   };
   // Later branches still need a consequence after the decision, even when the conversation is close.
   const consequenceYear = Math.min(active.year + 8, state.selection.conversationYear);
-  const consequenceText = outcomeId === "pathA" ? definition.consequenceA : definition.consequenceB;
+  const consequenceText = sharedLine(state, outcomeId === "pathA" ? definition.consequenceA : definition.consequenceB);
   const consequenceEvent: LifeEvent = {
     id: `life:${active.type}:consequence`,
     year: consequenceYear,

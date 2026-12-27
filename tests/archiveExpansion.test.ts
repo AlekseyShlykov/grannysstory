@@ -72,7 +72,9 @@ describe("archive expansion packages", () => {
       for (const other of group.filter((id) => id !== city)) {
         const otherEvents = relevantEvents(world, [{ placeId: other, fromYear: 1900, toYear: 2020 }],
           { birthYear: 1900, groups: [] }, 1900, 2020);
-        expect(otherEvents.filter((item) => own.includes(item.event.id))).toEqual([]);
+        // A record that names both cities belongs to both (the ships of 1918 left Manila and landed in Davao); nothing else crosses.
+        const namesBoth = (ids: readonly string[]) => ids.includes(city) && ids.includes(other);
+        expect(otherEvents.filter((item) => own.includes(item.event.id) && !namesBoth(item.event.locationIds))).toEqual([]);
       }
     }
   });

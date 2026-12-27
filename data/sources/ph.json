@@ -1,0 +1,1788 @@
+{
+  "sources": [
+    {
+      "source_id": "ph_geo",
+      "name": "GeoNames",
+      "publisher": "GeoNames",
+      "country": "PH",
+      "url": "https://www.geonames.org/1717512/cebu-city.html",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "geography"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "GeoNames CC BY 4.0",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "gazetteer",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph-manila",
+        "ph-cebu",
+        "ph-davao"
+      ],
+      "notes": "Ручная проверка отдельных документов.",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "GeoNames"
+    },
+    {
+      "source_id": "ph_law",
+      "name": "The Lawphil Project, Arellano Law Foundation",
+      "publisher": "The Lawphil Project, Arellano Law Foundation",
+      "country": "PH",
+      "url": "https://lawphil.net/statutes/comacts/ca1936/ca_58_1936.html",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "library",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph",
+        "ph-colony",
+        "ph-manila",
+        "ph-cebu",
+        "ph-davao",
+        "ph-moro",
+        "ph-cebu-province",
+        "ph-davao-province",
+        "ph-greater-manila",
+        "ph-xi",
+        "ph-metro",
+        "ph-vii"
+      ],
+      "notes": "Ручная проверка отдельных документов.",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "The Lawphil Project, Arellano Law Foundation"
+    },
+    {
+      "source_id": "ph_app",
+      "name": "The American Presidency Project, UC Santa Barbara",
+      "publisher": "The American Presidency Project, UC Santa Barbara",
+      "country": "PH",
+      "url": "https://www.presidency.ucsb.edu/documents/proclamation-2695-independence-the-philippines",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph",
+        "ph-colony"
+      ],
+      "notes": "Ручная проверка отдельных документов.",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "The American Presidency Project, UC Santa Barbara"
+    },
+    {
+      "source_id": "ph_pia",
+      "name": "Philippine Information Agency",
+      "publisher": "Philippine Information Agency",
+      "country": "PH",
+      "url": "https://pia.gov.ph/news/davao-city-lgu-to-strengthen-observance-of-liberation-day/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "not_accessible",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [
+        "HTTP 403"
+      ],
+      "status": "inaccessible",
+      "accessed": "2026-12-27",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph-davao"
+      ],
+      "notes": "HTTP 403",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "Philippine Information Agency"
+    },
+    {
+      "source_id": "ph_pw",
+      "name": "Pacific Wrecks",
+      "publisher": "Pacific Wrecks",
+      "country": "PH",
+      "url": "https://pacificwrecks.com/location/philippines_cebu.html",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph-cebu",
+        "ph-davao"
+      ],
+      "notes": "Ручная проверка отдельных документов.",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "Pacific Wrecks"
+    },
+    {
+      "source_id": "ph_ww",
+      "name": "The National WWII Museum, New Orleans",
+      "publisher": "The National WWII Museum, New Orleans",
+      "country": "PH",
+      "url": "https://www.nationalww2museum.org/war/articles/book-review-rampage-macarthur-yamashita-and-battle-manila",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "museum",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph-manila"
+      ],
+      "notes": "Ручная проверка отдельных документов.",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "The National WWII Museum, New Orleans"
+    },
+    {
+      "source_id": "ph_jp",
+      "name": "Consulate-General of Japan in Davao",
+      "publisher": "Consulate-General of Japan in Davao",
+      "country": "PH",
+      "url": "https://www.davao.ph.emb-japan.go.jp/itpr_ja/11_000001_00467.html",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "not_accessible",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [
+        "HTTP 403"
+      ],
+      "status": "inaccessible",
+      "accessed": "2026-12-27",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph-davao"
+      ],
+      "notes": "HTTP 403",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "Consulate-General of Japan in Davao"
+    },
+    {
+      "source_id": "ph_pcij",
+      "name": "Philippine Center for Investigative Journalism",
+      "publisher": "Philippine Center for Investigative Journalism",
+      "country": "PH",
+      "url": "https://pcij.org/2016/03/17/the-gender-mix-more-womenbrvoters-still-more-men-in-power/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph",
+        "ph-colony"
+      ],
+      "notes": "Ручная проверка отдельных документов.",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "Philippine Center for Investigative Journalism"
+    },
+    {
+      "source_id": "ph_pcw",
+      "name": "Philippine Commission on Women",
+      "publisher": "Philippine Commission on Women",
+      "country": "PH",
+      "url": "https://pcw.gov.ph/pcw-statement-on-the-78th-anniversary-of-womens-suffrage-in-the-philippines/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "not_accessible",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [
+        "HTTP 403"
+      ],
+      "status": "inaccessible",
+      "accessed": "2026-12-27",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph"
+      ],
+      "notes": "HTTP 403",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "Philippine Commission on Women"
+    },
+    {
+      "source_id": "ph_ncca",
+      "name": "National Commission for Culture and the Arts",
+      "publisher": "National Commission for Culture and the Arts",
+      "country": "PH",
+      "url": "https://ncca.gov.ph/about-culture-and-arts/in-focus/a-celebration-of-herstory-filipino-women-in-legislation-and-politics/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "not_accessible",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [
+        "Ошибка разрешения имени сайта"
+      ],
+      "status": "inaccessible",
+      "accessed": "2026-12-27",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph"
+      ],
+      "notes": "Ошибка разрешения имени сайта",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "National Commission for Culture and the Arts"
+    },
+    {
+      "source_id": "ph_house",
+      "name": "US House of Representatives, History, Art & Archives",
+      "publisher": "US House of Representatives, History, Art & Archives",
+      "country": "PH",
+      "url": "https://history.house.gov/Exhibitions-and-Publications/APA/Historical-essays/Exclusion-and-Empire/The-Philippines/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph",
+        "ph-colony"
+      ],
+      "notes": "Ручная проверка отдельных документов.",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "US House of Representatives, History, Art & Archives"
+    },
+    {
+      "source_id": "ph_nhcp",
+      "name": "National Historical Commission of the Philippines, Registry of Historic Sites",
+      "publisher": "National Historical Commission of the Philippines, Registry of Historic Sites",
+      "country": "PH",
+      "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/unang-brodkast-sa-telebisyon-sa-pilipinas/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "government",
+      "languages": [
+        "en",
+        "fil"
+      ],
+      "location_ids": [
+        "ph",
+        "ph-manila",
+        "ph-cebu",
+        "ph-davao"
+      ],
+      "notes": "Ручная проверка отдельных документов.",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "National Historical Commission of the Philippines, Registry of Historic Sites"
+    },
+    {
+      "source_id": "ph_frus",
+      "name": "US Department of State, Office of the Historian, FRUS",
+      "publisher": "US Department of State, Office of the Historian, FRUS",
+      "country": "PH",
+      "url": "https://history.state.gov/historicaldocuments/frus1931-41v02/d422",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph",
+        "ph-colony",
+        "ph-manila"
+      ],
+      "notes": "Ручная проверка отдельных документов.",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "US Department of State, Office of the Historian, FRUS"
+    },
+    {
+      "source_id": "ph_usgs",
+      "name": "US Geological Survey",
+      "publisher": "US Geological Survey",
+      "country": "PH",
+      "url": "https://pubs.usgs.gov/fs//1997/fs113-97/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph",
+        "ph-colony"
+      ],
+      "notes": "Ручная проверка отдельных документов.",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "US Geological Survey"
+    },
+    {
+      "source_id": "ph_un",
+      "name": "Office of the UN High Commissioner for Human Rights",
+      "publisher": "Office of the UN High Commissioner for Human Rights",
+      "country": "PH",
+      "url": "https://bangkok.ohchr.org/news/2020/news-release-philippines-un-report-details-widespread-human-rights-violations-and",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph",
+        "ph-colony"
+      ],
+      "notes": "Ручная проверка отдельных документов.",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "Office of the UN High Commissioner for Human Rights"
+    },
+    {
+      "source_id": "ph_holy",
+      "name": "Holy See, Papal journeys",
+      "publisher": "The Holy See",
+      "country": "PH",
+      "url": "https://www.vatican.va/content/paul-vi/en/homilies/1970/documents/hf_p-vi_hom_19701127.html",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph-manila",
+        "ph-cebu"
+      ],
+      "notes": "Официальные тексты проповедей. Место и дата по заголовкам Святого Престола.",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "Holy See, Papal journeys"
+    },
+    {
+      "source_id": "ph_lrta",
+      "name": "Light Rail Transit Authority",
+      "publisher": "Light Rail Transit Authority",
+      "country": "PH",
+      "url": "https://www.lrta.gov.ph/lrta-history/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph-manila",
+        "ph-metro"
+      ],
+      "notes": "Ручная проверка отдельных документов.",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "Light Rail Transit Authority"
+    },
+    {
+      "source_id": "ph_ml",
+      "name": "Martial Law Museum Digital Library",
+      "publisher": "Martial Law Museum Digital Library",
+      "country": "PH",
+      "url": "https://library.martiallawmuseum.ph/proclamation-no-1081/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "museum",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph"
+      ],
+      "notes": "Ручная проверка отдельных документов.",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "Martial Law Museum Digital Library"
+    },
+    {
+      "source_id": "ph_star",
+      "name": "Philstar.com, The Philippine Star and The Freeman",
+      "publisher": "Philstar.com, The Philippine Star and The Freeman",
+      "country": "PH",
+      "url": "https://www.philstar.com/the-freeman/cebu-news/2013/11/09/1254728/capitol-helps-lgus-attend-evacuees",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "newspaper",
+      "languages": [
+        "en",
+        "fil"
+      ],
+      "location_ids": [
+        "ph-manila",
+        "ph-cebu",
+        "ph-davao",
+        "ph-vii",
+        "ph-metro",
+        "ph"
+      ],
+      "notes": "Ручная проверка отдельных документов.",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "Philstar.com, The Philippine Star and The Freeman"
+    },
+    {
+      "source_id": "ph_dvo",
+      "name": "Sangguniang Panlungsod, Davao City",
+      "publisher": "Sangguniang Panlungsod, Davao City",
+      "country": "PH",
+      "url": "https://lissp2.davaocity.gov.ph/uploads/items/6576/Ordinance%20No.%200934-22.pdf#page=11",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "municipal",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph-davao"
+      ],
+      "notes": "Ручная проверка отдельных документов.",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "Sangguniang Panlungsod, Davao City"
+    },
+    {
+      "source_id": "ph_cor",
+      "name": "City Government of Davao",
+      "publisher": "City Government of Davao",
+      "country": "PH",
+      "url": "https://davaocity.gov.ph/wp-content/uploads/2018/09/Davao-History.pdf#page=2",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "municipal",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph-davao"
+      ],
+      "notes": "Ручная проверка отдельных документов.",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "City Government of Davao"
+    },
+    {
+      "source_id": "ph_spmc",
+      "name": "Southern Philippines Medical Center",
+      "publisher": "Southern Philippines Medical Center",
+      "country": "PH",
+      "url": "https://spmc.doh.gov.ph/about-us/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "not_accessible",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [
+        "HTTP 403"
+      ],
+      "status": "inaccessible",
+      "accessed": "2026-12-27",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph-davao"
+      ],
+      "notes": "HTTP 403",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "Southern Philippines Medical Center"
+    },
+    {
+      "source_id": "ph_pna",
+      "name": "Philippine News Agency, article 1112773",
+      "publisher": "Philippine News Agency, article 1112773",
+      "country": "PH",
+      "url": "https://www.pna.gov.ph/articles/1112773",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "not_accessible",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [
+        "HTTP 404"
+      ],
+      "status": "inaccessible",
+      "accessed": "2026-12-27",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph-davao"
+      ],
+      "notes": "HTTP 404",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "Philippine News Agency, article 1112773"
+    },
+    {
+      "source_id": "ph_bsp",
+      "name": "Bangko Sentral ng Pilipinas",
+      "publisher": "Bangko Sentral ng Pilipinas",
+      "country": "PH",
+      "url": "https://www.bsp.gov.ph/Pages/CoinsAndNotes/HistoryOfPhilippineMoney/HistoryOfPhilippineMoney.aspx",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph",
+        "ph-colony"
+      ],
+      "notes": "Ручная проверка отдельных документов.",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "Bangko Sentral ng Pilipinas"
+    },
+    {
+      "source_id": "ph_cnu",
+      "name": "Cebu Normal University",
+      "publisher": "Cebu Normal University",
+      "country": "PH",
+      "url": "https://www.cnu.edu.ph/history-before/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "academic",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph-cebu",
+        "ph-colony"
+      ],
+      "notes": "Ручная проверка отдельных документов.",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "Cebu Normal University"
+    },
+    {
+      "source_id": "ph_up",
+      "name": "University of the Philippines Cebu",
+      "publisher": "University of the Philippines Cebu",
+      "country": "PH",
+      "url": "https://www.upcebu.edu.ph/about/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "academic",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph-cebu"
+      ],
+      "notes": "Ручная проверка отдельных документов.",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "University of the Philippines Cebu"
+    },
+    {
+      "source_id": "ph_addu",
+      "name": "Ateneo de Davao University, Junior High School",
+      "publisher": "Ateneo de Davao University, Junior High School",
+      "country": "PH",
+      "url": "https://jhs.addu.edu.ph/about/history-seal-song/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "academic",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph-davao"
+      ],
+      "notes": "Ручная проверка отдельных документов.",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "Ateneo de Davao University, Junior High School"
+    },
+    {
+      "source_id": "ph_halalan",
+      "name": "University of the Philippines Diliman, UP sa Halalan",
+      "publisher": "University of the Philippines Diliman, UP sa Halalan",
+      "country": "PH",
+      "url": "https://halalan.up.edu.ph/the-debate-on-womens-suffrage-in-the-philippines/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "academic",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph-colony"
+      ],
+      "notes": "Ручная проверка отдельных документов.",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "University of the Philippines Diliman, UP sa Halalan"
+    },
+    {
+      "source_id": "ph_health",
+      "name": "Philippine Health Service, Bureau of Printing, Manila (University of Michigan copy, Wikimedia Commons)",
+      "publisher": "Philippine Health Service, Bureau of Printing, Manila (University of Michigan copy, Wikimedia Commons)",
+      "country": "PH",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Report_%28IA_acw9791.1918.001.umich.edu%29.pdf#page=67",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "library",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph-colony",
+        "ph-manila",
+        "ph-cebu",
+        "ph-davao",
+        "ph-cebu-province",
+        "ph-davao-province"
+      ],
+      "notes": "Отчёты за 1918 и 1919 годы. Даты сопроводительных писем на с. 3 первого и в начале второго отчёта. В ссылке указан номер страницы PDF, в locator печатная страница.",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "Philippine Health Service, Bureau of Printing, Manila (University of Michigan copy, Wikimedia Commons)"
+    },
+    {
+      "source_id": "ph_works",
+      "name": "Bureau of Public Works, Philippine Islands, Quarterly Bulletin (University of Michigan copy, Wikimedia Commons)",
+      "publisher": "Bureau of Public Works, Philippine Islands, Quarterly Bulletin (University of Michigan copy, Wikimedia Commons)",
+      "country": "PH",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Bulletin_%28IA_acw7643.0002.004.umich.edu%29.pdf#page=7",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "library",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph-cebu",
+        "ph-cebu-province",
+        "ph-davao",
+        "ph-manila",
+        "ph-colony"
+      ],
+      "notes": "Quarterly Bulletin за 1 января 1914 и 1 июля 1915 года. Разделы об общественных работах, иллюстрации и списки окружных инженеров.",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "Bureau of Public Works, Philippine Islands, Quarterly Bulletin (University of Michigan copy, Wikimedia Commons)"
+    },
+    {
+      "source_id": "ph_hunger",
+      "name": "National Academy of Science and Technology, Philippines, Transactions",
+      "publisher": "National Academy of Science and Technology, Philippines, Transactions",
+      "country": "PH",
+      "url": "https://nast.dost.gov.ph/images/pdf%20files/Publications/NAST%20Transactions/NAST%201998%20Transactions%20Volume%2020/SSD%204%20%20The%20Problem%20of%20Food%20and%20Inflation%2CA%20Case%20Study%20from%20the%20Japanese%20Occupation-Ricardo%20T.%20Jose%201998.pdf#page=13",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "academic",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph-manila"
+      ],
+      "notes": "Ручная проверка отдельных документов.",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "National Academy of Science and Technology, Philippines, Transactions"
+    },
+    {
+      "source_id": "ph_chs",
+      "name": "Carlos Hilado Memorial State University",
+      "publisher": "Carlos Hilado Memorial State University",
+      "country": "PH",
+      "url": "https://chmsu.edu.ph/looking-back-at-the-1986-edsa-people-power-revolution/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "academic",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph"
+      ],
+      "notes": "Ручная проверка отдельных документов.",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "Carlos Hilado Memorial State University"
+    },
+    {
+      "source_id": "ph_senlib",
+      "name": "Senate of the Philippines, Legislative Digital Resources, EO 55 (1944)",
+      "publisher": "Senate of the Philippines, Legislative Digital Resources, EO 55 (1944)",
+      "country": "PH",
+      "url": "https://issuances-library.senate.gov.ph/executive-issuance/executive-order-no-55-s-1944",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "not_accessible",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [
+        "HTTP 403"
+      ],
+      "status": "inaccessible",
+      "accessed": "2026-12-27",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph-colony"
+      ],
+      "notes": "HTTP 403",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "Senate of the Philippines, Legislative Digital Resources, EO 55 (1944)"
+    },
+    {
+      "source_id": "ph_asj",
+      "name": "Asian Studies, University of the Philippines",
+      "publisher": "Asian Studies, University of the Philippines",
+      "country": "PH",
+      "url": "https://www.asj.upd.edu.ph/mediabox/archive/ASJ-13-03-1975/javier-japanese-cultural-propaganda-philippines.pdf#page=7",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "academic",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph-colony"
+      ],
+      "notes": "Ручная проверка отдельных документов.",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "Asian Studies, University of the Philippines"
+    },
+    {
+      "source_id": "ph_loc1",
+      "name": "Library of Congress, item 2002709846",
+      "publisher": "Library of Congress, item 2002709846",
+      "country": "PH",
+      "url": "https://www.loc.gov/item/2002709846/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "not_accessible",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [
+        "HTTP 403"
+      ],
+      "status": "inaccessible",
+      "accessed": "2026-12-27",
+      "source_type": "library",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph-colony"
+      ],
+      "notes": "HTTP 403",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "Library of Congress, item 2002709846"
+    },
+    {
+      "source_id": "ph_trove",
+      "name": "National Library of Australia, Trove",
+      "publisher": "National Library of Australia, Trove",
+      "country": "PH",
+      "url": "https://trove.nla.gov.au/search/category/newspapers?keyword=Davao%201945",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "not_accessible",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [
+        "Проверка на бота"
+      ],
+      "status": "inaccessible",
+      "accessed": "2026-12-27",
+      "source_type": "library",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph-colony",
+        "ph"
+      ],
+      "notes": "Проверка на бота",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "National Library of Australia, Trove"
+    },
+    {
+      "source_id": "ph_chron",
+      "name": "Library of Congress, Chronicling America",
+      "publisher": "Library of Congress, Chronicling America",
+      "country": "PH",
+      "url": "https://chroniclingamerica.loc.gov/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "not_accessible",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [
+        "HTTP 403"
+      ],
+      "status": "inaccessible",
+      "accessed": "2026-12-27",
+      "source_type": "library",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph-colony"
+      ],
+      "notes": "HTTP 403",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "Library of Congress, Chronicling America"
+    },
+    {
+      "source_id": "ph_um",
+      "name": "University of Michigan, The United States and its Territories",
+      "publisher": "University of Michigan, The United States and its Territories",
+      "country": "PH",
+      "url": "https://quod.lib.umich.edu/p/philamer/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "not_accessible",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [
+        "HTTP 403"
+      ],
+      "status": "inaccessible",
+      "accessed": "2026-12-27",
+      "source_type": "library",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph-colony"
+      ],
+      "notes": "HTTP 403",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "University of Michigan, The United States and its Territories"
+    },
+    {
+      "source_id": "ph_king",
+      "name": "US Navy, Chief of Naval Operations, edition at ibiblio",
+      "publisher": "US Navy, Chief of Naval Operations, edition at ibiblio",
+      "country": "PH",
+      "url": "https://www.ibiblio.org/pha/cno/cnorpt_3.html",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph-colony",
+        "ph-davao",
+        "ph-cebu"
+      ],
+      "notes": "Ручная проверка отдельных документов.",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "US Navy, Chief of Naval Operations, edition at ibiblio"
+    },
+    {
+      "source_id": "ph_acc",
+      "name": "American Chamber of Commerce of the Philippine Islands, The American Chamber of Commerce Journal",
+      "publisher": "American Chamber of Commerce of the Philippine Islands, The American Chamber of Commerce Journal",
+      "country": "PH",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Journal_%28IA_aaj0523.1921.001.umich.edu%29.pdf#page=674",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph-colony",
+        "ph-davao",
+        "ph-manila",
+        "ph-cebu"
+      ],
+      "notes": "Ручная проверка отдельных документов.",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "American Chamber of Commerce of the Philippine Islands, The American Chamber of Commerce Journal"
+    },
+    {
+      "source_id": "ph_mag",
+      "name": "Philippine Magazine, University of Michigan scans on Wikimedia Commons",
+      "publisher": "Philippine Magazine, University of Michigan scans on Wikimedia Commons",
+      "country": "PH",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Philippine_magazine_%28IA_acd5869.0030.004.umich.edu%29.pdf#page=7",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph-colony",
+        "ph-manila",
+        "ph-cebu",
+        "ph-davao"
+      ],
+      "notes": "Ручная проверка отдельных документов.",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "Philippine Magazine, University of Michigan scans on Wikimedia Commons"
+    },
+    {
+      "source_id": "ph_army",
+      "name": "US Army, Chief of Staff, edition at ibiblio",
+      "publisher": "US Army, Chief of Staff, edition at ibiblio",
+      "country": "PH",
+      "url": "https://www.ibiblio.org/hyperwar/USA/COS-Biennial/COS-Biennial-2.html",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph-colony",
+        "ph-cebu",
+        "ph-manila",
+        "ph-davao"
+      ],
+      "notes": "Ручная проверка отдельных документов.",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "US Army, Chief of Staff, edition at ibiblio"
+    },
+    {
+      "source_id": "ph_reagan",
+      "name": "Ronald Reagan Presidential Library",
+      "publisher": "Ronald Reagan Presidential Library",
+      "country": "PH",
+      "url": "https://www.reaganlibrary.gov/archives/speech/statement-deputy-press-secretary-speakes-assassination-benigno-s-aquino-jr",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph"
+      ],
+      "notes": "Ручная проверка отдельных документов.",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "Ronald Reagan Presidential Library"
+    },
+    {
+      "source_id": "ph_wb",
+      "name": "World Bank, Urban Projects Department",
+      "publisher": "World Bank, Urban Projects Department",
+      "country": "PH",
+      "url": "https://documents1.worldbank.org/curated/en/942141468093851456/pdf/multi-page.pdf#page=1",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph-davao",
+        "ph-cebu",
+        "ph-manila"
+      ],
+      "notes": "Ручная проверка отдельных документов.",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "World Bank, Urban Projects Department"
+    },
+    {
+      "source_id": "ph_phiv",
+      "name": "Philippine Institute of Volcanology and Seismology",
+      "publisher": "Philippine Institute of Volcanology and Seismology",
+      "country": "PH",
+      "url": "https://www.phivolcs.dost.gov.ph/taal-volcano-bulletin-13-january-2020-8-00-a-m/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph"
+      ],
+      "notes": "Ручная проверка отдельных документов.",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "Philippine Institute of Volcanology and Seismology"
+    },
+    {
+      "source_id": "ph_ocha",
+      "name": "UN Office for the Coordination of Humanitarian Affairs, Philippines",
+      "publisher": "UN Office for the Coordination of Humanitarian Affairs, Philippines",
+      "country": "PH",
+      "url": "https://www.unocha.org/publications/report/philippines/philippines-typhoon-haiyan-multi-cluster-needs-assessment-december-2013",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph"
+      ],
+      "notes": "Ручная проверка отдельных документов.",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "UN Office for the Coordination of Humanitarian Affairs, Philippines"
+    },
+    {
+      "source_id": "ph_moro",
+      "name": "Bureau of Insular Affairs, Annual Report of the Governor of the Moro Province",
+      "publisher": "Bureau of Insular Affairs, Annual Report of the Governor of the Moro Province",
+      "country": "PH",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Annual_report_%28IA_aaf7627.1904.001.umich.edu%29.pdf#page=1",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph-davao",
+        "ph-colony"
+      ],
+      "notes": "Ручная проверка отдельных документов.",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "Bureau of Insular Affairs, Annual Report of the Governor of the Moro Province"
+    },
+    {
+      "source_id": "ph_gpo",
+      "name": "US Government Publishing Office, GovInfo, Congressional Serial Set",
+      "publisher": "US Government Publishing Office, GovInfo, Congressional Serial Set",
+      "country": "PH",
+      "url": "https://www.govinfo.gov/content/pkg/SERIALSET-10330_00_00-002-0094-0000/pdf/SERIALSET-10330_00_00-002-0094-0000.pdf#page=1",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph-colony",
+        "ph-davao",
+        "ph-manila",
+        "ph-cebu-province"
+      ],
+      "notes": "Ручная проверка отдельных документов.",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "US Government Publishing Office, GovInfo, Congressional Serial Set"
+    },
+    {
+      "source_id": "ph_hcnews",
+      "name": "The Harvard Crimson",
+      "publisher": "The Harvard Crimson",
+      "country": "PH",
+      "url": "https://www.thecrimson.com/article/1957/3/18/magsaysay-philippine-president-dies-in-crash/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph"
+      ],
+      "notes": "Ручная проверка отдельных документов.",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "The Harvard Crimson"
+    },
+    {
+      "source_id": "ph_lat",
+      "name": "Los Angeles Times",
+      "publisher": "Los Angeles Times",
+      "country": "PH",
+      "url": "https://www.latimes.com/archives/la-xpm-1991-06-16-mn-1524-story.html",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "PH"
+      ],
+      "categories": [
+        "history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не проверялись. Только факты и ссылки.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ph"
+      ],
+      "notes": "Ручная проверка отдельных документов.",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "Los Angeles Times"
+    }
+  ]
+}

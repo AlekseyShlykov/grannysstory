@@ -4364,6 +4364,246 @@
       "valid_from": null,
       "valid_to": null
     },
+    "ph-colony": {
+      "parents": [
+        {
+          "id": "us",
+          "from": null,
+          "to": "1946-07-03"
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": "1946-07-03"
+    },
+    "ph": {
+      "parents": [
+        {
+          "id": "world",
+          "from": "1946-07-04",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1946-07-04",
+      "valid_to": null
+    },
+    "ph-greater-manila": {
+      "parents": [
+        {
+          "id": "ph-colony",
+          "from": "1942-01-01",
+          "to": "1946-07-03"
+        },
+        {
+          "id": "ph",
+          "from": "1946-07-04",
+          "to": "1946-10-09"
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1942-01-01",
+      "valid_to": "1946-10-09"
+    },
+    "ph-metro": {
+      "parents": [
+        {
+          "id": "ph",
+          "from": "1975-11-07",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1975-11-07",
+      "valid_to": null
+    },
+    "ph-cebu-province": {
+      "parents": [
+        {
+          "id": "ph-colony",
+          "from": null,
+          "to": "1946-07-03"
+        },
+        {
+          "id": "ph",
+          "from": "1946-07-04",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "ph-moro": {
+      "parents": [
+        {
+          "id": "ph-colony",
+          "from": "1903-07-15",
+          "to": "1920-05-04"
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1903-07-15",
+      "valid_to": "1920-05-04"
+    },
+    "ph-davao-province": {
+      "parents": [
+        {
+          "id": "ph-moro",
+          "from": "1914-09-01",
+          "to": "1920-05-04"
+        },
+        {
+          "id": "ph-colony",
+          "from": "1920-05-05",
+          "to": "1946-07-03"
+        },
+        {
+          "id": "ph",
+          "from": "1946-07-04",
+          "to": "1967-05-07"
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1914-09-01",
+      "valid_to": "1967-05-07"
+    },
+    "ph-vii": {
+      "parents": [
+        {
+          "id": "ph",
+          "from": "1973-08-21",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1973-08-21",
+      "valid_to": null
+    },
+    "ph-xi": {
+      "parents": [
+        {
+          "id": "ph",
+          "from": "1973-08-21",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1973-08-21",
+      "valid_to": null
+    },
+    "ph-manila": {
+      "parents": [
+        {
+          "id": "ph-colony",
+          "from": null,
+          "to": "1941-12-31"
+        },
+        {
+          "id": "ph-greater-manila",
+          "from": "1942-01-01",
+          "to": "1946-10-09"
+        },
+        {
+          "id": "ph",
+          "from": "1946-10-10",
+          "to": "1975-11-06"
+        },
+        {
+          "id": "ph-metro",
+          "from": "1975-11-07",
+          "to": null
+        }
+      ],
+      "occupations": [
+        {
+          "by_ru": "Япония",
+          "from": "1942-01-02",
+          "to": "1945-03-03",
+          "source_id": "ph_ww"
+        }
+      ],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "ph-cebu": {
+      "parents": [
+        {
+          "id": "ph-cebu-province",
+          "from": null,
+          "to": "1937-02-23"
+        },
+        {
+          "id": "ph-colony",
+          "from": "1937-02-24",
+          "to": "1946-07-03"
+        },
+        {
+          "id": "ph",
+          "from": "1946-07-04",
+          "to": "1973-08-20"
+        },
+        {
+          "id": "ph-vii",
+          "from": "1973-08-21",
+          "to": null
+        }
+      ],
+      "occupations": [
+        {
+          "by_ru": "Япония",
+          "from": "1942-04",
+          "to": "1945-03-27",
+          "source_id": "ph_pw"
+        }
+      ],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "ph-davao": {
+      "parents": [
+        {
+          "id": "ph-colony",
+          "from": null,
+          "to": "1903-07-14"
+        },
+        {
+          "id": "ph-moro",
+          "from": "1903-07-15",
+          "to": "1914-08-31"
+        },
+        {
+          "id": "ph-davao-province",
+          "from": "1914-09-01",
+          "to": "1937-02-28"
+        },
+        {
+          "id": "ph-colony",
+          "from": "1937-03-01",
+          "to": "1946-07-03"
+        },
+        {
+          "id": "ph",
+          "from": "1946-07-04",
+          "to": "1973-08-20"
+        },
+        {
+          "id": "ph-xi",
+          "from": "1973-08-21",
+          "to": null
+        }
+      ],
+      "occupations": [
+        {
+          "by_ru": "Япония",
+          "from": "1941-12-20",
+          "to": "1945-05-03",
+          "source_id": "ph_pw"
+        }
+      ],
+      "valid_from": null,
+      "valid_to": null
+    },
     "state-pl-regency": {
       "parents": [
         {
