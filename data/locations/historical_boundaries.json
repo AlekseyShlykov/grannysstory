@@ -2,6 +2,78 @@
   "generated": true,
   "note": "Временные связи «место → родитель»; суверенитет — верхнее государство цепочки на дату.",
   "relations": {
+    "ar": {
+      "parents": [
+        {
+          "id": "world",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "ar-prov-cordoba": {
+      "parents": [
+        {
+          "id": "ar",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "ar-prov-santa-fe": {
+      "parents": [
+        {
+          "id": "ar",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "ar-buenos-aires": {
+      "parents": [
+        {
+          "id": "ar",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "ar-cordoba": {
+      "parents": [
+        {
+          "id": "ar-prov-cordoba",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "ar-rosario": {
+      "parents": [
+        {
+          "id": "ar-prov-santa-fe",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
     "at-cisleithania": {
       "parents": [
         {

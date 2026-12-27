@@ -1,0 +1,1507 @@
+{
+ "sources": [
+  {
+   "source_id": "ar_geonames",
+   "name": "GeoNames: Argentina",
+   "publisher": "GeoNames",
+   "country": "AR",
+   "url": "https://www.geonames.org/3865483/argentina.html",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "AR"
+   ],
+   "categories": [
+    "geography"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "GeoNames CC BY 4.0. Только координаты и современные названия.",
+   "attribution_required": true,
+   "access_restrictions": [
+    "Данные as-is; исторические границы не подтверждают."
+   ],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "gazetteer",
+   "languages": [
+    "es"
+   ],
+   "location_ids": [
+    "ar-buenos-aires",
+    "ar-cordoba",
+    "ar-rosario"
+   ],
+   "notes": "",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "GeoNames"
+  },
+  {
+   "source_id": "ar_boletin",
+   "name": "Boletín Oficial de la República Argentina (scans)",
+   "publisher": "Gobierno de la República Argentina",
+   "country": "AR",
+   "url": "https://archive.org/details/boletinoficialdelarepublicaargentina",
+   "historical_coverage": {
+    "from": 1893,
+    "to": 2012
+   },
+   "geographic_coverage": [
+    "AR"
+   ],
+   "categories": [
+    "law",
+    "politics",
+    "social_policy"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Официальное издание. В игре только пересказ фактов.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "government",
+   "languages": [
+    "es"
+   ],
+   "location_ids": [],
+   "notes": "Полный ряд правительственного вестника, прочитаны отдельные номера.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Internet Archive, Boletín Oficial de la República Argentina"
+  },
+  {
+   "source_id": "ar_normativa",
+   "name": "Argentina.gob.ar: Normativa nacional (textos originales)",
+   "publisher": "Ministerio de Justicia de la Nación (InfoLEG)",
+   "country": "AR",
+   "url": "https://www.argentina.gob.ar/normativa",
+   "historical_coverage": {
+    "from": 1853,
+    "to": 2020
+   },
+   "geographic_coverage": [
+    "AR"
+   ],
+   "categories": [
+    "law",
+    "social_policy"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Официальные тексты норм. В игре только пересказ фактов.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "government",
+   "languages": [
+    "es"
+   ],
+   "location_ids": [],
+   "notes": "Открывались страницы отдельных норм с соблюдением паузы из robots.txt; поиск по базе закрыт проверкой Turnstile и не использовался.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Ministerio de Justicia de la Nación (InfoLEG)"
+  },
+  {
+   "source_id": "ar_critica",
+   "name": "Diario Crítica (Buenos Aires)",
+   "publisher": "Crítica; Biblioteca Nacional Mariano Moreno",
+   "country": "AR",
+   "url": "https://archive.org/details/diario-critica-buenos-aires",
+   "historical_coverage": {
+    "from": 1914,
+    "to": 1956
+   },
+   "geographic_coverage": [
+    "AR"
+   ],
+   "categories": [
+    "news"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Скан с микрофильма или бумажного экземпляра в Internet Archive; права на издание не проверялись. В игре только пересказ фактов.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "newspaper",
+   "languages": [
+    "es"
+   ],
+   "location_ids": [
+    "ar-buenos-aires"
+   ],
+   "notes": "",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Internet Archive (копии Biblioteca Nacional Mariano Moreno)"
+  },
+  {
+   "source_id": "ar_cronica_ba",
+   "name": "Diario Crónica (Buenos Aires)",
+   "publisher": "Editorial Sarmiento",
+   "country": "AR",
+   "url": "https://archive.org/details/diario_cronica_buenos_aires",
+   "historical_coverage": {
+    "from": 1963,
+    "to": 2002
+   },
+   "geographic_coverage": [
+    "AR"
+   ],
+   "categories": [
+    "news"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Скан с микрофильма или бумажного экземпляра в Internet Archive; права на издание не проверялись. В игре только пересказ фактов.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "newspaper",
+   "languages": [
+    "es"
+   ],
+   "location_ids": [
+    "ar-buenos-aires"
+   ],
+   "notes": "",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Internet Archive"
+  },
+  {
+   "source_id": "ar_pagina12",
+   "name": "Página/12 (Buenos Aires)",
+   "publisher": "Página/12; Biblioteca Nacional Mariano Moreno",
+   "country": "AR",
+   "url": "https://archive.org/details/Pagina-12-collection",
+   "historical_coverage": {
+    "from": 1987,
+    "to": 2009
+   },
+   "geographic_coverage": [
+    "AR"
+   ],
+   "categories": [
+    "news"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Скан с микрофильма или бумажного экземпляра в Internet Archive; права на издание не проверялись. В игре только пересказ фактов.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "newspaper",
+   "languages": [
+    "es"
+   ],
+   "location_ids": [
+    "ar-buenos-aires",
+    "ar-rosario"
+   ],
+   "notes": "",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Internet Archive (копии Biblioteca Nacional Mariano Moreno)"
+  },
+  {
+   "source_id": "ar_lanacion",
+   "name": "La Nación (Buenos Aires)",
+   "publisher": "La Nación; Biblioteca Nacional Mariano Moreno",
+   "country": "AR",
+   "url": "https://archive.org/search?query=identifier%3ABNA_S001197445*",
+   "historical_coverage": {
+    "from": 1870,
+    "to": 1969
+   },
+   "geographic_coverage": [
+    "AR"
+   ],
+   "categories": [
+    "news"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Скан с микрофильма или бумажного экземпляра в Internet Archive; права на издание не проверялись. В игре только пересказ фактов.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "newspaper",
+   "languages": [
+    "es"
+   ],
+   "location_ids": [
+    "ar-buenos-aires"
+   ],
+   "notes": "",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Internet Archive (копии Biblioteca Nacional Mariano Moreno)"
+  },
+  {
+   "source_id": "ar_caras",
+   "name": "Caras y Caretas (Buenos Aires)",
+   "publisher": "Caras y Caretas",
+   "country": "AR",
+   "url": "https://archive.org/details/revista-caras-y-caretas-argentina",
+   "historical_coverage": {
+    "from": 1898,
+    "to": 1939
+   },
+   "geographic_coverage": [
+    "AR"
+   ],
+   "categories": [
+    "news",
+    "everyday_life"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Скан с микрофильма или бумажного экземпляра в Internet Archive; права на издание не проверялись. В игре только пересказ фактов.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "newspaper",
+   "languages": [
+    "es"
+   ],
+   "location_ids": [
+    "ar-buenos-aires",
+    "ar-rosario",
+    "ar-cordoba"
+   ],
+   "notes": "Еженедельник с репортажами из столицы и страницами о Росарио и Кордове.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Internet Archive"
+  },
+  {
+   "source_id": "ar_democracia",
+   "name": "Diario Democracia (Rosario)",
+   "publisher": "Democracia",
+   "country": "AR",
+   "url": "https://archive.org/details/diario-democracia",
+   "historical_coverage": {
+    "from": 1924,
+    "to": 1959
+   },
+   "geographic_coverage": [
+    "AR"
+   ],
+   "categories": [
+    "news"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Скан с микрофильма или бумажного экземпляра в Internet Archive; права на издание не проверялись. В игре только пересказ фактов.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "newspaper",
+   "languages": [
+    "es"
+   ],
+   "location_ids": [
+    "ar-rosario"
+   ],
+   "notes": "",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Internet Archive"
+  },
+  {
+   "source_id": "ar_cronica_ros",
+   "name": "Diario Crónica (Rosario)",
+   "publisher": "Crónica",
+   "country": "AR",
+   "url": "https://archive.org/details/diario_cronica_rosario",
+   "historical_coverage": {
+    "from": 1947,
+    "to": 1976
+   },
+   "geographic_coverage": [
+    "AR"
+   ],
+   "categories": [
+    "news"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Скан с микрофильма или бумажного экземпляра в Internet Archive; права на издание не проверялись. В игре только пересказ фактов.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "newspaper",
+   "languages": [
+    "es"
+   ],
+   "location_ids": [
+    "ar-rosario"
+   ],
+   "notes": "",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Internet Archive"
+  },
+  {
+   "source_id": "ar_litoral",
+   "name": "El Litoral (Santa Fe)",
+   "publisher": "El Litoral",
+   "country": "AR",
+   "url": "https://archive.org/details/diarioellitorial",
+   "historical_coverage": {
+    "from": 1930,
+    "to": 1979
+   },
+   "geographic_coverage": [
+    "AR"
+   ],
+   "categories": [
+    "news"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Скан с микрофильма или бумажного экземпляра в Internet Archive; права на издание не проверялись. В игре только пересказ фактов.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "newspaper",
+   "languages": [
+    "es"
+   ],
+   "location_ids": [
+    "ar-prov-santa-fe",
+    "ar-rosario"
+   ],
+   "notes": "",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Internet Archive"
+  },
+  {
+   "source_id": "ar_orden",
+   "name": "El Orden (Santa Fe)",
+   "publisher": "El Orden",
+   "country": "AR",
+   "url": "https://archive.org/details/diarioelorden",
+   "historical_coverage": {
+    "from": 1927,
+    "to": 1955
+   },
+   "geographic_coverage": [
+    "AR"
+   ],
+   "categories": [
+    "news"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Скан с микрофильма или бумажного экземпляра в Internet Archive; права на издание не проверялись. В игре только пересказ фактов.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "newspaper",
+   "languages": [
+    "es"
+   ],
+   "location_ids": [
+    "ar-prov-santa-fe",
+    "ar-rosario"
+   ],
+   "notes": "",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Internet Archive"
+  },
+  {
+   "source_id": "ar_santafe",
+   "name": "Santa Fe (diario, Santa Fe)",
+   "publisher": "Santa Fe",
+   "country": "AR",
+   "url": "https://archive.org/details/diario_santa_fe",
+   "historical_coverage": {
+    "from": 1911,
+    "to": 1933
+   },
+   "geographic_coverage": [
+    "AR"
+   ],
+   "categories": [
+    "news"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Скан с микрофильма или бумажного экземпляра в Internet Archive; права на издание не проверялись. В игре только пересказ фактов.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "newspaper",
+   "languages": [
+    "es"
+   ],
+   "location_ids": [
+    "ar-prov-santa-fe",
+    "ar-rosario"
+   ],
+   "notes": "",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Internet Archive"
+  },
+  {
+   "source_id": "ar_ros_normativa",
+   "name": "Municipalidad de Rosario: Normativa municipal",
+   "publisher": "Municipalidad de Rosario",
+   "country": "AR",
+   "url": "https://www.rosario.gob.ar/normativa/",
+   "historical_coverage": {
+    "from": 1920,
+    "to": 2020
+   },
+   "geographic_coverage": [
+    "AR"
+   ],
+   "categories": [
+    "law",
+    "urban"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Официальные тексты норм города. В игре только пересказ фактов.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "municipal",
+   "languages": [
+    "es"
+   ],
+   "location_ids": [
+    "ar-rosario"
+   ],
+   "notes": "",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Municipalidad de Rosario"
+  },
+  {
+   "source_id": "ar_ba_digesto",
+   "name": "Digesto de normas de la Ciudad de Buenos Aires",
+   "publisher": "Gobierno de la Ciudad Autónoma de Buenos Aires, Digesto G.C.B.A.",
+   "country": "AR",
+   "url": "https://digesto.buenosaires.gob.ar/buscador/",
+   "historical_coverage": {
+    "from": 1887,
+    "to": 2018
+   },
+   "geographic_coverage": [
+    "AR"
+   ],
+   "categories": [
+    "law",
+    "urban"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Официальные тексты норм города. В игре только пересказ фактов.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "municipal",
+   "languages": [
+    "es"
+   ],
+   "location_ids": [
+    "ar-buenos-aires"
+   ],
+   "notes": "Действующие нормы с полным текстом; у отменённых открыта только карточка с официальным кратким содержанием. Нормы до 1994 года даны по официальному своду Digesto Municipal, 2-е издание, 1993.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Gobierno de la Ciudad Autónoma de Buenos Aires, Digesto G.C.B.A."
+  },
+  {
+   "source_id": "ar_cba_digesto",
+   "name": "Municipalidad de Córdoba: Digesto Municipal",
+   "publisher": "Municipalidad de Córdoba",
+   "country": "AR",
+   "url": "https://servicios2.cordoba.gov.ar/DigestoWeb/Page/BuscarDocumento.aspx",
+   "historical_coverage": {
+    "from": 1941,
+    "to": 2020
+   },
+   "geographic_coverage": [
+    "AR"
+   ],
+   "categories": [
+    "law",
+    "urban"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Официальные тексты норм города. В игре только пересказ фактов.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "municipal",
+   "languages": [
+    "es"
+   ],
+   "location_ids": [
+    "ar-cordoba"
+   ],
+   "notes": "",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Municipalidad de Córdoba"
+  },
+  {
+   "source_id": "ar_pagina12_web",
+   "name": "Página/12 (сайт, архив номеров)",
+   "publisher": "Página/12",
+   "country": "AR",
+   "url": "https://www.pagina12.com.ar/",
+   "historical_coverage": {
+    "from": 2003,
+    "to": 2016
+   },
+   "geographic_coverage": [
+    "AR"
+   ],
+   "categories": [
+    "news"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Права у издания; в игре только пересказ фактов.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "newspaper",
+   "languages": [
+    "es"
+   ],
+   "location_ids": [
+    "ar-buenos-aires",
+    "ar-rosario",
+    "ar-cordoba"
+   ],
+   "notes": "",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Página/12"
+  },
+  {
+   "source_id": "ar_infoleg",
+   "name": "InfoLEG (servicios.infoleg.gob.ar)",
+   "publisher": "Ministerio de Justicia",
+   "country": "AR",
+   "url": "https://servicios.infoleg.gob.ar/",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "AR"
+   ],
+   "categories": [
+    "law"
+   ],
+   "access_method": "not_accessible",
+   "bulk_download": false,
+   "license": "не проверялась: содержание не открывалось",
+   "attribution_required": true,
+   "access_restrictions": [
+    "ответ 403; тексты норм читались на argentina.gob.ar/normativa и в сканах Boletín Oficial."
+   ],
+   "status": "inaccessible",
+   "accessed": "2026-12-26",
+   "source_type": "government",
+   "languages": [
+    "es"
+   ],
+   "location_ids": [],
+   "notes": "26.12.2026: ответ 403; тексты норм читались на argentina.gob.ar/normativa и в сканах Boletín Oficial. Не обходилось, как источник записей не использовано.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Ministerio de Justicia"
+  },
+  {
+   "source_id": "ar_saij",
+   "name": "SAIJ",
+   "publisher": "Ministerio de Justicia",
+   "country": "AR",
+   "url": "https://www.saij.gob.ar/",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "AR"
+   ],
+   "categories": [
+    "law"
+   ],
+   "access_method": "not_accessible",
+   "bulk_download": false,
+   "license": "не проверялась: содержание не открывалось",
+   "attribution_required": true,
+   "access_restrictions": [
+    "ответ 403."
+   ],
+   "status": "inaccessible",
+   "accessed": "2026-12-26",
+   "source_type": "government",
+   "languages": [
+    "es"
+   ],
+   "location_ids": [],
+   "notes": "26.12.2026: ответ 403. Не обходилось, как источник записей не использовано.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Ministerio de Justicia"
+  },
+  {
+   "source_id": "ar_bo_site",
+   "name": "Boletín Oficial (сайт)",
+   "publisher": "Presidencia de la Nación",
+   "country": "AR",
+   "url": "https://www.boletinoficial.gob.ar/",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "AR"
+   ],
+   "categories": [
+    "law"
+   ],
+   "access_method": "not_accessible",
+   "bulk_download": false,
+   "license": "не проверялась: содержание не открывалось",
+   "attribution_required": true,
+   "access_restrictions": [
+    "ответ 403; номера 1900–2012 читались в Internet Archive."
+   ],
+   "status": "inaccessible",
+   "accessed": "2026-12-26",
+   "source_type": "government",
+   "languages": [
+    "es"
+   ],
+   "location_ids": [],
+   "notes": "26.12.2026: ответ 403; номера 1900–2012 читались в Internet Archive. Не обходилось, как источник записей не использовано.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Presidencia de la Nación"
+  },
+  {
+   "source_id": "ar_hcdn",
+   "name": "Cámara de Diputados (Diario de Sesiones)",
+   "publisher": "Honorable Cámara de Diputados de la Nación",
+   "country": "AR",
+   "url": "https://www.hcdn.gob.ar/",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "AR"
+   ],
+   "categories": [
+    "politics"
+   ],
+   "access_method": "not_accessible",
+   "bulk_download": false,
+   "license": "не проверялась: содержание не открывалось",
+   "attribution_required": true,
+   "access_restrictions": [
+    "ответ 403 (Cloudflare)."
+   ],
+   "status": "inaccessible",
+   "accessed": "2026-12-26",
+   "source_type": "government",
+   "languages": [
+    "es"
+   ],
+   "location_ids": [],
+   "notes": "26.12.2026: ответ 403 (Cloudflare). Не обходилось, как источник записей не использовано.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Honorable Cámara de Diputados de la Nación"
+  },
+  {
+   "source_id": "ar_americalee",
+   "name": "AméricaLee / CeDInCI",
+   "publisher": "CeDInCI",
+   "country": "AR",
+   "url": "https://americalee.cedinci.org/",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "AR"
+   ],
+   "categories": [
+    "press"
+   ],
+   "access_method": "not_accessible",
+   "bulk_download": false,
+   "license": "не проверялась: содержание не открывалось",
+   "attribution_required": true,
+   "access_restrictions": [
+    "ответ 403, проверка «Just a moment»."
+   ],
+   "status": "inaccessible",
+   "accessed": "2026-12-26",
+   "source_type": "archive",
+   "languages": [
+    "es"
+   ],
+   "location_ids": [],
+   "notes": "26.12.2026: ответ 403, проверка «Just a moment». Не обходилось, как источник записей не использовано.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "CeDInCI"
+  },
+  {
+   "source_id": "ar_sf_hemeroteca",
+   "name": "Hemeroteca Digital Fray Francisco de Paula Castañeda",
+   "publisher": "Provincia de Santa Fe",
+   "country": "AR",
+   "url": "https://www.santafe.gob.ar/hemeroteca/",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "AR"
+   ],
+   "categories": [
+    "news"
+   ],
+   "access_method": "not_accessible",
+   "bulk_download": false,
+   "license": "не проверялась: содержание не открывалось",
+   "attribution_required": true,
+   "access_restrictions": [
+    "сервер не отвечает (тайм-аут соединения); те же газеты читались в Internet Archive."
+   ],
+   "status": "inaccessible",
+   "accessed": "2026-12-26",
+   "source_type": "newspaper",
+   "languages": [
+    "es"
+   ],
+   "location_ids": [
+    "ar-prov-santa-fe"
+   ],
+   "notes": "26.12.2026: сервер не отвечает (тайм-аут соединения); те же газеты читались в Internet Archive. Не обходилось, как источник записей не использовано.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Provincia de Santa Fe"
+  },
+  {
+   "source_id": "ar_unr",
+   "name": "RepHip UNR",
+   "publisher": "Universidad Nacional de Rosario",
+   "country": "AR",
+   "url": "https://rephip.unr.edu.ar/",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "AR"
+   ],
+   "categories": [
+    "archives"
+   ],
+   "access_method": "not_accessible",
+   "bulk_download": false,
+   "license": "не проверялась: содержание не открывалось",
+   "attribution_required": true,
+   "access_restrictions": [
+    "ответ 403 (Web Application Firewall)."
+   ],
+   "status": "inaccessible",
+   "accessed": "2026-12-26",
+   "source_type": "academic",
+   "languages": [
+    "es"
+   ],
+   "location_ids": [
+    "ar-rosario"
+   ],
+   "notes": "26.12.2026: ответ 403 (Web Application Firewall). Не обходилось, как источник записей не использовано.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Universidad Nacional de Rosario"
+  },
+  {
+   "source_id": "ar_lavoz",
+   "name": "La Voz del Interior (сайт)",
+   "publisher": "La Voz del Interior",
+   "country": "AR",
+   "url": "https://www.lavoz.com.ar/",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "AR"
+   ],
+   "categories": [
+    "news"
+   ],
+   "access_method": "not_accessible",
+   "bulk_download": false,
+   "license": "не проверялась: содержание не открывалось",
+   "attribution_required": true,
+   "access_restrictions": [
+    "ответ 403, проверка «Just a moment»."
+   ],
+   "status": "inaccessible",
+   "accessed": "2026-12-26",
+   "source_type": "newspaper",
+   "languages": [
+    "es"
+   ],
+   "location_ids": [
+    "ar-cordoba"
+   ],
+   "notes": "26.12.2026: ответ 403, проверка «Just a moment». Не обходилось, как источник записей не использовано.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "La Voz del Interior"
+  },
+  {
+   "source_id": "ar_clarin",
+   "name": "Clarín (сайт)",
+   "publisher": "Clarín",
+   "country": "AR",
+   "url": "https://www.clarin.com/",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "AR"
+   ],
+   "categories": [
+    "news"
+   ],
+   "access_method": "not_accessible",
+   "bulk_download": false,
+   "license": "не проверялась: содержание не открывалось",
+   "attribution_required": true,
+   "access_restrictions": [
+    "ответ 403, проверка «Just a moment»."
+   ],
+   "status": "inaccessible",
+   "accessed": "2026-12-26",
+   "source_type": "newspaper",
+   "languages": [
+    "es"
+   ],
+   "location_ids": [
+    "ar-buenos-aires"
+   ],
+   "notes": "26.12.2026: ответ 403, проверка «Just a moment». Не обходилось, как источник записей не использовано.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Clarín"
+  },
+  {
+   "source_id": "ar_bol_cba",
+   "name": "Boletín Oficial de la Provincia de Córdoba",
+   "publisher": "Provincia de Córdoba",
+   "country": "AR",
+   "url": "https://boletinoficial.cba.gov.ar/",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "AR"
+   ],
+   "categories": [
+    "law"
+   ],
+   "access_method": "not_accessible",
+   "bulk_download": false,
+   "license": "не проверялась: содержание не открывалось",
+   "attribution_required": true,
+   "access_restrictions": [
+    "ответ 403."
+   ],
+   "status": "inaccessible",
+   "accessed": "2026-12-26",
+   "source_type": "government",
+   "languages": [
+    "es"
+   ],
+   "location_ids": [
+    "ar-prov-cordoba",
+    "ar-cordoba"
+   ],
+   "notes": "26.12.2026: ответ 403. Не обходилось, как источник записей не использовано.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Provincia de Córdoba"
+  },
+  {
+   "source_id": "ar_trapalanda",
+   "name": "Trapalanda, Biblioteca Digital",
+   "publisher": "Biblioteca Nacional Mariano Moreno",
+   "country": "AR",
+   "url": "https://trapalanda.bn.gov.ar/",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "AR"
+   ],
+   "categories": [
+    "archives"
+   ],
+   "access_method": "not_accessible",
+   "bulk_download": false,
+   "license": "не проверялась: содержание не открывалось",
+   "attribution_required": true,
+   "access_restrictions": [
+    "сервер не отвечает (тайм-аут); копии газет библиотеки читались в Internet Archive."
+   ],
+   "status": "inaccessible",
+   "accessed": "2026-12-26",
+   "source_type": "library",
+   "languages": [
+    "es"
+   ],
+   "location_ids": [],
+   "notes": "26.12.2026: сервер не отвечает (тайм-аут); копии газет библиотеки читались в Internet Archive. Не обходилось, как источник записей не использовано.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Biblioteca Nacional Mariano Moreno"
+  },
+  {
+   "source_id": "ar_loc",
+   "name": "Library of Congress: Chronicling America",
+   "publisher": "Library of Congress",
+   "country": "AR",
+   "url": "https://www.loc.gov/collections/chronicling-america/",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "AR"
+   ],
+   "categories": [
+    "news"
+   ],
+   "access_method": "not_accessible",
+   "bulk_download": false,
+   "license": "не проверялась: содержание не открывалось",
+   "attribution_required": true,
+   "access_restrictions": [
+    "ответ 403, проверка «Just a moment»."
+   ],
+   "status": "inaccessible",
+   "accessed": "2026-12-26",
+   "source_type": "newspaper",
+   "languages": [
+    "es"
+   ],
+   "location_ids": [],
+   "notes": "26.12.2026: ответ 403, проверка «Just a moment». Не обходилось, как источник записей не использовано.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Library of Congress"
+  },
+  {
+   "source_id": "ar_bne",
+   "name": "Hemeroteca Digital, Biblioteca Nacional de España",
+   "publisher": "Biblioteca Nacional de España",
+   "country": "AR",
+   "url": "https://hemerotecadigital.bne.es/",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "AR"
+   ],
+   "categories": [
+    "news"
+   ],
+   "access_method": "not_accessible",
+   "bulk_download": false,
+   "license": "не проверялась: содержание не открывалось",
+   "attribution_required": true,
+   "access_restrictions": [
+    "ответ 403; Caras y Caretas читался в Internet Archive."
+   ],
+   "status": "inaccessible",
+   "accessed": "2026-12-26",
+   "source_type": "newspaper",
+   "languages": [
+    "es"
+   ],
+   "location_ids": [],
+   "notes": "26.12.2026: ответ 403; Caras y Caretas читался в Internet Archive. Не обходилось, как источник записей не использовано.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Biblioteca Nacional de España"
+  },
+  {
+   "source_id": "ar_ba_anuario",
+   "name": "Anuario Estadístico de la Ciudad de Buenos Aires, 1903",
+   "publisher": "Dirección General de Estadística Municipal, Buenos Aires",
+   "country": "AR",
+   "url": "https://archive.org/details/anuarioestadsti06munigoog",
+   "historical_coverage": {
+    "from": 1890,
+    "to": 1903
+   },
+   "geographic_coverage": [
+    "AR"
+   ],
+   "categories": [
+    "statistics",
+    "urban",
+    "everyday_life"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Издание 1904 года, общественное достояние. В игре только пересказ чисел.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "statistics",
+   "languages": [
+    "es"
+   ],
+   "location_ids": [
+    "ar-buenos-aires"
+   ],
+   "notes": "Распознавание чисел шумное: использованы только итоги, сходящиеся при сложении.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Internet Archive (копия Google Books)"
+  },
+  {
+   "source_id": "ar_ros_carrasco",
+   "name": "Gabriel Carrasco: Los progresos demográficos y sanitarios de la ciudad del Rosario de Santa Fe (1907)",
+   "publisher": "Gabriel Carrasco",
+   "country": "AR",
+   "url": "https://archive.org/details/losprogresosdem00carrgoog",
+   "historical_coverage": {
+    "from": 1887,
+    "to": 1906
+   },
+   "geographic_coverage": [
+    "AR"
+   ],
+   "categories": [
+    "statistics",
+    "health",
+    "urban"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Издание 1907 года, общественное достояние. В игре только пересказ чисел.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "statistics",
+   "languages": [
+    "es"
+   ],
+   "location_ids": [
+    "ar-rosario"
+   ],
+   "notes": "Работа статистика Габриэля Карраско, представленная латиноамериканскому медицинскому конгрессу: переписи 1900 и 1906 годов и сведения городских служб.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Internet Archive (копия Google Books)"
+  },
+  {
+   "source_id": "ar_ros_libro1910",
+   "name": "Rosario: su origen, sus progresos. Cincuentenario de su Municipalidad (publicación oficial, 1910)",
+   "publisher": "Rosario, 1910",
+   "country": "AR",
+   "url": "https://archive.org/details/rosariosuorigens00sant",
+   "historical_coverage": {
+    "from": 1909,
+    "to": 1910
+   },
+   "geographic_coverage": [
+    "AR"
+   ],
+   "categories": [
+    "statistics",
+    "urban"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Издание 1910 года, общественное достояние. В игре только пересказ фактов.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "statistics",
+   "languages": [
+    "es"
+   ],
+   "location_ids": [
+    "ar-rosario"
+   ],
+   "notes": "",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Internet Archive"
+  },
+  {
+   "source_id": "ar_lavoz_ia",
+   "name": "La Voz del Interior (Córdoba), отдельные номера",
+   "publisher": "La Voz del Interior",
+   "country": "AR",
+   "url": "https://archive.org/search?query=la-voz-del-interior",
+   "historical_coverage": {
+    "from": 1938,
+    "to": 1993
+   },
+   "geographic_coverage": [
+    "AR"
+   ],
+   "categories": [
+    "news",
+    "everyday_life"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Скан с микрофильма или бумажного экземпляра в Internet Archive; права на издание не проверялись. В игре только пересказ фактов.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "newspaper",
+   "languages": [
+    "es"
+   ],
+   "location_ids": [
+    "ar-cordoba"
+   ],
+   "notes": "Доступны только отдельные страницы и номера, загруженные читателями; сайт газеты закрыт проверкой.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Internet Archive"
+  },
+  {
+   "source_id": "ar_lacapital",
+   "name": "La Capital (Rosario)",
+   "publisher": "La Capital",
+   "country": "AR",
+   "url": "https://www.lacapital.com.ar/",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "AR"
+   ],
+   "categories": [
+    "news"
+   ],
+   "access_method": "not_accessible",
+   "bulk_download": false,
+   "license": "не проверялась: содержание не открывалось",
+   "attribution_required": true,
+   "access_restrictions": [
+    "ответ 403, «Request blocked by security policy»."
+   ],
+   "status": "inaccessible",
+   "accessed": "2026-12-26",
+   "source_type": "newspaper",
+   "languages": [
+    "es"
+   ],
+   "location_ids": [
+    "ar-rosario"
+   ],
+   "notes": "26.12.2026: ответ 403, «Request blocked by security policy». Не обходилось, как источник записей не использовано.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "La Capital"
+  },
+  {
+   "source_id": "ar_cedom",
+   "name": "CEDOM, Legislatura de la Ciudad de Buenos Aires",
+   "publisher": "Legislatura de la Ciudad Autónoma de Buenos Aires",
+   "country": "AR",
+   "url": "http://www2.cedom.gob.ar/",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "AR"
+   ],
+   "categories": [
+    "law"
+   ],
+   "access_method": "not_accessible",
+   "bulk_download": false,
+   "license": "не проверялась: содержание не открывалось",
+   "attribution_required": true,
+   "access_restrictions": [
+    "сервер не отвечает; те же нормы читались в городском Digesto."
+   ],
+   "status": "inaccessible",
+   "accessed": "2026-12-26",
+   "source_type": "government",
+   "languages": [
+    "es"
+   ],
+   "location_ids": [
+    "ar-buenos-aires"
+   ],
+   "notes": "26.12.2026: сервер не отвечает; те же нормы читались в городском Digesto. Не обходилось, как источник записей не использовано.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Legislatura de la Ciudad Autónoma de Buenos Aires"
+  },
+  {
+   "source_id": "ar_cba_concejo",
+   "name": "Concejo Deliberante de la Ciudad de Córdoba",
+   "publisher": "Concejo Deliberante de Córdoba",
+   "country": "AR",
+   "url": "https://cdeliberante.cordoba.gob.ar/",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "AR"
+   ],
+   "categories": [
+    "law"
+   ],
+   "access_method": "not_accessible",
+   "bulk_download": false,
+   "license": "не проверялась: содержание не открывалось",
+   "attribution_required": true,
+   "access_restrictions": [
+    "сервер не отвечает; нормы читались в Digesto Municipal."
+   ],
+   "status": "inaccessible",
+   "accessed": "2026-12-26",
+   "source_type": "government",
+   "languages": [
+    "es"
+   ],
+   "location_ids": [
+    "ar-cordoba"
+   ],
+   "notes": "26.12.2026: сервер не отвечает; нормы читались в Digesto Municipal. Не обходилось, как источник записей не использовано.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Concejo Deliberante de Córdoba"
+  },
+  {
+   "source_id": "ar_sf_normativa",
+   "name": "Normativa de la Provincia de Santa Fe",
+   "publisher": "Provincia de Santa Fe",
+   "country": "AR",
+   "url": "https://www.santafe.gob.ar/normativa/",
+   "historical_coverage": null,
+   "geographic_coverage": [
+    "AR"
+   ],
+   "categories": [
+    "law"
+   ],
+   "access_method": "not_accessible",
+   "bulk_download": false,
+   "license": "не проверялась: содержание не открывалось",
+   "attribution_required": true,
+   "access_restrictions": [
+    "сервер не отвечает (тайм-аут)."
+   ],
+   "status": "inaccessible",
+   "accessed": "2026-12-26",
+   "source_type": "government",
+   "languages": [
+    "es"
+   ],
+   "location_ids": [
+    "ar-prov-santa-fe"
+   ],
+   "notes": "26.12.2026: сервер не отвечает (тайм-аут). Не обходилось, как источник записей не использовано.",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Provincia de Santa Fe"
+  },
+  {
+   "source_id": "ar_pucp",
+   "name": "IDEHPUCP: судебные решения о нарушениях прав человека",
+   "publisher": "Instituto de Democracia y Derechos Humanos, Pontificia Universidad Católica del Perú",
+   "country": "AR",
+   "url": "https://idehpucp.pucp.edu.pe/",
+   "historical_coverage": {
+    "from": 1985,
+    "to": 1985
+   },
+   "geographic_coverage": [
+    "AR"
+   ],
+   "categories": [
+    "law",
+    "politics"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Текст судебного решения; в игре только пересказ.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "archive",
+   "languages": [
+    "es"
+   ],
+   "location_ids": [],
+   "notes": "",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "IDEHPUCP"
+  },
+  {
+   "source_id": "ar_gob_noticias",
+   "name": "Argentina.gob.ar: новости ведомств",
+   "publisher": "Gobierno de la Nación Argentina",
+   "country": "AR",
+   "url": "https://www.argentina.gob.ar/noticias",
+   "historical_coverage": {
+    "from": 1977,
+    "to": 2021
+   },
+   "geographic_coverage": [
+    "AR"
+   ],
+   "categories": [
+    "politics"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Официальный сайт; в игре только пересказ.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-26",
+   "source_type": "government",
+   "languages": [
+    "es"
+   ],
+   "location_ids": [],
+   "notes": "",
+   "api": {
+    "available": null,
+    "verified": false,
+    "note": "API и массовая выгрузка не проверялись."
+   },
+   "repository": "Gobierno de la Nación Argentina"
+  }
+ ]
+}

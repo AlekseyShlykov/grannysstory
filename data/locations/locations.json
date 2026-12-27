@@ -2,6 +2,198 @@
   "generated": true,
   "locations": [
     {
+      "id": "ar",
+      "type": "state",
+      "level": "national",
+      "country": "AR",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Аргентина",
+          "locative": "в Аргентине",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "world",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "ar-buenos-aires",
+      "type": "city",
+      "level": "municipal",
+      "country": "AR",
+      "settlementClass": "capital",
+      "wikidata": null,
+      "coordinates": {
+        "lat": -34.61315,
+        "lon": -58.37723
+      },
+      "names": [
+        {
+          "name": "Буэнос-Айрес",
+          "locative": "в Буэнос-Айресе",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "ar",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
+      "id": "ar-cordoba",
+      "type": "city",
+      "level": "municipal",
+      "country": "AR",
+      "settlementClass": "large_city",
+      "wikidata": null,
+      "coordinates": {
+        "lat": -31.40648,
+        "lon": -64.18853
+      },
+      "names": [
+        {
+          "name": "Кордова",
+          "locative": "в Кордове",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "ar-prov-cordoba",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
+      "id": "ar-prov-cordoba",
+      "type": "province",
+      "level": "regional",
+      "country": "AR",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Провинция Кордова",
+          "locative": "в провинции Кордова",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "ar",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "ar-prov-santa-fe",
+      "type": "province",
+      "level": "regional",
+      "country": "AR",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Провинция Санта-Фе",
+          "locative": "в провинции Санта-Фе",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "ar",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "ar-rosario",
+      "type": "city",
+      "level": "municipal",
+      "country": "AR",
+      "settlementClass": "large_city",
+      "wikidata": null,
+      "coordinates": {
+        "lat": -32.94682,
+        "lon": -60.63932
+      },
+      "names": [
+        {
+          "name": "Росарио",
+          "locative": "в Росарио",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "ar-prov-santa-fe",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
       "id": "at",
       "type": "state",
       "level": "national",

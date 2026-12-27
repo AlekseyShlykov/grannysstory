@@ -1,0 +1,292 @@
+{
+ "locations": [
+  {
+   "id": "ar",
+   "type": "state",
+   "country": "AR",
+   "wikidata": null,
+   "codes": {},
+   "names": [
+    {
+     "name": "República Argentina",
+     "lang": "es",
+     "from": null,
+     "to": null
+    }
+   ],
+   "names_ru": [
+    {
+     "name": "Аргентина",
+     "name_en": "Argentina",
+     "locative": "в Аргентине",
+     "from": null,
+     "to": null
+    }
+   ],
+   "alt_names": [],
+   "coordinates": null,
+   "parents": [
+    {
+     "id": "world",
+     "from": null,
+     "to": null
+    }
+   ],
+   "occupations": [],
+   "source_ids": [
+    "ar_geonames"
+   ],
+   "valid_from": null,
+   "valid_to": null,
+   "batch": "world-1.3",
+   "geography_review": "verified",
+   "geography_note": "Одно государство весь период 1900–2020. Модель ограничена тремя городами: столица и по одному городу в провинциях Кордова и Санта-Фе; остальные провинции узлов не имеют. Острова Мальвинские (Фолклендские) узлом не являются: их занятие в 1982 году описано как событие."
+  },
+  {
+   "id": "ar-prov-cordoba",
+   "type": "province",
+   "country": "AR",
+   "wikidata": null,
+   "codes": {},
+   "names": [
+    {
+     "name": "Provincia de Córdoba",
+     "lang": "es",
+     "from": null,
+     "to": null
+    }
+   ],
+   "names_ru": [
+    {
+     "name": "Провинция Кордова",
+     "name_en": "Córdoba Province",
+     "locative": "в провинции Кордова",
+     "from": null,
+     "to": null
+    }
+   ],
+   "alt_names": [
+    "Córdoba"
+   ],
+   "coordinates": null,
+   "parents": [
+    {
+     "id": "ar",
+     "from": null,
+     "to": null
+    }
+   ],
+   "occupations": [],
+   "source_ids": [
+    "ar_geonames"
+   ],
+   "valid_from": null,
+   "valid_to": null,
+   "batch": "world-1.3",
+   "geography_review": "verified",
+   "geography_note": "Провинция Аргентины весь период, столица — город Кордова."
+  },
+  {
+   "id": "ar-prov-santa-fe",
+   "type": "province",
+   "country": "AR",
+   "wikidata": null,
+   "codes": {},
+   "names": [
+    {
+     "name": "Provincia de Santa Fe",
+     "lang": "es",
+     "from": null,
+     "to": null
+    }
+   ],
+   "names_ru": [
+    {
+     "name": "Провинция Санта-Фе",
+     "name_en": "Santa Fe Province",
+     "locative": "в провинции Санта-Фе",
+     "from": null,
+     "to": null
+    }
+   ],
+   "alt_names": [
+    "Santa Fe"
+   ],
+   "coordinates": null,
+   "parents": [
+    {
+     "id": "ar",
+     "from": null,
+     "to": null
+    }
+   ],
+   "occupations": [],
+   "source_ids": [
+    "ar_geonames"
+   ],
+   "valid_from": null,
+   "valid_to": null,
+   "batch": "world-1.3",
+   "geography_review": "verified",
+   "geography_note": "Провинция Аргентины весь период. Столица — город Санта-Фе, а не Росарио, хотя Росарио больше."
+  },
+  {
+   "id": "ar-buenos-aires",
+   "type": "city",
+   "country": "AR",
+   "wikidata": null,
+   "codes": {},
+   "names": [
+    {
+     "name": "Buenos Aires (Capital Federal)",
+     "lang": "es",
+     "from": null,
+     "to": "1996-09-30"
+    },
+    {
+     "name": "Ciudad Autónoma de Buenos Aires",
+     "lang": "es",
+     "from": "1996-10-01",
+     "to": null
+    }
+   ],
+   "names_ru": [
+    {
+     "name": "Буэнос-Айрес",
+     "name_en": "Buenos Aires",
+     "locative": "в Буэнос-Айресе",
+     "from": null,
+     "to": null
+    }
+   ],
+   "alt_names": [
+    "Capital Federal",
+    "CABA"
+   ],
+   "coordinates": {
+    "lat": -34.61315,
+    "lon": -58.37723,
+    "source_id": "ar_geonames"
+   },
+   "parents": [
+    {
+     "id": "ar",
+     "from": null,
+     "to": null
+    }
+   ],
+   "occupations": [],
+   "source_ids": [
+    "ar_geonames"
+   ],
+   "valid_from": null,
+   "valid_to": null,
+   "batch": "world-1.3",
+   "geography_review": "verified",
+   "geography_note": "Федеральная столица, в провинцию Буэнос-Айрес не входит, поэтому родитель — прямо государство. До 1996 года Capital Federal под управлением назначенного интенданта; с конституции города от 1 октября 1996 года Ciudad Autónoma de Buenos Aires с выборным главой правительства. Пригороды провинции (Авельянеда, Сан-Мартин, Ла-Матанса) в границы узла не входят; статистика «Gran Buenos Aires» отмечена отдельно.",
+   "settlement_class": "capital",
+   "coordinate_evidence_url": "https://www.geonames.org/3435910/buenos-aires.html",
+   "narrative_review": "verified"
+  },
+  {
+   "id": "ar-cordoba",
+   "type": "city",
+   "country": "AR",
+   "wikidata": null,
+   "codes": {},
+   "names": [
+    {
+     "name": "Córdoba",
+     "lang": "es",
+     "from": null,
+     "to": null
+    }
+   ],
+   "names_ru": [
+    {
+     "name": "Кордова",
+     "name_en": "Córdoba",
+     "locative": "в Кордове",
+     "from": null,
+     "to": null
+    }
+   ],
+   "alt_names": [],
+   "coordinates": {
+    "lat": -31.40648,
+    "lon": -64.18853,
+    "source_id": "ar_geonames"
+   },
+   "parents": [
+    {
+     "id": "ar-prov-cordoba",
+     "from": null,
+     "to": null
+    }
+   ],
+   "occupations": [],
+   "source_ids": [
+    "ar_geonames"
+   ],
+   "valid_from": null,
+   "valid_to": null,
+   "batch": "world-1.3",
+   "geography_review": "verified",
+   "geography_note": "Кордова в Аргентине, столица одноимённой провинции; не путать с испанской Кордовой. Русское название традиционное, встречается и форма «Кордоба».",
+   "settlement_class": "large_city",
+   "coordinate_evidence_url": "https://www.geonames.org/3860259/cordoba.html",
+   "narrative_review": "verified"
+  },
+  {
+   "id": "ar-rosario",
+   "type": "city",
+   "country": "AR",
+   "wikidata": null,
+   "codes": {},
+   "names": [
+    {
+     "name": "Rosario",
+     "lang": "es",
+     "from": null,
+     "to": null
+    }
+   ],
+   "names_ru": [
+    {
+     "name": "Росарио",
+     "name_en": "Rosario",
+     "locative": "в Росарио",
+     "from": null,
+     "to": null
+    }
+   ],
+   "alt_names": [
+    "Rosario de Santa Fe"
+   ],
+   "coordinates": {
+    "lat": -32.94682,
+    "lon": -60.63932,
+    "source_id": "ar_geonames"
+   },
+   "parents": [
+    {
+     "id": "ar-prov-santa-fe",
+     "from": null,
+     "to": null
+    }
+   ],
+   "occupations": [],
+   "source_ids": [
+    "ar_geonames"
+   ],
+   "valid_from": null,
+   "valid_to": null,
+   "batch": "world-1.3",
+   "geography_review": "verified",
+   "geography_note": "Крупнейший город провинции Санта-Фе и речной порт на Паране; столицей провинции не является. В начале века его называли Rosario de Santa Fe.",
+   "settlement_class": "large_city",
+   "coordinate_evidence_url": "https://www.geonames.org/3838583/rosario.html",
+   "narrative_review": "verified"
+  }
+ ]
+}

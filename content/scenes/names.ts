@@ -51,6 +51,11 @@ export const namePalettes: Record<string, NamePalette> = {
     firstNames: ["Мария", "Роса", "Ана", "Инес", "Эльса", "Ольга", "Тереса", "Луиса", "Эльвира", "Берта"],
     surnames: ["Гонсалес", "Муньос", "Рохас", "Диас", "Сото", "Контрерас", "Сильва", "Торрес", "Фуэнтес", "Эспиноса"]
   },
+  // Fictional Argentine palette: Spanish and Italian families of these cohorts, not measured regional frequencies.
+  AR: {
+    firstNames: ["Мария", "Роса", "Ана", "Кармен", "Хуана", "Эльба", "Нелида", "Ирма", "Амалия", "Делия"],
+    surnames: ["Гарсия", "Фернандес", "Родригес", "Гомес", "Росси", "Феррари", "Лопес", "Мартинес", "Суарес", "Бруно"]
+  },
   // Fictional Japanese palette for the supported cohorts, not measured regional name frequencies.
   JP: {
     firstNames: ["Хару", "Фуми", "Ёси", "Сидзу", "Умэ", "Кику", "Сатико", "Тосико"],

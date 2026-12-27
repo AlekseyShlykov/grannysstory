@@ -63,6 +63,13 @@ const RELEASED: { code: string; cities: string[]; sovereigns: [day: string, city
     sovereigns: [["1900-01-01", "cl-santiago", "cl"], ["1925-09-18", "cl-valparaiso", "cl"], ["1973-09-11", "cl-concepcion", "cl"], ["2020-01-01", "cl-santiago", "cl"]],
     // She never says how she voted, loses nobody of her own to 1973-1990, and never excuses it.
     neverHeard: /мой сын пропал|моего сына (увели|забрали)|я голосовала (за|против)|наш генерал|значит, было за что/i
+  },
+  {
+    code: "AR",
+    cities: ["ar-buenos-aires", "ar-cordoba", "ar-rosario"],
+    sovereigns: [["1900-01-01", "ar-buenos-aires", "ar"], ["1955-09-20", "ar-cordoba", "ar"], ["1976-03-24", "ar-rosario", "ar"], ["2020-01-01", "ar-buenos-aires", "ar"]],
+    // She never says whom she was for, never loses a child of her own to 1976–1983, and never excuses it.
+    neverHeard: /мой сын пропал|моего сына (увели|забрали)|я голосовала за|наш генерал|значит, было за что/i
   }
 ];
 const YEARS = [1900, 1908, 1920, 1931, 1940];
@@ -413,6 +420,16 @@ describe("what is told about Chile after the coup", () => {
     const voice = countryContent.find((entry) => entry.country === "CL")!.milestones.find((row) => row.id === "cl-1977-names")!.voice;
     for (const city of ["cl-santiago", "cl-valparaiso", "cl-concepcion"]) for (const year of [1903, 1917, 1929, 1938]) {
       const text = play(generateSession(selection(city, year, `names-${year}`), packFor(city)), "pathA").dialogue.transcript.map((row) => row.text).join("\n");
+      expect(text.includes(voice.lived), `${city}/${year}`).toBe(true);
+    }
+  });
+});
+
+describe("what is told about Argentina under the generals", () => {
+  it("tells of the disappeared beside the coup in lives that lived through both", () => {
+    const voice = countryContent.find((entry) => entry.country === "AR")!.milestones.find((row) => row.id === "ar-1977-mothers")!.voice;
+    for (const city of ["ar-buenos-aires", "ar-cordoba", "ar-rosario"]) for (const year of [1903, 1917, 1929, 1938]) {
+      const text = play(generateSession(selection(city, year, `mothers-${year}`), packFor(city)), "pathA").dialogue.transcript.map((row) => row.text).join("\n");
       expect(text.includes(voice.lived), `${city}/${year}`).toBe(true);
     }
   });
