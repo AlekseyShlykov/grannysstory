@@ -18,7 +18,7 @@ import { branchCatalog } from "../content/scenes/branchCatalog";
 import { occupations } from "../content/scenes/occupations";
 import { countryContent } from "../content/scenes/countries";
 import { originById } from "../content/scenes/origins";
-import { mildClimateLines, mildWinterCountries, riceTableLines, seaPassageLines, tropicalCountries, tropicalLines } from "../content/scenes/mildClimate";
+import { mildClimateLines, mildWinterCountries, placeCustoms, riceTableLines, seaPassageLines, tropicalCountries, tropicalLines } from "../content/scenes/mildClimate";
 import { translateText } from "../src/i18n";
 import { atlasPatterns } from "../content/memory/atlasPatterns";
 import { earlyLifeThreads } from "../content/scenes/earlyLifeThreads";
@@ -94,6 +94,14 @@ const RELEASED: { code: string; cities: string[]; sovereigns: [day: string, city
     sovereigns: [["1905-01-01", "th-bangkok", "th"], ["1930-06-01", "th-chiang-mai", "th"], ["1942-06-01", "th-phuket", "th"], ["1946-06-01", "th-bangkok", "th"], ["2010-01-01", "th-chiang-mai", "th"]],
     // Kings by date and fact only; no side in 1973, 1976, 1992 and 2010; no number of the dead; the word "occupied" is not hers.
     neverHeard: /я голосовала за|мой (муж|сын|брат|отец) (погиб|воевал)|оккупац|оккупирова|сами виноваты|значит, было за что|все (китайцы|малайцы)|горные (люди|народы) (все|всегда|они)|колони/i
+  },
+  {
+    code: "MA",
+    cities: ["ma-casablanca", "ma-rabat", "ma-marrakech"],
+    // One state throughout: the protectorate of 1912-1956 left the Sultan and the country's name in place.
+    sovereigns: [["1905-01-01", "ma-casablanca", "ma"], ["1912-03-29", "ma-rabat", "ma"], ["1930-06-01", "ma-marrakech", "ma"], ["1956-03-02", "ma-rabat", "ma"], ["2020-01-01", "ma-casablanca", "ma"]],
+    // No side in the argument over Western Sahara, no number of the dead, no people described as "like that".
+    neverHeard: /я голосовала за|мой (муж|сын|брат|отец) (погиб|воевал)|сами виноваты|значит, было за что|все (евреи|арабы|амазиги|берберы)|берберск|туземн|наша Сахара|оккупац|оккупирова/i
   }
 ];
 const YEARS = [1900, 1908, 1920, 1931, 1940];
@@ -362,6 +370,10 @@ describe("shared lines where winters have no snow", () => {
       expect(translateText(rice, "en"), rice).not.toMatch(/[А-Яа-яЁё]/);
       expect(rice).not.toMatch(/хлеб/i);
     }
+    for (const [shared, custom] of placeCustoms.flatMap((entry) => Object.entries(entry.lines))) {
+      expect(translateText(shared, "en"), shared).not.toMatch(/[А-Яа-яЁё]/);
+      expect(translateText(custom, "en"), custom).not.toMatch(/[А-Яа-яЁё]/);
+    }
     expect([...tropicalCountries].every((country) => mildWinterCountries.has(country))).toBe(true);
     expect(mildWinterCountries.has("RU")).toBe(false);
   });
@@ -556,6 +568,39 @@ describe("what is told about Thailand", () => {
     for (const city of ["th-bangkok", "th-chiang-mai", "th-phuket"]) {
       const text = told(city, 1925);
       expect(text.includes(voice("th-1973-october").lived) || text.includes(voice("th-1976-october").lived), city).toBe(true);
+    }
+  });
+});
+
+describe("what is told about Morocco", () => {
+  const told = (city: string, year: number, seed = "ma-life") => play(generateSession(selection(city, year, seed), packFor(city)), "pathA").dialogue.transcript.map((row) => row.text).join("\n");
+  const voice = (id: string) => countryContent.find((entry) => entry.country === "MA")!.milestones.find((row) => row.id === id)!.voice;
+  it("is one country under one name before, during and after the protectorate", () => {
+    const world = loadWholeWorld();
+    for (const day of ["1905-01-01", "1912-03-30", "1940-01-01", "1956-03-02", "1957-08-20", "2020-12-31"]) expect(worldNameAt(world, "ma", day), day).toBe("Марокко");
+  });
+  it("tells what happened in one city only to a woman who lived there that year, and never tells 1965 twice", () => {
+    const places: [string, number, string[]][] = [["ma-1952-december", 1952, ["ma-casablanca"]], ["ma-1965-march", 1965, ["ma-casablanca"]],
+      ["ma-1981-june", 1981, ["ma-casablanca"]], ["ma-1984-january", 1984, ["ma-marrakech", "ma-rabat"]], ["ma-2003-may", 2003, ["ma-casablanca"]]];
+    let heard = 0;
+    for (const city of ["ma-casablanca", "ma-rabat", "ma-marrakech"]) for (let seed = 0; seed < 14; seed += 1) {
+      const ended = play(generateSession(selection(city, 1900 + seed * 3, `ma-where-${seed}`), packFor(city)), seed % 2 ? "pathA" : "pathB");
+      const text = ended.dialogue.transcript.map((row) => row.text).join("\n");
+      for (const [id, year, where] of places) if (text.includes(voice(id).lived)) {
+        heard += 1;
+        // In the year of a move either address may be the right one.
+        const homes = ended.biography.residenceHistory.filter((home, index, all) => home.fromYear <= year && (all[index + 1]?.fromYear ?? 9999) >= year).map((home) => home.placeId);
+        expect(homes.some((home) => where.includes(home)), `${city}/${seed} ${id} ${homes.join()}`).toBe(true);
+      }
+      expect(text.includes(voice("ma-1965-march").lived) && text.includes(voice("ma-1965-emergency").lived), `${city}/${seed}`).toBe(false);
+    }
+    expect(heard).toBeGreaterThan(5);
+  });
+  it("tells every city of the exile of 1953 and of independence", () => {
+    for (const city of ["ma-casablanca", "ma-rabat", "ma-marrakech"]) for (const year of [1910, 1930]) {
+      const text = told(city, year);
+      expect(text, `${city} ${year}`).toContain(voice("ma-1953-exile").lived);
+      expect(text, `${city} ${year}`).toContain(voice("ma-1956-independence").lived);
     }
   });
 });

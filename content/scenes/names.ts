@@ -76,6 +76,11 @@ export const namePalettes: Record<string, NamePalette> = {
     firstNames: ["Сомбун", "Сомран", "Бунчу", "Прани", "Пратхин", "Сангуан", "Тхонгсук", "Буалай", "Нила", "Тхонгмуан"],
     surnames: ["Тхонгди", "Бунми", "Сисук", "Кэосай", "Интха", "Чайвонг", "Сукчай", "Пхромма"]
   },
+  // Fictional Moroccan palette: given names met in the documents of these cohorts (research notes) and ordinary surnames; no family is meant, and a name says nothing of origin, language or faith.
+  MA: {
+    firstNames: ["Фатна", "Малика", "Саадия", "Аиша", "Фатима", "Хадиджа", "Зинеб", "Халима", "Рахма", "Рабиа"],
+    surnames: ["Бенали", "Бенсаид", "Хаддад", "Наджар", "Саиди", "Дуккали", "Шауи", "Мансури", "Рашиди", "Хаджи"]
+  },
   // Fictional Japanese palette for the supported cohorts, not measured regional name frequencies.
   JP: {
     firstNames: ["Хару", "Фуми", "Ёси", "Сидзу", "Умэ", "Кику", "Сатико", "Тосико"],

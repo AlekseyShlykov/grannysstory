@@ -114,3 +114,23 @@ export const riceTableLines: Readonly<Record<string, string>> = {
   "Я до сих пор не выбрасываю хлеб и, наверное, уже не начну.":
     "Я до сих пор не выбрасываю остатки риса и, наверное, уже не начну."
 };
+
+/** Single shared lines that take one custom or one kind of summer for granted, with the countries where it is another. */
+export const placeCustoms: readonly { countries: ReadonlySet<string>; lines: Readonly<Record<string, string>> }[] = [
+  {
+    // A christening is not how most families there greet a child; the visit itself is the same everywhere.
+    countries: new Set(["MA", "IR", "TR", "TH", "JP", "CN"]),
+    lines: {
+      "Тогда у многих моих знакомых рождались дети, а у меня была своя жизнь, работа и привычка гулять по вечерам. Я ходила на крестины и возвращалась домой в тишину.":
+        "Тогда у многих моих знакомых рождались дети, а у меня была своя жизнь, работа и привычка гулять по вечерам. Я ходила смотреть на новорождённых и возвращалась домой в тишину."
+    }
+  },
+  {
+    // Rainless summers: dust and warm stone instead of wet grass.
+    countries: new Set(["MA", "IR"]),
+    lines: {
+      "Одно лето я почти не помню по дням, помню только, что ноги всё время были мокрые и пахло травой. Мы возвращались домой, когда уже не видно было рук.":
+        "Одно лето я почти не помню по дням, помню только, что ноги всё время были в пыли и пахло нагретым камнем. Мы возвращались домой, когда уже не видно было рук."
+    }
+  }
+];

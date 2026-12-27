@@ -8980,6 +8980,261 @@
       "abolished": []
     },
     {
+      "id": "ma",
+      "type": "state",
+      "level": "national",
+      "country": "MA",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Марокко",
+          "locative": "в Марокко",
+          "from": null,
+          "to": "1912-03-29"
+        },
+        {
+          "name": "Марокко",
+          "locative": "в Марокко",
+          "from": "1912-03-30",
+          "to": "1956-03-01"
+        },
+        {
+          "name": "Марокко",
+          "locative": "в Марокко",
+          "from": "1956-03-02",
+          "to": "1957-07"
+        },
+        {
+          "name": "Марокко",
+          "locative": "в Марокко",
+          "from": "1957-08",
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "world",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "ma-casablanca",
+      "type": "city",
+      "level": "municipal",
+      "country": "MA",
+      "settlementClass": "large_city",
+      "wikidata": null,
+      "coordinates": {
+        "lat": 33.58831,
+        "lon": -7.61138
+      },
+      "names": [
+        {
+          "name": "Касабланка",
+          "locative": "в Касабланке",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "ma",
+          "from": null,
+          "to": "2015-09-03"
+        },
+        {
+          "id": "ma-casablanca-settat",
+          "from": "2015-09-04",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
+      "id": "ma-casablanca-settat",
+      "type": "region",
+      "level": "regional",
+      "country": "MA",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Касабланка-Сеттат",
+          "locative": "в области Касабланка-Сеттат",
+          "from": "2015-09-04",
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "ma",
+          "from": "2015-09-04",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": "2015-09-04",
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "ma-marrakech",
+      "type": "city",
+      "level": "municipal",
+      "country": "MA",
+      "settlementClass": "large_city",
+      "wikidata": null,
+      "coordinates": {
+        "lat": 31.63416,
+        "lon": -7.99994
+      },
+      "names": [
+        {
+          "name": "Марракеш",
+          "locative": "в Марракеше",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "ma",
+          "from": null,
+          "to": "2015-09-03"
+        },
+        {
+          "id": "ma-marrakech-safi",
+          "from": "2015-09-04",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
+      "id": "ma-marrakech-safi",
+      "type": "region",
+      "level": "regional",
+      "country": "MA",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Марракеш-Сафи",
+          "locative": "в области Марракеш-Сафи",
+          "from": "2015-09-04",
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "ma",
+          "from": "2015-09-04",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": "2015-09-04",
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "ma-rabat",
+      "type": "city",
+      "level": "municipal",
+      "country": "MA",
+      "settlementClass": "capital",
+      "wikidata": null,
+      "coordinates": {
+        "lat": 34.01325,
+        "lon": -6.83255
+      },
+      "names": [
+        {
+          "name": "Рабат",
+          "locative": "в Рабате",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "ma",
+          "from": null,
+          "to": "2015-09-03"
+        },
+        {
+          "id": "ma-rabat-sale-kenitra",
+          "from": "2015-09-04",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
+      "id": "ma-rabat-sale-kenitra",
+      "type": "region",
+      "level": "regional",
+      "country": "MA",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Рабат-Сале-Кенитра",
+          "locative": "в области Рабат-Сале-Кенитра",
+          "from": "2015-09-04",
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "ma",
+          "from": "2015-09-04",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": "2015-09-04",
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
       "id": "me",
       "type": "state",
       "level": "national",

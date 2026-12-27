@@ -4247,6 +4247,105 @@
       "valid_from": null,
       "valid_to": null
     },
+    "ma": {
+      "parents": [
+        {
+          "id": "world",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "ma-casablanca-settat": {
+      "parents": [
+        {
+          "id": "ma",
+          "from": "2015-09-04",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": "2015-09-04",
+      "valid_to": null
+    },
+    "ma-rabat-sale-kenitra": {
+      "parents": [
+        {
+          "id": "ma",
+          "from": "2015-09-04",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": "2015-09-04",
+      "valid_to": null
+    },
+    "ma-marrakech-safi": {
+      "parents": [
+        {
+          "id": "ma",
+          "from": "2015-09-04",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": "2015-09-04",
+      "valid_to": null
+    },
+    "ma-casablanca": {
+      "parents": [
+        {
+          "id": "ma",
+          "from": null,
+          "to": "2015-09-03"
+        },
+        {
+          "id": "ma-casablanca-settat",
+          "from": "2015-09-04",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "ma-rabat": {
+      "parents": [
+        {
+          "id": "ma",
+          "from": null,
+          "to": "2015-09-03"
+        },
+        {
+          "id": "ma-rabat-sale-kenitra",
+          "from": "2015-09-04",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "ma-marrakech": {
+      "parents": [
+        {
+          "id": "ma",
+          "from": null,
+          "to": "2015-09-03"
+        },
+        {
+          "id": "ma-marrakech-safi",
+          "from": "2015-09-04",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
     "me-kotor-district": {
       "parents": [
         {
