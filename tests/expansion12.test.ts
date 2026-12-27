@@ -102,6 +102,13 @@ const RELEASED: { code: string; cities: string[]; sovereigns: [day: string, city
     sovereigns: [["1905-01-01", "ma-casablanca", "ma"], ["1912-03-29", "ma-rabat", "ma"], ["1930-06-01", "ma-marrakech", "ma"], ["1956-03-02", "ma-rabat", "ma"], ["2020-01-01", "ma-casablanca", "ma"]],
     // No side in the argument over Western Sahara, no number of the dead, no people described as "like that".
     neverHeard: /я голосовала за|мой (муж|сын|брат|отец) (погиб|воевал)|сами виноваты|значит, было за что|все (евреи|арабы|амазиги|берберы)|берберск|туземн|наша Сахара|оккупац|оккупирова/i
+  },
+  {
+    code: "IR",
+    cities: ["ir-tehran", "ir-isfahan", "ir-shiraz"],
+    sovereigns: [["1906-08-05", "ir-tehran", "ir"], ["1941-09-01", "ir-isfahan", "ir"], ["1979-02-11", "ir-shiraz", "ir"], ["2020-03-20", "ir-tehran", "ir"]],
+    coldWinters: true,
+    neverHeard: /я голосовала за|мой (муж|сын|брат|отец) (погиб|воевал)|все женщины (надели|сняли)|наш шах|сами виноваты/i
   }
 ];
 const YEARS = [1900, 1908, 1920, 1931, 1940];
@@ -602,5 +609,26 @@ describe("what is told about Morocco", () => {
       expect(text, `${city} ${year}`).toContain(voice("ma-1953-exile").lived);
       expect(text, `${city} ${year}`).toContain(voice("ma-1956-independence").lived);
     }
+  });
+});
+
+describe("the Iranian revolution and the war", () => {
+  it("keeps the war and ceasefire in separate years and does not give a foreign family these memories", () => {
+    const ir = countryContent.find((country) => country.country === "IR")!;
+    const war = ir.milestones.find((mark) => mark.id === "ir-1980-war")!.voice.lived;
+    const peace = ir.milestones.find((mark) => mark.id === "ir-1988-ceasefire")!.voice.lived;
+    let both = 0;
+    for (const city of ["ir-tehran", "ir-isfahan", "ir-shiraz", "ma-rabat"]) for (const year of YEARS) {
+      const session = play(generateSession(selection(city, year, "war-and-peace"), packFor(city)), "pathA");
+      const lines = session.dialogue.transcript.map((row) => row.text).join("\n");
+      if (city === "ma-rabat") {
+        expect(lines).not.toContain(war);
+        expect(lines).not.toContain(peace);
+      } else if (lines.includes(war) && lines.includes(peace)) {
+        expect(lines.indexOf(war)).toBeLessThan(lines.indexOf(peace));
+        both++;
+      }
+    }
+    expect(both).toBeGreaterThan(0);
   });
 });

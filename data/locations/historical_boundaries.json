@@ -3712,6 +3712,106 @@
       "valid_from": null,
       "valid_to": null
     },
+    "ir": {
+      "parents": [
+        {
+          "id": "world",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "ir-prov-tehran": {
+      "parents": [
+        {
+          "id": "ir",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "ir-prov-isfahan": {
+      "parents": [
+        {
+          "id": "ir",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "ir-prov-fars": {
+      "parents": [
+        {
+          "id": "ir",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "ir-tehran": {
+      "parents": [
+        {
+          "id": "ir-prov-tehran",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [
+        {
+          "by_ru": "Войска СССР и Великобритании (иранское правительство сохранялось)",
+          "by_en": "Soviet and British troops (the Iranian government remained)",
+          "from": "1941-09",
+          "to": "1941-10",
+          "source_id": "ir_fo416"
+        }
+      ],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "ir-isfahan": {
+      "parents": [
+        {
+          "id": "ir-prov-isfahan",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [
+        {
+          "by_ru": "Русские войска (Иран оставался самостоятельным)",
+          "by_en": "Russian troops (Iran remained independent)",
+          "from": "1916-03",
+          "to": "1918",
+          "source_id": "ir_cms_proc"
+        }
+      ],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "ir-shiraz": {
+      "parents": [
+        {
+          "id": "ir-prov-fars",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
     "it": {
       "parents": [
         {

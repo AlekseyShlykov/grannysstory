@@ -81,6 +81,11 @@ export const namePalettes: Record<string, NamePalette> = {
     firstNames: ["Фатна", "Малика", "Саадия", "Аиша", "Фатима", "Хадиджа", "Зинеб", "Халима", "Рахма", "Рабиа"],
     surnames: ["Бенали", "Бенсаид", "Хаддад", "Наджар", "Саиди", "Дуккали", "Шауи", "Мансури", "Рашиди", "Хаджи"]
   },
+  // Fictional combinations. Given names in Ettelaat, spring 1931. A later surname need not have been used at birth.
+  IR: {
+    firstNames: ["Рухание", "Шахрбану", "Малюк", "Малеке", "Хадидже", "Эффат", "Джамиле", "Парвине", "Ахтар"],
+    surnames: ["Рахими", "Карими", "Хоссейни", "Азади", "Мохаммади", "Амини", "Нури", "Хашеми"]
+  },
   // Fictional Japanese palette for the supported cohorts, not measured regional name frequencies.
   JP: {
     firstNames: ["Хару", "Фуми", "Ёси", "Сидзу", "Умэ", "Кику", "Сатико", "Тосико"],

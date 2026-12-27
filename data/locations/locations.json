@@ -7600,6 +7600,282 @@
       "researchOnly": false
     },
     {
+      "id": "ir",
+      "type": "state",
+      "level": "national",
+      "country": "IR",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Иран",
+          "locative": "в Иране",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "world",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "ir-isfahan",
+      "type": "city",
+      "level": "municipal",
+      "country": "IR",
+      "settlementClass": "large_city",
+      "wikidata": null,
+      "coordinates": {
+        "lat": 32.65246,
+        "lon": 51.67462
+      },
+      "names": [
+        {
+          "name": "Исфахан",
+          "locative": "в Исфахане",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "ir-prov-isfahan",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [
+        {
+          "by": "Русские войска (Иран оставался самостоятельным)",
+          "from": "1916-03",
+          "to": "1918"
+        }
+      ],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
+      "id": "ir-prov-fars",
+      "type": "province",
+      "level": "regional",
+      "country": "IR",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Фарс",
+          "locative": "в Фарсе",
+          "from": null,
+          "to": "1938-01-08"
+        },
+        {
+          "name": "Седьмой остан (Фарс)",
+          "locative": "в Седьмом остане",
+          "from": "1938-01-09",
+          "to": "1960-03-20"
+        },
+        {
+          "name": "Провинция Фарс",
+          "locative": "в провинции Фарс",
+          "from": "1960-03-21",
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "ir",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "ir-prov-isfahan",
+      "type": "province",
+      "level": "regional",
+      "country": "IR",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Исфаханская область",
+          "locative": "в Исфаханской области",
+          "from": null,
+          "to": "1938-01-08"
+        },
+        {
+          "name": "Десятый остан (Исфахан)",
+          "locative": "в Десятом остане",
+          "from": "1938-01-09",
+          "to": "1960-03-20"
+        },
+        {
+          "name": "Провинция Исфахан",
+          "locative": "в провинции Исфахан",
+          "from": "1960-03-21",
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "ir",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "ir-prov-tehran",
+      "type": "province",
+      "level": "regional",
+      "country": "IR",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Тегеран и окрестности",
+          "locative": "в Тегеране и окрестностях",
+          "from": null,
+          "to": "1938-01-08"
+        },
+        {
+          "name": "Второй остан (Тегеран)",
+          "locative": "во Втором остане",
+          "from": "1938-01-09",
+          "to": "1960-03-20"
+        },
+        {
+          "name": "Центральный остан",
+          "locative": "в Центральном остане",
+          "from": "1960-03-21",
+          "to": "1978-12-31"
+        },
+        {
+          "name": "Провинция Тегеран",
+          "locative": "в провинции Тегеран",
+          "from": "1979-01-01",
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "ir",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "ir-shiraz",
+      "type": "city",
+      "level": "municipal",
+      "country": "IR",
+      "settlementClass": "large_city",
+      "wikidata": null,
+      "coordinates": {
+        "lat": 29.61031,
+        "lon": 52.53113
+      },
+      "names": [
+        {
+          "name": "Шираз",
+          "locative": "в Ширазе",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "ir-prov-fars",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
+      "id": "ir-tehran",
+      "type": "city",
+      "level": "municipal",
+      "country": "IR",
+      "settlementClass": "capital",
+      "wikidata": null,
+      "coordinates": {
+        "lat": 35.69439,
+        "lon": 51.42151
+      },
+      "names": [
+        {
+          "name": "Тегеран",
+          "locative": "в Тегеране",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "ir-prov-tehran",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [
+        {
+          "by": "Войска СССР и Великобритании (иранское правительство сохранялось)",
+          "from": "1941-09",
+          "to": "1941-10"
+        }
+      ],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
       "id": "it",
       "type": "state",
       "level": "national",

@@ -831,6 +831,40 @@
 | [Arcanum Digitheca (ADT)](https://adt.arcanum.com/) | `rs-subotica`, `rs-novi-sad` | 1900–2020 | hu | newspaper_archive | нет | нет | платная подписка | — | inaccessible | 0 |
 | [Hungaricana](https://hungaricana.hu/) | `rs-subotica`, `rs-novi-sad` | 1900–2020 | hu | library | нет | нет | — | — | inaccessible | 0 |
 
+## IR
+
+| Источник | Места | Годы | Язык | Тип | API | Выгрузка | Лицензия | Ограничения | Статус | Записей |
+|---|---|---|---|---|---|---|---|---|---|---:|
+| [Foreign Office Confidential Print, Persia (FO 416), 1899–1957](https://archive.org/details/affairs-of-persia) | `ir`, `ir-tehran`, `ir-isfahan`, `ir-shiraz` | 1899–1957 | en | website | не проверено | нет | Crown copyright (UK) | — | accessed | 93 |
+| [Ettelaat (اطلاعات), ежедневная газета, Тегеран](https://archive.org/details/1361_20210914) | `ir`, `ir-tehran`, `ir-isfahan`, `ir-shiraz` | 1926–2020 | fa | newspaper | не проверено | нет | Скан открыт, права на текст отдельно не проверялись | — | accessed | 49 |
+| [Законы Ирана, Исследовательский центр парламента (Majlis Research Center)](https://rc.majlis.ir/fa/law) | `ir` | 1906–2020 | fa | official_law_database | не проверено | нет | Официальные тексты | — | accessed | 26 |
+| [Clara Colliver Rice, Persian Women & Their Ways (1923)](https://archive.org/details/persianwomenthei00rice) | `ir`, `ir-isfahan`, `ir-shiraz`, `ir-tehran` | 1900–1922 | en | memoir | не проверено | нет | Скан открыт, права на текст отдельно не проверялись | — | accessed | 21 |
+| [Mehr News Agency, сообщения корреспондентов](https://www.mehrnews.com/) | `ir`, `ir-tehran`, `ir-isfahan`, `ir-shiraz` | 2003–2021 | fa | newspaper | не проверено | нет | Авторские права издателя | — | accessed | 14 |
+| [Kayhan (کیهان), ежедневная газета, Тегеран](https://archive.org/details/kayhanVolume1) | `ir`, `ir-tehran`, `ir-isfahan`, `ir-shiraz` | 1979–1980 | fa | newspaper | не проверено | нет | Скан открыт, права на текст отдельно не проверялись | — | accessed | 13 |
+| [Proceedings of the Church Missionary Society for Africa and the East](https://archive.org/details/per_proceedings-church-missionary-soc-for-africa-a_1905) | `ir-isfahan`, `ir-shiraz` | 1900–1921 | en | annual_report | не проверено | нет | Скан открыт, права на текст отдельно не проверялись | — | accessed | 11 |
+| [Tehran Times, ежедневная газета на английском языке](https://www.tehrantimes.com/) | `ir`, `ir-tehran`, `ir-isfahan`, `ir-shiraz` | 1998–2021 | en | newspaper | не проверено | нет | Авторские права издателя | — | accessed | 10 |
+| [Morteza Babai, Medizinische Topographie der persischen Stadt Isfahan (Erlangen-Nürnberg, 1970)](https://archive.org/details/IA41546218_0040) | `ir-isfahan` | 1940–1970 | de | dissertation | не проверено | нет | Скан открыт, права на текст отдельно не проверялись | — | accessed | 9 |
+| [Hamshahri, веб-архив ежедневной газеты, 1996–2002](https://images.hamshahrionline.ir/hamnews/) | `ir`, `ir-tehran`, `ir-isfahan`, `ir-shiraz` | 1996–2002 | fa | newspaper | не проверено | нет | Авторские права издателя | — | accessed | 9 |
+| [Foreign Relations of the United States](https://history.state.gov/historicaldocuments/iran) | `ir`, `ir-tehran`, `ir-isfahan`, `ir-shiraz` | 1942–1980 | en | published_diplomatic_documents | не проверено | нет | Public domain (US government) | — | accessed | 8 |
+| [CIA Reading Room: рассекреченные отчёты об Иране, 1946–1988](https://archive.org/details/ciareadingroom) | `ir`, `ir-tehran`, `ir-isfahan` | 1946–1988 | en | government_archive | не проверено | нет | Общественное достояние США | — | accessed | 5 |
+| [Imperial Embassy of Iran, information bulletin (1975)](https://archive.org/details/iran-social-economic-and-political-conditions) | `ir`, `ir-tehran`, `ir-shiraz` | 1975–1975 | en | government_bulletin | не проверено | нет | Скан открыт, права на текст отдельно не проверялись | — | accessed | 5 |
+| [Hamshahri Online и страницы газеты Hamshahri, 2007–2021](https://www.hamshahrionline.ir/) | `ir`, `ir-tehran`, `ir-isfahan`, `ir-shiraz` | 2006–2021 | fa | newspaper | не проверено | нет | Авторские права издателя | — | accessed | 4 |
+| [Harold E. Holland, A Ringside Seat at the Revolution; or, a Year at Pahlavi University, Shiraz, Iran (1979)](https://archive.org/details/micro_IA41153360_0229) | `ir-shiraz` | 1977–1979 | en | memoir_report | не проверено | нет | Скан открыт, права на текст отдельно не проверялись | — | accessed | 3 |
+| [The work-oriented adult literacy pilot project in Iran: study visit and seminar, Isfahan, 1969 (ERIC ED048564)](https://archive.org/details/ERIC_ED048564) | `ir-isfahan` | 1967–1970 | en | project_report | не проверено | нет | Скан открыт, права на текст отдельно не проверялись | — | accessed | 2 |
+| [U.S. Technical Cooperation for Iran (Point Four), health files on Fars, 1951–1953](https://archive.org/details/health-affairs-in-iran) | `ir-shiraz`, `ir-prov-fars` | 1951–1953 | en | administrative_files | не проверено | нет | Public domain (US government) | — | accessed | 2 |
+| [Radio Free Europe / Radio Liberty](https://www.rferl.org/a/1056668.html) | `ir-tehran` | 2005–2017 | en | newspaper | не проверено | нет | Права издателя. Использован только самостоятельный пересказ сведений. | — | accessed | 2 |
+| [The Guardian](https://www.theguardian.com/world/2014/may/02/tehran-biggest-book-fair-iran-censorship) | `ir-tehran` | 2014–2015 | en | newspaper | не проверено | нет | Права издателя. Использован только самостоятельный пересказ сведений. | — | accessed | 2 |
+| [IMF](https://www.imf.org/en/news/articles/2015/09/14/01/49/pr04195) | `ir` | 1945–1945 | en | website | не проверено | нет | Права издателя. Использован только самостоятельный пересказ сведений. | — | accessed | 1 |
+| [Newcastle University](https://theses.ncl.ac.uk/jspui/bitstream/10443/2750/1/Ardeshiri%20A%202014.pdf#page=160) | `ir-shiraz` | 1996–1996 | en | website | не проверено | нет | Права издателя. Использован только самостоятельный пересказ сведений. | — | accessed | 1 |
+| [Доклад миссии ООН о гражданских районах, пострадавших от войны (S/15834, июнь 1983)](https://archive.org/details/micro_IA41948402_0178) | `ir` | 1983–1983 | en | government_archive | не проверено | нет | Права ООН, документ открыт на archive.org | — | accessed | 1 |
+| [UNESCO](https://www.unesco.org/en/countries/ir) | `ir` | 1948–1948 | en | website | не проверено | нет | Права издателя. Использован только самостоятельный пересказ сведений. | — | accessed | 1 |
+| [Статистический центр Ирана (amar.org.ir)](https://www.amar.org.ir/) | `ir` | 1956–2020 | fa | statistical_office | не проверено | нет | Официальная статистика | нет соединения | inaccessible | 0 |
+| [Chronicling America](https://chroniclingamerica.loc.gov/) | `ir` | 1900–1963 | en | digital_archive | не проверено | нет | Public domain | HTTP 403 | inaccessible | 0 |
+| [GeoNames](https://www.geonames.org/) | `ir-tehran`, `ir-isfahan`, `ir-shiraz` | — | en | geographic_database | не проверено | нет | CC BY 4.0 | — | accessed | 0 |
+| [Nashriyah: digital Iranian history](https://www.digitalcollections.manchester.ac.uk/) | `ir` | 1950–1980 | fa | digital_archive | не проверено | нет | Разные | нет соединения | inaccessible | 0 |
+| [Qatar Digital Library, India Office Records](https://www.qdl.qa/) | `ir` | 1900–1950 | en | digital_archive | не проверено | нет | Разные | HTTP 403 | inaccessible | 0 |
+| [UNESDOC Digital Library](https://unesdoc.unesco.org/) | `ir` | 1946–2020 | en, fr | digital_archive | не проверено | нет | Разные | robots.txt | inaccessible | 0 |
+
 ## IT
 
 | Источник | Места | Годы | Язык | Тип | API | Выгрузка | Лицензия | Ограничения | Статус | Записей |
