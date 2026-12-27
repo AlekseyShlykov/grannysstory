@@ -1502,6 +1502,116 @@
    "confidence": "high",
    "batch": "world-1.3",
    "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "ng-suleja-2008-hospital",
+   "title": "В больнице Суледжи стало меньше госпитализаций",
+   "title_en": "Admissions fell at Suleja General Hospital",
+   "title_original": "Health Statistics, Niger State, 2011 Edition",
+   "start_date": "2008",
+   "end_date": null,
+   "date_precision": "year",
+   "approximate": false,
+   "country_codes": [
+    "NG"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "ng-suleja"
+   ],
+   "category": "healthcare",
+   "subcategory": "hospital_admissions",
+   "historical_summary": "В 2008 году больница Суледжи зарегистрировала 4 276 госпитализаций. Годом раньше в той же больнице их было 7 375. Причину снижения в таблице не указали.",
+   "historical_summary_en": "Suleja General Hospital recorded 4,276 admissions in 2008, down from 7,375 in 2007. The table gives no reason for the decline.",
+   "affected_groups": [
+    "urban_residents"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "ng_niger_health"
+   ],
+   "evidence": [
+    {
+     "source_id": "ng_niger_health",
+     "repository": "National Bureau of Statistics, Nigeria",
+     "url": "https://nigerianstat.gov.ng/pdfuploads/HEALTH%20STATISTICS%20UNIT%20PUBLICATION%202011%20EDITION.pdf#page=34",
+     "title": "Health Statistics, Niger State, 2011 Edition",
+     "record_identifier": "Health Statistics, Niger State, 2011 Edition, Table 6.0, General Hospital Suleja, Total Admitted, 2007 and 2008",
+     "document_date": "2011",
+     "language": "en",
+     "evidence_type": "statistical_yearbook",
+     "supports": "Административная статистика стационара. Считают случаи поступления в одну больницу, без вывода о числе отдельных людей или здоровье всего города.",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-27",
+     "rights": "Только собственный пересказ фактов. Права на воспроизведение не проверялись.",
+     "access_conditions": "Открыто без регистрации. Прочитан указанный фрагмент.",
+     "locator": "Table 6.0, General Hospital Suleja, Total Admitted, 2007 and 2008"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
+  },
+  {
+   "id": "ng-suleja-2020-pottery-road",
+   "title": "В Суледже обсудили дорогу через гончарный центр",
+   "title_en": "Suleja discussed the road across the pottery centre",
+   "title_original": "MinDiver, Environmental and Social Management Plan for Ladi Kwali, NGSA Kaduna, NGRL Kaduna, NIMG Jos and NMDC Jos",
+   "start_date": "2020-03-27",
+   "end_date": null,
+   "date_precision": "day",
+   "approximate": false,
+   "country_codes": [
+    "NG"
+   ],
+   "geographic_scope": "municipal",
+   "location_ids": [
+    "ng-suleja"
+   ],
+   "category": "infrastructure_transport",
+   "subcategory": "access_road",
+   "historical_summary": "Через участок гончарного центра имени Лади Квали жители ходили к церквям. Когда готовили проект ремонта, представитель общин спросил, как туда будут добираться. На встрече обсудили другой путь.",
+   "historical_summary_en": "Residents crossed the grounds of the Ladi Kwali Pottery Centre to reach local churches. While repairs were being planned, a representative of the congregations asked about access. An alternative route was discussed.",
+   "affected_groups": [
+    "urban_residents"
+   ],
+   "potential_impacts": [],
+   "narrative_hooks": [],
+   "sensitive": false,
+   "source_ids": [
+    "ng_wb"
+   ],
+   "evidence": [
+    {
+     "source_id": "ng_wb",
+     "repository": "World Bank Documents and Reports, Nigeria",
+     "url": "https://documents1.worldbank.org/curated/en/623671615449690093/pdf/Environmental-and-Social-Management-Plan-for-Ladi-Kwali-NGSA-Kaduna-NGRL-Kaduna-NIMG-Jos-and-NMDC-Jos.pdf",
+     "title": "MinDiver, Environmental and Social Management Plan for Ladi Kwali, NGSA Kaduna, NGRL Kaduna, NIMG Jos and NMDC Jos",
+     "record_identifier": "MinDiver, Environmental and Social Management Plan for Ladi Kwali, NGSA Kaduna, NGRL Kaduna, NIMG Jos and NMDC Jos, § 3.2.3, Annex 3, Minutes of stakeholder engagement, Suleja, 27 March 2020, access route",
+     "document_date": "2020-11",
+     "language": "en",
+     "evidence_type": "administrative_report",
+     "supports": "Место в черте Суледжи, привычный проход и разговор о возможной замене маршрута. Свидетельства о начале ремонта или закрытии дороги нет.",
+     "is_primary": true,
+     "claim_coverage": "direct",
+     "reviewed_content": true,
+     "verification_status": "verified",
+     "accessed": "2026-12-27",
+     "rights": "Только собственный пересказ фактов. Права на воспроизведение не проверялись.",
+     "access_conditions": "Открыто без регистрации. Прочитан указанный фрагмент.",
+     "locator": "§ 3.2.3, Annex 3, Minutes of stakeholder engagement, Suleja, 27 March 2020, access route"
+    }
+   ],
+   "verification_status": "verified",
+   "confidence": "high",
+   "batch": "world-1.3",
+   "research_standard": "primary-archive-v1"
   }
  ]
 }

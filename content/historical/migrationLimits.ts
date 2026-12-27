@@ -31,3 +31,14 @@ export const unreviewedMigrationWindows = [
     note: "All three cities were under Japanese occupation until the spring of 1945 and lie on different islands. Wartime passages between them are not reviewed, so no move for work or love is generated in these years."
   }
 ] as const;
+
+// Year-precision biographies cannot establish the date of a crossing during the intervention.
+// Entry permits and postings are not generated. These are limits on fictional moves, not a ban on departures.
+export const localMigrationWindows = [
+  { placeId: "ru-vladivostok", fromYear: 1918, toYear: 1922, entryOnly: false,
+    eventIds: ["ru-vladivostok-1918-landing", "ru-vladivostok-1922-port"] },
+  { placeId: "ru-vladivostok", fromYear: 1945, toYear: 1945, entryOnly: true,
+    eventIds: ["ru-vladivostok-1945-passes"] },
+  { placeId: "ru-vladivostok", fromYear: 1952, toYear: 1991, entryOnly: true,
+    eventIds: ["ru-vladivostok-1952-entry", "ru-vladivostok-1991-opening"] }
+];

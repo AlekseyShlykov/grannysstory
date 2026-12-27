@@ -6082,6 +6082,210 @@
       "valid_from": "1929-07-12",
       "valid_to": null
     },
+    "ru-gub-tomskaya": {
+      "parents": [
+        {
+          "id": "ru-empire",
+          "from": null,
+          "to": "1917-11-07"
+        },
+        {
+          "id": "ru",
+          "from": "1917-11-08",
+          "to": "1925-05-24"
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": "1925-05-24"
+    },
+    "ru-siberian-krai": {
+      "parents": [
+        {
+          "id": "ru",
+          "from": "1925-05-25",
+          "to": "1930-07-29"
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1925-05-25",
+      "valid_to": "1930-07-29"
+    },
+    "ru-west-siberian-krai": {
+      "parents": [
+        {
+          "id": "ru",
+          "from": "1930-07-30",
+          "to": "1937-09-27"
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1930-07-30",
+      "valid_to": "1937-09-27"
+    },
+    "ru-novosibirsk-oblast": {
+      "parents": [
+        {
+          "id": "ru",
+          "from": "1937-09-28",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1937-09-28",
+      "valid_to": null
+    },
+    "ru-tomsk-oblast": {
+      "parents": [
+        {
+          "id": "ru",
+          "from": "1944-08-13",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1944-08-13",
+      "valid_to": null
+    },
+    "ru-tomsk": {
+      "parents": [
+        {
+          "id": "ru-gub-tomskaya",
+          "from": null,
+          "to": "1925-05-24"
+        },
+        {
+          "id": "ru-siberian-krai",
+          "from": "1925-05-25",
+          "to": "1930-07-29"
+        },
+        {
+          "id": "ru-west-siberian-krai",
+          "from": "1930-07-30",
+          "to": "1937-09-27"
+        },
+        {
+          "id": "ru-novosibirsk-oblast",
+          "from": "1937-09-28",
+          "to": "1944-08-12"
+        },
+        {
+          "id": "ru-tomsk-oblast",
+          "from": "1944-08-13",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "state-far-eastern-republic": {
+      "parents": [
+        {
+          "id": "world",
+          "from": "1920-04-06",
+          "to": "1922-11-14"
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1920-04-06",
+      "valid_to": "1922-11-14"
+    },
+    "ru-primorskaya-oblast": {
+      "parents": [
+        {
+          "id": "ru-empire",
+          "from": null,
+          "to": "1917-11-07"
+        },
+        {
+          "id": "ru",
+          "from": "1917-11-08",
+          "to": "1920-12-11"
+        },
+        {
+          "id": "state-far-eastern-republic",
+          "from": "1920-12-12",
+          "to": "1921-05-25"
+        },
+        {
+          "id": "ru",
+          "from": "1921-05-26",
+          "to": "1922-10-24"
+        },
+        {
+          "id": "state-far-eastern-republic",
+          "from": "1922-10-25",
+          "to": "1922-11-14"
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": "1922-11-14"
+    },
+    "ru-far-eastern-oblast": {
+      "parents": [
+        {
+          "id": "ru",
+          "from": "1922-11-15",
+          "to": "1926-01-03"
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1922-11-15",
+      "valid_to": "1926-01-03"
+    },
+    "ru-far-eastern-krai": {
+      "parents": [
+        {
+          "id": "ru",
+          "from": "1926-01-04",
+          "to": "1938-10-19"
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1926-01-04",
+      "valid_to": "1938-10-19"
+    },
+    "ru-primorsky-krai": {
+      "parents": [
+        {
+          "id": "ru",
+          "from": "1938-10-20",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1938-10-20",
+      "valid_to": null
+    },
+    "ru-vladivostok": {
+      "parents": [
+        {
+          "id": "ru-primorskaya-oblast",
+          "from": null,
+          "to": "1922-11-14"
+        },
+        {
+          "id": "ru-far-eastern-oblast",
+          "from": "1922-11-15",
+          "to": "1926-01-03"
+        },
+        {
+          "id": "ru-far-eastern-krai",
+          "from": "1926-01-04",
+          "to": "1938-10-19"
+        },
+        {
+          "id": "ru-primorsky-krai",
+          "from": "1938-10-20",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
     "si-carniola": {
       "parents": [
         {

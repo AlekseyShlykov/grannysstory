@@ -1,0 +1,80 @@
+{
+  "records": [
+    {
+      "id": "ru-tomsk-oblast-created-1944",
+      "title": "Образована Томская область",
+      "title_en": "Tomsk Oblast was created",
+      "title_original": "Красное знамя (Томск), № 168, 25 августа 1944 года",
+      "start_date": "1944-08-13",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "RU"
+      ],
+      "geographic_scope": "regional",
+      "location_ids": [
+        "ru-tomsk-oblast"
+      ],
+      "category": "border_administrative",
+      "subcategory": null,
+      "historical_summary": "Летом 1944 года Томск перестал подчиняться Новосибирску и сам стал областным центром. В новую область вошли Колпашево и северные районы, а отдельный Нарымский округ упразднили. Жители прочли об этом в городской газете 25 августа, в короткой хронике.",
+      "historical_summary_en": "In the summer of 1944 Tomsk stopped answering to Novosibirsk and became an oblast centre itself. Kolpashevo and the northern districts joined the new oblast, and the separate Narym okrug was abolished. Residents read about it in the city newspaper on 25 August, in a short notice.",
+      "affected_groups": [
+        "all_residents",
+        "rural_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "source_ids": [
+        "ru_tsu_krasnoe_znamya_tomsk",
+        "ru_cdnito"
+      ],
+      "evidence": [
+        {
+          "source_id": "ru_tsu_krasnoe_znamya_tomsk",
+          "repository": "Научная библиотека Томского государственного университета",
+          "url": "https://www.lib.tsu.ru/mminfo/2012/000024359/1944/1944_168.pdf#page=4",
+          "title": "Красное знамя (Томск), № 168, 25 августа 1944 года",
+          "record_identifier": "Красное знамя (Томск), 1944, № 168, с. 4 файла",
+          "document_date": "1944-08-25",
+          "language": "ru",
+          "evidence_type": "contemporary_newspaper",
+          "supports": "Хроника об указе Президиума Верховного Совета СССР от 13 августа 1944 года: состав Томской области, ликвидация Нарымского округа",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-27",
+          "rights": "Скан и распознанный текст открыты библиотекой без регистрации; права на текст отдельно не проверялись. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+          "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+          "locator": "«Хроника»; страница 4 файла"
+        },
+        {
+          "source_id": "ru_cdnito",
+          "repository": "Центр документации новейшей истории Томской области",
+          "url": "https://cdnito.tomsk.ru/2015/12/13/%d0%be%d0%b1-%d0%be%d0%b1%d1%80%d0%b0%d0%b7%d0%be%d0%b2%d0%b0%d0%bd%d0%b8%d0%b8-%d1%82%d0%be%d0%bc%d1%81%d0%ba%d0%be%d0%b9-%d0%be%d0%b1%d0%bb%d0%b0%d1%81%d1%82%d0%b8-%d0%b2-%d1%81%d0%be%d1%81-2/",
+          "title": "Из протокола № 163 заседания Оргбюро ЦК ВКП(б) от 26 июля 1944 года, п. 4 «Об образовании Томской области в составе РСФСР»",
+          "record_identifier": "РГАСПИ, ф. 17, оп. 116, д. 163, л. 10–11",
+          "document_date": "1944-07-26",
+          "language": "ru",
+          "evidence_type": "government_document",
+          "supports": "Состав области, выделение районов из Новосибирской и Кемеровской областей, ликвидация Нарымского округа",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-27",
+          "rights": "Скан и распознанный текст открыты библиотекой без регистрации; права на текст отдельно не проверялись. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+          "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+          "locator": "Полный текст пункта 4 на странице архива"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    }
+  ]
+}

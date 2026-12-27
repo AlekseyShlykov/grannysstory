@@ -36807,7 +36807,8 @@
       "location_ids": [
         "ng-abuja",
         "ng-ibadan",
-        "ng-lagos"
+        "ng-lagos",
+        "ng-suleja"
       ],
       "notes": "Ручная проверка отдельных документов.",
       "api": {
@@ -37681,6 +37682,43 @@
         "verified": false
       },
       "repository": "Nigerian Tribune, Ибадан"
+    },
+    {
+      "source_id": "ng_niger_health",
+      "name": "Niger State Bureau of Statistics. Health Statistics",
+      "publisher": "Niger State Bureau of Statistics",
+      "country": "NG",
+      "url": "https://nigerianstat.gov.ng/pdfuploads/HEALTH%20STATISTICS%20UNIT%20PUBLICATION%202011%20EDITION.pdf#page=34",
+      "historical_coverage": {
+        "from": 2006,
+        "to": 2008
+      },
+      "geographic_coverage": [
+        "NG"
+      ],
+      "categories": [
+        "government documents"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Использован пересказ статистики с атрибуцией. Права на воспроизведение таблицы не устанавливались.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ng-suleja"
+      ],
+      "notes": "Выпуск 2011 года. Таблица 6.0, больницы штата Нигер.",
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "repository": "National Bureau of Statistics, Nigeria"
     },
     {
       "source_id": "ph_geo",
@@ -42645,6 +42683,1496 @@
         "from": 1966,
         "to": 2025
       }
+    },
+    {
+      "source_id": "ru_tsu_sibirskaya_zhizn",
+      "name": "«Сибирская жизнь» (Томск), оцифрованные номера 1897–1919",
+      "publisher": "Научная библиотека Томского государственного университета",
+      "country": "RU",
+      "url": "https://www.lib.tsu.ru/mminfo/000349025/",
+      "historical_coverage": {
+        "from": "1897",
+        "to": "1919"
+      },
+      "geographic_coverage": [
+        "RU"
+      ],
+      "categories": [
+        "history",
+        "newspapers"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на оцифрованные издания отдельно не проверялись; используются только факты в собственном пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "digitized_newspaper",
+      "languages": [
+        "ru"
+      ],
+      "location_ids": [
+        "ru-gub-tomskaya",
+        "ru-tomsk"
+      ],
+      "notes": "Частная ежедневная газета либерального и областнического направления. Номера лежат отдельными файлами PDF с текстовым слоем: https://www.lib.tsu.ru/mminfo/000349025/<год>/<год>_<номер>.pdf. Распознанный текст с ошибками, цитируемые места прочитаны. До 14 февраля 1918 года даты номеров по старому стилю.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Научная библиотека Томского государственного университета"
+    },
+    {
+      "source_id": "ru_tsu_krasnoe_znamya_tomsk",
+      "name": "«Красное знамя» (Томск), оцифрованные номера 1922–1995",
+      "publisher": "Научная библиотека Томского государственного университета",
+      "country": "RU",
+      "url": "https://www.lib.tsu.ru/mminfo/2012/000024359/",
+      "historical_coverage": {
+        "from": "1922",
+        "to": "1995"
+      },
+      "geographic_coverage": [
+        "RU"
+      ],
+      "categories": [
+        "history",
+        "newspapers"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на оцифрованные издания отдельно не проверялись; используются только факты в собственном пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "digitized_newspaper",
+      "languages": [
+        "ru"
+      ],
+      "location_ids": [
+        "ru-gub-tomskaya",
+        "ru-siberian-krai",
+        "ru-west-siberian-krai",
+        "ru-novosibirsk-oblast",
+        "ru-tomsk-oblast",
+        "ru-tomsk"
+      ],
+      "notes": "Партийная и советская газета города, с сентября 1944 года областная. Даты и бытовые факты пригодны, оценки и отчётные победы требуют оговорки. Отдельные файлы PDF с текстовым слоем: https://www.lib.tsu.ru/mminfo/2012/000024359/<год>/<год>_<номер>.pdf. Номера 1990 года и с 1996 года по этим адресам не найдены.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Научная библиотека Томского государственного университета"
+    },
+    {
+      "source_id": "ru_tsu_znamya_revolyutsii",
+      "name": "«Знамя революции» (Томск), оцифрованные номера 1920–1921",
+      "publisher": "Научная библиотека Томского государственного университета",
+      "country": "RU",
+      "url": "https://www.lib.tsu.ru/mminfo/2012/000349014/",
+      "historical_coverage": {
+        "from": "1920",
+        "to": "1921"
+      },
+      "geographic_coverage": [
+        "RU"
+      ],
+      "categories": [
+        "history",
+        "newspapers"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на оцифрованные издания отдельно не проверялись; используются только факты в собственном пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "digitized_newspaper",
+      "languages": [
+        "ru"
+      ],
+      "location_ids": [
+        "ru-gub-tomskaya",
+        "ru-tomsk"
+      ],
+      "notes": "Газета губернских советских и партийных органов сразу после прихода Красной армии. Для приказов и городской хроники первичный источник, в оценках противников пристрастна.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Научная библиотека Томского государственного университета"
+    },
+    {
+      "source_id": "ru_cdnito",
+      "name": "Центр документации новейшей истории Томской области: публикации документов",
+      "publisher": "Центр документации новейшей истории Томской области (ЦДНИ ТО)",
+      "country": "RU",
+      "url": "https://cdnito.tomsk.ru/",
+      "historical_coverage": {
+        "from": "1917",
+        "to": "2020"
+      },
+      "geographic_coverage": [
+        "RU"
+      ],
+      "categories": [
+        "history",
+        "archives"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на публикации принадлежат архиву; используются только факты в собственном пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "archive",
+      "languages": [
+        "ru"
+      ],
+      "location_ids": [
+        "ru-gub-tomskaya",
+        "ru-tomsk-oblast",
+        "ru-tomsk"
+      ],
+      "notes": "Государственный архив области, бывший партийный. На сайте полные тексты и снимки отдельных документов со ссылками на фонд и лист, рядом современные хроники и очерки сотрудников. Первичными отмечены только сами опубликованные документы.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Центр документации новейшей истории Томской области (ЦДНИ ТО)"
+    },
+    {
+      "source_id": "ru_geonames",
+      "name": "GeoNames: координаты городов России",
+      "publisher": "GeoNames",
+      "country": "RU",
+      "url": "https://www.geonames.org/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "RU"
+      ],
+      "categories": [
+        "geography"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Creative Commons Attribution 4.0",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "gazetteer",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ru-tomsk"
+      ],
+      "notes": "Использована страница города Томск для координат; к истории не относится.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "GeoNames"
+    },
+    {
+      "source_id": "ru_vl_geo",
+      "name": "GeoNames, Vladivostok",
+      "publisher": "GeoNames",
+      "country": "RU",
+      "url": "https://www.geonames.org/2013348/vladivostok.html",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "RU"
+      ],
+      "categories": [
+        "geography"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "GeoNames CC BY 4.0",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "gazetteer",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ru-vladivostok"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "years": null,
+      "notes": ""
+    },
+    {
+      "source_id": "ru_vl_rg",
+      "name": "Выставки РГИА ДВ",
+      "publisher": "Российский государственный исторический архив Дальнего Востока",
+      "country": "RU",
+      "url": "https://rgiadv.ru/news/2016-10-31-sotrudnikami-arhiva.htm",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "RU"
+      ],
+      "categories": [
+        "local_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не установлены. Только факты в пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "archive",
+      "languages": [
+        "ru"
+      ],
+      "location_ids": [
+        "ru-primorskaya-oblast",
+        "ru-far-eastern-oblast",
+        "ru-far-eastern-krai",
+        "ru-vladivostok"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "years": null,
+      "notes": ""
+    },
+    {
+      "source_id": "ru_vl_norm",
+      "name": "Меганорм, тексты правовых актов",
+      "publisher": "Меганорм",
+      "country": "RU",
+      "url": "https://meganorm.ru/mega_doc/dop1/7/postanovlenie_vtsik_snk_rsfsr_ot_25_01_1928_ob_utverzhdenii/1/dekret_vtsik_ot_15_11_1922_ob_obedinenii_rossiyskoy.html",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "RU"
+      ],
+      "categories": [
+        "local_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не установлены. Только факты в пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "government",
+      "languages": [
+        "ru"
+      ],
+      "location_ids": [
+        "state-far-eastern-republic",
+        "ru-far-eastern-oblast"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "years": null,
+      "notes": ""
+    },
+    {
+      "source_id": "ru_vl_kz",
+      "name": "Красное знамя, Владивосток",
+      "publisher": "Приморская краевая публичная библиотека им. А. М. Горького",
+      "country": "RU",
+      "url": "https://pgpb.ru/digitization/document/2360/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "RU"
+      ],
+      "categories": [
+        "local_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не установлены. Только факты в пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "newspaper",
+      "languages": [
+        "ru"
+      ],
+      "location_ids": [
+        "ru-vladivostok",
+        "ru-primorskaya-oblast",
+        "ru-far-eastern-oblast",
+        "ru-far-eastern-krai",
+        "ru-primorsky-krai"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "years": null,
+      "notes": ""
+    },
+    {
+      "source_id": "ru_vl_frus",
+      "name": "Foreign Relations of the United States",
+      "publisher": "Office of the Historian, US Department of State",
+      "country": "RU",
+      "url": "https://history.state.gov/historicaldocuments/frus1918Russiav02/d304",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "RU"
+      ],
+      "categories": [
+        "local_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не установлены. Только факты в пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ru-vladivostok",
+        "ru-primorskaya-oblast",
+        "ru-far-eastern-oblast",
+        "ru-far-eastern-krai",
+        "ru-primorsky-krai"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "years": null,
+      "notes": ""
+    },
+    {
+      "source_id": "ru_vl_hse",
+      "name": "Д. Шевский. Город переворотов",
+      "publisher": "НИУ ВШЭ",
+      "country": "RU",
+      "url": "https://regionalhistory.hse.ru/materialy/gorod-perevorotov-vladivostok-v-1917-1922-gg/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "RU"
+      ],
+      "categories": [
+        "local_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не установлены. Только факты в пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "academic",
+      "languages": [
+        "ru"
+      ],
+      "location_ids": [
+        "ru-vladivostok",
+        "ru-primorskaya-oblast"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "years": null,
+      "notes": ""
+    },
+    {
+      "source_id": "ru_vl_buy",
+      "name": "А. М. Буяков. Органы государственной безопасности Временного правительства Дальнего Востока",
+      "publisher": "Румянцевский музей",
+      "country": "RU",
+      "url": "https://www.rummuseum.info/node/5777",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "RU"
+      ],
+      "categories": [
+        "local_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не установлены. Только факты в пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "academic",
+      "languages": [
+        "ru"
+      ],
+      "location_ids": [
+        "ru-vladivostok",
+        "ru-primorskaya-oblast",
+        "state-far-eastern-republic"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "years": null,
+      "notes": ""
+    },
+    {
+      "source_id": "ru_vl_guides",
+      "name": "Путеводители по российским архивам",
+      "publisher": "Росархив",
+      "country": "RU",
+      "url": "https://guides.rusarchives.ru/funds/73/vladivostokskiy-gorodskoy-sovet-narodnyh-deputatov-i-ego-ispolnitelnyy-komitet-1917-1918",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "RU"
+      ],
+      "categories": [
+        "local_history"
+      ],
+      "access_method": "not_accessible",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не установлены. Только факты в пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [
+        "Ошибка цепочки TLS при обращении к путеводителю."
+      ],
+      "status": "inaccessible",
+      "accessed": "2026-12-27",
+      "source_type": "archive",
+      "languages": [
+        "ru"
+      ],
+      "location_ids": [
+        "ru-vladivostok"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "years": null,
+      "notes": "Ошибка цепочки TLS при обращении к путеводителю."
+    },
+    {
+      "source_id": "ru_vl_kh",
+      "name": "Из истории заселения Хорольского района. Документы и материалы",
+      "publisher": "РГИА ДВ",
+      "country": "RU",
+      "url": "https://rgiadv.ru/files/upfiles/Iz_istorii_zaseleniya_YUzhno-Ussuriyskogo_kraya/Iz_istorii_zaseleniya_Horolskogo_rayona._Dokumenty_i_materialy_Vladivostok_2014_.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "RU"
+      ],
+      "categories": [
+        "local_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не установлены. Только факты в пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "archive",
+      "languages": [
+        "ru"
+      ],
+      "location_ids": [
+        "ru-primorskaya-oblast"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "years": null,
+      "notes": ""
+    },
+    {
+      "source_id": "ru_vl_ist",
+      "name": "Исторические материалы. Документы о репрессиях на Дальнем Востоке",
+      "publisher": "Проект «Исторические материалы»",
+      "country": "RU",
+      "url": "https://istmat.org/node/32301",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "RU"
+      ],
+      "categories": [
+        "local_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не установлены. Только факты в пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "archive",
+      "languages": [
+        "ru"
+      ],
+      "location_ids": [
+        "ru-far-eastern-krai"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "years": null,
+      "notes": ""
+    },
+    {
+      "source_id": "ru_vl_pg",
+      "name": "Отчёты Владивостокского городского совета",
+      "publisher": "ПКПБ им. А. М. Горького",
+      "country": "RU",
+      "url": "https://pgpb.ru/digitization/document/5694/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "RU"
+      ],
+      "categories": [
+        "local_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не установлены. Только факты в пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "library",
+      "languages": [
+        "ru"
+      ],
+      "location_ids": [
+        "ru-vladivostok"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "years": null,
+      "notes": ""
+    },
+    {
+      "source_id": "ru_vl_gap",
+      "name": "Публикации и выставки ГАПК",
+      "publisher": "Государственный архив Приморского края",
+      "country": "RU",
+      "url": "https://arhiv-25.ru/archival-documents/photodocumental-expositions/vladivostok_160_foundation_anniversary/?PAGEN_1=7",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "RU"
+      ],
+      "categories": [
+        "local_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не установлены. Только факты в пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "archive",
+      "languages": [
+        "ru"
+      ],
+      "location_ids": [
+        "ru-vladivostok",
+        "ru-far-eastern-oblast",
+        "ru-primorsky-krai"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "years": null,
+      "notes": ""
+    },
+    {
+      "source_id": "ru_vl_open",
+      "name": "Указы Президента РСФСР в базе «Контур»",
+      "publisher": "Контур.Экстерн",
+      "country": "RU",
+      "url": "https://www.kontur-extern.ru/info/normativ/document/1/29965-ukaz-prezidenta-rsfsr-ot-20-09-91-n-123",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "RU"
+      ],
+      "categories": [
+        "local_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не установлены. Только факты в пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "government",
+      "languages": [
+        "ru"
+      ],
+      "location_ids": [
+        "ru-vladivostok"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "years": null,
+      "notes": ""
+    },
+    {
+      "source_id": "ru_vl_pm",
+      "name": "ИА PrimaMedia",
+      "publisher": "PrimaMedia",
+      "country": "RU",
+      "url": "https://primamedia.ru/news/504361/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "RU"
+      ],
+      "categories": [
+        "local_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не установлены. Только факты в пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "newspaper",
+      "languages": [
+        "ru"
+      ],
+      "location_ids": [
+        "ru-vladivostok",
+        "ru-primorsky-krai"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "years": null,
+      "notes": ""
+    },
+    {
+      "source_id": "ru_vl_vl",
+      "name": "Новости Владивостока на VL.ru",
+      "publisher": "VL.ru",
+      "country": "RU",
+      "url": "https://www.newsvl.ru/vlad/2020/11/19/194698/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "RU"
+      ],
+      "categories": [
+        "local_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не установлены. Только факты в пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "newspaper",
+      "languages": [
+        "ru"
+      ],
+      "location_ids": [
+        "ru-vladivostok",
+        "ru-primorsky-krai"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "years": null,
+      "notes": ""
+    },
+    {
+      "source_id": "ru_vl_kom",
+      "name": "Коммерсантъ",
+      "publisher": "Издательский дом «Коммерсантъ»",
+      "country": "RU",
+      "url": "https://www.kommersant.ru/doc/296558",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "RU"
+      ],
+      "categories": [
+        "local_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не установлены. Только факты в пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "newspaper",
+      "languages": [
+        "ru"
+      ],
+      "location_ids": [
+        "ru-vladivostok",
+        "ru-primorsky-krai"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "years": null,
+      "notes": ""
+    },
+    {
+      "source_id": "ru_vl_vlad",
+      "name": "Газета «Владивосток», 1902",
+      "publisher": "ПКПБ им. А. М. Горького",
+      "country": "RU",
+      "url": "https://pgpb.ru/digitization/document/306/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "RU"
+      ],
+      "categories": [
+        "local_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не установлены. Только факты в пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "newspaper",
+      "languages": [
+        "ru"
+      ],
+      "location_ids": [
+        "ru-vladivostok"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "years": null,
+      "notes": ""
+    },
+    {
+      "source_id": "ru_vl_radio",
+      "name": "История телевидения и радио в Приморском крае",
+      "publisher": "ГТРК «Владивосток»",
+      "country": "RU",
+      "url": "https://history.vestiprim.ru/radio/beginning_of_broadcasting/40-radio-history.html",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "RU"
+      ],
+      "categories": [
+        "local_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не установлены. Только факты в пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "archive",
+      "languages": [
+        "ru"
+      ],
+      "location_ids": [
+        "ru-vladivostok"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "years": null,
+      "notes": ""
+    },
+    {
+      "source_id": "ru_vl_climate",
+      "name": "Сезонные особенности погоды Приморья",
+      "publisher": "Примпогода",
+      "country": "RU",
+      "url": "https://primpogoda.ru/articles/sezonnye_osobennosti/tumany_vo_vladivostoke",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "RU"
+      ],
+      "categories": [
+        "local_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не установлены. Только факты в пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "government",
+      "languages": [
+        "ru"
+      ],
+      "location_ids": [
+        "ru-vladivostok",
+        "ru-primorsky-krai"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "years": null,
+      "notes": ""
+    },
+    {
+      "source_id": "ru_vl_guide",
+      "name": "Путеводитель по фондам Государственного архива Приморского края. Т. 1, 2009",
+      "publisher": "ГАПК",
+      "country": "RU",
+      "url": "https://www.arhiv-25.ru/references/guide/files/funds_guide_vol_01.pdf",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "RU"
+      ],
+      "categories": [
+        "local_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не установлены. Только факты в пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "archive",
+      "languages": [
+        "ru"
+      ],
+      "location_ids": [
+        "ru-vladivostok",
+        "ru-primorskaya-oblast",
+        "ru-far-eastern-oblast",
+        "ru-far-eastern-krai",
+        "ru-primorsky-krai"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "years": null,
+      "notes": ""
+    },
+    {
+      "source_id": "ru_vl_camp",
+      "name": "Воспоминания Алексея Яроцкого",
+      "publisher": "Шаламов.ру",
+      "country": "RU",
+      "url": "https://shalamov.ru/context/13/8.html",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "RU"
+      ],
+      "categories": [
+        "local_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не установлены. Только факты в пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "archive",
+      "languages": [
+        "ru"
+      ],
+      "location_ids": [
+        "ru-vladivostok"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "years": null,
+      "notes": ""
+    },
+    {
+      "source_id": "ru_vl_train",
+      "name": "Юбилей легенды",
+      "publisher": "Гудок",
+      "country": "RU",
+      "url": "https://projects.gudok.ru/russia_train",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "RU"
+      ],
+      "categories": [
+        "local_history"
+      ],
+      "access_method": "not_accessible",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не установлены. Только факты в пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [
+        "Сервер предъявил самоподписанный сертификат."
+      ],
+      "status": "inaccessible",
+      "accessed": "2026-12-27",
+      "source_type": "newspaper",
+      "languages": [
+        "ru"
+      ],
+      "location_ids": [
+        "ru-vladivostok"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "years": null,
+      "notes": "Сервер предъявил самоподписанный сертификат."
+    },
+    {
+      "source_id": "ru_vl_dit",
+      "name": "В. Л. Землянский. Структура органов власти Приамурского земского края",
+      "publisher": "ХХ век и Россия. Общество, реформы, революции, вып. 10",
+      "country": "RU",
+      "url": "https://sciup.org/struktura-organov-vlasti-priamurskogo-zemskogo-kraja-140295150",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "RU"
+      ],
+      "categories": [
+        "local_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не установлены. Только факты в пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "academic",
+      "languages": [
+        "ru"
+      ],
+      "location_ids": [
+        "ru-primorskaya-oblast",
+        "ru-vladivostok"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "years": null,
+      "notes": ""
+    },
+    {
+      "source_id": "ru_vl_fleet",
+      "name": "Последняя эвакуация. Исход эскадры контр-адмирала Старка",
+      "publisher": "Музей истории Дальнего Востока имени В. К. Арсеньева",
+      "country": "RU",
+      "url": "https://old2.arseniev.org/story/poslednyaya-evakuaciya-isxod-eskadry-kontr-admirala-starka/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "RU"
+      ],
+      "categories": [
+        "local_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не установлены. Только факты в пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "museum",
+      "languages": [
+        "ru"
+      ],
+      "location_ids": [
+        "ru-vladivostok"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "years": null,
+      "notes": ""
+    },
+    {
+      "source_id": "ru_vl_ae",
+      "name": "Prologue. Guarding the Railroad, Taming the Cossacks",
+      "publisher": "US National Archives",
+      "country": "RU",
+      "url": "https://www.archives.gov/publications/prologue/2002/winter/us-army-in-russia",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "RU"
+      ],
+      "categories": [
+        "local_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не установлены. Только факты в пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "ru-primorskaya-oblast",
+        "ru-vladivostok"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "years": null,
+      "notes": ""
+    },
+    {
+      "source_id": "ru_vl_rgo",
+      "name": "Материалы о поезде «Россия»",
+      "publisher": "Русское географическое общество",
+      "country": "RU",
+      "url": "https://rgo.ru/activity/redaction/news/rgo-i-rzhd-zapuskayut-sovmestnyy-proekt/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "RU"
+      ],
+      "categories": [
+        "local_history"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не установлены. Только факты в пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "academic",
+      "languages": [
+        "ru"
+      ],
+      "location_ids": [
+        "ru-primorskaya-oblast",
+        "ru-vladivostok"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "years": null,
+      "notes": ""
+    },
+    {
+      "source_id": "ru_vl_neb",
+      "name": "Национальная электронная библиотека",
+      "publisher": "НЭБ",
+      "country": "RU",
+      "url": "https://rusneb.ru/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "RU"
+      ],
+      "categories": [
+        "local_history"
+      ],
+      "access_method": "not_accessible",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не установлены. Только факты в пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [
+        "HTTP 403"
+      ],
+      "status": "inaccessible",
+      "accessed": "2026-12-27",
+      "source_type": "library",
+      "languages": [
+        "ru"
+      ],
+      "location_ids": [
+        "ru-vladivostok"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "years": null,
+      "notes": "HTTP 403"
+    },
+    {
+      "source_id": "ru_vl_shpl",
+      "name": "Электронная библиотека ГПИБ",
+      "publisher": "ГПИБ России",
+      "country": "RU",
+      "url": "https://elib.shpl.ru/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "RU"
+      ],
+      "categories": [
+        "local_history"
+      ],
+      "access_method": "not_accessible",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не установлены. Только факты в пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [
+        "HTTP 429"
+      ],
+      "status": "inaccessible",
+      "accessed": "2026-12-27",
+      "source_type": "library",
+      "languages": [
+        "ru"
+      ],
+      "location_ids": [
+        "ru-vladivostok"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "years": null,
+      "notes": "HTTP 429"
+    },
+    {
+      "source_id": "ru_vl_city",
+      "name": "Официальный портал Владивостока",
+      "publisher": "Администрация Владивостока",
+      "country": "RU",
+      "url": "https://www.vlc.ru/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "RU"
+      ],
+      "categories": [
+        "local_history"
+      ],
+      "access_method": "not_accessible",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не установлены. Только факты в пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [
+        "Тайм-аут соединения"
+      ],
+      "status": "inaccessible",
+      "accessed": "2026-12-27",
+      "source_type": "municipal",
+      "languages": [
+        "ru"
+      ],
+      "location_ids": [
+        "ru-vladivostok"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "years": null,
+      "notes": "Тайм-аут соединения"
+    },
+    {
+      "source_id": "ru_vl_prim",
+      "name": "Портал Приморского края",
+      "publisher": "Правительство Приморского края",
+      "country": "RU",
+      "url": "https://www.primorsky.ru/",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "RU"
+      ],
+      "categories": [
+        "local_history"
+      ],
+      "access_method": "not_accessible",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не установлены. Только факты в пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [
+        "Тайм-аут соединения"
+      ],
+      "status": "inaccessible",
+      "accessed": "2026-12-27",
+      "source_type": "government",
+      "languages": [
+        "ru"
+      ],
+      "location_ids": [
+        "ru-primorsky-krai"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "years": null,
+      "notes": "Тайм-аут соединения"
+    },
+    {
+      "source_id": "ru_vl_rgakfd",
+      "name": "Приамурский земский собор",
+      "publisher": "РГАКФД",
+      "country": "RU",
+      "url": "https://www.rgakfd.ru/node/8557",
+      "historical_coverage": null,
+      "geographic_coverage": [
+        "RU"
+      ],
+      "categories": [
+        "local_history"
+      ],
+      "access_method": "not_accessible",
+      "bulk_download": false,
+      "license": "Права на воспроизведение не установлены. Только факты в пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [
+        "Ошибка цепочки TLS"
+      ],
+      "status": "inaccessible",
+      "accessed": "2026-12-27",
+      "source_type": "archive",
+      "languages": [
+        "ru"
+      ],
+      "location_ids": [
+        "ru-vladivostok"
+      ],
+      "api": {
+        "available": null,
+        "verified": false
+      },
+      "years": null,
+      "notes": "Ошибка цепочки TLS"
+    },
+    {
+      "source_id": "ru_tsu_physics",
+      "name": "Физический факультет Томского государственного университета",
+      "publisher": "Физический факультет Томского государственного университета",
+      "country": "RU",
+      "url": "https://ff.tsu.ru/vehi-istorii/",
+      "historical_coverage": {
+        "from": 1928,
+        "to": 1953
+      },
+      "geographic_coverage": [
+        "RU"
+      ],
+      "categories": [
+        "education",
+        "technology"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права издателя. Использован только самостоятельный пересказ сведений.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "website",
+      "languages": [
+        "ru"
+      ],
+      "location_ids": [
+        "ru-tomsk"
+      ],
+      "notes": "Ссылки на прочитанные страницы приведены в записях.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API не использовался."
+      },
+      "repository": "Физический факультет Томского государственного университета"
+    },
+    {
+      "source_id": "ru_tpu_news",
+      "name": "Томский политехнический университет",
+      "publisher": "Томский политехнический университет",
+      "country": "RU",
+      "url": "https://news.tpu.ru/news/kak-60-let-nazad-politehniki-otkryli-dla-goroda-televidenie-rasskazyvaet-muzej-istorii-tomska/",
+      "historical_coverage": {
+        "from": 1952,
+        "to": 1952
+      },
+      "geographic_coverage": [
+        "RU"
+      ],
+      "categories": [
+        "media_communication"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права издателя. Использован только самостоятельный пересказ сведений.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "website",
+      "languages": [
+        "ru"
+      ],
+      "location_ids": [
+        "ru-tomsk"
+      ],
+      "notes": "Ссылки на прочитанные страницы приведены в записях.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API не использовался."
+      },
+      "repository": "Томский политехнический университет"
+    },
+    {
+      "source_id": "ru_sb_ras_atlas",
+      "name": "Сибирское отделение Российской академии наук",
+      "publisher": "Сибирское отделение Российской академии наук",
+      "country": "RU",
+      "url": "https://web.sbras.ru/files/files/2025-atlas_sbras.pdf#page=22",
+      "historical_coverage": {
+        "from": 1988,
+        "to": 1988
+      },
+      "geographic_coverage": [
+        "RU"
+      ],
+      "categories": [
+        "education"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права издателя. Использован только самостоятельный пересказ сведений.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "website",
+      "languages": [
+        "ru"
+      ],
+      "location_ids": [
+        "ru-tomsk"
+      ],
+      "notes": "Ссылки на прочитанные страницы приведены в записях.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API не использовался."
+      },
+      "repository": "Сибирское отделение Российской академии наук"
+    },
+    {
+      "source_id": "ru_sbras_press",
+      "name": "Наука в Сибири",
+      "publisher": "Наука в Сибири",
+      "country": "RU",
+      "url": "https://www.sbras.info/system/files/archive/archive1961-2009/2004_33-34.pdf#page=3",
+      "historical_coverage": {
+        "from": 2004,
+        "to": 2004
+      },
+      "geographic_coverage": [
+        "RU"
+      ],
+      "categories": [
+        "housing_urban",
+        "culture_leisure"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права издателя. Использован только самостоятельный пересказ сведений.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "newspaper",
+      "languages": [
+        "ru"
+      ],
+      "location_ids": [
+        "ru-tomsk"
+      ],
+      "notes": "Ссылки на прочитанные страницы приведены в записях.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API не использовался."
+      },
+      "repository": "Наука в Сибири"
+    },
+    {
+      "source_id": "ru_ria_tomsk",
+      "name": "РИА Томск",
+      "publisher": "РИА Томск",
+      "country": "RU",
+      "url": "https://www.riatomsk.ru/article/20171231/tomsk-2017-v-cifrah",
+      "historical_coverage": {
+        "from": 2017,
+        "to": 2020
+      },
+      "geographic_coverage": [
+        "RU"
+      ],
+      "categories": [
+        "culture_leisure",
+        "education",
+        "migration"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права издателя. Использован только самостоятельный пересказ сведений.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "newspaper",
+      "languages": [
+        "ru"
+      ],
+      "location_ids": [
+        "ru-tomsk"
+      ],
+      "notes": "Ссылки на прочитанные страницы приведены в записях.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API не использовался."
+      },
+      "repository": "РИА Томск"
     },
     {
       "source_id": "si_zal",

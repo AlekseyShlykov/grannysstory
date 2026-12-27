@@ -39,6 +39,31 @@ const categoryWeight: Record<string, number> = {
 
 // Hand-checked weights for records whose category says little (legacy national records are all political_change).
 const overrides: Record<string, number> = {
+  // Tomsk and Vladivostok. Everyday city memories with their own voices.
+  "ru-tomsk-first-steamboat-outing-1903": 3,
+  "ru-tomsk-higher-womens-courses-opened-1910": 3,
+  "ru-tomsk-flour-rations-1917": 3,
+  "ru-tomsk-women-at-lathes-1941": 3,
+  "ru-tomsk-clothes-for-evacuated-children-1941": 3,
+  "ru-tomsk-bread-without-cards-1946": 3,
+  "ru-tomsk-tram-first-line-1949": 3,
+  "ru-tomsk-new-flats-korolenko-1963": 3,
+  "ru-tomsk-trolleybus-1967": 3,
+  "ru-tomsk-hungry-students-1992": 3,
+  "ru-tomsk-book-2004": 3,
+  "ru-tomsk-cones-2017": 3,
+  "ru-vladivostok-1902-skating": 3,
+  "ru-vladivostok-1912-tram": 3,
+  "ru-vladivostok-1927-island": 3,
+  "ru-vladivostok-1947-playbill": 3,
+  "ru-vladivostok-1952-entry": 3,
+  "ru-vladivostok-1956-tv": 3,
+  "ru-vladivostok-1962-funicular": 3,
+  "ru-vladivostok-1976-trolley": 3,
+  "ru-vladivostok-1991-opening": 3,
+  "ru-vladivostok-1997-lifts": 3,
+  "ru-vladivostok-2012-bridges": 3,
+  "ru-tomsk-population-2020": 0,
   // Iran. Locally voiced memories and background-only administrative records.
   ir_teh_1911_meeting: 3,
   ir_teh_1913_bread: 3,

@@ -971,6 +971,617 @@
       ],
       "valid_from": "1929-07-12",
       "notes_ru": "Сельский район с городом Конаково и посёлками; с 2020-х годов муниципальный округ (упрощено как raion)."
+    },
+    {
+      "id": "ru-gub-tomskaya",
+      "type": "governorate",
+      "country": "RU",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Томская губерния",
+          "lang": "ru",
+          "from": null,
+          "to": "1925-05-24"
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Томская губерния",
+          "name_en": "Tomsk Governorate",
+          "locative": "в Томской губернии",
+          "from": null,
+          "to": "1925-05-24"
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "ru-empire",
+          "from": null,
+          "to": "1917-11-07"
+        },
+        {
+          "id": "ru",
+          "from": "1917-11-08",
+          "to": "1925-05-24"
+        }
+      ],
+      "sovereignty_note": "Кто управлял Томском: советы с декабря 1917 года до 31 мая 1918 года, затем Временное Сибирское правительство и с ноября 1918 года правительство адмирала Колчака в Омске, с 20 декабря 1919 года Красная армия и советские органы. Это разные власти внутри России, отдельным государством или иностранной оккупацией они не показаны. Подробности и документы в data/research-notes/ru-tomsk.md.",
+      "occupations": [],
+      "source_ids": [
+        "ru_tsu_krasnoe_znamya_tomsk",
+        "ru_wikipedia"
+      ],
+      "valid_from": null,
+      "valid_to": "1925-05-24",
+      "batch": "world-1.3",
+      "geography_review": "verified",
+      "geography_note": "Конец губернии по постановлению Президиума ВЦИК от 25 мая 1925 года об образовании Сибирского края: «Красное знамя» (Томск), № 119, 28 мая 1925, с. 2. Губернские учреждения сворачивались ещё несколько месяцев. Выделение Алтайской губернии (1917) и Новониколаевской губернии (1921) отдельными узлами не показано."
+    },
+    {
+      "id": "ru-siberian-krai",
+      "type": "region",
+      "country": "RU",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Сибирский край",
+          "lang": "ru",
+          "from": "1925-05-25",
+          "to": "1930-07-29"
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Сибирский край",
+          "name_en": "Siberian Krai",
+          "locative": "в Сибирском крае",
+          "from": "1925-05-25",
+          "to": "1930-07-29"
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "ru",
+          "from": "1925-05-25",
+          "to": "1930-07-29"
+        }
+      ],
+      "sovereignty_note": null,
+      "occupations": [],
+      "source_ids": [
+        "ru_tsu_krasnoe_znamya_tomsk",
+        "ru_wikipedia"
+      ],
+      "valid_from": "1925-05-25",
+      "valid_to": "1930-07-29",
+      "batch": "world-1.3",
+      "geography_review": "verified",
+      "geography_note": "Образован постановлением Президиума ВЦИК от 25 мая 1925 года с центром в Новониколаевске: «Красное знамя» (Томск), № 119, 28 мая 1925, с. 2. Томск стал центром округа; округ отдельным узлом не показан. Разделён в последние дни июля 1930 года: там же, № 172, 3 августа 1930, с. 2; точная дата 30 июля 1930 года по справочной статье."
+    },
+    {
+      "id": "ru-west-siberian-krai",
+      "type": "region",
+      "country": "RU",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Западно-Сибирский край",
+          "lang": "ru",
+          "from": "1930-07-30",
+          "to": "1937-09-27"
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Западно-Сибирский край",
+          "name_en": "West Siberian Krai",
+          "locative": "в Западно-Сибирском крае",
+          "from": "1930-07-30",
+          "to": "1937-09-27"
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "ru",
+          "from": "1930-07-30",
+          "to": "1937-09-27"
+        }
+      ],
+      "sovereignty_note": null,
+      "occupations": [],
+      "source_ids": [
+        "ru_tsu_krasnoe_znamya_tomsk",
+        "ru_wikipedia"
+      ],
+      "valid_from": "1930-07-30",
+      "valid_to": "1937-09-27",
+      "batch": "world-1.3",
+      "geography_review": "verified",
+      "geography_note": "Остальная часть Сибирского края переименована в Западно-Сибирский край при выделении Восточно-Сибирского: «Красное знамя» (Томск), № 172, 3 августа 1930, с. 2; дата 30 июля 1930 года по справочной статье. Томский округ ликвидировали к 1 сентября 1930 года (там же, № 169, 31 июля 1930, с. 2). Край разделён постановлением ЦИК СССР от 28 сентября 1937 года: там же, № 181, 30 сентября 1937, с. 1."
+    },
+    {
+      "id": "ru-novosibirsk-oblast",
+      "type": "oblast",
+      "country": "RU",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Новосибирская область",
+          "lang": "ru",
+          "from": "1937-09-28",
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Новосибирская область",
+          "name_en": "Novosibirsk Oblast",
+          "locative": "в Новосибирской области",
+          "from": "1937-09-28",
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "ru",
+          "from": "1937-09-28",
+          "to": null
+        }
+      ],
+      "sovereignty_note": null,
+      "occupations": [],
+      "source_ids": [
+        "ru_tsu_krasnoe_znamya_tomsk"
+      ],
+      "valid_from": "1937-09-28",
+      "valid_to": null,
+      "batch": "world-1.3",
+      "geography_review": "verified",
+      "geography_note": "Образована постановлением ЦИК СССР от 28 сентября 1937 года при разделении Западно-Сибирского края: «Красное знамя» (Томск), № 181, 30 сентября 1937, с. 1. Томск и Нарымский округ входили в область до 13 августа 1944 года. Записи узла относятся только к этому времени и к томской части области."
+    },
+    {
+      "id": "ru-tomsk-oblast",
+      "type": "oblast",
+      "country": "RU",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Томская область",
+          "lang": "ru",
+          "from": "1944-08-13",
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Томская область",
+          "name_en": "Tomsk Oblast",
+          "locative": "в Томской области",
+          "from": "1944-08-13",
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "ru",
+          "from": "1944-08-13",
+          "to": null
+        }
+      ],
+      "sovereignty_note": null,
+      "occupations": [],
+      "source_ids": [
+        "ru_tsu_krasnoe_znamya_tomsk",
+        "ru_cdnito"
+      ],
+      "valid_from": "1944-08-13",
+      "valid_to": null,
+      "batch": "world-1.3",
+      "geography_review": "verified",
+      "geography_note": "Образована указом Президиума Верховного Совета СССР от 13 августа 1944 года: «Красное знамя» (Томск), № 168, 25 августа 1944, с. 4; решение Оргбюро ЦК ВКП(б) от 26 июля 1944 года опубликовано архивом ЦДНИ ТО. Томск-7 (с 1992 года Северск) – отдельный закрытый город рядом с Томском, события оттуда записаны на область."
+    },
+    {
+      "id": "ru-tomsk",
+      "type": "city",
+      "country": "RU",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Томск",
+          "lang": "ru",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Томск",
+          "name_en": "Tomsk",
+          "locative": "в Томске",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": {
+        "lat": 56.5005,
+        "lon": 84.9822,
+        "source_id": "ru_geonames"
+      },
+      "parents": [
+        {
+          "id": "ru-gub-tomskaya",
+          "from": null,
+          "to": "1925-05-24"
+        },
+        {
+          "id": "ru-siberian-krai",
+          "from": "1925-05-25",
+          "to": "1930-07-29"
+        },
+        {
+          "id": "ru-west-siberian-krai",
+          "from": "1930-07-30",
+          "to": "1937-09-27"
+        },
+        {
+          "id": "ru-novosibirsk-oblast",
+          "from": "1937-09-28",
+          "to": "1944-08-12"
+        },
+        {
+          "id": "ru-tomsk-oblast",
+          "from": "1944-08-13",
+          "to": null
+        }
+      ],
+      "sovereignty_note": "Кто управлял Томском: советы с декабря 1917 года до 31 мая 1918 года, затем Временное Сибирское правительство и с ноября 1918 года правительство адмирала Колчака в Омске, с 20 декабря 1919 года Красная армия и советские органы. Это разные власти внутри России, отдельным государством или иностранной оккупацией они не показаны. Подробности и документы в data/research-notes/ru-tomsk.md.",
+      "occupations": [],
+      "source_ids": [
+        "ru_geonames",
+        "ru_tsu_krasnoe_znamya_tomsk"
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "batch": "world-1.3",
+      "geography_review": "verified",
+      "geography_note": "Город на правом берегу Томи, с рекой Ушайкой внутри. Северск (бывший Томск-7), Асино, Колпашево и Нарым – отдельные места, их события не записаны на город.",
+      "settlement_class": "large_city",
+      "coordinate_evidence_url": "https://www.geonames.org/1489425/tomsk.html",
+      "narrative_review": "verified",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "state-far-eastern-republic",
+      "type": "state",
+      "country": "RU",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Дальневосточная республика",
+          "lang": "ru",
+          "from": "1920-04-06",
+          "to": "1922-11-14"
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Дальневосточная республика",
+          "name_en": "Far Eastern Republic",
+          "locative": "в Дальневосточной республике",
+          "from": "1920-04-06",
+          "to": "1922-11-14"
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "world",
+          "from": "1920-04-06",
+          "to": "1922-11-14"
+        }
+      ],
+      "sovereignty_note": null,
+      "occupations": [],
+      "source_ids": [
+        "ru_vl_buy",
+        "ru_vl_norm"
+      ],
+      "valid_from": "1920-04-06",
+      "valid_to": "1922-11-14",
+      "batch": "world-1.3",
+      "geography_review": "verified",
+      "geography_note": "Провозглашена 6 апреля 1920 года. 15 ноября 1922 года территория включена в РСФСР декретом ВЦИК. Вступление Приморья показано отдельно."
+    },
+    {
+      "id": "ru-primorskaya-oblast",
+      "type": "oblast",
+      "country": "RU",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Приморская область",
+          "lang": "ru",
+          "from": null,
+          "to": "1922-11-14"
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Приморская область",
+          "name_en": "Primorskaya Oblast",
+          "locative": "в Приморской области",
+          "from": null,
+          "to": "1922-11-14"
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "ru-empire",
+          "from": null,
+          "to": "1917-11-07"
+        },
+        {
+          "id": "ru",
+          "from": "1917-11-08",
+          "to": "1920-12-11"
+        },
+        {
+          "id": "state-far-eastern-republic",
+          "from": "1920-12-12",
+          "to": "1921-05-25"
+        },
+        {
+          "id": "ru",
+          "from": "1921-05-26",
+          "to": "1922-10-24"
+        },
+        {
+          "id": "state-far-eastern-republic",
+          "from": "1922-10-25",
+          "to": "1922-11-14"
+        }
+      ],
+      "sovereignty_note": "Узел ru в периоды местных правительств обозначает Россию без утверждения о подчинении Москве. 12 декабря 1920 года земская управа сложила верховные полномочия. После переворота 26 мая 1921 года власть ДВР в городе прервалась до вступления её армии 25 октября 1922 года.",
+      "occupations": [],
+      "source_ids": [
+        "ru_vl_rg",
+        "ru_vl_buy",
+        "ru_vl_norm",
+        "ru_vl_hse",
+        "ru_vl_kz",
+        "ru_vl_frus"
+      ],
+      "valid_from": null,
+      "valid_to": "1922-11-14",
+      "batch": "world-1.3",
+      "geography_review": "verified",
+      "geography_note": "В начале века область Приамурского генерал-губернаторства. Центр во Владивостоке. В годы Гражданской войны цепочка отражает город, границы фронтов внутри области не моделируются."
+    },
+    {
+      "id": "ru-far-eastern-oblast",
+      "type": "oblast",
+      "country": "RU",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Дальневосточная область",
+          "lang": "ru",
+          "from": "1922-11-15",
+          "to": "1926-01-03"
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Дальневосточная область",
+          "name_en": "Far Eastern Oblast",
+          "locative": "в Дальневосточной области",
+          "from": "1922-11-15",
+          "to": "1926-01-03"
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "ru",
+          "from": "1922-11-15",
+          "to": "1926-01-03"
+        }
+      ],
+      "sovereignty_note": null,
+      "occupations": [],
+      "source_ids": [
+        "ru_vl_norm",
+        "ru_vl_rg"
+      ],
+      "valid_from": "1922-11-15",
+      "valid_to": "1926-01-03",
+      "batch": "world-1.3",
+      "geography_review": "verified",
+      "geography_note": "В границах управления Дальревкома с присоединения ДВР, законодательное оформление области 25 июля 1923 года. Промежуточный губернский уровень опущен."
+    },
+    {
+      "id": "ru-far-eastern-krai",
+      "type": "region",
+      "country": "RU",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Дальневосточный край",
+          "lang": "ru",
+          "from": "1926-01-04",
+          "to": "1938-10-19"
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Дальневосточный край",
+          "name_en": "Far Eastern Krai",
+          "locative": "в Дальневосточном крае",
+          "from": "1926-01-04",
+          "to": "1938-10-19"
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "ru",
+          "from": "1926-01-04",
+          "to": "1938-10-19"
+        }
+      ],
+      "sovereignty_note": null,
+      "occupations": [],
+      "source_ids": [
+        "ru_vl_rg",
+        "ru_vl_kz"
+      ],
+      "valid_from": "1926-01-04",
+      "valid_to": "1938-10-19",
+      "batch": "world-1.3",
+      "geography_review": "verified",
+      "geography_note": "Постановление ВЦИК 4 января 1926 года. Округа и области внутри края опущены."
+    },
+    {
+      "id": "ru-primorsky-krai",
+      "type": "region",
+      "country": "RU",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Приморский край",
+          "lang": "ru",
+          "from": "1938-10-20",
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Приморский край",
+          "name_en": "Primorsky Krai",
+          "locative": "в Приморском крае",
+          "from": "1938-10-20",
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "ru",
+          "from": "1938-10-20",
+          "to": null
+        }
+      ],
+      "sovereignty_note": null,
+      "occupations": [],
+      "source_ids": [
+        "ru_vl_kz"
+      ],
+      "valid_from": "1938-10-20",
+      "valid_to": null,
+      "batch": "world-1.3",
+      "geography_review": "verified",
+      "geography_note": "Указ Президиума Верховного Совета СССР от 20 октября 1938 года, пункты 1 и 3. Центр во Владивостоке."
+    },
+    {
+      "id": "ru-vladivostok",
+      "type": "city",
+      "country": "RU",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Владивосток",
+          "lang": "ru",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Владивосток",
+          "name_en": "Vladivostok",
+          "locative": "во Владивостоке",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": {
+        "lat": 43.10562,
+        "lon": 131.87353,
+        "source_id": "ru_vl_geo"
+      },
+      "parents": [
+        {
+          "id": "ru-primorskaya-oblast",
+          "from": null,
+          "to": "1922-11-14"
+        },
+        {
+          "id": "ru-far-eastern-oblast",
+          "from": "1922-11-15",
+          "to": "1926-01-03"
+        },
+        {
+          "id": "ru-far-eastern-krai",
+          "from": "1926-01-04",
+          "to": "1938-10-19"
+        },
+        {
+          "id": "ru-primorsky-krai",
+          "from": "1938-10-20",
+          "to": null
+        }
+      ],
+      "sovereignty_note": "После Совета в июне 1918 года власть перешла к противникам большевиков. При Колчаке краем управлял в том числе Розанов. С 31 января 1920 года у власти земская управа, с декабря органы ДВР, с 26 мая 1921 года Приамурское правительство, затем Дитерихс. Иностранная интервенция не означала смены суверенитета.",
+      "occupations": [],
+      "source_ids": [
+        "ru_vl_geo",
+        "ru_vl_rg",
+        "ru_vl_kz",
+        "ru_vl_frus",
+        "ru_vl_hse",
+        "ru_vl_buy",
+        "ru_vl_norm"
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "batch": "world-1.3",
+      "geography_review": "verified",
+      "geography_note": "Координаты города по GeoNames 2013348. Смена регионов по верхнему уровню управления.",
+      "settlement_class": "large_city",
+      "coordinate_evidence_url": "https://www.geonames.org/2013348/vladivostok.html",
+      "narrative_review": "verified",
+      "research_standard": "primary-archive-v1"
     }
   ]
 }

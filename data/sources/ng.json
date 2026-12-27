@@ -355,7 +355,8 @@
    "location_ids": [
     "ng-abuja",
     "ng-ibadan",
-    "ng-lagos"
+    "ng-lagos",
+    "ng-suleja"
    ],
    "notes": "Ручная проверка отдельных документов.",
    "api": {
@@ -1229,6 +1230,43 @@
     "verified": false
    },
    "repository": "Nigerian Tribune, Ибадан"
+  },
+  {
+   "source_id": "ng_niger_health",
+   "name": "Niger State Bureau of Statistics. Health Statistics",
+   "publisher": "Niger State Bureau of Statistics",
+   "country": "NG",
+   "url": "https://nigerianstat.gov.ng/pdfuploads/HEALTH%20STATISTICS%20UNIT%20PUBLICATION%202011%20EDITION.pdf#page=34",
+   "historical_coverage": {
+    "from": 2006,
+    "to": 2008
+   },
+   "geographic_coverage": [
+    "NG"
+   ],
+   "categories": [
+    "government documents"
+   ],
+   "access_method": "website",
+   "bulk_download": false,
+   "license": "Использован пересказ статистики с атрибуцией. Права на воспроизведение таблицы не устанавливались.",
+   "attribution_required": true,
+   "access_restrictions": [],
+   "status": "accessed",
+   "accessed": "2026-12-27",
+   "source_type": "archive",
+   "languages": [
+    "en"
+   ],
+   "location_ids": [
+    "ng-suleja"
+   ],
+   "notes": "Выпуск 2011 года. Таблица 6.0, больницы штата Нигер.",
+   "api": {
+    "available": null,
+    "verified": false
+   },
+   "repository": "National Bureau of Statistics, Nigeria"
   }
  ]
 }

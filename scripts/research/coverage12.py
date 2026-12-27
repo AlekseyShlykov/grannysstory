@@ -12,7 +12,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / 'scripts/historical-data/lib'))
-from dataset import Dataset, event_span  # noqa: E402
+from dataset import Dataset, event_span, period_start, period_end  # noqa: E402
 from primary_evidence import PERIODS, STANDARD, applies, has_primary, share  # noqa: E402
 
 PLAN = {
@@ -43,14 +43,31 @@ def decades_of(event):
 
 
 def ancestors(data, place):
-    """The chain above the city for every year: a colonial power counts only while it governed."""
-    return {year: set(data.history_chain_at(place, dt.date(year, 7, 1))) - {place, 'world'} for year in range(1900, 2021)}
+    """Intervals of actual membership, including changes within a calendar year."""
+    intervals = {}
+
+    def visit(node, first, last, path):
+        if node in path or node == 'world' or last < first:
+            return
+        if node != place:
+            intervals.setdefault(node, []).append((first, last))
+        location = data.locations[node]
+        if location['type'] in {'colony', 'protectorate'}:
+            return
+        for parent in location.get('parents', []):
+            visit(parent['id'], max(first, period_start(parent.get('from'))),
+                  min(last, period_end(parent.get('to'))), path | {node})
+
+    visit(place, dt.date(1900, 1, 1), dt.date(2020, 12, 31), set())
+    return intervals
 
 
 def reaches(event, chain, wanted):
-    first, last = event_span(event)
     places = set(event.get('location_ids', [])) & wanted
-    return any(places & chain[year] for year in range(max(first.year, 1900), min(last.year, 2020) + 1))
+    if not places:
+        return False
+    first, last = event_span(event)
+    return any(first <= end and last >= start for place in places for start, end in chain[place])
 
 
 def city_row(data, city, manifest):
@@ -60,7 +77,7 @@ def city_row(data, city, manifest):
     own = [event for event in data.events if city in event.get('location_ids', []) and applies(event)]
     verified = [event for event in own if event.get('verification_status') == 'verified']
     chain = ancestors(data, city)
-    above = set().union(*chain.values())
+    above = set(chain)
     states = {key for key in above if data.locations[key]['type'] in {'state', 'colony', 'protectorate', 'vassal_state'}}
     regional = [event for event in data.events if event.get('verification_status') == 'verified' and applies(event)
                 and reaches(event, chain, above - states)]

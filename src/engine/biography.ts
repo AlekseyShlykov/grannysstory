@@ -25,7 +25,7 @@ import { narrativeRegionId, validateSelection } from "./setup";
 import { branchAnchorCandidates, chooseBranchWithHistory, lifeProfile, lifeResidences } from "./world/biographyLink";
 import { getLocation, resolveLocationId } from "./world/geography";
 import { checkMove, corridorDestinations, pickDestination, recalculatesRoutes } from "./world/migration";
-import { unreviewedMigrationWindows } from "../../content/historical/migrationLimits";
+import { localMigrationWindows, unreviewedMigrationWindows } from "../../content/historical/migrationLimits";
 import { migrationCorridors } from "../../content/historical/migrationCorridors";
 import { annotatePartitions, placeAtYear, undecidedPartition } from "./world/partition";
 import { dividedCitySides } from "../../content/scenes/dividedCity";
@@ -54,8 +54,9 @@ function latestPlausibleBranchYear(type: BranchDefinition["type"], birthYear: nu
 
 // An authored choice needs two usable outcomes. The travel model has unreviewed historical windows;
 // place new turning points outside that window, keeping the education-age bound and all disclosed saves.
-function reviewedChoiceYear(country: string, year: number, latest = Number.POSITIVE_INFINITY): number {
-  const window = unreviewedMigrationWindows.find((item) => item.country === country && year >= item.fromYear && year <= item.toYear);
+function reviewedChoiceYear(country: string, placeId: string, year: number, latest = Number.POSITIVE_INFINITY): number {
+  const window = unreviewedMigrationWindows.find((item) => item.country === country && year >= item.fromYear && year <= item.toYear)
+    ?? localMigrationWindows.find((item) => !item.entryOnly && item.placeId === placeId && year >= item.fromYear && year <= item.toYear);
   return window ? (window.toYear + 1 <= latest ? window.toYear + 1 : window.fromYear - 1) : year;
 }
 
@@ -310,7 +311,7 @@ function initialBiography(selection: StartSelection, pack: RegionPack): Biograph
   const family = createFamily(selection, random, country);
   const people = [...family.people, ...childhoodFamily(selection, family.relationship, family.people)];
   const branch = random.pick(branchCatalog);
-  const branchYear = reviewedChoiceYear(country, Math.min(selection.birthYear + random.int(19, 27), 1965), selection.birthYear + 30);
+  const branchYear = reviewedChoiceYear(country, birthPlaceId, Math.min(selection.birthYear + random.int(19, 27), 1965), selection.birthYear + 30);
   const flags: string[] = [];
   if (selection.birthRegionId === "leningrad" && random.next() < 0.55) flags.push("in_city_during_blockade");
   if (selection.birthRegionId === "leningrad" && !flags.includes("in_city_during_blockade")) flags.push("left_city_before_blockade");
@@ -389,7 +390,7 @@ function initialBiography(selection: StartSelection, pack: RegionPack): Biograph
   laterDefinitions.sort((a, b) => Number(workDecisionTypes.has(b.type)) - Number(workDecisionTypes.has(a.type)));
   const branchPlans = [plan.branch, ...laterDefinitions].map((definition, index) => ({
     definition,
-    year: reviewedChoiceYear(country, Math.min(
+    year: reviewedChoiceYear(country, birthPlaceId, Math.min(
       branchYear + index * 10,
       selection.conversationYear - (5 - index),
       latestPlausibleBranchYear(definition.type, selection.birthYear, country)

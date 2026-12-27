@@ -12,7 +12,7 @@
 | US | 202 (250) | 31 (125) | district 15, municipal 115, national 63, regional 9 |
 | GB | 199 (250) | 36 (125) | constituent 13, district 21, municipal 102, national 63 |
 | PL | 170 (250) | 43 (125) | municipal 104, national 66 |
-| RU | 200 (250) | 43 (125) | district 4, municipal 96, national 93, regional 7 |
+| RU | 323 (250) | 63 (125) | district 4, municipal 187, national 93, regional 39 |
 | IT | 290 (300) | 46 (150) | district 1, municipal 223, national 61, regional 5 |
 | DE | 333 (300) | 59 (150) | constituent 5, municipal 185, national 115, regional 28 |
 | CN | 306 (300) | 43 (150) | municipal 191, national 86, regional 29 |
@@ -39,7 +39,7 @@
 | AU | 301 (250) | 95 (125) | constituent 5, municipal 168, national 89, regional 39 |
 | ZA | 218 (250) | 81 (125) | constituent 5, municipal 122, national 71, regional 20 |
 | CD | 0 (250) | 0 (125) | — |
-| NG | 349 (250) | 107 (125) | constituent 40, district 7, municipal 223, national 61, regional 18 |
+| NG | 351 (250) | 107 (125) | constituent 40, district 7, municipal 225, national 61, regional 18 |
 | EG | 0 (250) | 0 (125) | — |
 | MA | 237 (250) | 76 (125) | municipal 122, national 100, regional 15 |
 | JP | 79 (250) | 39 (125) | municipal 34, national 44, regional 1 |
@@ -50,7 +50,7 @@
 | IR | 207 (250) | 60 (125) | municipal 133, national 74 |
 | PH | 300 (250) | 90 (125) | constituent 36, municipal 173, national 69, regional 22 |
 
-Статусы всех авторских записей (включая неэкспортированные): AR:verified 222, AT:verified 240, AU:verified 301, BA:verified 58, CL:verified 273, CN:verified 306, DE:verified 333, ES:verified 87, FI:needs_review 1, FI:verified 254, FR:verified 173, GB:verified 199, GR:verified 76, HR:verified 65, HU:verified 310, IR:verified 207, IT:verified 290, JP:needs_review 1, JP:verified 79, MA:verified 237, ME:verified 46, NG:verified 349, PH:verified 300, PL:needs_review 5, PL:verified 170, RS:verified 94, RU:verified 200, SI:verified 72, TH:verified 292, TR:verified 271, US:needs_review 1, US:verified 202, ZA:verified 218.
+Статусы всех авторских записей (включая неэкспортированные): AR:verified 222, AT:verified 240, AU:verified 301, BA:verified 58, CL:verified 273, CN:verified 306, DE:verified 333, ES:verified 87, FI:needs_review 1, FI:verified 254, FR:verified 173, GB:verified 199, GR:verified 76, HR:verified 65, HU:verified 310, IR:verified 207, IT:verified 290, JP:needs_review 1, JP:verified 79, MA:verified 237, ME:verified 46, NG:verified 351, PH:verified 300, PL:needs_review 5, PL:verified 170, RS:verified 94, RU:verified 323, SI:verified 72, TH:verified 292, TR:verified 271, US:needs_review 1, US:verified 202, ZA:verified 218.
 
 ## Чем подтверждены события
 
@@ -62,7 +62,7 @@
 | US | 202 | 55% | 42% |
 | GB | 199 | 55% | 45% |
 | PL | 170 | 56% | 44% |
-| RU | 200 | 63% | 30% |
+| RU | 323 | 59% | 18% |
 | IT | 290 | 55% | 44% |
 | DE | 333 | 55% | 45% |
 | CN | 306 | 56% | 44% |
@@ -89,7 +89,7 @@
 | AU | 301 | 87% | 0% |
 | ZA | 218 | 76% | 0% |
 | CD | 0 | 0% | 0% |
-| NG | 349 | 87% | 0% |
+| NG | 351 | 87% | 0% |
 | EG | 0 | 0% | 0% |
 | MA | 237 | 65% | 0% |
 | JP | 79 | 89% | 9% |
@@ -108,7 +108,7 @@
 | US | 7 | 21 | 16 | 18 | 16 | 24 | 23 | 21 | 9 | 12 | 12 | 13 | 10 |
 | GB | 11 | 13 | 5 | 16 | 18 | 15 | 20 | 24 | 12 | 15 | 22 | 15 | 13 |
 | PL | 8 | 15 | 9 | 16 | 29 | 14 | 7 | 15 | 13 | 13 | 8 | 17 | 6 |
-| RU | 8 | 15 | 12 | 20 | 28 | 20 | 19 | 11 | 9 | 20 | 11 | 19 | 6 |
+| RU | 22 | 33 | 36 | 33 | 46 | 26 | 25 | 15 | 11 | 24 | 17 | 23 | 10 |
 | IT | 20 | 13 | 21 | 16 | 37 | 20 | 29 | 22 | 28 | 25 | 18 | 25 | 16 |
 | DE | 16 | 31 | 22 | 24 | 43 | 43 | 36 | 25 | 23 | 29 | 18 | 18 | 5 |
 | CN | 13 | 23 | 28 | 23 | 26 | 38 | 16 | 20 | 26 | 19 | 22 | 35 | 17 |
@@ -135,7 +135,7 @@
 | AU | 34 | 22 | 10 | 25 | 24 | 23 | 19 | 35 | 28 | 19 | 27 | 24 | 11 |
 | ZA | 11 | 13 | 12 | 13 | 19 | 22 | 17 | 11 | 18 | 29 | 13 | 36 | 4 |
 | CD | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| NG | 21 | 17 | 26 | 31 | 18 | 37 | 28 | 39 | 38 | 37 | 24 | 24 | 9 |
+| NG | 21 | 17 | 26 | 31 | 18 | 37 | 28 | 39 | 38 | 37 | 25 | 24 | 10 |
 | EG | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MA | 9 | 19 | 15 | 20 | 35 | 27 | 18 | 11 | 8 | 14 | 26 | 27 | 8 |
 | JP | 5 | 7 | 5 | 5 | 10 | 9 | 6 | 8 | 3 | 3 | 3 | 12 | 3 |
@@ -154,7 +154,7 @@
 | US | 17 | 16 | 16 | 18 | 25 | 26 | 26 | 28 | 27 | 27 | 20 | 12 | 11 |
 | GB | 6 | 9 | 11 | 13 | 15 | 18 | 17 | 23 | 21 | 23 | 23 | 23 | 14 |
 | PL | 1 | 2 | 4 | 6 | 9 | 10 | 9 | 11 | 11 | 19 | 18 | 18 | 17 |
-| RU | 1 | 4 | 5 | 6 | 6 | 8 | 9 | 11 | 12 | 11 | 11 | 9 | 6 |
+| RU | 4 | 6 | 7 | 6 | 10 | 12 | 12 | 13 | 13 | 13 | 12 | 10 | 6 |
 | IT | 7 | 7 | 7 | 7 | 6 | 22 | 14 | 13 | 9 | 11 | 12 | 12 | 14 |
 | DE | 2 | 6 | 4 | 5 | 13 | 21 | 22 | 29 | 31 | 14 | 10 | 12 | 7 |
 | CN | 0 | 1 | 1 | 2 | 5 | 14 | 12 | 14 | 13 | 13 | 15 | 29 | 23 |
@@ -198,7 +198,7 @@
 - **US**: infrastructure_transport 26, disaster 19, housing_urban 18, local_economy 16, labor 16, war_conflict 16, economic_crisis 15, public_health 14, migration 9, culture_leisure 8, social_policy 7, women_rights 6, political_change 6, education 5, family_law 5, technology 4, media_communication 4, healthcare 3, consumer_life 2, everyday_life 2, repression 1
 - **GB**: infrastructure_transport 36, war_conflict 19, local_economy 14, culture_leisure 14, political_change 12, housing_urban 11, social_policy 9, border_administrative 9, consumer_life 9, labor 8, women_rights 7, media_communication 7, education 6, disaster 6, economic_crisis 5, family_law 5, sport 5, environment 5, healthcare 4, migration 3, public_health 3, technology 2
 - **PL**: political_change 19, culture_leisure 14, war_conflict 13, labor 12, repression 12, local_economy 10, migration 9, infrastructure_transport 7, border_administrative 7, occupation 7, housing_urban 7, family_law 6, social_policy 6, consumer_life 6, media_communication 5, religion 5, disaster 5, education 4, everyday_life 3, economic_crisis 3, sport 3, women_rights 2, environment 2, technology 1, healthcare 1, public_health 1
-- **RU**: political_change 46, infrastructure_transport 29, local_economy 15, disaster 12, culture_leisure 12, everyday_life 10, labor 9, social_policy 8, border_administrative 8, war_conflict 7, education 6, housing_urban 6, consumer_life 5, economic_crisis 4, repression 4, occupation 4, media_communication 3, technology 3, women_rights 2, family_law 2, migration 2, religion 1, public_health 1, environment 1
+- **RU**: political_change 58, infrastructure_transport 44, local_economy 23, culture_leisure 18, border_administrative 17, war_conflict 16, housing_urban 15, disaster 14, everyday_life 13, labor 12, education 12, repression 10, social_policy 9, occupation 9, media_communication 8, consumer_life 8, economic_crisis 8, public_health 6, technology 5, migration 5, healthcare 4, religion 3, women_rights 3, family_law 2, environment 1
 - **IT**: culture_leisure 49, infrastructure_transport 45, local_economy 19, labor 17, sport 16, political_change 15, disaster 14, war_conflict 14, housing_urban 13, migration 11, everyday_life 10, education 7, religion 6, repression 6, media_communication 5, social_policy 5, occupation 5, family_law 5, consumer_life 4, public_health 4, women_rights 4, border_administrative 4, environment 4, economic_crisis 3, healthcare 3, technology 2
 - **DE**: culture_leisure 34, infrastructure_transport 28, political_change 27, border_administrative 26, local_economy 22, housing_urban 17, everyday_life 16, economic_crisis 16, migration 16, war_conflict 15, education 14, labor 12, social_policy 12, women_rights 11, repression 10, sport 8, media_communication 8, environment 8, consumer_life 7, occupation 6, family_law 5, disaster 4, technology 4, religion 4, public_health 3
 - **CN**: political_change 61, local_economy 31, infrastructure_transport 28, border_administrative 27, disaster 22, war_conflict 21, culture_leisure 18, education 13, migration 13, public_health 12, repression 10, housing_urban 7, everyday_life 7, family_law 6, sport 6, technology 5, media_communication 4, occupation 4, labor 2, women_rights 2, environment 2, consumer_life 2, economic_crisis 2, healthcare 1
@@ -225,7 +225,7 @@
 - **AU**: infrastructure_transport 48, social_policy 22, culture_leisure 22, labor 21, political_change 20, housing_urban 18, public_health 16, education 15, environment 12, women_rights 12, media_communication 12, disaster 12, war_conflict 11, consumer_life 11, sport 9, migration 6, everyday_life 6, family_law 6, local_economy 5, healthcare 5, repression 4, economic_crisis 4, border_administrative 2, technology 2
 - **ZA**: political_change 37, repression 22, housing_urban 22, culture_leisure 15, infrastructure_transport 15, labor 14, healthcare 13, public_health 11, local_economy 10, education 9, social_policy 8, war_conflict 7, family_law 6, disaster 5, sport 5, environment 5, media_communication 3, everyday_life 3, consumer_life 2, women_rights 2, occupation 1, technology 1, migration 1, border_administrative 1
 - **CD**: нет
-- **NG**: political_change 44, infrastructure_transport 34, education 33, culture_leisure 21, public_health 20, housing_urban 20, healthcare 18, labor 18, consumer_life 16, war_conflict 16, sport 16, media_communication 15, economic_crisis 14, everyday_life 8, border_administrative 8, disaster 8, local_economy 7, social_policy 6, repression 6, environment 5, technology 5, migration 4, women_rights 3, occupation 2, religion 2
+- **NG**: political_change 44, infrastructure_transport 35, education 33, culture_leisure 21, public_health 20, housing_urban 20, healthcare 19, labor 18, consumer_life 16, war_conflict 16, sport 16, media_communication 15, economic_crisis 14, everyday_life 8, border_administrative 8, disaster 8, local_economy 7, social_policy 6, repression 6, environment 5, technology 5, migration 4, women_rights 3, occupation 2, religion 2
 - **EG**: нет
 - **MA**: political_change 34, education 23, infrastructure_transport 18, repression 17, local_economy 15, culture_leisure 14, housing_urban 14, war_conflict 12, healthcare 12, social_policy 12, occupation 10, public_health 7, media_communication 6, consumer_life 6, religion 6, labor 6, migration 5, family_law 5, women_rights 4, border_administrative 3, economic_crisis 2, everyday_life 2, environment 2, disaster 1, sport 1
 - **JP**: infrastructure_transport 12, war_conflict 8, economic_crisis 7, housing_urban 7, political_change 6, social_policy 6, education 4, disaster 3, environment 3, culture_leisure 3, labor 2, public_health 2, everyday_life 2, healthcare 2, women_rights 2, sport 2, consumer_life 2, repression 1, border_administrative 1, occupation 1, technology 1, media_communication 1, local_economy 1
@@ -242,7 +242,7 @@
 - **US**: housing 10, demography 9, fertility_childlessness 2, family_marriage 2, women_employment 2, transport 1, education 1, prices_spending 1, wages_income 1, healthcare 1, appliances 1
 - **GB**: family_marriage 5, housing 4, demography 4, work 3, retirement 2, prices_spending 2, fertility_childlessness 2, transport 2, communication 2, healthcare 2, women_employment 2, food 2, appliances 1, migration 1, wages_income 1, education 1
 - **PL**: demography 14, family_marriage 7, work 7, fertility_childlessness 3, migration 2, food 2, communication 2, education 1, wages_income 1, leisure_culture 1, housing 1, healthcare 1, transport 1
-- **RU**: demography 21, housing 7, wages_income 4, education 3, communication 3, work 1, healthcare 1, women_employment 1, consumer_goods 1, fertility_childlessness 1
+- **RU**: demography 21, housing 13, communication 6, education 4, transport 4, wages_income 4, consumer_goods 3, work 2, healthcare 1, leisure_culture 1, appliances 1, family_marriage 1, women_employment 1, fertility_childlessness 1
 - **IT**: demography 15, education 9, housing 4, fertility_childlessness 3, migration 3, healthcare 2, transport 2, family_marriage 2, communication 2, work 1, wages_income 1, appliances 1, women_employment 1
 - **DE**: housing 11, demography 7, family_marriage 6, work 5, migration 5, women_employment 5, wages_income 4, appliances 3, fertility_childlessness 3, retirement 2, prices_spending 2, food 2, social_policy 2, communication 1, leisure_culture 1
 - **CN**: demography 17, wages_income 4, housing 3, migration 3, communication 2, work 2, transport 2, appliances 1, food 1, prices_spending 1, women_employment 1, healthcare 1, retirement 1, consumer_goods 1, fertility_childlessness 1, education 1, family_marriage 1
@@ -472,7 +472,7 @@
 | `ng` Нигерия | state | 61 |
 | `ng-colony` Федерация Нигерия | colony | 33 |
 | `ng-abuja` Абуджа | city | 33 |
-| `ng-suleja` Суледжа | town | 23 |
+| `ng-suleja` Суледжа | town | 25 |
 | `ng-abuja-emirate` эмират Абуджа | district | 7 |
 | `ng-fct` Федеральная столичная территория | region | 6 |
 | `ng-western` Западный штат | region | 5 |
@@ -505,6 +505,8 @@
 | `rs` Сербия | state | 4 |
 | `rs-bacs-bodrog` медье Бач-Бодрог | county | 3 |
 | `rs-vojvodina` Воеводина | province | 1 |
+| `ru-vladivostok` Владивосток | city | 56 |
+| `ru-tomsk` Томск | city | 35 |
 | `ru` Россия | state | 32 |
 | `ru-tver` Тверь | city | 30 |
 | `ru-moscow` Москва | city | 20 |
@@ -512,10 +514,18 @@
 | `ru-smolensk` Смоленск | city | 11 |
 | `ru-veliky-novgorod` Великий Новгород | city | 11 |
 | `ru-empire` Российская республика | state | 9 |
+| `ru-far-eastern-krai` Дальневосточный край | region | 8 |
+| `ru-primorsky-krai` Приморский край | region | 8 |
+| `ru-primorskaya-oblast` Приморская область | oblast | 7 |
+| `ru-far-eastern-oblast` Дальневосточная область | oblast | 5 |
 | `ru-torzhok` Торжок | town | 5 |
 | `ru-tver-oblast` Тверская область | oblast | 5 |
 | `ru-konakovsky-raion` Конаковский район | raion | 4 |
 | `ru-smolensk-oblast` Смоленская область | oblast | 2 |
+| `ru-siberian-krai` Сибирский край | region | 1 |
+| `ru-west-siberian-krai` Западно-Сибирский край | region | 1 |
+| `ru-novosibirsk-oblast` Новосибирская область | oblast | 1 |
+| `ru-tomsk-oblast` Томская область | oblast | 1 |
 | `si-ljubljana` Любляна | city | 52 |
 | `si` Словения | state | 10 |
 | `si-republic` Республика Словения | republic | 8 |
@@ -780,7 +790,7 @@
 | `ng-northern` | region | 0 | 1 | 1 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `ng-oyo-state` | region | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 1 | 0 | 0 | 0 |
 | `ng-southern-nigeria` | protectorate | 3 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| `ng-suleja` | town | 6 | 1 | 1 | 0 | 3 | 3 | 1 | 3 | 5 | 0 | 0 | 0 | 0 |
+| `ng-suleja` | town | 6 | 1 | 1 | 0 | 3 | 3 | 1 | 3 | 5 | 0 | 1 | 0 | 1 |
 | `ng-western` | region | 0 | 0 | 0 | 0 | 0 | 3 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `ph` | state | 0 | 0 | 0 | 0 | 6 | 7 | 5 | 10 | 10 | 10 | 4 | 11 | 6 |
 | `ph-cebu` | city | 4 | 9 | 10 | 2 | 6 | 4 | 3 | 3 | 2 | 3 | 4 | 7 | 1 |
@@ -809,15 +819,25 @@
 | `rs-vojvodina` | province | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 |
 | `ru` | state | 0 | 4 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 8 | 5 | 5 |
 | `ru-empire` | state | 3 | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| `ru-far-eastern-krai` | region | 0 | 0 | 1 | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| `ru-far-eastern-oblast` | oblast | 0 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `ru-konakovsky-raion` | raion | 0 | 0 | 0 | 3 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `ru-moscow` | city | 0 | 1 | 0 | 3 | 3 | 3 | 3 | 0 | 0 | 1 | 1 | 4 | 1 |
+| `ru-novosibirsk-oblast` | oblast | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| `ru-primorskaya-oblast` | oblast | 3 | 2 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| `ru-primorsky-krai` | region | 0 | 0 | 0 | 1 | 3 | 1 | 0 | 1 | 0 | 1 | 1 | 0 | 0 |
 | `ru-saint-petersburg` | city | 2 | 2 | 3 | 0 | 2 | 2 | 2 | 1 | 1 | 2 | 1 | 1 | 0 |
+| `ru-siberian-krai` | region | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `ru-smolensk` | city | 1 | 0 | 1 | 0 | 3 | 2 | 1 | 0 | 1 | 1 | 0 | 1 | 0 |
 | `ru-smolensk-oblast` | oblast | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 |
+| `ru-tomsk` | city | 3 | 6 | 2 | 1 | 9 | 2 | 3 | 2 | 1 | 1 | 2 | 2 | 1 |
+| `ru-tomsk-oblast` | oblast | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `ru-torzhok` | town | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 |
 | `ru-tver` | city | 2 | 3 | 1 | 3 | 4 | 4 | 3 | 2 | 0 | 1 | 1 | 4 | 0 |
 | `ru-tver-oblast` | oblast | 0 | 0 | 0 | 1 | 2 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 |
 | `ru-veliky-novgorod` | city | 0 | 0 | 0 | 0 | 5 | 1 | 1 | 1 | 0 | 2 | 0 | 1 | 0 |
+| `ru-vladivostok` | city | 8 | 10 | 13 | 2 | 5 | 3 | 3 | 1 | 1 | 2 | 3 | 2 | 3 |
+| `ru-west-siberian-krai` | region | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `si` | state | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 3 | 2 | 3 |
 | `si-ljubljana` | city | 6 | 8 | 5 | 3 | 9 | 5 | 3 | 3 | 4 | 1 | 2 | 3 | 0 |
 | `si-ljubljana-province` | region | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -978,7 +998,7 @@
 | `ng-abuja` | 33 | 0 (0) | 0 (0) | 0 (0) | 0 (0) | 0 (0) | 0 (0) | 0 (0) | 7 (5) | 18 (16) | 20 (18) | 13 (10) | 17 (12) | 6 (5) | нет |
 | `ng-ibadan` | 71 | 9 (9) | 10 (9) | 15 (14) | 10 (10) | 11 (10) | 21 (17) | 21 (13) | 19 (16) | 15 (10) | 25 (24) | 10 (6) | 10 (6) | 4 (4) | да |
 | `ng-lagos` | 99 | 12 (12) | 9 (8) | 19 (16) | 22 (22) | 8 (7) | 22 (19) | 17 (12) | 28 (24) | 16 (13) | 22 (18) | 11 (7) | 7 (5) | 8 (7) | да |
-| `ng-suleja` | 23 | 6 (5) | 10 (8) | 13 (12) | 9 (9) | 9 (8) | 14 (12) | 14 (10) | 15 (12) | 13 (10) | 15 (14) | 5 (4) | 5 (4) | 4 (4) | да |
+| `ng-suleja` | 25 | 6 (5) | 10 (8) | 13 (12) | 9 (9) | 9 (8) | 14 (12) | 14 (10) | 15 (12) | 13 (10) | 15 (14) | 6 (5) | 5 (4) | 5 (5) | да |
 | `ph-cebu` | 58 | 14 (12) | 15 (14) | 14 (13) | 12 (12) | 22 (7) | 11 (7) | 8 (8) | 13 (7) | 13 (9) | 14 (10) | 8 (7) | 19 (12) | 7 (2) | да |
 | `ph-davao` | 59 | 15 (13) | 13 (9) | 8 (8) | 16 (16) | 24 (9) | 12 (10) | 8 (8) | 16 (10) | 13 (9) | 12 (9) | 10 (8) | 16 (9) | 7 (2) | да |
 | `ph-manila` | 58 | 15 (12) | 15 (11) | 6 (6) | 22 (21) | 26 (10) | 10 (8) | 7 (7) | 13 (7) | 13 (9) | 15 (11) | 7 (7) | 14 (9) | 7 (3) | да |
@@ -993,9 +1013,11 @@
 | `ru-moscow` | 20 | 3 (3) | 10 (9) | 8 (7) | 13 (8) | 10 (7) | 11 (11) | 12 (12) | 7 (7) | 6 (6) | 13 (12) | 9 (9) | 9 (8) | 6 (5) | да |
 | `ru-saint-petersburg` | 19 | 5 (4) | 11 (9) | 12 (10) | 10 (5) | 9 (6) | 10 (10) | 11 (11) | 8 (8) | 7 (7) | 14 (13) | 9 (9) | 6 (6) | 5 (4) | да |
 | `ru-smolensk` | 11 | 4 (4) | 9 (8) | 9 (8) | 10 (5) | 11 (7) | 10 (10) | 10 (10) | 7 (7) | 8 (8) | 13 (12) | 8 (8) | 6 (5) | 5 (4) | да |
+| `ru-tomsk` | 35 | 6 (5) | 15 (13) | 11 (9) | 13 (8) | 17 (14) | 10 (10) | 12 (12) | 9 (9) | 7 (7) | 13 (12) | 10 (10) | 7 (7) | 6 (5) | да |
 | `ru-torzhok` | 5 | 3 (3) | 9 (8) | 8 (7) | 12 (7) | 10 (6) | 9 (9) | 9 (9) | 7 (7) | 7 (7) | 13 (12) | 8 (8) | 8 (8) | 5 (4) | нет |
 | `ru-tver` | 30 | 5 (5) | 12 (11) | 9 (8) | 14 (8) | 14 (10) | 14 (14) | 13 (13) | 10 (10) | 8 (8) | 15 (14) | 9 (9) | 9 (9) | 5 (4) | да |
 | `ru-veliky-novgorod` | 11 | 3 (3) | 9 (8) | 8 (7) | 10 (5) | 12 (8) | 9 (9) | 10 (10) | 8 (7) | 6 (6) | 14 (13) | 8 (8) | 6 (6) | 5 (4) | да |
+| `ru-vladivostok` | 56 | 14 (12) | 21 (11) | 28 (20) | 20 (10) | 15 (11) | 12 (12) | 12 (12) | 9 (9) | 7 (7) | 15 (14) | 12 (9) | 7 (7) | 8 (6) | да |
 | `si-ljubljana` | 52 | 6 (5) | 9 (9) | 9 (9) | 4 (4) | 17 (15) | 7 (7) | 4 (4) | 4 (4) | 5 (5) | 10 (8) | 5 (5) | 5 (5) | 3 (3) | да |
 | `th-bangkok` | 86 | 13 (12) | 9 (8) | 12 (12) | 12 (9) | 27 (14) | 19 (14) | 5 (5) | 18 (15) | 10 (10) | 9 (8) | 8 (6) | 7 (5) | 5 (5) | да |
 | `th-chiang-mai` | 77 | 4 (3) | 8 (6) | 18 (18) | 17 (15) | 18 (9) | 14 (13) | 6 (6) | 15 (10) | 8 (8) | 5 (3) | 20 (18) | 13 (12) | 5 (5) | да |
@@ -1085,7 +1107,7 @@
   - `ma-rabat`: 1960
   - `ng-abuja`: 1900, 1910, 1920, 1930, 1940, 1950, 1960
   - `ng-ibadan`: 2020
-  - `ng-suleja`: 1990, 2000, 2010, 2020
+  - `ng-suleja`: 1990, 2010
   - `pl-gdansk`: 1900, 1910, 2020
   - `pl-krakow`: 1920, 1980, 1990
   - `pl-lodz`: 2020
@@ -1116,5 +1138,5 @@
 
 ## Источники
 
-- Использовано (`accessed`): 1322.
-- Зарегистрировано, но не использовано: 209: ar_americalee (inaccessible), ar_bne (inaccessible), ar_bo_site (inaccessible), ar_bol_cba (inaccessible), ar_cba_concejo (inaccessible), ar_cedom (inaccessible), ar_clarin (inaccessible), ar_hcdn (inaccessible), ar_infoleg (inaccessible), ar_lacapital (inaccessible), ar_lavoz (inaccessible), ar_loc (inaccessible), ar_saij (inaccessible), ar_sf_hemeroteca (inaccessible), ar_sf_normativa (inaccessible), ar_trapalanda (inaccessible), ar_unr (inaccessible), at_461 (inaccessible), at_anno_gtb (inaccessible), at_asvg (inaccessible), at_cur (inaccessible), at_landix (inaccessible), at_lo (inaccessible), at_styr (inaccessible), at_tessmann (inaccessible), au_abs_site (inaccessible), au_aiatsis (inaccessible), au_austlii (inaccessible), au_bom (inaccessible), au_fwc (inaccessible), au_hathitrust (inaccessible), au_hreoc (inaccessible), au_melbourne_city (inaccessible), au_naa (inaccessible), au_nsw_legislation (inaccessible), au_nsw_parliament (inaccessible), au_papers_past (inaccessible), au_parlinfo (inaccessible), au_qld_parliament (inaccessible), au_slq (inaccessible), au_sydney_city_archives (inaccessible), au_trove (inaccessible), ba_muzej_sarajeva (inaccessible), cl_na_bcn (inaccessible), cl_na_diario_oficial (inaccessible), cl_na_foreign_press (inaccessible), cl_na_gob (inaccessible), cl_na_latercera_emol (inaccessible), cl_na_mercurio_valparaiso (inaccessible), cl_na_minsal (inaccessible), cl_na_municipio_concepcion (inaccessible), cl_na_munistgo (inaccessible), cl_na_senado (inaccessible), cl_na_suseso_cloud (inaccessible), cl_na_udec (inaccessible), cn_difangzhi (catalogued), cn_nbs_data (catalogued), cn_nlc (catalogued), cn_yearbooks (catalogued), es_ahcb_guide_1912 (catalogued), es_barcelona_la84_report_download_lead (inaccessible), es_barcelona_md_olympics_1992_inaccessible (inaccessible), es_loc_barcelona_1908 (inaccessible), es_oviedo_bop_1910_access_lead (inaccessible), fi_digi_kansalliskirjasto (catalogued), fi_finna (catalogued), fi_kansallisarkisto (catalogued), fr_ad_13 (catalogued), fr_ad_nord (catalogued), fr_ad_rhone (catalogued), fr_bnf_api (catalogued), fr_britannica (catalogued), fr_chemins_de_memoire (inaccessible), fr_data_gouv (catalogued), fr_francearchives (inaccessible), fr_ined (inaccessible), fr_larousse (catalogued), fr_ratp (inaccessible), fr_unesco_whc (inaccessible), fr_vie_publique (catalogued), gb_bna (inaccessible), gb_parliament (inaccessible), gb_tna_discovery (catalogued), gb_ukds (catalogued), gb_vision_of_britain (inaccessible), gr_acropolis_museum (inaccessible), gr_bank_of_greece (inaccessible), gr_city_of_athens (inaccessible), gr_culture_ministry (inaccessible), gr_ekt_ejournals (inaccessible), gr_esm_consilium (inaccessible), gr_gak (catalogued), gr_hellenic_parliament (inaccessible), gr_nlg (inaccessible), gr_presidency (inaccessible), hr_daz (inaccessible), hu_na_anno (inaccessible), hu_na_bfl (inaccessible), hu_na_dea (inaccessible), hu_na_delmagyar (inaccessible), hu_na_haon (inaccessible), hu_na_hungaricana (inaccessible), hu_na_ksh_konyvtar (inaccessible), hu_na_mnl (inaccessible), hu_na_njt (inaccessible), hu_na_osa (inaccessible), ir_amar (inaccessible), ir_chronam (inaccessible), ir_nashriyah (inaccessible), ir_qdl (inaccessible), ir_unesdoc (inaccessible), it_bncr (catalogued), it_internet_culturale (catalogued), it_lastampa_archivio (catalogued), it_san (catalogued), it_treccani (catalogued), jp_jacar_tokyo_1943 (inaccessible), jp_kantei_2020_emergency_missing (inaccessible), jp_kyoto_yearbook_maintenance (inaccessible), jp_peace_treaty_pdf_blocked (inaccessible), jp_school_original_scan_blocked (inaccessible), jp_soumu_2020_cash_unavailable (inaccessible), ma_apn (inaccessible), ma_besm_index (inaccessible), ma_gazettes (inaccessible), ma_pp (inaccessible), ma_rdm_fair (inaccessible), ma_sgg (inaccessible), me_dacg (catalogued), me_skupstina (inaccessible), me_undrr (inaccessible), ng_na_allafrica (inaccessible), ng_na_gazettes (inaccessible), ng_na_loc (inaccessible), ng_na_nation (inaccessible), ng_na_paperspast (inaccessible), ng_na_pathe (inaccessible), ng_na_pmnews (inaccessible), ng_na_premium (inaccessible), ng_na_punch (inaccessible), ng_na_tribune (inaccessible), ng_na_trove (inaccessible), ng_na_trust (inaccessible), ng_na_vanguard (inaccessible), ph_chron (inaccessible), ph_jp (inaccessible), ph_loc1 (inaccessible), ph_ncca (inaccessible), ph_pcw (inaccessible), ph_pia (inaccessible), ph_pna (inaccessible), ph_senlib (inaccessible), ph_spmc (inaccessible), ph_trove (inaccessible), ph_um (inaccessible), pl_britannica (inaccessible), pl_culture_pl (inaccessible), pl_fbc (catalogued), pl_ipn_main (catalogued), pl_isap (inaccessible), pl_muzeum_tarnow (inaccessible), pl_polona (catalogued), pl_pwn (inaccessible), rs_anno (inaccessible), rs_arcanum (inaccessible), rs_bms_digital (catalogued), rs_gallica (inaccessible), rs_hungaricana (inaccessible), rs_loc_chronam (inaccessible), rs_nbs_digital (catalogued), rs_novisad_city (catalogued), rs_subotica_city (inaccessible), rs_subotica_library (catalogued), ru_bigenc (catalogued), ru_demoscope (inaccessible), ru_gato (catalogued), ru_glavarchiv (catalogued), ru_prozhito (catalogued), ru_rgakfd (catalogued), ru_rosstat (inaccessible), ru_spbarchives (inaccessible), si_arsq (inaccessible), si_dlib (catalogued), si_mnzs (catalogued), si_sazu (catalogued), si_sta (inaccessible), si_ukc (inaccessible), th_hathitrust (inaccessible), th_loc (inaccessible), th_newspapersg (inaccessible), th_nso (inaccessible), th_paperspast (inaccessible), th_ratchakitcha (inaccessible), th_seasian_newspapers (inaccessible), th_trove (inaccessible), tr_ataturk_kitapligi (catalogued), tr_devlet_arsivleri (catalogued), tr_milli_kutuphane (catalogued), tr_tuik (catalogued), us_britannica (inaccessible), us_chicago_encyclopedia (inaccessible), us_dol (catalogued), us_ipums (catalogued), us_loc (catalogued), us_ohio_history (inaccessible), us_smithsonian (catalogued), us_ssa (inaccessible), za_joburg_report_2009_2010 (inaccessible), za_statssa_cape_town_2011 (inaccessible).
+- Использовано (`accessed`): 1357.
+- Зарегистрировано, но не использовано: 216: ar_americalee (inaccessible), ar_bne (inaccessible), ar_bo_site (inaccessible), ar_bol_cba (inaccessible), ar_cba_concejo (inaccessible), ar_cedom (inaccessible), ar_clarin (inaccessible), ar_hcdn (inaccessible), ar_infoleg (inaccessible), ar_lacapital (inaccessible), ar_lavoz (inaccessible), ar_loc (inaccessible), ar_saij (inaccessible), ar_sf_hemeroteca (inaccessible), ar_sf_normativa (inaccessible), ar_trapalanda (inaccessible), ar_unr (inaccessible), at_461 (inaccessible), at_anno_gtb (inaccessible), at_asvg (inaccessible), at_cur (inaccessible), at_landix (inaccessible), at_lo (inaccessible), at_styr (inaccessible), at_tessmann (inaccessible), au_abs_site (inaccessible), au_aiatsis (inaccessible), au_austlii (inaccessible), au_bom (inaccessible), au_fwc (inaccessible), au_hathitrust (inaccessible), au_hreoc (inaccessible), au_melbourne_city (inaccessible), au_naa (inaccessible), au_nsw_legislation (inaccessible), au_nsw_parliament (inaccessible), au_papers_past (inaccessible), au_parlinfo (inaccessible), au_qld_parliament (inaccessible), au_slq (inaccessible), au_sydney_city_archives (inaccessible), au_trove (inaccessible), ba_muzej_sarajeva (inaccessible), cl_na_bcn (inaccessible), cl_na_diario_oficial (inaccessible), cl_na_foreign_press (inaccessible), cl_na_gob (inaccessible), cl_na_latercera_emol (inaccessible), cl_na_mercurio_valparaiso (inaccessible), cl_na_minsal (inaccessible), cl_na_municipio_concepcion (inaccessible), cl_na_munistgo (inaccessible), cl_na_senado (inaccessible), cl_na_suseso_cloud (inaccessible), cl_na_udec (inaccessible), cn_difangzhi (catalogued), cn_nbs_data (catalogued), cn_nlc (catalogued), cn_yearbooks (catalogued), es_ahcb_guide_1912 (catalogued), es_barcelona_la84_report_download_lead (inaccessible), es_barcelona_md_olympics_1992_inaccessible (inaccessible), es_loc_barcelona_1908 (inaccessible), es_oviedo_bop_1910_access_lead (inaccessible), fi_digi_kansalliskirjasto (catalogued), fi_finna (catalogued), fi_kansallisarkisto (catalogued), fr_ad_13 (catalogued), fr_ad_nord (catalogued), fr_ad_rhone (catalogued), fr_bnf_api (catalogued), fr_britannica (catalogued), fr_chemins_de_memoire (inaccessible), fr_data_gouv (catalogued), fr_francearchives (inaccessible), fr_ined (inaccessible), fr_larousse (catalogued), fr_ratp (inaccessible), fr_unesco_whc (inaccessible), fr_vie_publique (catalogued), gb_bna (inaccessible), gb_parliament (inaccessible), gb_tna_discovery (catalogued), gb_ukds (catalogued), gb_vision_of_britain (inaccessible), gr_acropolis_museum (inaccessible), gr_bank_of_greece (inaccessible), gr_city_of_athens (inaccessible), gr_culture_ministry (inaccessible), gr_ekt_ejournals (inaccessible), gr_esm_consilium (inaccessible), gr_gak (catalogued), gr_hellenic_parliament (inaccessible), gr_nlg (inaccessible), gr_presidency (inaccessible), hr_daz (inaccessible), hu_na_anno (inaccessible), hu_na_bfl (inaccessible), hu_na_dea (inaccessible), hu_na_delmagyar (inaccessible), hu_na_haon (inaccessible), hu_na_hungaricana (inaccessible), hu_na_ksh_konyvtar (inaccessible), hu_na_mnl (inaccessible), hu_na_njt (inaccessible), hu_na_osa (inaccessible), ir_amar (inaccessible), ir_chronam (inaccessible), ir_nashriyah (inaccessible), ir_qdl (inaccessible), ir_unesdoc (inaccessible), it_bncr (catalogued), it_internet_culturale (catalogued), it_lastampa_archivio (catalogued), it_san (catalogued), it_treccani (catalogued), jp_jacar_tokyo_1943 (inaccessible), jp_kantei_2020_emergency_missing (inaccessible), jp_kyoto_yearbook_maintenance (inaccessible), jp_peace_treaty_pdf_blocked (inaccessible), jp_school_original_scan_blocked (inaccessible), jp_soumu_2020_cash_unavailable (inaccessible), ma_apn (inaccessible), ma_besm_index (inaccessible), ma_gazettes (inaccessible), ma_pp (inaccessible), ma_rdm_fair (inaccessible), ma_sgg (inaccessible), me_dacg (catalogued), me_skupstina (inaccessible), me_undrr (inaccessible), ng_na_allafrica (inaccessible), ng_na_gazettes (inaccessible), ng_na_loc (inaccessible), ng_na_nation (inaccessible), ng_na_paperspast (inaccessible), ng_na_pathe (inaccessible), ng_na_pmnews (inaccessible), ng_na_premium (inaccessible), ng_na_punch (inaccessible), ng_na_tribune (inaccessible), ng_na_trove (inaccessible), ng_na_trust (inaccessible), ng_na_vanguard (inaccessible), ph_chron (inaccessible), ph_jp (inaccessible), ph_loc1 (inaccessible), ph_ncca (inaccessible), ph_pcw (inaccessible), ph_pia (inaccessible), ph_pna (inaccessible), ph_senlib (inaccessible), ph_spmc (inaccessible), ph_trove (inaccessible), ph_um (inaccessible), pl_britannica (inaccessible), pl_culture_pl (inaccessible), pl_fbc (catalogued), pl_ipn_main (catalogued), pl_isap (inaccessible), pl_muzeum_tarnow (inaccessible), pl_polona (catalogued), pl_pwn (inaccessible), rs_anno (inaccessible), rs_arcanum (inaccessible), rs_bms_digital (catalogued), rs_gallica (inaccessible), rs_hungaricana (inaccessible), rs_loc_chronam (inaccessible), rs_nbs_digital (catalogued), rs_novisad_city (catalogued), rs_subotica_city (inaccessible), rs_subotica_library (catalogued), ru_bigenc (catalogued), ru_demoscope (inaccessible), ru_gato (catalogued), ru_glavarchiv (catalogued), ru_prozhito (catalogued), ru_rgakfd (catalogued), ru_rosstat (inaccessible), ru_spbarchives (inaccessible), ru_vl_city (inaccessible), ru_vl_guides (inaccessible), ru_vl_neb (inaccessible), ru_vl_prim (inaccessible), ru_vl_rgakfd (inaccessible), ru_vl_shpl (inaccessible), ru_vl_train (inaccessible), si_arsq (inaccessible), si_dlib (catalogued), si_mnzs (catalogued), si_sazu (catalogued), si_sta (inaccessible), si_ukc (inaccessible), th_hathitrust (inaccessible), th_loc (inaccessible), th_newspapersg (inaccessible), th_nso (inaccessible), th_paperspast (inaccessible), th_ratchakitcha (inaccessible), th_seasian_newspapers (inaccessible), th_trove (inaccessible), tr_ataturk_kitapligi (catalogued), tr_devlet_arsivleri (catalogued), tr_milli_kutuphane (catalogued), tr_tuik (catalogued), us_britannica (inaccessible), us_chicago_encyclopedia (inaccessible), us_dol (catalogued), us_ipums (catalogued), us_loc (catalogued), us_ohio_history (inaccessible), us_smithsonian (catalogued), us_ssa (inaccessible), za_joburg_report_2009_2010 (inaccessible), za_statssa_cape_town_2011 (inaccessible).

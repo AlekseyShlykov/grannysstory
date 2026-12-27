@@ -4,7 +4,7 @@ import { existsAt, getLocation, governedTerritoryAt, inPeriod, isoDay, isSettlem
 import { partitionPartIds } from "./partition";
 import type { ResidencePeriod } from "./events";
 import type { MigrationCorridor } from "../../../content/historical/migrationCorridors";
-import { unreviewedMigrationWindows } from "../../../content/historical/migrationLimits";
+import { localMigrationWindows, unreviewedMigrationWindows } from "../../../content/historical/migrationLimits";
 
 const CLASS_ORDER: SettlementClass[] = ["capital", "large_city", "medium_city", "small_town", "rural"];
 
@@ -28,6 +28,10 @@ export function checkMove(world: WorldData, fromId: string, toId: string, year: 
       && (from.country === window.country || to.country === window.country))) {
     return { ok: false, reason: "wartime route has not been reviewed" };
   }
+  if (localMigrationWindows.some((window) => year >= window.fromYear && year <= window.toYear
+      && (to.id === window.placeId || (!window.entryOnly && from.id === window.placeId)))) {
+    return { ok: false, reason: "route or entry permit has not been reviewed" };
+  }
   if (occupationAt(world, to.id, day)) return { ok: false, reason: "destination under occupation" };
   // A divided city is reachable when one of its parts belongs to her state that year; she then lives in that part.
   const division = to.partitions?.find((partition) => inPeriod(day, partition.from, partition.to));
@@ -48,6 +52,7 @@ export function checkMove(world: WorldData, fromId: string, toId: string, year: 
 const RECALCULATED_ROUTES = new Set(["ES", "JP", "AU", "NG", "TH", "MA", "AR", "ZA", "HU", "AT", "CL", "IR", "PH"]);
 
 export function recalculatesRoutes(world: WorldData, placeId: string): boolean {
+  if (placeId === "ru-tomsk" || placeId === "ru-vladivostok") return true;
   return RECALCULATED_ROUTES.has(getLocation(world, placeId)?.country ?? "");
 }
 

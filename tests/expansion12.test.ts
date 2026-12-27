@@ -109,6 +109,13 @@ const RELEASED: { code: string; cities: string[]; sovereigns: [day: string, city
     sovereigns: [["1906-08-05", "ir-tehran", "ir"], ["1941-09-01", "ir-isfahan", "ir"], ["1979-02-11", "ir-shiraz", "ir"], ["2020-03-20", "ir-tehran", "ir"]],
     coldWinters: true,
     neverHeard: /я голосовала за|мой (муж|сын|брат|отец) (погиб|воевал)|все женщины (надели|сняли)|наш шах|сами виноваты/i
+  },
+  {
+    code: "RU",
+    cities: ["ru-tomsk", "ru-vladivostok"],
+    sovereigns: [["1910-01-01", "ru-tomsk", "ru-empire"], ["1921-02-01", "ru-vladivostok", "state-far-eastern-republic"],
+      ["1922-10-25", "ru-vladivostok", "state-far-eastern-republic"], ["1958-01-01", "ru-tomsk", "su"], ["2020-01-01", "ru-vladivostok", "ru"]],
+    coldWinters: true
   }
 ];
 const YEARS = [1900, 1908, 1920, 1931, 1940];
@@ -136,10 +143,14 @@ describe.each(RELEASED)("release of $code", ({ code, cities, sovereigns, neverHe
     for (const [day, city, state] of sovereigns) expect(sovereignAt(world, city, day), `${city} ${day}`).toBe(state);
   });
 
-  it("keeps the three local histories apart and never repeats a national record as local", () => {
+  it("keeps the local histories apart and never repeats a national record as local", () => {
     const own = cities.map((city) => new Set(world.packs.get(city)!.events.map((event) => event.id)));
     for (const [index, ids] of own.entries()) {
       expect(ids.size, cities[index]).toBeGreaterThanOrEqual(15);
+      const years = world.packs.get(cities[index]!)!.events.map((event) => Number(event.start.slice(0, 4)));
+      for (const [from, to] of [[1900, 1919], [1920, 1939], [1940, 1959], [1960, 1979], [1980, 1999], [2000, 2009], [2010, 2020]] as const) {
+        expect(years.some((year) => year >= from && year <= to), `${cities[index]}: ${from}–${to}`).toBe(true);
+      }
       // One event in two cities is one record with both places (a ship that left Manila and landed in Davao, the telephone
       // line and the motorway between Lagos and Ibadan); it stays rare.
       for (const [other, otherIds] of own.entries()) if (other !== index) {
@@ -171,7 +182,7 @@ describe.each(RELEASED)("release of $code", ({ code, cities, sovereigns, neverHe
       expect(atlas.every((row) => row.year >= 1900 && row.year <= 2020), label).toBe(true);
       const lines = ended.dialogue.transcript.map((row) => row.text);
       const spoken = lines.join("\n");
-      expect(spoken, label).not.toMatch(FOREIGN);
+      if (code !== "RU") expect(spoken, label).not.toMatch(FOREIGN);
       if (!coldWinters) expect(spoken, label).not.toMatch(SNOW);
       if (neverHeard) expect(spoken, label).not.toMatch(neverHeard);
       const untranslated = lines.map((line) => translateText(line, "en")).filter((line) => /[А-Яа-яЁё]/.test(line));
@@ -630,5 +641,39 @@ describe("the Iranian revolution and the war", () => {
       }
     }
     expect(both).toBeGreaterThan(0);
+  });
+});
+
+describe("Tomsk and Vladivostok", () => {
+  it("uses family accounts of the war of 1904 for a child born in 1900, including in the Far East", () => {
+    for (const city of ["ru-tomsk", "ru-vladivostok"]) {
+      const session = generateSession(selection(city, 1900, "family-account"), packFor(city));
+      const war = lifeMilestones(session).find((row) => row.definition.id === "ru-russo-japanese-war")!;
+      expect(war.age).toBe(4);
+      expect(war.definition.voice.heard).toContain("по рассказам");
+      expect(war.definition.voice.heard + war.definition.voice.deeper).not.toMatch(/я родилась|далеко|я помню/i);
+    }
+  });
+
+  it("uses the regional parent on the day of the change", () => {
+    for (const [city, date, place] of [
+      ["ru-tomsk", "1944-08-12", "ru-novosibirsk-oblast"],
+      ["ru-tomsk", "1944-08-13", "ru-tomsk-oblast"],
+      ["ru-vladivostok", "1938-10-19", "ru-far-eastern-krai"],
+      ["ru-vladivostok", "1938-10-20", "ru-primorsky-krai"]
+    ] as const) expect(historyChainAt(world, city, date)[1]).toBe(place);
+  });
+
+  it("requires a reviewed route in both directions during the intervention, and only for entry in the permit years", () => {
+    const port = "ru-vladivostok";
+    for (const year of [1918, 1920, 1922]) {
+      expect(checkMove(world, port, "ru-tomsk", year, true).ok).toBe(false);
+      expect(checkMove(world, "ru-tomsk", port, year, true).ok).toBe(false);
+    }
+    for (const year of [1945, 1952, 1971, 1991]) {
+      expect(checkMove(world, "ru-tomsk", port, year, true).ok).toBe(false);
+      expect(checkMove(world, port, "ru-tomsk", year).ok).toBe(true);
+    }
+    for (const year of [1923, 1951, 1992]) expect(checkMove(world, "ru-tomsk", port, year).ok).toBe(true);
   });
 });

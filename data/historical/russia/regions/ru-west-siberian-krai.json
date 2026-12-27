@@ -1,0 +1,100 @@
+{
+  "records": [
+    {
+      "id": "ru-west-siberian-krai-created-1930",
+      "title": "Сибирский край разделили, а Томский округ закрыли",
+      "title_en": "Siberian Krai was split and the Tomsk okrug was closed",
+      "title_original": "Красное знамя (Томск), № 172, 3 августа 1930 года",
+      "start_date": "1930-07-30",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "RU"
+      ],
+      "geographic_scope": "regional",
+      "location_ids": [
+        "ru-west-siberian-krai"
+      ],
+      "category": "border_administrative",
+      "subcategory": null,
+      "historical_summary": "Летом 1930 года Сибирский край разделили надвое, и Томск оказался в Западно-Сибирском крае. Заодно к первому сентября закрывали Томский округ, и служащих окружных учреждений отправляли работать в районы и сёла.",
+      "historical_summary_en": "In the summer of 1930 Siberian Krai was split in two, and Tomsk found itself in West Siberian Krai. The Tomsk okrug was also being closed by the first of September, and staff of its offices were sent to work in districts and villages.",
+      "affected_groups": [
+        "all_residents",
+        "office_workers",
+        "rural_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "source_ids": [
+        "ru_tsu_krasnoe_znamya_tomsk",
+        "ru_wikipedia"
+      ],
+      "evidence": [
+        {
+          "source_id": "ru_tsu_krasnoe_znamya_tomsk",
+          "repository": "Научная библиотека Томского государственного университета",
+          "url": "https://www.lib.tsu.ru/mminfo/2012/000024359/1930/1930_172.pdf#page=2",
+          "title": "Красное знамя (Томск), № 172, 3 августа 1930 года",
+          "record_identifier": "Красное знамя (Томск), 1930, № 172, с. 2 файла",
+          "document_date": "1930-08-03",
+          "language": "ru",
+          "evidence_type": "contemporary_newspaper",
+          "supports": "Президиум ВЦИК решил образовать Восточно-Сибирский край, остальная часть Сибирского края переименована в Западно-Сибирский край",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-27",
+          "rights": "Скан и распознанный текст открыты библиотекой без регистрации; права на текст отдельно не проверялись. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+          "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+          "locator": "«Организуется Восточно-Сибирский край»; страница 2 файла"
+        },
+        {
+          "source_id": "ru_tsu_krasnoe_znamya_tomsk",
+          "repository": "Научная библиотека Томского государственного университета",
+          "url": "https://www.lib.tsu.ru/mminfo/2012/000024359/1930/1930_169.pdf#page=2",
+          "title": "Красное знамя (Томск), № 169, 31 июля 1930 года",
+          "record_identifier": "Красное знамя (Томск), 1930, № 169, с. 2 файла",
+          "document_date": "1930-07-31",
+          "language": "ru",
+          "evidence_type": "contemporary_newspaper",
+          "supports": "Ликвидация Томского округа к первому сентября и отправка окружных работников в районы",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-27",
+          "rights": "Скан и распознанный текст открыты библиотекой без регистрации; права на текст отдельно не проверялись. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+          "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+          "locator": "«К первому сентября ликвидация Томского округа будет закончена»; страница 2 файла"
+        },
+        {
+          "source_id": "ru_wikipedia",
+          "repository": "Википедия",
+          "url": "https://ru.wikipedia.org/wiki/Западно-Сибирский_край",
+          "title": "Западно-Сибирский край",
+          "record_identifier": "Западно-Сибирский край",
+          "document_date": "2026",
+          "language": "ru",
+          "evidence_type": "encyclopedia",
+          "supports": "Дата постановления ВЦИК о разделении края, 30 июля 1930 года",
+          "is_primary": false,
+          "claim_coverage": "partial",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-27",
+          "rights": "CC BY-SA 4.0; использованы только факты.",
+          "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+          "locator": "Вводная часть статьи"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    }
+  ]
+}

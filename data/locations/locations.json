@@ -12167,6 +12167,66 @@
       "abolished": []
     },
     {
+      "id": "ru-far-eastern-krai",
+      "type": "region",
+      "level": "regional",
+      "country": "RU",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Дальневосточный край",
+          "locative": "в Дальневосточном крае",
+          "from": "1926-01-04",
+          "to": "1938-10-19"
+        }
+      ],
+      "parents": [
+        {
+          "id": "ru",
+          "from": "1926-01-04",
+          "to": "1938-10-19"
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1926-01-04",
+      "validTo": "1938-10-19",
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "ru-far-eastern-oblast",
+      "type": "oblast",
+      "level": "regional",
+      "country": "RU",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Дальневосточная область",
+          "locative": "в Дальневосточной области",
+          "from": "1922-11-15",
+          "to": "1926-01-03"
+        }
+      ],
+      "parents": [
+        {
+          "id": "ru",
+          "from": "1922-11-15",
+          "to": "1926-01-03"
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1922-11-15",
+      "validTo": "1926-01-03",
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
       "id": "ru-gub-moskovskaya",
       "type": "governorate",
       "level": "regional",
@@ -12314,6 +12374,41 @@
       "occupations": [],
       "validFrom": null,
       "validTo": "1929-09-30",
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "ru-gub-tomskaya",
+      "type": "governorate",
+      "level": "regional",
+      "country": "RU",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Томская губерния",
+          "locative": "в Томской губернии",
+          "from": null,
+          "to": "1925-05-24"
+        }
+      ],
+      "parents": [
+        {
+          "id": "ru-empire",
+          "from": null,
+          "to": "1917-11-07"
+        },
+        {
+          "id": "ru",
+          "from": "1917-11-08",
+          "to": "1925-05-24"
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": "1925-05-24",
       "legacyIds": [],
       "partitions": [],
       "abolished": []
@@ -12531,6 +12626,116 @@
       "abolished": []
     },
     {
+      "id": "ru-novosibirsk-oblast",
+      "type": "oblast",
+      "level": "regional",
+      "country": "RU",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Новосибирская область",
+          "locative": "в Новосибирской области",
+          "from": "1937-09-28",
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "ru",
+          "from": "1937-09-28",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1937-09-28",
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "ru-primorskaya-oblast",
+      "type": "oblast",
+      "level": "regional",
+      "country": "RU",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Приморская область",
+          "locative": "в Приморской области",
+          "from": null,
+          "to": "1922-11-14"
+        }
+      ],
+      "parents": [
+        {
+          "id": "ru-empire",
+          "from": null,
+          "to": "1917-11-07"
+        },
+        {
+          "id": "ru",
+          "from": "1917-11-08",
+          "to": "1920-12-11"
+        },
+        {
+          "id": "state-far-eastern-republic",
+          "from": "1920-12-12",
+          "to": "1921-05-25"
+        },
+        {
+          "id": "ru",
+          "from": "1921-05-26",
+          "to": "1922-10-24"
+        },
+        {
+          "id": "state-far-eastern-republic",
+          "from": "1922-10-25",
+          "to": "1922-11-14"
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": "1922-11-14",
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "ru-primorsky-krai",
+      "type": "region",
+      "level": "regional",
+      "country": "RU",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Приморский край",
+          "locative": "в Приморском крае",
+          "from": "1938-10-20",
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "ru",
+          "from": "1938-10-20",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1938-10-20",
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
       "id": "ru-saint-petersburg",
       "type": "city",
       "level": "municipal",
@@ -12585,6 +12790,36 @@
       "legacyIds": [
         "saint-petersburg"
       ],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "ru-siberian-krai",
+      "type": "region",
+      "level": "regional",
+      "country": "RU",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Сибирский край",
+          "locative": "в Сибирском крае",
+          "from": "1925-05-25",
+          "to": "1930-07-29"
+        }
+      ],
+      "parents": [
+        {
+          "id": "ru",
+          "from": "1925-05-25",
+          "to": "1930-07-29"
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1925-05-25",
+      "validTo": "1930-07-29",
+      "legacyIds": [],
       "partitions": [],
       "abolished": []
     },
@@ -12664,6 +12899,89 @@
       ],
       "occupations": [],
       "validFrom": "1937-09-27",
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "ru-tomsk",
+      "type": "city",
+      "level": "municipal",
+      "country": "RU",
+      "settlementClass": "large_city",
+      "wikidata": null,
+      "coordinates": {
+        "lat": 56.5005,
+        "lon": 84.9822
+      },
+      "names": [
+        {
+          "name": "Томск",
+          "locative": "в Томске",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "ru-gub-tomskaya",
+          "from": null,
+          "to": "1925-05-24"
+        },
+        {
+          "id": "ru-siberian-krai",
+          "from": "1925-05-25",
+          "to": "1930-07-29"
+        },
+        {
+          "id": "ru-west-siberian-krai",
+          "from": "1930-07-30",
+          "to": "1937-09-27"
+        },
+        {
+          "id": "ru-novosibirsk-oblast",
+          "from": "1937-09-28",
+          "to": "1944-08-12"
+        },
+        {
+          "id": "ru-tomsk-oblast",
+          "from": "1944-08-13",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "ru-tomsk-oblast",
+      "type": "oblast",
+      "level": "regional",
+      "country": "RU",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Томская область",
+          "locative": "в Томской области",
+          "from": "1944-08-13",
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "ru",
+          "from": "1944-08-13",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1944-08-13",
       "validTo": null,
       "legacyIds": [],
       "partitions": [],
@@ -12871,6 +13189,84 @@
       "legacyIds": [
         "veliky-novgorod"
       ],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "ru-vladivostok",
+      "type": "city",
+      "level": "municipal",
+      "country": "RU",
+      "settlementClass": "large_city",
+      "wikidata": null,
+      "coordinates": {
+        "lat": 43.10562,
+        "lon": 131.87353
+      },
+      "names": [
+        {
+          "name": "Владивосток",
+          "locative": "во Владивостоке",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "ru-primorskaya-oblast",
+          "from": null,
+          "to": "1922-11-14"
+        },
+        {
+          "id": "ru-far-eastern-oblast",
+          "from": "1922-11-15",
+          "to": "1926-01-03"
+        },
+        {
+          "id": "ru-far-eastern-krai",
+          "from": "1926-01-04",
+          "to": "1938-10-19"
+        },
+        {
+          "id": "ru-primorsky-krai",
+          "from": "1938-10-20",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "ru-west-siberian-krai",
+      "type": "region",
+      "level": "regional",
+      "country": "RU",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Западно-Сибирский край",
+          "locative": "в Западно-Сибирском крае",
+          "from": "1930-07-30",
+          "to": "1937-09-27"
+        }
+      ],
+      "parents": [
+        {
+          "id": "ru",
+          "from": "1930-07-30",
+          "to": "1937-09-27"
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1930-07-30",
+      "validTo": "1937-09-27",
+      "legacyIds": [],
       "partitions": [],
       "abolished": []
     },
@@ -13332,6 +13728,36 @@
       "occupations": [],
       "validFrom": "1918-11-09",
       "validTo": "1949-10-06",
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "state-far-eastern-republic",
+      "type": "state",
+      "level": "national",
+      "country": "RU",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Дальневосточная республика",
+          "locative": "в Дальневосточной республике",
+          "from": "1920-04-06",
+          "to": "1922-11-14"
+        }
+      ],
+      "parents": [
+        {
+          "id": "world",
+          "from": "1920-04-06",
+          "to": "1922-11-14"
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1920-04-06",
+      "validTo": "1922-11-14",
       "legacyIds": [],
       "partitions": [],
       "abolished": []

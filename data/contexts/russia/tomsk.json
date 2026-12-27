@@ -1,0 +1,498 @@
+{
+  "records": [
+    {
+      "id": "ru-tomsk-ctx-school-yards-1900",
+      "country_code": "RU",
+      "location_id": "ru-tomsk",
+      "period_start": 1900,
+      "period_end": 1914,
+      "context_type": "education",
+      "attribute": "primary_school_conditions",
+      "title": "Школа без двора",
+      "title_en": "A school without a yard",
+      "description": "Городские начальные школы Томска стояли прямо на улицах и часто не имели двора. На углу Никольской и Солдатской на переменах мальчиков выпускали на улицу, и они устраивали там кулачные бои, крик и плач было слышно прохожим. Заметка относится к одному мужскому училищу в 1900 году.",
+      "description_en": "City primary schools in Tomsk stood right on the street and often had no yard. At the corner of Nikolskaya and Soldatskaya boys were let out into the street at break, where they held fist fights, and passers-by could hear the shouting and crying. The note describes one boys' school in 1900.",
+      "statistics": [],
+      "source_ids": [
+        "ru_tsu_sibirskaya_zhizn"
+      ],
+      "evidence": [
+        {
+          "source_id": "ru_tsu_sibirskaya_zhizn",
+          "repository": "Научная библиотека Томского государственного университета",
+          "url": "https://www.lib.tsu.ru/mminfo/000349025/1900/1900_222.pdf#page=3",
+          "title": "Сибирская жизнь (Томск), № 222, 13 октября 1900 года",
+          "record_identifier": "Сибирская жизнь (Томск), 1900, № 222, с. 3 файла",
+          "document_date": "1900-10-13",
+          "language": "ru",
+          "evidence_type": "contemporary_newspaper",
+          "supports": "Мухинское городское мужское училище на углу Никольской и Солдатской улиц без двора, перемены на улице, кулачные бои мальчиков",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-27",
+          "rights": "Скан и распознанный текст открыты библиотекой без регистрации; права на текст отдельно не проверялись. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+          "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+          "locator": "Местная заметка о Мухинском училище; страница 3 файла"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "ru-tomsk-ctx-housing-1944",
+      "country_code": "RU",
+      "location_id": "ru-tomsk",
+      "period_start": 1942,
+      "period_end": 1948,
+      "context_type": "housing",
+      "attribute": "housing_conditions",
+      "title": "Меньше четырёх метров на человека",
+      "title_en": "Less than four square metres each",
+      "description": "В 1944 году на одного жителя Томска приходилось в среднем 3,7 квадратного метра жилья, а почти половина домов обветшала. Канализации в городе не было, мощёной была примерно треть улиц. Это средние цифры по всему городу из служебного справочника новой области.",
+      "description_en": "In 1944 there were on average 3.7 square metres of living space per person in Tomsk, and almost half of the housing had worn out. The city had no sewerage, and about a third of its streets were paved. These are averages for the whole city from an official handbook of the new oblast.",
+      "statistics": [
+        {
+          "indicator": "living_space_per_person",
+          "value": 3.7,
+          "unit": "м²",
+          "year": 1944,
+          "area_id": "ru-tomsk",
+          "population": "все жители города, 177,7 тыс. человек",
+          "method_note": "Средняя жилая площадь на жителя по справочнику 1944 года",
+          "source_id": "ru_cdnito"
+        },
+        {
+          "indicator": "population",
+          "value": 177700,
+          "unit": "человек",
+          "year": 1944,
+          "area_id": "ru-tomsk",
+          "population": "все жители города",
+          "method_note": "Численность по справочнику 1944 года",
+          "source_id": "ru_cdnito"
+        }
+      ],
+      "source_ids": [
+        "ru_cdnito"
+      ],
+      "evidence": [
+        {
+          "source_id": "ru_cdnito",
+          "repository": "Центр документации новейшей истории Томской области",
+          "url": "https://cdnito.tomsk.ru/2015/12/12/%d0%b1%d1%8b%d1%82-%d0%b8-%d0%ba%d1%83%d0%bb%d1%8c%d1%82%d1%83%d1%80%d0%b0-%d1%82%d0%be%d0%bc%d1%81%d0%ba%d0%be%d0%b9-%d0%be%d0%b1%d0%bb%d0%b0%d1%81%d1%82%d0%b8-%d0%b2-1944-%d0%b3%d0%be%d0%b4%d1%83/",
+          "title": "Томская область в 1944 году: быт и культура, глава служебного справочника",
+          "record_identifier": "Томская область. Материалы по природным ресурсам и экономике. Томск, 1944; издание 2014 года, ЦДНИ ТО",
+          "document_date": "1944",
+          "language": "ru",
+          "evidence_type": "administrative_report",
+          "supports": "Население 177,7 тыс., жилая площадь 641,6 тыс. кв. м, в среднем 3,7 кв. м на жителя, износ 46 %, канализации нет, замощено 30,7 % улиц",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-27",
+          "rights": "Скан и распознанный текст открыты библиотекой без регистрации; права на текст отдельно не проверялись. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+          "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+          "locator": "Раздел «Томск и его жилищно-коммунальное хозяйство»"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "ru-tomsk-ctx-water-baths-1944",
+      "country_code": "RU",
+      "location_id": "ru-tomsk",
+      "period_start": 1941,
+      "period_end": 1948,
+      "context_type": "housing",
+      "attribute": "water_and_baths",
+      "title": "За водой на реку, мыться в баню",
+      "title_en": "Water from the river, washing at the bathhouse",
+      "description": "В середине 1940-х часть Томска брала воду прямо из Томи и Ушайки, потому что до многих домов водопровод не доходил. Мылись в банях, их было одиннадцать на 640 мест на весь город, и только пять были городскими, остальные принадлежали предприятиям и учреждениям.",
+      "description_en": "In the mid-1940s part of Tomsk took its water straight from the Tom and the Ushaika, because the water main did not reach many houses. People washed in bathhouses: there were eleven, with 640 places for the whole city, and only five were municipal, the rest belonged to factories and institutions.",
+      "statistics": [],
+      "source_ids": [
+        "ru_cdnito"
+      ],
+      "evidence": [
+        {
+          "source_id": "ru_cdnito",
+          "repository": "Центр документации новейшей истории Томской области",
+          "url": "https://cdnito.tomsk.ru/2015/12/12/%d0%b1%d1%8b%d1%82-%d0%b8-%d0%ba%d1%83%d0%bb%d1%8c%d1%82%d1%83%d1%80%d0%b0-%d1%82%d0%be%d0%bc%d1%81%d0%ba%d0%be%d0%b9-%d0%be%d0%b1%d0%bb%d0%b0%d1%81%d1%82%d0%b8-%d0%b2-1944-%d0%b3%d0%be%d0%b4%d1%83/",
+          "title": "Томская область в 1944 году: быт и культура, глава служебного справочника",
+          "record_identifier": "Томская область. Материалы по природным ресурсам и экономике. Томск, 1944; издание 2014 года, ЦДНИ ТО",
+          "document_date": "1944",
+          "language": "ru",
+          "evidence_type": "administrative_report",
+          "supports": "Население в ряде мест пользуется водой из Томи, Ушайки и других источников; 11 бань, в том числе 5 коммунальных, на 640 человек",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-27",
+          "rights": "Скан и распознанный текст открыты библиотекой без регистрации; права на текст отдельно не проверялись. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+          "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+          "locator": "Раздел «Томск и его жилищно-коммунальное хозяйство»"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "ru-tomsk-ctx-self-built-houses-1957",
+      "country_code": "RU",
+      "location_id": "ru-tomsk",
+      "period_start": 1955,
+      "period_end": 1960,
+      "context_type": "housing",
+      "attribute": "self_built_housing",
+      "title": "Свой дом строили без гвоздей и краски",
+      "title_en": "Building your own house without nails or paint",
+      "description": "В 1957 году в Томске многие строили себе дома сами, но в магазинах не было ни гвоздей, ни извести, ни краски, ни пакли. Не хватало и рабочих рук. Стройка тянулась, и газета просила наладить местные материалы. Речь о застройщиках, которые строили на свои средства.",
+      "description_en": "In 1957 many people in Tomsk were building their own houses, but the shops had no nails, lime, paint or oakum. Hands were short as well. The work dragged on, and the newspaper asked for local materials to be made. This concerns people who built with their own money.",
+      "statistics": [],
+      "source_ids": [
+        "ru_tsu_krasnoe_znamya_tomsk"
+      ],
+      "evidence": [
+        {
+          "source_id": "ru_tsu_krasnoe_znamya_tomsk",
+          "repository": "Научная библиотека Томского государственного университета",
+          "url": "https://www.lib.tsu.ru/mminfo/2012/000024359/1957/1957_100.pdf#page=3",
+          "title": "Красное знамя (Томск), № 100, 22 мая 1957 года",
+          "record_identifier": "Красное знамя (Томск), 1957, № 100, с. 3 файла",
+          "document_date": "1957-05-22",
+          "language": "ru",
+          "evidence_type": "contemporary_newspaper",
+          "supports": "Индивидуальное строительство в Томске идёт медленно, в магазинах нет пакли, гвоздей, краски, извести, кровельных материалов",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-27",
+          "rights": "Скан и распознанный текст открыты библиотекой без регистрации; права на текст отдельно не проверялись. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+          "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+          "locator": "«Больше помогать застройщикам»; страница 3 файла"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "ru-tomsk-ctx-summer-shoes-1970",
+      "country_code": "RU",
+      "location_id": "ru-tomsk",
+      "period_start": 1968,
+      "period_end": 1975,
+      "context_type": "consumer_goods",
+      "attribute": "clothing_shortage",
+      "title": "Платья были, а босоножек не хватало",
+      "title_en": "There were dresses but not enough sandals",
+      "description": "Весной 1970 года в магазинах Томска были ткани и летние платья, а босоножек не хватало. Импортные туфли привозили, но модный широкий каблук с тупым носком многим не нравился. Чтобы пополнить прилавки, торги ездили на ярмарки в Новосибирск и Владивосток. Это рассказ работников городской торговли.",
+      "description_en": "In the spring of 1970 Tomsk's shops had fabrics and summer dresses but not enough sandals. Imported shoes did arrive, but many disliked the wide heel and blunt toe then in fashion. To fill the shelves, the trading offices went to fairs in Novosibirsk and Vladivostok. This is the account of the city's shop managers.",
+      "statistics": [],
+      "source_ids": [
+        "ru_tsu_krasnoe_znamya_tomsk"
+      ],
+      "evidence": [
+        {
+          "source_id": "ru_tsu_krasnoe_znamya_tomsk",
+          "repository": "Научная библиотека Томского государственного университета",
+          "url": "https://www.lib.tsu.ru/mminfo/2012/000024359/1970/1970_100.pdf#page=3",
+          "title": "Красное знамя (Томск), № 100, 30 апреля 1970 года",
+          "record_identifier": "Красное знамя (Томск), 1970, № 100, с. 3 файла",
+          "document_date": "1970-04-30",
+          "language": "ru",
+          "evidence_type": "contemporary_newspaper",
+          "supports": "Летний ассортимент в магазинах Томска: ткани и платья есть, хуже с босоножками, импортная обувь на широком каблуке, ярмарки во Владивостоке и Новосибирске",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-27",
+          "rights": "Скан и распознанный текст открыты библиотекой без регистрации; права на текст отдельно не проверялись. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+          "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+          "locator": "Беседа с руководителями городской торговли о летних товарах; страница 3 файла"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "ru-tomsk-oblast-ctx-rivers-1944",
+      "country_code": "RU",
+      "location_id": "ru-tomsk-oblast",
+      "period_start": 1944,
+      "period_end": 1955,
+      "context_type": "transport",
+      "attribute": "river_transport",
+      "title": "На север области по реке",
+      "title_en": "North by river",
+      "description": "В северные районы Томской области в 1940-е годы добирались главным образом по рекам, по Оби и её притокам. Железная дорога была одна, от Асина через Томск к станции Тайга, 168 километров на всю область. Когда навигация закрывалась, грузы с севера оставались до весны, а по суше шёл Нарымский тракт от Томска до Колпашева.",
+      "description_en": "In the 1940s the northern districts of Tomsk Oblast were reached mainly by river, along the Ob and its tributaries. There was one railway, from Asino through Tomsk towards Taiga station, 168 kilometres for the whole oblast. When navigation closed, freight from the north waited until spring, and by land there was the Narym road from Tomsk to Kolpashevo.",
+      "statistics": [],
+      "source_ids": [
+        "ru_cdnito"
+      ],
+      "evidence": [
+        {
+          "source_id": "ru_cdnito",
+          "repository": "Центр документации новейшей истории Томской области",
+          "url": "https://cdnito.tomsk.ru/2015/12/12/%d0%b1%d1%8b%d1%82-%d0%b8-%d0%ba%d1%83%d0%bb%d1%8c%d1%82%d1%83%d1%80%d0%b0-%d1%82%d0%be%d0%bc%d1%81%d0%ba%d0%be%d0%b9-%d0%be%d0%b1%d0%bb%d0%b0%d1%81%d1%82%d0%b8-%d0%b2-1944-%d0%b3%d0%be%d0%b4%d1%83/",
+          "title": "Томская область в 1944 году: быт и культура, глава служебного справочника",
+          "record_identifier": "Томская область. Материалы по природным ресурсам и экономике. Томск, 1944; издание 2014 года, ЦДНИ ТО",
+          "document_date": "1944",
+          "language": "ru",
+          "evidence_type": "administrative_report",
+          "supports": "5348 км эксплуатируемых рек, 168 км железных дорог по линии Асино – Томск – Межениновка с выходом на Тайгу, Нарымский тракт Томск – Колпашево, грузы не вывозят до закрытия навигации",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-27",
+          "rights": "Скан и распознанный текст открыты библиотекой без регистрации; права на текст отдельно не проверялись. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+          "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+          "locator": "Раздел «Транспорт и связь»"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "ru-tomsk-oblast-ctx-telephones-1944",
+      "country_code": "RU",
+      "location_id": "ru-tomsk-oblast",
+      "period_start": 1944,
+      "period_end": 1950,
+      "context_type": "communication",
+      "attribute": "telephone_access",
+      "title": "Позвонить в Томск можно было не из каждого района",
+      "title_en": "Not every district could telephone Tomsk",
+      "description": "В 1944 году телефонная связь с Томском была только у семи районов области из двадцати одного. Телефон стоял примерно в каждом третьем сельсовете, а из тысячи с лишним колхозов всего в трёх. Остальным оставались почта и дорога.",
+      "description_en": "In 1944 only seven of the oblast's twenty-one districts had a telephone line to Tomsk. About one village council in three had a telephone, and of more than a thousand collective farms only three did. The rest had the post and the road.",
+      "statistics": [
+        {
+          "indicator": "village_councils_with_telephone",
+          "value": 30.7,
+          "unit": "%",
+          "year": 1944,
+          "area_id": "ru-tomsk-oblast",
+          "population": "сельские советы области",
+          "method_note": "Доля телефонизированных сельсоветов по справочнику 1944 года",
+          "source_id": "ru_cdnito"
+        }
+      ],
+      "source_ids": [
+        "ru_cdnito"
+      ],
+      "evidence": [
+        {
+          "source_id": "ru_cdnito",
+          "repository": "Центр документации новейшей истории Томской области",
+          "url": "https://cdnito.tomsk.ru/2015/12/12/%d0%b1%d1%8b%d1%82-%d0%b8-%d0%ba%d1%83%d0%bb%d1%8c%d1%82%d1%83%d1%80%d0%b0-%d1%82%d0%be%d0%bc%d1%81%d0%ba%d0%be%d0%b9-%d0%be%d0%b1%d0%bb%d0%b0%d1%81%d1%82%d0%b8-%d0%b2-1944-%d0%b3%d0%be%d0%b4%d1%83/",
+          "title": "Томская область в 1944 году: быт и культура, глава служебного справочника",
+          "record_identifier": "Томская область. Материалы по природным ресурсам и экономике. Томск, 1944; издание 2014 года, ЦДНИ ТО",
+          "document_date": "1944",
+          "language": "ru",
+          "evidence_type": "administrative_report",
+          "supports": "Телефонную связь с Томском имеют 7 районов из 21, телефонизировано 30,7 % сельсоветов и 3 колхоза из 1163",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-27",
+          "rights": "Скан и распознанный текст открыты библиотекой без регистрации; права на текст отдельно не проверялись. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+          "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+          "locator": "Раздел «Транспорт и связь»"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "ru-tomsk-ctx-repair",
+      "title": "Куда отдать пальто",
+      "title_en": "Where to take a coat",
+      "country_code": "RU",
+      "location_id": "ru-tomsk",
+      "period_start": 1957,
+      "period_end": 1957,
+      "context_type": "consumer_goods",
+      "attribute": "repair",
+      "description": "В 1957 году в Томске одежду чинили и чистили в мастерской артели «Рекорд» на улице Обруб. Местная газета писала, что мастерская с заказами горожан не справлялась.",
+      "description_en": "In 1957 the Rekord cooperative on Obrub Street in Tomsk repaired and cleaned clothing. The local paper reported that the workshop could not keep up with demand.",
+      "statistics": [],
+      "source_ids": [
+        "ru_tsu_krasnoe_znamya_tomsk"
+      ],
+      "evidence": [
+        {
+          "source_id": "ru_tsu_krasnoe_znamya_tomsk",
+          "repository": "Научная библиотека ТГУ",
+          "url": "https://www.lib.tsu.ru/mminfo/2012/000024359/1957/1957_145.pdf#page=2",
+          "title": "Красное знамя, № 145",
+          "record_identifier": "www.lib.tsu.ru/mminfo/2012/000024359/1957/1957_145.pdf#page=2",
+          "document_date": "1957-07-24",
+          "language": "ru",
+          "evidence_type": "contemporary_newspaper",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-27",
+          "rights": "Права издателя. Только пересказ фактов.",
+          "access_conditions": "Открытый доступ, текст прочитан.",
+          "supports": "В 1957 году в Томске одежду чинили и чистили в мастерской артели «Рекорд» на улице Обруб. Местная газета писала, что мастерская с заказами горожан не справлялась.",
+          "locator": "Страница 2, критика работы артели «Рекорд»"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "ru-tomsk-ctx-utility-bills",
+      "title": "Счёт за новую квартиру",
+      "title_en": "The first utility bill",
+      "country_code": "RU",
+      "location_id": "ru-tomsk",
+      "period_start": 1963,
+      "period_end": 1963,
+      "context_type": "housing",
+      "attribute": "utility_bills",
+      "description": "Жильцы нового дома на Короленко жаловались в газету, что за все коммунальные услуги платят полностью, хотя батареи едва греют и часть выключателей не работает. Это письмо из одного дома.",
+      "description_en": "Residents of a new block on Korolenko Street wrote to the paper that they paid full utility bills despite poor heating and faulty switches. The letter describes just one building.",
+      "statistics": [],
+      "source_ids": [
+        "ru_tsu_krasnoe_znamya_tomsk"
+      ],
+      "evidence": [
+        {
+          "source_id": "ru_tsu_krasnoe_znamya_tomsk",
+          "repository": "Научная библиотека Томского государственного университета",
+          "url": "https://www.lib.tsu.ru/mminfo/2012/000024359/1963/1963_090.pdf#page=3",
+          "title": "Красное знамя (Томск), № 90, 16 апреля 1963 года",
+          "record_identifier": "Красное знамя (Томск), 1963, № 90, с. 3 файла",
+          "document_date": "1963-04-16",
+          "language": "ru",
+          "evidence_type": "contemporary_newspaper",
+          "supports": "Жильцы нового дома на Короленко жаловались в газету, что за все коммунальные услуги платят полностью, хотя батареи едва греют и часть выключателей не работает. Это письмо из одного дома.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-27",
+          "rights": "Скан и распознанный текст открыты библиотекой без регистрации; права на текст отдельно не проверялись. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+          "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+          "locator": "Страница 3, письмо Л. Брюханова и И. Подобреева"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "ru-tomsk-ctx-hostel-news",
+      "title": "Новости на листе ватмана",
+      "title_en": "News on a sheet of drawing paper",
+      "country_code": "RU",
+      "location_id": "ru-tomsk",
+      "period_start": 1992,
+      "period_end": 1992,
+      "context_type": "communication",
+      "attribute": "hostel_news",
+      "description": "В июне 1992 года у входа в общежитие ТГУ на улице Фёдора Лыткина вывешивали на ватмане свежие сообщения для студентов. Газета описала такой лист в доме номер 16.",
+      "description_en": "In June 1992 news for students was posted on a sheet of drawing paper at the entrance to a Tomsk State University dormitory. The reporter described the notice at 16 Fyodora Lytkina Street.",
+      "statistics": [],
+      "source_ids": [
+        "ru_tsu_krasnoe_znamya_tomsk"
+      ],
+      "evidence": [
+        {
+          "source_id": "ru_tsu_krasnoe_znamya_tomsk",
+          "repository": "Научная библиотека Томского государственного университета",
+          "url": "https://www.lib.tsu.ru/mminfo/2012/000024359/1992/1992_100.pdf#page=1",
+          "title": "Красное знамя (Томск), № 100, 10 июня 1992 года",
+          "record_identifier": "Красное знамя (Томск), 1992, № 100, с. 1 файла",
+          "document_date": "1992-06-10",
+          "language": "ru",
+          "evidence_type": "contemporary_newspaper",
+          "supports": "В июне 1992 года у входа в общежитие ТГУ на улице Фёдора Лыткина вывешивали на ватмане свежие сообщения для студентов. Газета описала такой лист в доме номер 16.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-27",
+          "rights": "Скан и распознанный текст открыты библиотекой без регистрации; права на текст отдельно не проверялись. В игре только собственный пересказ фактов, без копирования текста и изображений.",
+          "access_conditions": "Документ открыт и прочитан без регистрации и без обхода ограничений.",
+          "locator": "Страница 1, начало репортажа из общежития"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "ru-tomsk-ctx-shared-flats",
+      "title": "Студенческие квартиры",
+      "title_en": "Student flats",
+      "country_code": "RU",
+      "location_id": "ru-tomsk",
+      "period_start": 2017,
+      "period_end": 2017,
+      "context_type": "housing",
+      "attribute": "shared_flats",
+      "description": "В новом общежитии ТУСУРа на улице 19-й Гвардейской Дивизии в Томске были квартиры на двоих, троих или четверых. Устройство одного нового дома нельзя переносить на все общежития города.",
+      "description_en": "The new TUSUR dormitory on 19th Guards Division Street in Tomsk had flats for two to four students. This was the layout of one new building.",
+      "statistics": [],
+      "source_ids": [
+        "ru_ria_tomsk"
+      ],
+      "evidence": [
+        {
+          "source_id": "ru_ria_tomsk",
+          "repository": "РИА Томск",
+          "url": "https://www.riatomsk.ru/article/20171231/tomsk-2017-v-cifrah",
+          "title": "Интересные факты о Томске-2017: кратко и в цифрах",
+          "record_identifier": "www.riatomsk.ru/article/20171231/tomsk-2017-v-cifrah",
+          "document_date": "2017-12-31",
+          "language": "ru",
+          "evidence_type": "contemporary_newspaper",
+          "supports": "В новом общежитии ТУСУРа на улице 19-й Гвардейской Дивизии в Томске были квартиры на двоих, троих или четверых. Устройство одного нового дома нельзя переносить на все общежития города.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-27",
+          "rights": "Права издателя. Использован только самостоятельный пересказ сведений.",
+          "access_conditions": "Страница прочитана в открытом доступе.",
+          "locator": "Заметка о новом общежитии, сразу после сообщения о лицее"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    }
+  ]
+}
