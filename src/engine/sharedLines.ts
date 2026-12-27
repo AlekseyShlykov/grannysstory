@@ -1,4 +1,4 @@
-import { mildClimateLines, mildWinterCountries, seaPassageCountries, seaPassageLines, tropicalCountries, tropicalLines } from "../../content/scenes/mildClimate";
+import { mildClimateLines, mildWinterCountries, riceTableCountries, riceTableLines, seaPassageCountries, seaPassageLines, tropicalCountries, tropicalLines } from "../../content/scenes/mildClimate";
 import { worldData } from "../data/worldStore";
 import type { GameSessionState } from "../data/types";
 import { originOf } from "./origin";
@@ -18,9 +18,11 @@ export function sharedLine(state: GameSessionState, line: string): string {
   const mild = mildClimateLines[line];
   const tropical = tropicalLines[line];
   const bySea = seaPassageLines[line];
-  if (!mild && !tropical && !bySea) return line;
+  const withRice = riceTableLines[line];
+  if (!mild && !tropical && !bySea && !withRice) return line;
   const country = getLocation(worldData(), state.biography.residenceHistory[0]?.placeId ?? "")?.country;
   if (bySea && country && seaPassageCountries.has(country)) return bySea;
+  if (withRice && country && riceTableCountries.has(country)) return withRice;
   if (tropical && country && tropicalCountries.has(country)) return tropical;
   return mild && hasMildWinters(country) ? mild : line;
 }

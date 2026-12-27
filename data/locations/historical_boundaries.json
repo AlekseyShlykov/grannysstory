@@ -6020,6 +6020,146 @@
       "valid_from": null,
       "valid_to": null
     },
+    "th": {
+      "parents": [
+        {
+          "id": "world",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "th-monthon-krungthep": {
+      "parents": [
+        {
+          "id": "th",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": "1934-03-31"
+    },
+    "th-prov-phra-nakhon": {
+      "parents": [
+        {
+          "id": "th",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1934-04-01",
+      "valid_to": "1971-12-21"
+    },
+    "th-monthon-phayap": {
+      "parents": [
+        {
+          "id": "th",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": "1934-03-31"
+    },
+    "th-prov-chiang-mai": {
+      "parents": [
+        {
+          "id": "th",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1934-04-01",
+      "valid_to": null
+    },
+    "th-monthon-phuket": {
+      "parents": [
+        {
+          "id": "th",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": "1934-03-31"
+    },
+    "th-prov-phuket": {
+      "parents": [
+        {
+          "id": "th",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1934-04-01",
+      "valid_to": null
+    },
+    "th-bangkok": {
+      "parents": [
+        {
+          "id": "th-monthon-krungthep",
+          "from": null,
+          "to": "1934-03-31"
+        },
+        {
+          "id": "th-prov-phra-nakhon",
+          "from": "1934-04-01",
+          "to": "1971-12-21"
+        },
+        {
+          "id": "th",
+          "from": "1971-12-22",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "th-chiang-mai": {
+      "parents": [
+        {
+          "id": "th-monthon-phayap",
+          "from": null,
+          "to": "1934-03-31"
+        },
+        {
+          "id": "th-prov-chiang-mai",
+          "from": "1934-04-01",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "th-phuket": {
+      "parents": [
+        {
+          "id": "th-monthon-phuket",
+          "from": null,
+          "to": "1934-03-31"
+        },
+        {
+          "id": "th-prov-phuket",
+          "from": "1934-04-01",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
     "tr": {
       "parents": [
         {

@@ -11,14 +11,14 @@ import { LOCAL_SHARE, timelineBackgrounds } from "../src/engine/lifeTimeline";
 import { currentOccupation } from "../src/engine/work";
 import { parseSave, serializeSave } from "../src/engine/persistence";
 import { menuRegions, validateSelection, worldRegionOptions } from "../src/engine/setup";
-import { getLocation, historyChainAt, sovereignAt } from "../src/engine/world/geography";
+import { getLocation, historyChainAt, sovereignAt, worldNameAt } from "../src/engine/world/geography";
 import { relevantEvents } from "../src/engine/world/events";
 import { checkMove, plausibleDestinations } from "../src/engine/world/migration";
 import { branchCatalog } from "../content/scenes/branchCatalog";
 import { occupations } from "../content/scenes/occupations";
 import { countryContent } from "../content/scenes/countries";
 import { originById } from "../content/scenes/origins";
-import { mildClimateLines, mildWinterCountries, seaPassageLines, tropicalCountries, tropicalLines } from "../content/scenes/mildClimate";
+import { mildClimateLines, mildWinterCountries, riceTableLines, seaPassageLines, tropicalCountries, tropicalLines } from "../content/scenes/mildClimate";
 import { translateText } from "../src/i18n";
 import { atlasPatterns } from "../content/memory/atlasPatterns";
 import { earlyLifeThreads } from "../content/scenes/earlyLifeThreads";
@@ -86,6 +86,14 @@ const RELEASED: { code: string; cities: string[]; sovereigns: [day: string, city
     sovereigns: [["1905-01-01", "ng-lagos", "gb"], ["1913-12-31", "ng-suleja", "gb"], ["1960-09-30", "ng-ibadan", "gb"], ["1960-10-01", "ng-lagos", "ng"], ["1968-06-01", "ng-ibadan", "ng"], ["1995-01-01", "ng-suleja", "ng"]],
     // No side in the war of 1967-1970, no victim or soldier of her own family, no people described as "like that".
     neverHeard: /я голосовала за|мой (муж|сын|брат|отец) (погиб|воевал)|сами виноваты|значит, было за что|(игбо|хауса|йоруба|фулани) (все|всегда|они)|при военных был порядок|языческ|туземн/i
+  },
+  {
+    code: "TH",
+    cities: ["th-bangkok", "th-chiang-mai", "th-phuket"],
+    // Never a colony: the same state under two names (Siam, Thailand), also in 1941-1945.
+    sovereigns: [["1905-01-01", "th-bangkok", "th"], ["1930-06-01", "th-chiang-mai", "th"], ["1942-06-01", "th-phuket", "th"], ["1946-06-01", "th-bangkok", "th"], ["2010-01-01", "th-chiang-mai", "th"]],
+    // Kings by date and fact only; no side in 1973, 1976, 1992 and 2010; no number of the dead; the word "occupied" is not hers.
+    neverHeard: /я голосовала за|мой (муж|сын|брат|отец) (погиб|воевал)|оккупац|оккупирова|сами виноваты|значит, было за что|все (китайцы|малайцы)|горные (люди|народы) (все|всегда|они)|колони/i
   }
 ];
 const YEARS = [1900, 1908, 1920, 1931, 1940];
@@ -349,6 +357,11 @@ describe("shared lines where winters have no snow", () => {
       expect(translateText(tropical, "en"), tropical).not.toMatch(/[А-Яа-яЁё]/);
       expect(tropical).not.toMatch(/осен|весн|зим|пальто|лето|шерст|яблок/i);
     }
+    for (const [shared, rice] of Object.entries(riceTableLines)) {
+      expect(translateText(shared, "en"), shared).not.toMatch(/[А-Яа-яЁё]/);
+      expect(translateText(rice, "en"), rice).not.toMatch(/[А-Яа-яЁё]/);
+      expect(rice).not.toMatch(/хлеб/i);
+    }
     expect([...tropicalCountries].every((country) => mildWinterCountries.has(country))).toBe(true);
     expect(mildWinterCountries.has("RU")).toBe(false);
   });
@@ -517,5 +530,32 @@ describe("what is told about Nigeria", () => {
   it("tells of the plague and of Ikeja only to those who lived in Lagos", () => {
     expect(told("ng-lagos", 1908)).toMatch(/началась чума/);
     for (const city of ["ng-ibadan", "ng-suleja"]) expect(told(city, 1908)).not.toMatch(/началась чума/);
+  });
+});
+
+describe("what is told about Thailand", () => {
+  const told = (city: string, year: number, seed = "th-life") => play(generateSession(selection(city, year, seed), packFor(city)), "pathA").dialogue.transcript.map((row) => row.text).join("\n");
+  const voice = (id: string) => countryContent.find((entry) => entry.country === "TH")!.milestones.find((row) => row.id === id)!.voice;
+  it("calls the country Siam until June 1939 and again after the war, and Thailand otherwise", () => {
+    const world = loadWholeWorld();
+    const name = (day: string) => worldNameAt(world, "th", day);
+    expect([name("1939-06-23"), name("1939-06-24"), name("1945-09-07"), name("1949-05-11"), name("2020-12-31")]).toEqual(["Сиам", "Таиланд", "Сиам", "Таиланд", "Таиланд"]);
+  });
+  it("tells the sea of December 2004 once, by the place she lived in", () => {
+    for (const year of [1910, 1920, 1930, 1939]) {
+      const phuket = told("th-phuket", year);
+      expect(phuket.includes(voice("th-2004-phuket").lived) && phuket.includes(voice("th-2004-south").lived), String(year)).toBe(false);
+      for (const city of ["th-bangkok", "th-chiang-mai"]) expect(told(city, year)).not.toContain(voice("th-2004-phuket").lived);
+    }
+  });
+  it("keeps the flood of 2011 and the spring of 2010 in Bangkok, and tells of October 1973 or 1976 everywhere", () => {
+    for (const city of ["th-chiang-mai", "th-phuket"]) {
+      expect(told(city, 1925)).not.toContain(voice("th-2011-flood").lived);
+      expect(told(city, 1925)).not.toContain(voice("th-2010-bangkok").lived);
+    }
+    for (const city of ["th-bangkok", "th-chiang-mai", "th-phuket"]) {
+      const text = told(city, 1925);
+      expect(text.includes(voice("th-1973-october").lived) || text.includes(voice("th-1976-october").lived), city).toBe(true);
+    }
   });
 });

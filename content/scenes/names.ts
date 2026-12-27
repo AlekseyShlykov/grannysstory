@@ -71,6 +71,11 @@ export const namePalettes: Record<string, NamePalette> = {
       "ng-suleja": { firstNames: ["Лади", "Лараба", "Амина", "Зайнабу", "Рамату", "Фацума", "Айшату"], surnames: ["Гарба", "Муса", "Ибрахим", "Шеху", "Бала", "Сани"] }
     }
   },
+  // Fictional Thai palette: girls' names from pupils' lists of 1925-1930 (research notes); the surnames are ordinary words, no real family is meant, and a name says nothing of origin.
+  TH: {
+    firstNames: ["Сомбун", "Сомран", "Бунчу", "Прани", "Пратхин", "Сангуан", "Тхонгсук", "Буалай", "Нила", "Тхонгмуан"],
+    surnames: ["Тхонгди", "Бунми", "Сисук", "Кэосай", "Интха", "Чайвонг", "Сукчай", "Пхромма"]
+  },
   // Fictional Japanese palette for the supported cohorts, not measured regional name frequencies.
   JP: {
     firstNames: ["Хару", "Фуми", "Ёси", "Сидзу", "Умэ", "Кику", "Сатико", "Тосико"],

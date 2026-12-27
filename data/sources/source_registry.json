@@ -40654,6 +40654,2119 @@
       }
     },
     {
+      "source_id": "th_geonames",
+      "name": "GeoNames: Bangkok, Chiang Mai, Phuket",
+      "publisher": "GeoNames",
+      "country": "TH",
+      "url": "https://www.geonames.org/1609350",
+      "historical_coverage": {
+        "from": null,
+        "to": null
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "geography"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "GeoNames CC BY 4.0. Только координаты и современные названия.",
+      "attribution_required": true,
+      "access_restrictions": [
+        "Исторические границы не подтверждает."
+      ],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "gazetteer",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-bangkok",
+        "th-chiang-mai",
+        "th-phuket"
+      ],
+      "notes": "",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "GeoNames"
+    },
+    {
+      "source_id": "th_wikisource_law",
+      "name": "Законы и распоряжения Сиама и Таиланда: тексты «Королевской газеты» и «Собрания законов по годам» (ประชุมกฎหมายประจำศก)",
+      "publisher": "Thai Wikisource",
+      "country": "TH",
+      "url": "https://th.wikisource.org/wiki/ประชุมกฎหมายประจำศก",
+      "historical_coverage": {
+        "from": 1900,
+        "to": 2020
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "legislation",
+        "administration"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Законы и распоряжения по статье 7 закона об авторском праве 1994 года не охраняются.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "government",
+      "languages": [
+        "th"
+      ],
+      "location_ids": [
+        "th-bangkok",
+        "th-chiang-mai",
+        "th-phuket"
+      ],
+      "notes": "Расшифровки со сканами страниц печатного издания. Сам сайт «Королевской газеты» (ratchakitcha.soc.go.th) закрыт проверкой посетителя.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Thai Wikisource"
+    },
+    {
+      "source_id": "th_ia_china_mail",
+      "name": "China Mail (Hong Kong), 1900–1960",
+      "publisher": "Internet Archive",
+      "country": "TH",
+      "url": "https://archive.org/details/china-mail",
+      "historical_coverage": {
+        "from": 1900,
+        "to": 1961
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "news"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на оцифрованные издания отдельно не проверялись; используются только факты в собственном пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-bangkok",
+        "th-chiang-mai",
+        "th-phuket"
+      ],
+      "notes": "Ежедневная газета, номера по дням, скан и распознанный текст. Новости из Бангкока шли телеграфом и перепечатками из Bangkok Times и Siam Observer.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Internet Archive"
+    },
+    {
+      "source_id": "th_ia_hk_daily_press",
+      "name": "Hong Kong Daily Press, 1900–1941",
+      "publisher": "Internet Archive",
+      "country": "TH",
+      "url": "https://archive.org/details/NPDP19320625",
+      "historical_coverage": {
+        "from": 1900,
+        "to": 1941
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "news"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на оцифрованные издания отдельно не проверялись; используются только факты в собственном пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-bangkok",
+        "th-chiang-mai",
+        "th-phuket"
+      ],
+      "notes": "Номера по дням.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Internet Archive"
+    },
+    {
+      "source_id": "th_ia_hk_telegraph",
+      "name": "Hong Kong Telegraph, 1900–1951",
+      "publisher": "Internet Archive",
+      "country": "TH",
+      "url": "https://archive.org/details/NPTG19320625",
+      "historical_coverage": {
+        "from": 1900,
+        "to": 1951
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "news"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на оцифрованные издания отдельно не проверялись; используются только факты в собственном пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-bangkok",
+        "th-chiang-mai",
+        "th-phuket"
+      ],
+      "notes": "Номера по дням.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Internet Archive"
+    },
+    {
+      "source_id": "th_ia_hk_sunday_herald",
+      "name": "Hong Kong Sunday Herald, 1924–1950",
+      "publisher": "Internet Archive",
+      "country": "TH",
+      "url": "https://archive.org/details/NPSH19320626",
+      "historical_coverage": {
+        "from": 1924,
+        "to": 1950
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "news"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на оцифрованные издания отдельно не проверялись; используются только факты в собственном пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-bangkok",
+        "th-chiang-mai",
+        "th-phuket"
+      ],
+      "notes": "Воскресные номера.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Internet Archive"
+    },
+    {
+      "source_id": "th_ia_hk_weekly_press",
+      "name": "Hong Kong Weekly Press, 1900–1909",
+      "publisher": "Internet Archive",
+      "country": "TH",
+      "url": "https://archive.org/details/NPWP19050403",
+      "historical_coverage": {
+        "from": 1900,
+        "to": 1909
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "news"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на оцифрованные издания отдельно не проверялись; используются только факты в собственном пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-bangkok",
+        "th-chiang-mai",
+        "th-phuket"
+      ],
+      "notes": "Недельные выпуски.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Internet Archive"
+    },
+    {
+      "source_id": "th_ratchakitcha",
+      "name": "Королевская газета Таиланда (ราชกิจจานุเบกษา)",
+      "publisher": "Secretariat of the Cabinet",
+      "country": "TH",
+      "url": "https://ratchakitcha.soc.go.th/",
+      "historical_coverage": {
+        "from": 1858,
+        "to": 2020
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "legislation"
+      ],
+      "access_method": "not_accessible",
+      "bulk_download": false,
+      "license": "—",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "inaccessible",
+      "accessed": "2026-12-27",
+      "source_type": "government",
+      "languages": [
+        "th"
+      ],
+      "location_ids": [
+        "th-bangkok",
+        "th-chiang-mai",
+        "th-phuket"
+      ],
+      "notes": "403, проверка посетителя. Не обходили; тексты законов взяты из Thai Wikisource.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Secretariat of the Cabinet"
+    },
+    {
+      "source_id": "th_newspapersg",
+      "name": "NewspaperSG",
+      "publisher": "National Library Board, Singapore",
+      "country": "TH",
+      "url": "https://eresources.nlb.gov.sg/newspapers/",
+      "historical_coverage": {
+        "from": 1827,
+        "to": 2020
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "news"
+      ],
+      "access_method": "not_accessible",
+      "bulk_download": false,
+      "license": "—",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "inaccessible",
+      "accessed": "2026-12-27",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-bangkok",
+        "th-chiang-mai",
+        "th-phuket"
+      ],
+      "notes": "robots.txt закрывает раздел /newspapers/digitised для всех программ.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "National Library Board, Singapore"
+    },
+    {
+      "source_id": "th_trove",
+      "name": "Trove",
+      "publisher": "National Library of Australia",
+      "country": "TH",
+      "url": "https://trove.nla.gov.au/",
+      "historical_coverage": {
+        "from": 1803,
+        "to": 1954
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "news"
+      ],
+      "access_method": "not_accessible",
+      "bulk_download": false,
+      "license": "—",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "inaccessible",
+      "accessed": "2026-12-27",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-bangkok",
+        "th-chiang-mai",
+        "th-phuket"
+      ],
+      "notes": "robots.txt запрещает сайт для агентов этого семейства, раньше встречалась проверка посетителя.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "National Library of Australia"
+    },
+    {
+      "source_id": "th_paperspast",
+      "name": "Papers Past",
+      "publisher": "National Library of New Zealand",
+      "country": "TH",
+      "url": "https://paperspast.natlib.govt.nz/",
+      "historical_coverage": {
+        "from": 1839,
+        "to": 1989
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "news"
+      ],
+      "access_method": "not_accessible",
+      "bulk_download": false,
+      "license": "—",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "inaccessible",
+      "accessed": "2026-12-27",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-bangkok",
+        "th-chiang-mai",
+        "th-phuket"
+      ],
+      "notes": "Проверка посетителя (Incapsula).",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "National Library of New Zealand"
+    },
+    {
+      "source_id": "th_hathitrust",
+      "name": "HathiTrust",
+      "publisher": "HathiTrust",
+      "country": "TH",
+      "url": "https://babel.hathitrust.org/",
+      "historical_coverage": {
+        "from": null,
+        "to": null
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "library"
+      ],
+      "access_method": "not_accessible",
+      "bulk_download": false,
+      "license": "—",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "inaccessible",
+      "accessed": "2026-12-27",
+      "source_type": "library",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-bangkok",
+        "th-chiang-mai",
+        "th-phuket"
+      ],
+      "notes": "403, проверка посетителя.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "HathiTrust"
+    },
+    {
+      "source_id": "th_loc",
+      "name": "Library of Congress, Chronicling America",
+      "publisher": "Library of Congress",
+      "country": "TH",
+      "url": "https://www.loc.gov/collections/chronicling-america/",
+      "historical_coverage": {
+        "from": null,
+        "to": null
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "library"
+      ],
+      "access_method": "not_accessible",
+      "bulk_download": false,
+      "license": "—",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "inaccessible",
+      "accessed": "2026-12-27",
+      "source_type": "library",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-bangkok",
+        "th-chiang-mai",
+        "th-phuket"
+      ],
+      "notes": "403, проверка посетителя.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Library of Congress"
+    },
+    {
+      "source_id": "th_nso",
+      "name": "National Statistical Office of Thailand",
+      "publisher": "National Statistical Office",
+      "country": "TH",
+      "url": "https://www.nso.go.th/",
+      "historical_coverage": {
+        "from": null,
+        "to": null
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "demography"
+      ],
+      "access_method": "not_accessible",
+      "bulk_download": false,
+      "license": "—",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "inaccessible",
+      "accessed": "2026-12-27",
+      "source_type": "statistics",
+      "languages": [
+        "th"
+      ],
+      "location_ids": [
+        "th-bangkok",
+        "th-chiang-mai",
+        "th-phuket"
+      ],
+      "notes": "Сервер отвечает кодом 418.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "National Statistical Office"
+    },
+    {
+      "source_id": "th_seasian_newspapers",
+      "name": "Southeast Asian Newspapers (CRL / East View)",
+      "publisher": "East View Global Press Archive",
+      "country": "TH",
+      "url": "https://gpa.eastview.com/crl/sean/",
+      "historical_coverage": {
+        "from": null,
+        "to": null
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "news"
+      ],
+      "access_method": "not_accessible",
+      "bulk_download": false,
+      "license": "—",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "inaccessible",
+      "accessed": "2026-12-27",
+      "source_type": "newspaper",
+      "languages": [
+        "en",
+        "th"
+      ],
+      "location_ids": [
+        "th-bangkok",
+        "th-chiang-mai",
+        "th-phuket"
+      ],
+      "notes": "403, проверка посетителя.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "East View Global Press Archive"
+    },
+    {
+      "source_id": "th_ia_mccormick",
+      "name": "Отчёты больницы Маккормик в Чиангмае, 1926–1930",
+      "publisher": "Internet Archive / Wellcome Collection",
+      "country": "TH",
+      "url": "https://archive.org/details/b31733232",
+      "historical_coverage": {
+        "from": 1919,
+        "to": 1930
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "healthcare",
+        "education",
+        "women_employment"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на оцифрованные издания отдельно не проверялись; используются только факты в собственном пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-chiang-mai"
+      ],
+      "notes": "Печатные годовые отчёты больницы пресвитерианской миссии: персонал, постройки, школа сестёр, число больных. Взгляд врачей миссии, не городской статистики.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Internet Archive / Wellcome Collection"
+    },
+    {
+      "source_id": "th_ia_mcgilvary",
+      "name": "D. McGilvary, A Half Century among the Siamese and the Lao (1912)",
+      "publisher": "Internet Archive / Cornell University Library",
+      "country": "TH",
+      "url": "https://archive.org/details/cu31924023048907",
+      "historical_coverage": {
+        "from": 1858,
+        "to": 1911
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "education",
+        "religion"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Издание 1912 года, общественное достояние.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-chiang-mai"
+      ],
+      "notes": "Воспоминания американского миссионера, жившего в Чиангмае с 1867 по 1911 год. Берём только виденное им самим; оценки местных верований и обычаев не используем.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Internet Archive / Cornell University Library"
+    },
+    {
+      "source_id": "th_ia_lemay",
+      "name": "R. Le May, An Asian Arcady: The Land and Peoples of Northern Siam (1926)",
+      "publisher": "Internet Archive",
+      "country": "TH",
+      "url": "https://archive.org/details/asianarcadylandp00lema",
+      "historical_coverage": {
+        "from": 1913,
+        "to": 1926
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "economy",
+        "transport",
+        "crafts"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на оцифрованные издания отдельно не проверялись; используются только факты в собственном пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-chiang-mai"
+      ],
+      "notes": "Книга британского служащего, жившего в Чиангмае с 1913 года и позже ездившего по северу. Первичный источник для виденного автором.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Internet Archive"
+    },
+    {
+      "source_id": "th_ia_mcfarland",
+      "name": "Historical Sketch of Protestant Missions in Siam, 1828–1928 (Bangkok Times Press, 1928)",
+      "publisher": "Internet Archive",
+      "country": "TH",
+      "url": "https://archive.org/details/historicalsketch0000mcfa",
+      "historical_coverage": {
+        "from": 1828,
+        "to": 1928
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "education",
+        "healthcare",
+        "religion"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на оцифрованные издания отдельно не проверялись; используются только факты в собственном пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "institutional_history",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-chiang-mai",
+        "th-bangkok"
+      ],
+      "notes": "Юбилейная история миссий, написанная участниками. Для событий до 1928 года вторичный источник.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Internet Archive"
+    },
+    {
+      "source_id": "th_wikisource_payap1930",
+      "name": "Отчёт об инспекции провинций Чиангмай и Мэхонгсон, февраль и март 2472 года (1930)",
+      "publisher": "Thai Wikisource",
+      "country": "TH",
+      "url": "https://th.wikisource.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%95%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%81%E0%B8%B2%E0%B8%A3_%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88_%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B8%AE%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%AA%E0%B8%AD%E0%B8%99_%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B9%80%E0%B8%94%E0%B8%B7%E0%B8%AD%E0%B8%99%E0%B8%81%E0%B8%B8%E0%B8%A1%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B9%8C_%E0%B8%A1%E0%B8%B5%E0%B8%99%E0%B8%B2%E0%B8%84%E0%B8%A1_%E0%B8%9E.%E0%B8%A8._2472",
+      "historical_coverage": {
+        "from": 1930,
+        "to": 1930
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "administration",
+        "education",
+        "transport"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Официальный отчёт министра внутренних дел; по статье 7 закона об авторском праве 1994 года не охраняется.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "government",
+      "languages": [
+        "th"
+      ],
+      "location_ids": [
+        "th-chiang-mai"
+      ],
+      "notes": "2472 год буддийской эры шёл с апреля 1929 по март 1930 года, поэтому февраль и март 2472 года это 1930 год. Часть страниц расшифровки ещё не вычитана добровольцами.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Thai Wikisource"
+    },
+    {
+      "source_id": "th_ia_far_eastern_review",
+      "name": "Far Eastern Review (Manila, Shanghai), 1904–1941",
+      "publisher": "Internet Archive",
+      "country": "TH",
+      "url": "https://archive.org/details/far-eastern-review-1922.8",
+      "historical_coverage": {
+        "from": 1904,
+        "to": 1941
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "transport",
+        "economy",
+        "infrastructure"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на оцифрованные издания отдельно не проверялись; используются только факты в собственном пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-chiang-mai",
+        "th-bangkok",
+        "th-phuket"
+      ],
+      "notes": "Ежемесячный деловой журнал об инженерных работах, железных дорогах и рудниках Восточной Азии. Точка зрения предпринимателей и инженеров; о рабочих говорит мало и часто свысока.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Internet Archive"
+    },
+    {
+      "source_id": "th_ia_twentieth_century",
+      "name": "Twentieth Century Impressions of Siam (1908)",
+      "publisher": "Internet Archive",
+      "country": "TH",
+      "url": "https://archive.org/details/twentiethcentury00wrigrich",
+      "historical_coverage": {
+        "from": 1900,
+        "to": 1908
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "transport",
+        "economy"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Издание 1908 года, общественное достояние.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "institutional_history",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-bangkok"
+      ],
+      "notes": "Рекламно-справочный том лондонского издательства о стране, её фирмах и городах; сведения о компаниях от самих компаний.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Internet Archive"
+    },
+    {
+      "source_id": "th_ia_trade_journals",
+      "name": "Горные и торговые журналы: Mining Journal, Mining World, International Commerce, Far Eastern Economic Review (1946–1980)",
+      "publisher": "Internet Archive",
+      "country": "TH",
+      "url": "https://archive.org/details/sim_mining-journal_1960-06-17_254_6513",
+      "historical_coverage": {
+        "from": 1946,
+        "to": 1980
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "economy",
+        "transport",
+        "mining"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на оцифрованные издания отдельно не проверялись; используются только факты в собственном пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-chiang-mai",
+        "th-bangkok",
+        "th-phuket"
+      ],
+      "notes": "Отраслевая периодика на английском; подробно пишет о рудниках, портах и компаниях, почти ничего о рабочих и их семьях.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Internet Archive"
+    },
+    {
+      "source_id": "th_ia_japan_times",
+      "name": "The Japan Times (Tokyo), 1925–1943",
+      "publisher": "Internet Archive",
+      "country": "TH",
+      "url": "https://archive.org/details/japan-times-1927-12-16",
+      "historical_coverage": {
+        "from": 1900,
+        "to": 1943
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "daily_life",
+        "politics"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на оцифрованные издания отдельно не проверялись; используются только факты в собственном пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-chiang-mai",
+        "th-bangkok",
+        "th-phuket"
+      ],
+      "notes": "Токийская ежедневная газета; до 1930-х перепечатывала бангкокскую прессу. С 1941 года орган военной пропаганды: из неё берём только даты и факты, без оценок.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Internet Archive"
+    },
+    {
+      "source_id": "th_ia_us_newspapers",
+      "name": "Американские газеты с корреспонденциями из Таиланда, 1930–1986 (Christian Science Monitor, St. Louis Post-Dispatch, Dixon Evening Telegraph и сообщения Associated Press)",
+      "publisher": "Internet Archive",
+      "country": "TH",
+      "url": "https://archive.org/details/per_christian-science-monitor_1930-05-02_22_133",
+      "historical_coverage": {
+        "from": 1930,
+        "to": 1986
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "daily_life",
+        "transport",
+        "tourism"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на оцифрованные издания отдельно не проверялись; используются только факты в собственном пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-chiang-mai",
+        "th-bangkok",
+        "th-phuket"
+      ],
+      "notes": "Письма, путевые очерки и телеграммы агентств. Взгляд приезжих: берём увиденное и названные числа, оценки не используем.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Internet Archive"
+    },
+    {
+      "source_id": "th_ia_geographical_magazine",
+      "name": "The Geographical Magazine (London), November 1952",
+      "publisher": "Internet Archive",
+      "country": "TH",
+      "url": "https://archive.org/details/geographical-magazine_1952-11_25_7",
+      "historical_coverage": {
+        "from": 1952,
+        "to": 1952
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "daily_life",
+        "crafts"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на оцифрованные издания отдельно не проверялись; используются только факты в собственном пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-chiang-mai"
+      ],
+      "notes": "Очерк антрополога Верриера Элвина о Чиангмае по собственной поездке.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Internet Archive"
+    },
+    {
+      "source_id": "th_ia_cia_reading_room",
+      "name": "Рассекреченные отчёты ЦРУ о Таиланде (Freedom of Information Act Reading Room)",
+      "publisher": "Internet Archive / CIA",
+      "country": "TH",
+      "url": "https://archive.org/details/cia-readingroom-document-cia-rdp63-00314r000200260018-5",
+      "historical_coverage": {
+        "from": 1947,
+        "to": 1985
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "economy",
+        "daily_life"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Документы правительства США, общественное достояние.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-chiang-mai",
+        "th-bangkok",
+        "th-phuket"
+      ],
+      "notes": "Служебные отчёты: берём только бытовые наблюдения, числа и даты; оценки и сведения о людях не используем.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Internet Archive / CIA"
+    },
+    {
+      "source_id": "th_ia_state_cables",
+      "name": "Рассекреченные телеграммы Государственного департамента США из Бангкока, Чиангмая и Сонгкхлы, 1973–1979",
+      "publisher": "Internet Archive / U.S. National Archives",
+      "country": "TH",
+      "url": "https://archive.org/details/State-Dept-cable-1974-126628",
+      "historical_coverage": {
+        "from": 1973,
+        "to": 1979
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "economy",
+        "politics",
+        "daily_life"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Документы правительства США, общественное достояние.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-chiang-mai",
+        "th-bangkok",
+        "th-phuket"
+      ],
+      "notes": "Донесения посольства и консульств: берём даты, цены, заработки, ход выборов и собраний; оценки людей и политические суждения не используем.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Internet Archive / U.S. National Archives"
+    },
+    {
+      "source_id": "th_ia_mission_periodicals",
+      "name": "Журналы пресвитерианских и адвентистских миссий с письмами и очерками из Таиланда (Presbyterian Life, Woman’s Work и другие)",
+      "publisher": "Internet Archive",
+      "country": "TH",
+      "url": "https://archive.org/details/sim_presbyterian-life_1961-05-01_14_9",
+      "historical_coverage": {
+        "from": 1900,
+        "to": 1980
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "daily_life",
+        "education",
+        "healthcare"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на оцифрованные издания отдельно не проверялись; используются только факты в собственном пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-chiang-mai",
+        "th-bangkok",
+        "th-phuket"
+      ],
+      "notes": "Рассказы очевидцев, работавших в школах и больницах; оценки местной веры и обычаев не используем.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Internet Archive"
+    },
+    {
+      "source_id": "th_ia_un_periodicals",
+      "name": "Периодика ООН и ВОЗ: United Nations Bulletin, Chronicle of the World Health Organization, 1949–1960",
+      "publisher": "Internet Archive",
+      "country": "TH",
+      "url": "https://archive.org/details/sim_united-nations-bulletin_1951-02-15_10_4",
+      "historical_coverage": {
+        "from": 1949,
+        "to": 1960
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "public_health"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на оцифрованные издания отдельно не проверялись; используются только факты в собственном пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-chiang-mai",
+        "th-bangkok"
+      ],
+      "notes": "Официальные журналы, отчёты о совместных с Таиландом программах.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Internet Archive"
+    },
+    {
+      "source_id": "th_chiangmai_mail",
+      "name": "Chiangmai Mail (Чиангмай), еженедельная газета, 2002–2007",
+      "publisher": "Wayback Machine (Internet Archive)",
+      "country": "TH",
+      "url": "https://web.archive.org/web/20031204052432/http://www.chiangmai-mail.com:80/001/news.shtml",
+      "historical_coverage": {
+        "from": 2002,
+        "to": 2007
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "daily_life",
+        "municipal",
+        "transport"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Архивная копия сайта газеты, открыта без регистрации; права издателя. Только собственный пересказ фактов.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-chiang-mai"
+      ],
+      "notes": "Местный англоязычный еженедельник с местными репортёрами; читатели в основном иностранцы и отельеры, поэтому о бедных кварталах пишет меньше. Сам сайт газеты в 2026 году не отвечал, читались архивные копии.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Wayback Machine (Internet Archive)"
+    },
+    {
+      "source_id": "th_phuket_gazette",
+      "name": "Phuket Gazette (Пхукет), газета и её сайт, 1998–2012",
+      "publisher": "Wayback Machine (Internet Archive)",
+      "country": "TH",
+      "url": "https://web.archive.org/web/20121016114946/http://www.phuketgazette.net/archives/articles/1998/article122.html",
+      "historical_coverage": {
+        "from": 1998,
+        "to": 2012
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "daily_life",
+        "municipal",
+        "tourism"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Архивная копия сайта газеты, открыта без регистрации; права издателя. Только собственный пересказ фактов.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-phuket"
+      ],
+      "notes": "Местная англоязычная газета; много о туризме и ценах на землю, меньше о жизни рыбаков и приезжих рабочих.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Wayback Machine (Internet Archive)"
+    },
+    {
+      "source_id": "th_ia_jprs",
+      "name": "Southeast Asia Report и другие выпуски JPRS: переводы тайской печати, 1979–1990",
+      "publisher": "Internet Archive / U.S. Joint Publications Research Service",
+      "country": "TH",
+      "url": "https://archive.org/details/jprs-report_jprs-sea-86-128",
+      "historical_coverage": {
+        "from": 1979,
+        "to": 1990
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "economy",
+        "labour",
+        "daily_life"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Издание правительства США; права на исходные статьи у тайских газет. Только собственный пересказ фактов.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-chiang-mai",
+        "th-bangkok",
+        "th-phuket"
+      ],
+      "notes": "Полные тексты статей Bangkok Post, The Nation, Matichon и других газет, отобранные американской службой, поэтому политика и армия представлены сильнее быта.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Internet Archive / U.S. Joint Publications Research Service"
+    },
+    {
+      "source_id": "th_citylife",
+      "name": "CityNews / Chiang Mai Citylife (Чиангмай), местное издание, 2013–2020",
+      "publisher": "Chiang Mai Citylife",
+      "country": "TH",
+      "url": "https://www.chiangmaicitylife.com/citynews/local/smart-bus-trial-success-full-operations-commence-april-5th/",
+      "historical_coverage": {
+        "from": 2013,
+        "to": 2020
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "infrastructure_transport",
+        "environment",
+        "culture_leisure",
+        "public_health",
+        "everyday_life"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Сайт издания, открыт без регистрации и без обхода ограничений; права издателя. Только собственный пересказ фактов.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-chiang-mai"
+      ],
+      "notes": "Местное англоязычное издание: заметки о городе в день события; читатели, в основном, приезжие и образованные горожане.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Chiang Mai Citylife"
+    },
+    {
+      "source_id": "th_bangkok_post",
+      "name": "Bangkok Post (Бангкок), ежедневная газета, 1996–2020",
+      "publisher": "Bangkok Post / Wayback Machine (Internet Archive)",
+      "country": "TH",
+      "url": "https://web.archive.org/web/19970605121210/http://www.bangkokpost.net:80/today/0506_news20.html",
+      "historical_coverage": {
+        "from": 1996,
+        "to": 2020
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "economic_crisis",
+        "political_change",
+        "infrastructure_transport",
+        "public_health",
+        "everyday_life"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Сайт газеты и его архивные копии, открыты без регистрации и без обхода ограничений; права издателя. Только собственный пересказ фактов.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-bangkok"
+      ],
+      "notes": "Столичная англоязычная ежедневная газета; сохранились отдельные номера и страницы.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Bangkok Post / Wayback Machine (Internet Archive)"
+    },
+    {
+      "source_id": "th_nation",
+      "name": "The Nation (Бангкок), ежедневная газета, 2002–2020",
+      "publisher": "Nation Group / Wayback Machine (Internet Archive)",
+      "country": "TH",
+      "url": "https://www.nationthailand.com/in-focus/30165990",
+      "historical_coverage": {
+        "from": 2002,
+        "to": 2020
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "economic_crisis",
+        "political_change",
+        "infrastructure_transport",
+        "public_health",
+        "disaster"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Сайт газеты, открыт без регистрации и без обхода ограничений; права издателя. Только собственный пересказ фактов.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-bangkok"
+      ],
+      "notes": "Столичная англоязычная ежедневная газета; у части старых заметок на сайте остался только заголовок, такие не использованы.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Nation Group / Wayback Machine (Internet Archive)"
+    },
+    {
+      "source_id": "th_ia_siam1930",
+      "name": "Официальные сборники «Siam: General and Medical Features» и «Siam: Nature and Industry», 1930",
+      "publisher": "Internet Archive / правительство Сиама",
+      "country": "TH",
+      "url": "https://archive.org/details/siamgeneralmedic00fare",
+      "historical_coverage": {
+        "from": 1900,
+        "to": 1930
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "public_health",
+        "education",
+        "local_economy",
+        "healthcare"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Скан открыт без регистрации; издание правительства Сиама 1930 года. Только собственный пересказ фактов.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-bangkok",
+        "th-chiang-mai",
+        "th-phuket"
+      ],
+      "notes": "Статистика рождений, смертей, школ и описания больниц, водопровода, ремёсел и рудников, составленные чиновниками; сельские числа рождений и смертей сами авторы считают неполными.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Internet Archive / правительство Сиама"
+    },
+    {
+      "source_id": "th_ia_medical_journals",
+      "name": "Медицинские журналы 1951–1956 годов со статьями о Таиланде",
+      "publisher": "Internet Archive",
+      "country": "TH",
+      "url": "https://archive.org/details/sim_american-journal-of-clinical-nutrition_may-june-1956_4_3",
+      "historical_coverage": {
+        "from": 1951,
+        "to": 1956
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "healthcare",
+        "public_health"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Скан открыт без регистрации; права издателя. Только собственный пересказ фактов.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-bangkok",
+        "th-chiang-mai"
+      ],
+      "notes": "Обследование зубов школьников Бангкока, Чиангмая и Лампанга; очерк о первой женщине-враче.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Internet Archive"
+    },
+    {
+      "source_id": "th_ia_curtis",
+      "name": "Лилиан Кёртис. «Лао Северного Сиама», 1903",
+      "publisher": "Internet Archive",
+      "country": "TH",
+      "url": "https://archive.org/details/laosofnorthsiam00curtrich",
+      "historical_coverage": {
+        "from": 1899,
+        "to": 1903
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "everyday_life"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Общественное достояние; скан открыт без регистрации.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-chiang-mai"
+      ],
+      "notes": "Книга американки, жившей на севере Сиама: еда, одежда, дом, ткачество. Взгляд миссионерки, оценки о людях не используются.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Internet Archive"
+    },
+    {
+      "source_id": "th_ia_guide1927",
+      "name": "Путеводитель по Бангкоку и Сиаму, 1927",
+      "publisher": "Internet Archive",
+      "country": "TH",
+      "url": "https://archive.org/details/guide-bangkok-siam",
+      "historical_coverage": {
+        "from": 1927,
+        "to": 1927
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "consumer_life",
+        "infrastructure_transport"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Скан открыт без регистрации; только собственный пересказ фактов.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-bangkok"
+      ],
+      "notes": "Деньги, меры, почтовые тарифы, поезда, театры. Распознанный текст местами плохой.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Internet Archive"
+    },
+    {
+      "source_id": "th_ia_league1937",
+      "name": "Доклад Сиама Лиге Наций о здоровье в деревне, 1937",
+      "publisher": "Internet Archive / League of Nations Health Organisation",
+      "country": "TH",
+      "url": "https://archive.org/details/b33475441",
+      "historical_coverage": {
+        "from": 1930,
+        "to": 1937
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "public_health",
+        "healthcare",
+        "everyday_life"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Скан из собрания Wellcome Collection открыт без регистрации; только собственный пересказ фактов.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-bangkok",
+        "th-chiang-mai",
+        "th-phuket"
+      ],
+      "notes": "Официальный доклад правительства Сиама для конференции в Бандунге: вода, жильё, еда, повитухи, болезни в сельских районах.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Internet Archive / League of Nations Health Organisation"
+    },
+    {
+      "source_id": "th_ia_graham1912",
+      "name": "У. А. Грэм. «Siam: a handbook», 1912",
+      "publisher": "Internet Archive",
+      "country": "TH",
+      "url": "https://archive.org/details/siamhandbookofpr00grah",
+      "historical_coverage": {
+        "from": 1903,
+        "to": 1912
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "everyday_life",
+        "local_economy"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Общественное достояние; скан открыт без регистрации.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-bangkok",
+        "th-chiang-mai",
+        "th-phuket"
+      ],
+      "notes": "Справочник чиновника, много лет служившего в Сиаме: дом, одежда, еда, хозяйство. Оценки о народах не используются.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Internet Archive"
+    },
+    {
+      "source_id": "th_ia_deputation1915",
+      "name": "Отчёт пресвитерианской делегации о поездке в Сиам, 1915",
+      "publisher": "Internet Archive / Cornell University Library",
+      "country": "TH",
+      "url": "https://archive.org/details/cu31924022919991",
+      "historical_coverage": {
+        "from": 1915,
+        "to": 1915
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "education",
+        "everyday_life"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Общественное достояние; скан открыт без регистрации.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-bangkok",
+        "th-chiang-mai"
+      ],
+      "notes": "Записи о школах, больницах, стоимости жизни в Бангкоке и Чиангмае. Оценки о вере людей не используются.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Internet Archive / Cornell University Library"
+    },
+    {
+      "source_id": "th_ia_siam_directory_1925",
+      "name": "The Siam Directory, 1925",
+      "publisher": "Internet Archive / Koviloor Academy",
+      "country": "TH",
+      "url": "https://archive.org/details/ims-0426-siam-directory-1925",
+      "historical_coverage": {
+        "from": 1921,
+        "to": 1925
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "education",
+        "healthcare"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Скан открыт без регистрации; только собственный пересказ фактов.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-bangkok",
+        "th-chiang-mai",
+        "th-phuket"
+      ],
+      "notes": "Официальный раздел справочника: школы, больницы, чиновники по округам. Распознанный текст местами плохой, цитируемые страницы проверены по изображению.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Internet Archive / Koviloor Academy"
+    },
+    {
+      "source_id": "th_dos_bulletin",
+      "name": "Department of State Bulletin (Вашингтон), 1945",
+      "publisher": "Internet Archive",
+      "country": "TH",
+      "url": "https://archive.org/details/sim_department-of-state-bulletin_1945-08-19_13_321",
+      "historical_coverage": {
+        "from": 1945,
+        "to": 1945
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "politics"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Издание правительства США, общественное достояние.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-bangkok",
+        "th-chiang-mai",
+        "th-phuket"
+      ],
+      "notes": "Официальный бюллетень; в номере 19 августа 1945 года напечатан полный текст заявления регента Таиланда от 16 августа, переданный тайским посланником.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Internet Archive"
+    },
+    {
+      "source_id": "th_frus",
+      "name": "Foreign Relations of the United States: документы о Таиланде",
+      "publisher": "Office of the Historian, U.S. Department of State",
+      "country": "TH",
+      "url": "https://history.state.gov/historicaldocuments/frus1969-76ve12/d375",
+      "historical_coverage": {
+        "from": 1941,
+        "to": 1976
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "politics"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Документы правительства США, общественное достояние.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-bangkok",
+        "th-chiang-mai",
+        "th-phuket"
+      ],
+      "notes": "Рассекреченные записки и телеграммы. Берём даты и названные числа, оценки политики не используем.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Office of the Historian, U.S. Department of State"
+    },
+    {
+      "source_id": "th_imf",
+      "name": "Письмо правительства Таиланда Международному валютному фонду, 14 августа 1997",
+      "publisher": "International Monetary Fund",
+      "country": "TH",
+      "url": "https://www.imf.org/external/np/loi/081497.htm",
+      "historical_coverage": {
+        "from": 1997,
+        "to": 1997
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "economy"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Страница открыта без регистрации; только собственный пересказ фактов.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-bangkok",
+        "th-chiang-mai",
+        "th-phuket"
+      ],
+      "notes": "Письмо министра финансов и главы Банка Таиланда с описанием мер после отпуска бата.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "International Monetary Fund"
+    },
+    {
+      "source_id": "th_ia_broadcast_handbooks",
+      "name": "Справочники и журналы о радио и телевидении, 1955–1957 (World Radio Handbook, Television Digest, RCA Radio Age)",
+      "publisher": "Internet Archive",
+      "country": "TH",
+      "url": "https://archive.org/details/World_Radio_Handbook_WRTH_1957",
+      "historical_coverage": {
+        "from": 1955,
+        "to": 1957
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "media"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Права на оцифрованные издания отдельно не проверялись; используются только факты в собственном пересказе.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-bangkok",
+        "th-chiang-mai",
+        "th-phuket"
+      ],
+      "notes": "Сведения о станциях, часах передач и числе приёмников.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Internet Archive"
+    },
+    {
+      "source_id": "th_ia_fbis",
+      "name": "FBIS Daily Report, East Asia, 1992: переводы и записи тайского радио, телевидения и газет",
+      "publisher": "Internet Archive / U.S. Foreign Broadcast Information Service",
+      "country": "TH",
+      "url": "https://archive.org/details/micro_IA1176901_0672",
+      "historical_coverage": {
+        "from": 1992,
+        "to": 1992
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "politics",
+        "daily_life"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Издание правительства США; права на исходные статьи у тайских изданий. Только собственный пересказ фактов.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "newspaper",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-bangkok",
+        "th-chiang-mai"
+      ],
+      "notes": "Тексты Bangkok Post, The Nation и передач бангкокских телеканалов за дни мая 1992 года.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Internet Archive / U.S. Foreign Broadcast Information Service"
+    },
+    {
+      "source_id": "th_worldbank",
+      "name": "Отчёты Всемирного банка о Таиланде, 1950–2003",
+      "publisher": "World Bank Documents and Reports",
+      "country": "TH",
+      "url": "https://documents.worldbank.org/en/publication/documents-reports/documentlist?cntry=Thailand",
+      "historical_coverage": {
+        "from": 1950,
+        "to": 2003
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "infrastructure",
+        "economy",
+        "housing",
+        "public_health"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Рассекреченные отчёты, открыты без регистрации; права Всемирного банка. Только собственный пересказ фактов.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "archive",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-bangkok",
+        "th-chiang-mai",
+        "th-phuket"
+      ],
+      "notes": "Отчёты миссий о воде, электричестве, жилье, больницах и дорогах Бангкока, Чиангмая и Пхукета. Берём описание увиденного и числа, рекомендации и оценки не используем.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "World Bank Documents and Reports"
+    },
+    {
+      "source_id": "th_ia_exhibition1911",
+      "name": "Отчёт о Второй выставке сельского хозяйства и торговли в Бангкоке, апрель 1911",
+      "publisher": "Internet Archive / Cornell University Library",
+      "country": "TH",
+      "url": "https://archive.org/details/cu31924023601143",
+      "historical_coverage": {
+        "from": 1911,
+        "to": 1911
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "crafts",
+        "agriculture",
+        "education"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Общественное достояние; скан открыт без регистрации.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-bangkok",
+        "th-phuket",
+        "th-chiang-mai"
+      ],
+      "notes": "Официальный отчёт министерства земель и сельского хозяйства: школы, мастера и крестьяне, получившие награды, с именами и местами.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Internet Archive / Cornell University Library"
+    },
+    {
+      "source_id": "th_ia_annual_plan1968",
+      "name": "План национального экономического и социального развития на 1968 год, перевод",
+      "publisher": "Internet Archive / Office of the National Economic Development Board",
+      "country": "TH",
+      "url": "https://archive.org/details/micro_IA40244302_0191",
+      "historical_coverage": {
+        "from": 1966,
+        "to": 1968
+      },
+      "geographic_coverage": [
+        "TH"
+      ],
+      "categories": [
+        "public_health",
+        "education",
+        "infrastructure",
+        "housing"
+      ],
+      "access_method": "website",
+      "bulk_download": false,
+      "license": "Скан открыт без регистрации; только собственный пересказ фактов.",
+      "attribution_required": true,
+      "access_restrictions": [],
+      "status": "accessed",
+      "accessed": "2026-12-27",
+      "source_type": "government",
+      "languages": [
+        "en"
+      ],
+      "location_ids": [
+        "th-bangkok",
+        "th-chiang-mai",
+        "th-phuket"
+      ],
+      "notes": "Годовой план правительства Таиланда от 24 ноября 1967 года: что сделано в 1967 и что назначено на 1968 год по больницам, школам, дорогам, жилью. Распознанный текст местами плохой.",
+      "api": {
+        "available": null,
+        "verified": false,
+        "note": "API и массовая выгрузка не проверялись."
+      },
+      "repository": "Internet Archive / Office of the National Economic Development Board"
+    },
+    {
       "source_id": "tr_en_wikipedia",
       "name": "Wikipedia (английская)",
       "publisher": "Wikimedia Foundation",

@@ -34,6 +34,7 @@ const COUNTRY_IDS: Record<string, string> = {
   ZA: "south-africa",
   HU: "hungary",
   AT: "austria",
+  TH: "thailand",
   NG: "nigeria",
   PH: "philippines",
   AR: "argentina",
