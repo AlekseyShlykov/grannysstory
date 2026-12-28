@@ -1,3 +1,4 @@
+import { isAutomatic, phrase } from "../i18n/languages";
 import { useMemo } from "react";
 import type { GameSessionState } from "../data/types";
 import { lifePathGraph, type LifePathNode } from "../engine/lifePaths";
@@ -18,7 +19,7 @@ export function LifePathGraph({ state }: { state: GameSessionState }) {
     <section className="life-path" aria-labelledby="life-path-title">
       <header className="life-path-heading">
         <h2 id="life-path-title">{t("Как могла повернуть жизнь")}</h2>
-        <p>{locale === "en"
+        <p>{isAutomatic(locale) ? phrase(locale, "Paths {{0}}", graph.leafCount) : locale === "en"
           ? `Every path that was possible before the first question: ${graph.leafCount} possible lives. The chosen life is a solid line; the others are dashed.`
           : `Все дороги, которые были возможны до первого вопроса: ${graph.leafCount} вариантов жизни. Выбранная жизнь показана сплошной линией, остальные — пунктиром.`}</p>
       </header>

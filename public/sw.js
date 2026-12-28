@@ -1,4 +1,4 @@
-const CACHE = "babushka-v0.56";
+const CACHE = "babushka-v0.57";
 const scopedUrl = (path) => new URL(path, self.registration.scope).toString();
 const SHELL = [
   scopedUrl("./"),
@@ -33,7 +33,7 @@ self.addEventListener("install", (event) => {
 self.addEventListener("activate", (event) => {
   event.waitUntil(
     caches.keys().then((keys) =>
-      Promise.all(keys.filter((key) => key !== CACHE).map((key) => caches.delete(key)))
+      Promise.all(keys.filter((key) => key.startsWith("babushka-v") && key !== CACHE).map((key) => caches.delete(key)))
     )
   );
   self.clients.claim();
@@ -43,15 +43,23 @@ self.addEventListener("fetch", (event) => {
   if (event.request.method !== "GET") return;
   // Third-party requests (analytics, external links) go straight to the network and are never cached.
   if (new URL(event.request.url).origin !== self.location.origin) return;
-  event.respondWith(
-    caches.match(event.request).then((cached) => {
-      const fresh = fetch(event.request)
-        .then((response) => {
-          if (response.ok) caches.open(CACHE).then((cache) => cache.put(event.request, response.clone()));
-          return response;
-        })
-        .catch(() => cached);
-      return cached || fresh;
-    })
-  );
+  // Clone while the body is still untouched and keep the worker alive until the write finishes.
+  // This includes the language chunks that are not in the initial shell.
+  const response = caches.match(event.request).then((cached) => {
+    if (cached && event.request.url.startsWith(scopedUrl("assets/"))) {
+      return { result: cached, update: Promise.resolve() };
+    }
+    const fresh = fetch(event.request).then((result) => {
+      if (!result.ok) return { result };
+      const copy = result.clone();
+      const write = caches.open(CACHE).then((cache) => cache.put(event.request, copy));
+      return { result, write };
+    });
+    return {
+      result: cached || fresh.then(({ result }) => result),
+      update: fresh.then(({ write }) => write).catch(() => undefined)
+    };
+  });
+  event.waitUntil(response.then(({ update }) => update));
+  event.respondWith(response.then(({ result }) => result));
 });

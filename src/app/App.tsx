@@ -17,6 +17,8 @@ import { freshSeed } from "../engine/random";
 import { originChoice } from "../engine/origin";
 import { allowedYears, interviewYearForBirthYear, menuRegions, regionOption } from "../engine/setup";
 import { useI18n, yearsLabel } from "../i18n";
+import { LanguageSwitch } from "./LanguageSwitch";
+import { phrase } from "../i18n/languages";
 import { storyAudio } from "./audio";
 import { eventFeedbackId, loadEventVotes, recordEventVote, syncEventFeedback, type EventVote } from "./eventFeedback";
 import { reportProgress } from "./progressReport";
@@ -53,23 +55,20 @@ const archiveCatalog: ArchiveCatalog = {
 };
 
 function SiteHeader({ onNew }: { onNew?: () => void }) {
-  const { locale, setLocale, t } = useI18n();
+  const { locale, t } = useI18n();
   return (
     <header className="site-header">
       <span className="site-title">{t("История бабушки")}</span>
-      <nav className="site-nav" aria-label={locale === "en" ? "Game menu" : "Меню игры"}>
+      <nav className="site-nav" aria-label={locale === "ru" ? "Меню игры" : phrase(locale, "Game menu")}>
         {onNew && <button className="text-button" type="button" onClick={onNew}>{t("Другая история")}</button>}
-        <div className="language-switch" role="group" aria-label={locale === "en" ? "Language" : "Язык"}>
-          <button type="button" className={locale === "ru" ? "active" : ""} aria-pressed={locale === "ru"} onClick={() => setLocale("ru")}>RU</button>
-          <button type="button" className={locale === "en" ? "active" : ""} aria-pressed={locale === "en"} onClick={() => setLocale("en")}>EN</button>
-        </div>
+        <LanguageSwitch />
       </nav>
     </header>
   );
 }
 
 function SiteFooter({ soundEnabled, onToggleSound }: { soundEnabled: boolean; onToggleSound: () => void }) {
-  const { t } = useI18n();
+  const { locale, t } = useI18n();
   const soundLabel = t(soundEnabled ? "Выключить звук" : "Включить звук");
   const iconRoot = `${import.meta.env.BASE_URL}assets/icons/`;
   return (
@@ -77,7 +76,7 @@ function SiteFooter({ soundEnabled, onToggleSound }: { soundEnabled: boolean; on
       <button className="footer-icon-button" type="button" onClick={onToggleSound} aria-label={soundLabel} title={soundLabel}>
         <img src={`${iconRoot}${soundEnabled ? "sound-on.png" : "sound-off.png"}`} alt="" aria-hidden="true" />
       </button>
-      <a className="footer-credit" href="https://buildtounderstand.dev/" target="_blank" rel="noreferrer">Created by Alex Shlykov</a>
+      <a className="footer-credit" href="https://buildtounderstand.dev/" target="_blank" rel="noreferrer">{phrase(locale, "Created by Alex Shlykov")}</a>
       <a className="footer-mail-link" href="mailto:buildtounderstand@gmail.com" aria-label={t("Написать Алексу Шлыкову")} title={t("Написать Алексу Шлыкову")}>
         <svg viewBox="0 0 32 32" aria-hidden="true">
           <rect x="4.5" y="7" width="23" height="18" rx="2" />
@@ -221,7 +220,7 @@ function StartScreen({ onStart }: { onStart: (selection: StartSelection) => Prom
               <ul className="archive-links">
                 {archiveSources.map((source) => (
                   <li key={source.id}>
-                    <a href={source.url} target="_blank" rel="noreferrer">{t(source.publisher)}: {t(source.title)}</a>
+                    <a href={source.url} title={source.title} target="_blank" rel="noreferrer">{t(source.publisher)}: {t(source.title)}</a>
                   </li>
                 ))}
               </ul>
@@ -274,9 +273,9 @@ function EventVoteButtons({ eventId, title, value, onVote }: { eventId: string; 
   const { locale, t } = useI18n();
   const translatedTitle = t(title);
   return (
-    <div className="event-vote" role="group" aria-label={locale === "en" ? `Rate “${translatedTitle}”` : `Оценить событие «${title}»`}>
-      <button type="button" className={value === 1 ? "selected" : ""} aria-pressed={value === 1} aria-label={locale === "en" ? `Relevant: “${translatedTitle}”` : `Понравилось событие «${title}»`} title={t("Понравилось")} onClick={() => onVote(eventId, 1)}>👍</button>
-      <button type="button" className={value === -1 ? "selected" : ""} aria-pressed={value === -1} aria-label={locale === "en" ? `Not relevant: “${translatedTitle}”` : `Не понравилось событие «${title}»`} title={t("Не понравилось")} onClick={() => onVote(eventId, -1)}>👎</button>
+    <div className="event-vote" role="group" aria-label={locale !== "ru" ? `${phrase(locale, "Rate")} “${translatedTitle}”` : `Оценить событие «${title}»`}>
+      <button type="button" className={value === 1 ? "selected" : ""} aria-pressed={value === 1} aria-label={locale !== "ru" ? `${phrase(locale, "Relevant")}: “${translatedTitle}”` : `Понравилось событие «${title}»`} title={t("Понравилось")} onClick={() => onVote(eventId, 1)}>👍</button>
+      <button type="button" className={value === -1 ? "selected" : ""} aria-pressed={value === -1} aria-label={locale !== "ru" ? `${phrase(locale, "Not relevant")}: “${translatedTitle}”` : `Не понравилось событие «${title}»`} title={t("Не понравилось")} onClick={() => onVote(eventId, -1)}>👎</button>
     </div>
   );
 }
@@ -363,7 +362,7 @@ function Atlas({ state, onNew }: { state: GameSessionState; onNew: () => void })
                 <p className="event-framing">{entry.placeOccupied ? `${t("Её город в это время был под оккупацией.")} ` : ""}{t("Об этом она сегодня не рассказывала.")}</p>
                 {entry.sourceIds.map((sourceId) => {
                   const source = sourceRecords.find((candidate) => candidate.id === sourceId);
-                  return source ? <a key={sourceId} href={source.url} target="_blank" rel="noreferrer">{t("Источник")}: {t(source.publisher)}</a> : null;
+                  return source ? <a key={sourceId} href={source.url} title={source.publisher} target="_blank" rel="noreferrer">{t("Источник")}: {t(source.publisher)}</a> : null;
                 })}
               </div>
             </li>
@@ -384,7 +383,7 @@ function Atlas({ state, onNew }: { state: GameSessionState; onNew: () => void })
                 })}
                 {event.sourceIds.map((sourceId) => {
                   const source = sourceRecords.find((candidate) => candidate.id === sourceId);
-                  return source ? <a key={sourceId} href={source.url} target="_blank" rel="noreferrer">{t("Источник")}: {t(source.publisher)}</a> : null;
+                  return source ? <a key={sourceId} href={source.url} title={source.publisher} target="_blank" rel="noreferrer">{t("Источник")}: {t(source.publisher)}</a> : null;
                 })}
               </div>
             </li>
@@ -396,7 +395,7 @@ function Atlas({ state, onNew }: { state: GameSessionState; onNew: () => void })
 
       <section className="last-note">
         <p className="feedback-note">{t("Если хотите оставить фидбек или обратить внимание на неточность, пишите мне на")} <a href="mailto:buildtounderstand@gmail.com">buildtounderstand@gmail.com</a>.</p>
-        <nav className="final-actions" aria-label={locale === "en" ? "Actions and author links" : "Действия и ссылки автора"}>
+        <nav className="final-actions" aria-label={locale === "ru" ? "Действия и ссылки автора" : phrase(locale, "Actions and author links")}>
           <a className="secondary" href="https://buildtounderstand.dev/" target="_blank" rel="noreferrer">{t("Другие мои игры")}</a>
           <a className="secondary" href="https://buildtounderstand.substack.com/" target="_blank" rel="noreferrer">{t("Подписаться на мои обновления")}</a>
           <button className="secondary share-button" type="button" onClick={() => void shareGame()}>

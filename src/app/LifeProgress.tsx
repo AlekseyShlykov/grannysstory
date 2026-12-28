@@ -1,3 +1,4 @@
+import { phrase } from "../i18n/languages";
 import type { GameSessionState } from "../data/types";
 import { lifeTimelinePoints } from "../engine/lifeTimeline";
 import { useI18n } from "../i18n";
@@ -17,15 +18,15 @@ export function LifeProgress({ state }: { state: GameSessionState }) {
   const index = Math.min(Math.max(answered, 0), last);
   const current = points[index]!;
   const position = (at: number) => (last > 0 ? (at / last) * 100 : 100);
-  const valueText = locale === "en"
-    ? `Period ${index + 1} of ${points.length}: ${current.year}`
+  const valueText = locale !== "ru"
+    ? `${phrase(locale, "Period")} ${index + 1} ${phrase(locale, "of")} ${points.length}: ${current.year}`
     : `Период ${index + 1} из ${points.length}: ${current.year} год`;
 
   return (
     <div
       className="life-progress"
       role="progressbar"
-      aria-label={locale === "en" ? "Her life in the conversation" : "Её жизнь в разговоре"}
+      aria-label={locale === "ru" ? "Её жизнь в разговоре" : phrase(locale, "Her life in the conversation")}
       aria-valuemin={1}
       aria-valuemax={points.length}
       aria-valuenow={index + 1}

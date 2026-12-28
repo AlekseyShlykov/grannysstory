@@ -4,7 +4,8 @@ import generatedCatalog from "./en.generated.json";
 import worldCatalog from "./en.world.generated.json";
 import { loadedWorldTranslations, worldPacksRevision } from "../data/worldStore";
 
-export type Locale = "ru" | "en";
+import { authored, isAutomatic, isCjk, languageNames, languageReady, languageTag, loadLanguage, localizedLine, phrase, type Locale } from "./languages";
+export type { Locale } from "./languages";
 
 interface TranslationPattern {
   source: string;
@@ -306,15 +307,16 @@ function refreshLoadedCatalog(): void {
 }
 
 /** Headlines cut by narrativeHeadline (src/engine/eventTitles.ts) end with «…»: find the full text they came from. */
-function translateTruncatedHeadline(value: string): string | null {
+function translateTruncatedHeadline(value: string, locale: Locale): string | null {
   if (!value.endsWith("…")) return null;
   const prefix = value.slice(0, -1).trim();
   if (prefix.length < 40) return null;
   const source = Object.keys(overrides).find((key) => key.startsWith(prefix)) ?? Object.keys(catalog.exact).find((key) => key.startsWith(prefix))
     ?? Object.keys(loadedCatalog.exact).find((key) => key.startsWith(prefix));
   if (!source) return null;
-  const headline = sentences(overrides[source] ?? catalog.exact[source] ?? loadedCatalog.exact[source] ?? "")[0]?.replace(/[.!?…]+$/u, "").trim();
-  if (!headline) return null;
+  const original = sentences(overrides[source] ?? catalog.exact[source] ?? loadedCatalog.exact[source] ?? "")[0]?.replace(/[.!?…]+$/u, "").trim();
+  if (!original) return null;
+  const headline = renderText(original, locale);
   return headline.length <= 132 ? headline : `${headline.slice(0, 131).replace(/\s+\S*$/u, "")}…`;
 }
 
@@ -358,12 +360,24 @@ const compiledNamedPatterns = [...namedEntries, ...namedHeadlines]
 
 const translationCache = new Map<string, string>();
 
+// Use the English entries as shared keys. Translate each template before inserting its
+// arguments, so an inflected place or an optional sentence cannot change a name or date.
+function renderText(english: string, locale: Locale): string {
+  const clean = cleanEnglish(english);
+  if (!isAutomatic(locale)) return clean;
+  const entry = localizedLine(locale, clean);
+  if (entry) return entry;
+  // Legal titles and dates often contain abbreviations followed by a number.
+  const parts = clean.split(/(?<!(?:^|[\s.])(?:[A-ZА-ЯЁ]|No|no|St|Dr|Prof|Mr|Mrs)\.)(?<=[.!?…][»”"'’)]*)\s+/u).map(normalize);
+  return parts.map(part => localizedLine(locale, part) ?? part).join(isCjk(locale) ? "" : " ");
+}
+
 /** Substitutes translated captures, keeping their leading space and capitalising them at a sentence start. */
-function fillPattern(target: string, captures: Array<[string, string]>): string {
-  let result = target;
+function fillPattern(target: string, captures: Array<[string, string]>, locale: Locale): string {
+  let result = renderText(target, locale);
   for (const [token, raw] of captures) {
-    const lead = raw.match(/^\s*/u)?.[0] ?? "";
-    const value = translateEnglish(raw.trim());
+    const lead = isCjk(locale) ? "" : raw.match(/^\s*/u)?.[0] ?? "";
+    const value = translateCatalog(raw.trim(), locale);
     result = result.replace(new RegExp(`(^|[.!?…]\\s+)?${escapeRegExp(token)}`, "gu"), (_, before: string | undefined) => {
       const text = before !== undefined && value ? value.charAt(0).toLocaleUpperCase("en") + value.slice(1) : value;
       return `${before ?? ""}${value ? lead : ""}${text}`;
@@ -379,53 +393,70 @@ function withSourceCase(source: string, translated: string): string {
   return translated.charAt(0).toLocaleUpperCase("en") + translated.slice(1);
 }
 
-function translateEnglish(value: string): string {
+function translateCatalog(value: string, locale: Locale): string {
   refreshLoadedCatalog();
-  const cached = translationCache.get(value);
+  const key = locale + ":" + value;
+  const cached = translationCache.get(key);
   if (cached !== undefined) return cached;
   // Keep paragraph and line breaks: translate each block separately so normalisation cannot merge them.
   const translated = /\n/u.test(value.trim())
-    ? value.split(/(\s*\n\s*)/u).map((part) => (part.includes("\n") ? part.replace(/[^\n]/gu, "") : translateEnglishUncached(part))).join("")
-    : translateEnglishUncached(value);
-  translationCache.set(value, translated);
+    ? value.split(/(\s*\n\s*)/u).map((part) => (part.includes("\n") ? part.replace(/[^\n]/gu, "") : translateUncached(part, locale))).join("")
+    : translateUncached(value, locale);
+  if (languageReady(locale)) translationCache.set(key, translated);
   return translated;
 }
 
-function translateEnglishUncached(value: string): string {
+function translateUncached(value: string, locale: Locale): string {
   const trimmed = value.trim();
   if (!trimmed || !russianText.test(trimmed)) return value;
   const normalized = normalize(trimmed);
+  // Some source labels in the archive have no English key. Keep their original text as the key.
+  if (isAutomatic(locale)) {
+    const direct = localizedLine(locale, normalized);
+    if (direct) return direct;
+  }
   const lowerInitial = normalized.charAt(0).toLocaleLowerCase("ru") + normalized.slice(1);
   const exact = overrides[normalized] ?? catalog.exact[normalized] ?? loadedCatalog.exact[normalized]
     ?? sentenceCatalog[normalized] ?? loadedCatalog.sentences[normalized] ?? headlineCatalog[normalized]
     ?? loadedCatalog.headlines[normalized] ?? spokenCatalog[normalized] ?? loadedCatalog.spoken[normalized];
-  if (exact) return cleanEnglish(exact);
+  if (exact) return renderText(exact, locale);
   const lowerExact = overrides[lowerInitial] ?? catalog.exact[lowerInitial] ?? loadedCatalog.exact[lowerInitial]
     ?? sentenceCatalog[lowerInitial] ?? loadedCatalog.sentences[lowerInitial] ?? headlineCatalog[lowerInitial] ?? loadedCatalog.headlines[lowerInitial];
-  if (lowerExact) return withSourceCase(normalized, cleanEnglish(lowerExact));
-  const truncated = translateTruncatedHeadline(normalized);
+  if (lowerExact) return withSourceCase(normalized, renderText(lowerExact, locale));
+  // In older saves a final «г.» could be absorbed by date softening, joining two sentences.
+  const boundary = normalized.match(/^(.+ тогда) ([А-ЯЁ].*)$/u);
+  if (boundary) {
+    const first = spokenCatalog[boundary[1]!] ?? loadedCatalog.spoken[boundary[1]!];
+    if (first) return [renderText(first, locale), translateCatalog(boundary[2]!, locale)].join(isCjk(locale) ? "" : " ");
+  }
+  const truncated = translateTruncatedHeadline(normalized, locale);
   if (truncated) return truncated;
 
   const historicalAge = normalized.match(/^Мне тогда (?:ещё не было года|был(?:о)? (\d+) (?:год|года|лет))\.$/u);
   if (historicalAge) {
     const age = historicalAge[1];
+    if (isAutomatic(locale)) return age ? phrase(locale, "I was {{0}} then.", yearsLabel(Number(age), locale)) : phrase(locale, "I wasn't even a year old then.");
     return age ? `I was ${age} ${age === "1" ? "year" : "years"} old then.` : "I wasn't even a year old then.";
   }
-  if (normalized === "Мне тогда был год.") return "I was just one then.";
+  if (normalized === "Мне тогда был год.") return phrase(locale, "I was just one then.");
   const yearCount = normalized.match(/^(\d+) (?:год|года|лет)$/u);
+  if (yearCount && isAutomatic(locale)) return yearsLabel(Number(yearCount[1]), locale);
   if (yearCount) return `${yearCount[1]} ${yearCount[1] === "1" ? "year" : "years"}`;
 
   const currentAge = normalized.match(/^Сейчас (\d{4}) год, тебе (\d+) (?:год|года|лет)\.$/u);
+  if (currentAge && isAutomatic(locale)) return phrase(locale, "Now {{0}} {{1}}", currentAge[1]!, yearsLabel(Number(currentAge[2]), locale));
   if (currentAge) return `It is ${currentAge[1]}, and you are ${currentAge[2]} years old.`;
   const pastAge = normalized.match(/^В (\d{4}) году тебе было (\d+) (?:год|года|лет)\.$/u);
+  if (pastAge && isAutomatic(locale)) return phrase(locale, "Then {{0}} {{1}}", pastAge[1]!, yearsLabel(Number(pastAge[2]), locale));
   if (pastAge) return `In ${pastAge[1]}, you were ${pastAge[2]} years old.`;
 
   for (const [source, target] of embeddedHistoricalLeads) {
     if (!normalized.startsWith(`${source} `)) continue;
     const remainder = normalized.slice(source.length + 1);
     const capitalized = remainder.charAt(0).toLocaleUpperCase("ru") + remainder.slice(1);
-    const translated = translateEnglish(capitalized);
+    const translated = translateCatalog(capitalized, locale);
     if (russianText.test(translated)) continue;
+    if (isAutomatic(locale)) return [phrase(locale, target), translated].join(isCjk(locale) ? "" : " ");
     const firstWord = translated.match(/^[A-Za-z]+/u)?.[0] ?? "";
     const spliced = commonSentenceStarts.has(firstWord) ? translated.charAt(0).toLocaleLowerCase("en") + translated.slice(1) : translated;
     return `${target} ${spliced}`;
@@ -434,19 +465,31 @@ function translateEnglishUncached(value: string): string {
   for (const pattern of compiledPatterns) {
     const match = normalized.match(pattern.regex);
     if (!match) continue;
-    const result = fillPattern(pattern.target, pattern.markers.map((marker, index) => [`{{${marker}}}`, match[index + 1] ?? ""]));
+    const result = fillPattern(pattern.target, pattern.markers.map((marker, index) => [`{{${marker}}}`, match[index + 1] ?? ""]), locale);
     if (!russianText.test(result)) return withSourceCase(normalized, cleanEnglish(result));
   }
 
   for (const pattern of compiledNamedPatterns) {
     const match = normalized.match(pattern.regex);
     if (!match) continue;
-    const result = fillPattern(pattern.target, pattern.markers.map((marker, index) => [`{${marker}}`, match[index + 1] ?? ""]));
+    const result = fillPattern(pattern.target, pattern.markers.map((marker, index) => [`{${marker}}`, match[index + 1] ?? ""]), locale);
     if (!russianText.test(result)) return withSourceCase(normalized, cleanEnglish(result));
   }
 
   const parts = sentences(normalized);
   if (parts.length > 1) {
+    // A generated introduction may end with a complete memory. Keep its edited
+    // wording together before the recursive fallback consumes its first sentence.
+    if (isAutomatic(locale)) {
+      for (let start = 1; start < parts.length - 1; start += 1) {
+        const suffix = parts.slice(start).join(" ");
+        const english = overrides[suffix] ?? catalog.exact[suffix] ?? loadedCatalog.exact[suffix];
+        const memory = english && authored(locale, english);
+        if (!memory) continue;
+        const prefix = translateCatalog(parts.slice(0, start).join(" "), locale);
+        if (!russianText.test(prefix)) return [prefix, memory].join(isCjk(locale) ? "" : " ");
+      }
+    }
     const translated: string[] = [];
     let index = 0;
     while (index < parts.length) {
@@ -454,7 +497,7 @@ function translateEnglishUncached(value: string): string {
       for (let end = parts.length; end > index; end -= 1) {
         if (index === 0 && end === parts.length) continue;
         const candidate = parts.slice(index, end).join(" ");
-        const result = translateEnglish(candidate);
+        const result = translateCatalog(candidate, locale);
         if (result === candidate || russianText.test(result)) continue;
         translated.push(result);
         index = end;
@@ -463,18 +506,18 @@ function translateEnglishUncached(value: string): string {
       }
       if (!consumed) {
         const candidate = parts[index] ?? "";
-        translated.push(translateEnglish(candidate));
+        translated.push(translateCatalog(candidate, locale));
         index += 1;
       }
     }
-    const joined = translated.join(" ");
+    const joined = translated.join(isCjk(locale) ? "" : " ");
     if (joined !== normalized) return cleanEnglish(joined);
   }
   return value;
 }
 
 export function translateText(value: string, locale: Locale): string {
-  return locale === "en" ? translateEnglish(value) : value;
+  return locale === "ru" ? value : translateCatalog(value, locale);
 }
 
 export function yearsLabel(value: number, locale: Locale): string {
@@ -484,6 +527,10 @@ export function yearsLabel(value: number, locale: Locale): string {
     return `${years} ${years === 1 ? "year" : "years"} old`;
   }
   const years = Math.max(0, Math.floor(value));
+  if (isAutomatic(locale)) {
+    if (years === 0) return phrase(locale, "under a year old");
+    return phrase(locale, years === 1 ? "1 year" : "{{0}} years", years);
+  }
   const lastTwo = years % 100;
   const last = years % 10;
   const noun = lastTwo >= 11 && lastTwo <= 14 ? "лет" : last === 1 ? "год" : last >= 2 && last <= 4 ? "года" : "лет";
@@ -493,25 +540,61 @@ export function yearsLabel(value: number, locale: Locale): string {
 interface I18nValue {
   locale: Locale;
   setLocale: (locale: Locale) => void;
+  pending?: Locale;
+  languageError?: boolean;
   t: (value: string) => string;
 }
 
 const I18nContext = createContext<I18nValue>({ locale: "ru", setLocale: () => undefined, t: (value) => value });
 
+function savedLocale(): Locale {
+  const saved = localStorage.getItem(STORAGE_KEY);
+  return saved && Object.hasOwn(languageNames, saved) ? saved as Locale : "en";
+}
+
 export function I18nProvider({ children }: { children: ReactNode }) {
-  const [locale, setLocale] = useState<Locale>(() => localStorage.getItem(STORAGE_KEY) === "ru" ? "ru" : "en");
+  const [requested, setRequested] = useState(savedLocale);
+  const [active, setActive] = useState<Locale | null>(() => languageReady(requested) ? requested : null);
+  const [languageError, setError] = useState(false);
+  const locale = active ?? "en";
+  const pending = requested !== active && !languageReady(requested) ? requested : undefined;
 
   useEffect(() => {
-    localStorage.setItem(STORAGE_KEY, locale);
-    document.documentElement.lang = locale;
-    document.title = locale === "en" ? "Granny's Story" : "История бабушки";
-    const description = document.querySelector<HTMLMetaElement>('meta[name="description"]');
-    if (description) description.content = locale === "en"
-      ? "A short interactive story of a long life, grounded in archival sources and people's memories."
-      : "Короткая интерактивная история о долгой жизни. Основана на архивных данных и воспоминаниях.";
-  }, [locale]);
+    if (!pending) return;
+    let current = true;
+    void loadLanguage(pending).then(() => {
+      if (current) setActive(pending);
+    }).catch(() => {
+      if (!current) return;
+      setError(true);
+      setRequested(locale);
+      setActive(locale);
+    });
+    return () => { current = false; };
+  }, [pending, locale]);
 
-  const value = useMemo<I18nValue>(() => ({ locale, setLocale, t: (text) => translateText(text, locale) }), [locale]);
+  useEffect(() => {
+    if (!active) return;
+    if (!languageError) localStorage.setItem(STORAGE_KEY, active);
+    document.documentElement.lang = languageTag(active);
+    document.title = translateText("История бабушки", active);
+    const description = document.querySelector<HTMLMetaElement>('meta[name="description"]');
+    if (description) description.content = active === "ru"
+      ? "Короткая интерактивная история о долгой жизни. Основана на архивных данных и воспоминаниях."
+      : phrase(active, "A short interactive story of a long life, grounded in archival sources and people's memories.");
+  }, [active, languageError]);
+
+  const value = useMemo<I18nValue>(() => ({
+    locale, pending, languageError,
+    setLocale(next) {
+      setError(false);
+      setRequested(next);
+      if (languageReady(next)) setActive(next);
+    },
+    t: (text) => translateText(text, locale)
+  }), [locale, pending, languageError]);
+
+  if (!active) return <p role="status" lang={languageTag(requested)}>{phrase(requested, "Loading language…")}</p>;
   return <I18nContext.Provider value={value}>{children}</I18nContext.Provider>;
 }
 

@@ -1,3 +1,4 @@
+import { phrase } from "../i18n/languages";
 import { useEffect, useMemo, useRef, useState, type CSSProperties } from "react";
 import { placeLocative } from "../../content/scenes/regions";
 import type { GameSessionState } from "../data/types";
@@ -52,11 +53,11 @@ function edgePath(fromX: number, fromY: number, toX: number, toY: number): strin
 }
 
 function movementTitle(type: ReplayDecision["type"], placeId: string, year: number, locale: Locale, t: (value: string) => string): string {
-  if (locale === "en") {
+  if (locale !== "ru") {
     const place = t(placeNameAt(placeId, year));
-    if (type === "education") return `Moved to ${place} to study`;
-    if (type === "love") return `Moved to ${place} with the person she loved`;
-    return `Began a new life in ${place}`;
+    if (type === "education") return phrase(locale, "Moved to {{0}} to study", place);
+    if (type === "love") return phrase(locale, "Moved to {{0}} with the person she loved", place);
+    return phrase(locale, "Began a new life in {{0}}", place);
   }
   const place = placeLocativeAt(placeId, year) ?? placeLocative(placeNameAt(placeId, year));
   if (type === "education") return `Уехала учиться ${place}`;
@@ -171,7 +172,7 @@ export function LifeReplay({ state }: { state: GameSessionState }) {
         <div className="life-replay-controls">
           <button className="primary life-replay-play" type="button" onClick={play} aria-pressed={playing}>
             <span aria-hidden="true">{playing ? "Ⅱ" : "▶"}</span>
-            {playing ? t("Пауза") : "Play"}
+            {playing ? t("Пауза") : phrase(locale, "Play")}
           </button>
           <label className="life-replay-speed">
             <span>{t("Скорость")}</span>
@@ -256,7 +257,7 @@ export function LifeReplay({ state }: { state: GameSessionState }) {
         <div className="life-replay-copy" aria-live="polite" aria-atomic="true">
           <p className="life-replay-date">{current.year}, {yearsLabel(current.age, locale)}</p>
           <p className="life-replay-sentence">{current.title}</p>
-          <p className="life-replay-progress">{locale === "en" ? `${currentIndex + 1} of ${steps.length}` : `${currentIndex + 1} из ${steps.length}`}</p>
+          <p className="life-replay-progress">{locale !== "ru" ? `${currentIndex + 1} ${phrase(locale, "of")} ${steps.length}` : `${currentIndex + 1} из ${steps.length}`}</p>
         </div>
       </div>
     </section>
