@@ -94,7 +94,7 @@ export function LifeReplay({ state }: { state: GameSessionState }) {
           id: event.id,
           year: event.year,
           age: event.age,
-          title: title.trim().replace(/[.!?…]+$/u, ""),
+          title: title.trim().replace(/[.!?…؟]+$/u, ""),
           ...(decision ? { alternative: decision.alternative, selectedSide: decision.selectedSide } : {})
         };
       }),
@@ -185,7 +185,7 @@ export function LifeReplay({ state }: { state: GameSessionState }) {
               aria-label={t("Скорость воспроизведения")}
               onChange={(event) => setSpeed(Number(event.target.value))}
             />
-            <span className="life-replay-speed-value" aria-hidden="true">{speedLabel}×</span>
+            <span className="life-replay-speed-value" dir="ltr" aria-hidden="true">{speedLabel}×</span>
           </label>
         </div>
       </div>
@@ -255,7 +255,7 @@ export function LifeReplay({ state }: { state: GameSessionState }) {
           </svg>
         </div>
         <div className="life-replay-copy" aria-live="polite" aria-atomic="true">
-          <p className="life-replay-date">{current.year}, {yearsLabel(current.age, locale)}</p>
+          <p className="life-replay-date">{current.year}{locale === "ar" ? "، " : ", "}{yearsLabel(current.age, locale)}</p>
           <p className="life-replay-sentence">{current.title}</p>
           <p className="life-replay-progress">{locale !== "ru" ? `${currentIndex + 1} ${phrase(locale, "of")} ${steps.length}` : `${currentIndex + 1} из ${steps.length}`}</p>
         </div>

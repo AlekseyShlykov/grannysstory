@@ -222,7 +222,7 @@ function StartScreen({ onStart }: { onStart: (selection: StartSelection) => Prom
               <ul className="archive-links">
                 {archiveSources.map((source) => (
                   <li key={source.id}>
-                    <a href={source.url} title={source.title} target="_blank" rel="noreferrer">{t(source.publisher)}: {t(source.title)}</a>
+                    <a href={source.url} title={source.title} target="_blank" rel="noreferrer"><bdi>{t(source.publisher)}</bdi>: <bdi>{t(source.title)}</bdi></a>
                   </li>
                 ))}
               </ul>
@@ -236,7 +236,7 @@ function StartScreen({ onStart }: { onStart: (selection: StartSelection) => Prom
               <ul className="archive-links">
                 {memorySources.sources.map((source) => (
                   <li key={source.id}>
-                    <a href={source.url} target="_blank" rel="noreferrer">{t(source.name)}, {t(source.description)}</a>
+                    <a href={source.url} target="_blank" rel="noreferrer">{t(source.name)}{locale === "ar" ? "، " : ", "}{t(source.description)}</a>
                   </li>
                 ))}
               </ul>
@@ -364,7 +364,7 @@ function Atlas({ state, onNew }: { state: GameSessionState; onNew: () => void })
                 <p className="event-framing">{entry.placeOccupied ? `${t("Её город в это время был под оккупацией.")} ` : ""}{t("Об этом она сегодня не рассказывала.")}</p>
                 {entry.sourceIds.map((sourceId) => {
                   const source = sourceRecords.find((candidate) => candidate.id === sourceId);
-                  return source ? <a key={sourceId} href={source.url} title={source.publisher} target="_blank" rel="noreferrer">{t("Источник")}: {t(source.publisher)}</a> : null;
+                  return source ? <a key={sourceId} href={source.url} title={source.publisher} target="_blank" rel="noreferrer">{t("Источник")}: <bdi>{t(source.publisher)}</bdi></a> : null;
                 })}
               </div>
             </li>
@@ -385,7 +385,7 @@ function Atlas({ state, onNew }: { state: GameSessionState; onNew: () => void })
                 })}
                 {event.sourceIds.map((sourceId) => {
                   const source = sourceRecords.find((candidate) => candidate.id === sourceId);
-                  return source ? <a key={sourceId} href={source.url} title={source.publisher} target="_blank" rel="noreferrer">{t("Источник")}: {t(source.publisher)}</a> : null;
+                  return source ? <a key={sourceId} href={source.url} title={source.publisher} target="_blank" rel="noreferrer">{t("Источник")}: <bdi>{t(source.publisher)}</bdi></a> : null;
                 })}
               </div>
             </li>
@@ -396,7 +396,7 @@ function Atlas({ state, onNew }: { state: GameSessionState; onNew: () => void })
       <LifePathGraph state={state} />
 
       <section className="last-note">
-        <p className="feedback-note">{t("Если хотите оставить фидбек или обратить внимание на неточность, пишите мне на")} <a href="mailto:buildtounderstand@gmail.com">buildtounderstand@gmail.com</a>.</p>
+        <p className="feedback-note">{t("Если хотите оставить фидбек или обратить внимание на неточность, пишите мне на")} <a dir="ltr" href="mailto:buildtounderstand@gmail.com">buildtounderstand@gmail.com</a>.</p>
         <nav className="final-actions" aria-label={locale === "ru" ? "Действия и ссылки автора" : phrase(locale, "Actions and author links")}>
           <a className="secondary" href="https://buildtounderstand.dev/" target="_blank" rel="noreferrer">{t("Другие мои игры")}</a>
           <a className="secondary" href="https://buildtounderstand.substack.com/" target="_blank" rel="noreferrer">{t("Подписаться на мои обновления")}</a>

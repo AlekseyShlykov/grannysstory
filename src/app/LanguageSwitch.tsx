@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { useI18n, type Locale } from "../i18n";
-import { languageNames, languageTag, locales, phrase } from "../i18n/languages";
+import { languageDirection, languageNames, languageTag, locales, phrase } from "../i18n/languages";
 
 export function LanguageSwitch() {
   const { locale, setLocale, pending, languageError } = useI18n();
@@ -33,8 +33,8 @@ export function LanguageSwitch() {
         lang={languageTag(code)} aria-label={languageNames[code]}
         aria-pressed={locale === code} title={languageNames[code]}
         onClick={() => { setLocale(code); if (open) close(); }}>
-        <span className="language-code">{code.toUpperCase()}</span>
-        <span className="language-name">{languageNames[code]}</span>
+        <span className="language-code" dir="ltr">{code.toUpperCase()}</span>
+        <span className="language-name" dir={languageDirection(code)}>{languageNames[code]}</span>
       </button>
     );
   }
@@ -54,7 +54,9 @@ export function LanguageSwitch() {
       <div id="language-switch" className={`language-switch${open ? " open" : ""}`} role="group" aria-label={label}>
         {locales.map(option)}
       </div>
-      {pending && <span className="language-status" role="status" lang={languageTag(pending)}>{phrase(pending, "Loading language…")}</span>}
+      {pending && <span className="language-status" role="status">
+        <bdi lang={languageTag(pending)} dir={languageDirection(pending)}>{phrase(pending, "Loading language…")}</bdi>
+      </span>}
       {languageError && <span className="language-status" role="alert">{locale === "ru"
         ? "Не удалось загрузить язык. Проверьте подключение и попробуйте ещё раз."
         : phrase(locale, "Could not load this language. Check your connection and try again.")}</span>}

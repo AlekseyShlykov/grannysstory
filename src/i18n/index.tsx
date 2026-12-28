@@ -1,10 +1,10 @@
-import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
+import { createContext, useContext, useEffect, useLayoutEffect, useMemo, useState, type ReactNode } from "react";
 import { spokenFactSentence } from "../../content/scenes/historicalNarration";
 import generatedCatalog from "./en.generated.json";
 import worldCatalog from "./en.world.generated.json";
 import { loadedWorldTranslations, worldPacksRevision } from "../data/worldStore";
 
-import { authored, isAutomatic, isCjk, languageNames, languageReady, languageTag, loadLanguage, localizedLine, phrase, type Locale } from "./languages";
+import { authored, isAutomatic, isCjk, languageDirection, languageNames, languageReady, languageTag, loadLanguage, localizedLine, phrase, type Locale } from "./languages";
 export type { Locale } from "./languages";
 
 interface TranslationPattern {
@@ -517,7 +517,10 @@ function translateUncached(value: string, locale: Locale): string {
 }
 
 export function translateText(value: string, locale: Locale): string {
-  return locale === "ru" ? value : translateCatalog(value, locale);
+  if (locale === "ru") return value;
+  const text = translateCatalog(value, locale);
+  // A range inside RTL prose must still start with its earlier year on the left.
+  return locale === "ar" ? text.replace(/\b\d{4}\s*[-–—/]\s*\d{2,4}\b/gu, "\u2066$&\u2069") : text;
 }
 
 export function yearsLabel(value: number, locale: Locale): string {
@@ -529,6 +532,10 @@ export function yearsLabel(value: number, locale: Locale): string {
   const years = Math.max(0, Math.floor(value));
   if (isAutomatic(locale)) {
     if (years === 0) return phrase(locale, "under a year old");
+    if (locale === "ar") {
+      if (years === 2) return "سنتان";
+      if (years >= 3 && years <= 10) return `${years} سنوات`;
+    }
     return phrase(locale, years === 1 ? "1 year" : "{{0}} years", years);
   }
   const lastTwo = years % 100;
@@ -573,10 +580,11 @@ export function I18nProvider({ children }: { children: ReactNode }) {
     return () => { current = false; };
   }, [pending, locale]);
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     if (!active) return;
     if (!languageError) localStorage.setItem(STORAGE_KEY, active);
     document.documentElement.lang = languageTag(active);
+    document.documentElement.dir = languageDirection(active);
     document.title = translateText("История бабушки", active);
     const description = document.querySelector<HTMLMetaElement>('meta[name="description"]');
     if (description) description.content = active === "ru"
@@ -594,7 +602,7 @@ export function I18nProvider({ children }: { children: ReactNode }) {
     t: (text) => translateText(text, locale)
   }), [locale, pending, languageError]);
 
-  if (!active) return <p role="status" lang={languageTag(requested)}>{phrase(requested, "Loading language…")}</p>;
+  if (!active) return <p role="status" lang={languageTag(requested)} dir={languageDirection(requested)}>{phrase(requested, "Loading language…")}</p>;
   return <I18nContext.Provider value={value}>{children}</I18nContext.Provider>;
 }
 

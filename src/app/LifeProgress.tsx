@@ -40,7 +40,7 @@ export function LifeProgress({ state }: { state: GameSessionState }) {
             <li
               key={point.year}
               className={at < index ? "done" : at === index ? "current" : undefined}
-              style={{ left: `${position(at)}%` }}
+              style={{ insetInlineStart: `${position(at)}%` }}
               title={String(point.year)}
             />
           ))}

@@ -12,11 +12,12 @@ const examples = {
   es: ["La historia de la abuela", "España", "24 años", "¿Dónde y cuándo"],
   de: ["Omas Geschichte", "Spanien", "24 Jahre", "Wo und wann"],
   ja: ["おばあちゃんの物語", "スペイン", "24歳", "いつ、どこ"],
-  zh: ["奶奶的故事", "西班牙", "24岁", "什么时候"]
+  zh: ["奶奶的故事", "西班牙", "24岁", "什么时候"],
+  ar: ["حكاية جدّتي", "إسبانيا", "24 سنة", "أين ومتى"]
 } as const;
 
 describe("additional language editions", () => {
-  it("lists all seven languages together without a notice and returns focus on Escape", () => {
+  it("lists all eight languages together without a notice and returns focus on Escape", () => {
     localStorage.setItem("babushka.locale", "ru");
     render(<I18nProvider><App /></I18nProvider>);
     const trigger = screen.getByRole("button", { name: /Язык · Русский/ });
@@ -24,7 +25,7 @@ describe("additional language editions", () => {
     const group = screen.getByRole("group", { name: "Язык" });
     const buttons = within(group).getAllByRole("button");
     expect(buttons.map(button => button.getAttribute("aria-label"))).toEqual([
-      "Русский", "English", "Français", "Español", "Deutsch", "日本語", "简体中文"
+      "Русский", "English", "Français", "Español", "Deutsch", "日本語", "简体中文", "العربية"
     ]);
     expect(group.children).toHaveLength(buttons.length);
     expect(screen.queryByText(/LLM/)).toBeNull();
@@ -73,10 +74,31 @@ describe("additional language editions", () => {
     }
   }, 90000);
 
+  it("preserves explicit years in Arabic narrative and historical entries", async () => {
+    const { default: entries } = await import("../src/i18n/machine/ar.json");
+    // Archive credits use the source label as their key. Decades can be written out in Arabic.
+    const years = (line: string) => line.match(/(?<!\d)(?:18|19|20)\d{2}(?![\ds])/gu) ?? [];
+    const altered = Object.entries(entries).filter(([english, arabic]) => {
+      if (/[А-Яа-яЁё]/u.test(english)) return false;
+      const translated = new Set(years(arabic));
+      return years(english).some(year => !translated.has(year));
+    });
+    expect(altered).toEqual([]);
+  });
+
   it("ignores an unknown language in storage", () => {
     localStorage.setItem("babushka.locale", "constructor");
     render(<I18nProvider><App /></I18nProvider>);
     expect(document.documentElement.lang).toBe("en");
+  });
+
+  it("uses Arabic age forms, including the dual, without changing year digits", () => {
+    expect([0, 1, 2, 3, 10, 11, 100].map(age => yearsLabel(age, "ar"))).toEqual([
+      "أقل من سنة", "سنة واحدة", "سنتان", "3 سنوات", "10 سنوات", "11 سنة", "100 سنة"
+    ]);
+    expect(translateText("1932–1940", "ar")).toBe("\u20661932–1940\u2069");
+    expect(translateText("1932–1940", "en")).toBe("1932–1940");
+    expect(translateText("В 1932 году тебе было 3 года.", "ar")).toBe("في عام 1932 كان عمركِ 3 سنوات.");
   });
 
   it("keeps every template variable in each translation", () => {
@@ -98,6 +120,7 @@ describe("additional language editions", () => {
     await waitFor(() => expect(document.documentElement.lang).toBe(languageTag(locale)), { timeout: 15000 });
     expect(screen.getByRole("heading", { name: title })).toBeVisible();
     expect(document.title).toBe(title);
+    expect(document.documentElement.dir).toBe(locale === "ar" ? "rtl" : "ltr");
     expect(region).toHaveValue("es-madrid");
     expect(year).toHaveValue("1932");
     expect(screen.getByRole("group", { name: country }).querySelectorAll("option")).toHaveLength(4);
@@ -114,8 +137,10 @@ describe("additional language editions", () => {
     render(<I18nProvider><App /></I18nProvider>);
     expect(screen.getByRole("heading", { name: title })).toBeVisible();
     expect(screen.getByText(machineNotice[locale])).toBeVisible();
+    expect(document.documentElement.dir).toBe(locale === "ar" ? "rtl" : "ltr");
     fireEvent.click(screen.getByRole("button", { name: "English" }));
     expect(screen.queryByText(/LLM/)).toBeNull();
+    expect(document.documentElement.dir).toBe("ltr");
   });
 
   it.each(automaticLocales)("translates the spoken story, optional text, memories and dates in %s", async locale => {
