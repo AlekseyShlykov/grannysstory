@@ -22,7 +22,7 @@ const PLANNED_GROUPS = [
   ["cd-kinshasa", "cd-lubumbashi"],
   ["eg-cairo", "eg-alexandria", "eg-luxor"],
   ["au-sydney", "au-melbourne", "au-brisbane"],
-  ["ng-lagos", "ng-abuja", "ng-ibadan"],
+  ["ng-lagos", "ng-suleja", "ng-ibadan", "ng-abuja"],
   ["th-bangkok", "th-chiang-mai", "th-phuket"],
   ["ma-casablanca", "ma-rabat", "ma-marrakech"],
   ["ar-buenos-aires", "ar-cordoba", "ar-rosario"],
@@ -54,7 +54,9 @@ describe("archive expansion packages", () => {
     expect(authored.coordinate_evidence_url).toMatch(/^https:\/\/www\.geonames\.org\//);
     expect(world.packs.get(id)?.events.length, id).toBeGreaterThan(0);
     const ready = worldManifest.coverage[id]?.readiness === "supported";
-    expect(Boolean(location.researchOnly)).toBe(!ready);
+    const moveOnly = id === "ng-abuja";
+    expect(location.migrationFromYear).toBe(moveOnly ? 1982 : undefined);
+    expect(Boolean(location.researchOnly)).toBe(!ready && !moveOnly);
     if (!ready) {
       expect(worldRegionOptions().some((region) => region.id === id)).toBe(false);
       expect(() => generateSession(selection(id), packFor(id))).toThrow();

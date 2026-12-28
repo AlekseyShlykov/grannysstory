@@ -453,6 +453,23 @@ def strict_place(location: dict) -> bool:
     return location.get("country") in PRIMARY_COUNTRIES or location.get("research_standard") == PRIMARY_STANDARD
 
 
+def reviewed_move_year(location, own, checks, cover, eras):
+    """For a later settlement, review the years it can actually receive residents."""
+    anchor = location.get('migration_from_event')
+    if not anchor or not all(ok for key, ok in checks.items() if key not in {'eras', 'coverageGate'}):
+        return None
+    record = next((event for event in own if event['id'] == anchor and not event.get('sensitive')), None)
+    if not record or len(own) < GATE_MIN_LOCAL_EVENTS:
+        return None
+    year = event_span(record)[0].year
+    if not (1940 < year <= 2020 and all(i in eras for i, (_, end) in enumerate(ERAS_1_3) if end >= year)):
+        return None
+    if any(cover['decades'][str(decade)]['usable'] < GATE_MIN_EVENTS_PER_DECADE
+           for decade in GATE_DECADES if decade + 9 >= year):
+        return None
+    return year
+
+
 def readiness(data: Dataset, events: list, contexts: list, cover: dict) -> dict:
     """Per settlement of world-1.3: registered → researching → partially_supported → supported (or needs_review)."""
     result = {}
@@ -492,6 +509,10 @@ def readiness(data: Dataset, events: list, contexts: list, cover: dict) -> dict:
             state = "partially_supported"
         result[location["id"]] = {"state": state, "localEvents": len(own), "primaryEvents": len(primary), "primaryShare": round(share, 3),
                                   "eras": sorted(eras), "contexts": context_count, "checks": checks}
+        if state == 'partially_supported' and strict_place(location) and not review:
+            year = reviewed_move_year(location, own, checks, cover[location['id']], eras)
+            if year:
+                result[location['id']]['migrationFromYear'] = year
     return result
 
 
@@ -559,7 +580,6 @@ def main() -> int:
         checksum = dump(OUT / file, {"locationId": location_id, "version": WORLD_DATASET_VERSION, **pack})
         pack_index[location_id] = {"file": file, "events": len(pack["events"]), "contexts": len(pack["contexts"]), "sha256": checksum}
     locations = [compact_location(location) for location in sorted(data.locations.values(), key=lambda item: item["id"])]
-    locations_checksum = dump(OUT / "locations.json", {"version": WORLD_DATASET_VERSION, "locations": locations})
     public_sources = [{"id": source_id, "name": source.get("name"), "publisher": source.get("publisher"), "url": source.get("url"),
                        "license": source.get("license")} for source_id, source in sorted(data.sources.items()) if source.get("status") == "accessed"]
     sources_checksum = dump(OUT / "sources.json", {"version": WORLD_DATASET_VERSION, "sources": public_sources})
@@ -569,8 +589,12 @@ def main() -> int:
         cover.setdefault(location_id, {})["readiness"] = item["state"]
     # Research-only registrations must not become migration destinations for an existing saved life.
     for location in locations:
-        if strict_place(location) and location['type'] in SETTLEMENT_TYPES:
-            location['researchOnly'] = ready.get(location['id'], {}).get('state') != 'supported'
+        authoring = data.locations[location['id']]
+        if strict_place(authoring) and location['type'] in SETTLEMENT_TYPES:
+            status = ready.get(location['id'], {})
+            if 'migrationFromYear' in status:
+                location['migrationFromYear'] = status['migrationFromYear']
+            location['researchOnly'] = status.get('state') != 'supported' and 'migrationFromYear' not in status
     locations_checksum = dump(OUT / 'locations.json', {'version': WORLD_DATASET_VERSION, 'locations': locations})
     manifest = {
         "worldDatasetVersion": WORLD_DATASET_VERSION,

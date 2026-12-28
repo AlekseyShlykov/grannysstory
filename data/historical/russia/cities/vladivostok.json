@@ -542,8 +542,8 @@
     },
     {
       "id": "ru-vladivostok-1918-landing",
-      "title": "Патрули с двух крейсеров",
-      "title_en": "Patrols from two cruisers",
+      "title": "Японский и британский десанты",
+      "title_en": "Japanese and British landings",
       "start_date": "1918-04-05",
       "end_date": null,
       "date_precision": "day",
@@ -557,8 +557,8 @@
       ],
       "category": "occupation",
       "subcategory": "landing",
-      "historical_summary": "Рано утром 5 апреля 1918 года с двух японских крейсеров во Владивостоке высадился десант. К семи утра американский консул уже сообщал о патрулях в городе.",
-      "historical_summary_en": "Early on 5 April 1918 troops landed in Vladivostok from two Japanese cruisers. By seven that morning the US consul was already reporting patrols in the city.",
+      "historical_summary": "Утром 5 апреля 1918 года во Владивостоке высадились моряки с двух японских крейсеров, а после полудня на берег сошли британские моряки. По сообщению американского консула, британцы патрулировали улицы у своего консульства.",
+      "historical_summary_en": "On the morning of 5 April 1918 sailors from two Japanese cruisers landed in Vladivostok, and British sailors came ashore in the afternoon. The US consul reported that the British patrolled the streets around their consulate.",
       "affected_groups": [
         "all_residents"
       ],
@@ -580,13 +580,32 @@
           "evidence_type": "government_document",
           "supports": "Время, два крейсера и патрули",
           "is_primary": true,
-          "claim_coverage": "direct",
+          "claim_coverage": "partial",
           "reviewed_content": true,
           "verification_status": "verified",
           "accessed": "2026-12-27",
           "rights": "Права на воспроизведение не установлены. Только факты в пересказе.",
           "access_conditions": "Открыто без регистрации. ",
           "locator": "FRUS 1918, Russia II, № 139, с. 100, абз. 1"
+        },
+        {
+          "source_id": "ru_vl_frus",
+          "repository": "Office of the Historian, US Department of State",
+          "url": "https://history.state.gov/historicaldocuments/frus1918Russiav02/d146",
+          "title": "The Consul at Vladivostok (Caldwell) to the Secretary of State",
+          "record_identifier": "Papers Relating to the Foreign Relations of the United States, 1918, Russia, Volume II, d146",
+          "document_date": "1918-04-06",
+          "language": "en",
+          "evidence_type": "government_document",
+          "supports": "Высадка и патруль британских моряков 5 апреля, японские подкрепления 6 апреля.",
+          "is_primary": true,
+          "claim_coverage": "partial",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-28",
+          "rights": "Права на воспроизведение не установлены. Только факты в пересказе.",
+          "access_conditions": "Открыто без регистрации. ",
+          "locator": "С. 105, дело 861.00/1439, первые три предложения."
         }
       ],
       "verification_status": "verified",
@@ -923,7 +942,7 @@
       "title": "Остановка работы на станции",
       "title_en": "Work stops at the station",
       "start_date": "1919-11-17",
-      "end_date": "1919-11-18",
+      "end_date": null,
       "date_precision": "day",
       "approximate": false,
       "country_codes": [
@@ -935,8 +954,8 @@
       ],
       "category": "war_conflict",
       "subcategory": "gaida",
-      "historical_summary": "17 ноября 1919 года во Владивостоке во время выступления Гайды остановилась работа железнодорожников. Консул США сообщал о захвате паровозов, ночном обстреле вокзала и сдаче Гайды утром 18 ноября.",
-      "historical_summary_en": "Railway workers in Vladivostok stopped work on 17 November 1919 during Gaida’s revolt. The US consul reported the seizure of locomotives, overnight shelling of the station and Gaida’s surrender on the morning of 18 November.",
+      "historical_summary": "17 ноября 1919 года во Владивостоке во время выступления Гайды остановилась работа железнодорожников. По сообщению консула США, Гайда захватил паровозы, а к трём часам дня у вокзала начался бой.",
+      "historical_summary_en": "On 17 November 1919 railway staff stopped work in Vladivostok during Gaida’s uprising. The US consul reported that Gaida had seized the locomotives and fighting broke out near the station at three in the afternoon.",
       "affected_groups": [
         "commuters"
       ],
@@ -965,25 +984,6 @@
           "rights": "Права на воспроизведение не установлены. Только факты в пересказе.",
           "access_conditions": "Открыто без регистрации. ",
           "locator": "№ 600, с. 546, телеграмма 599"
-        },
-        {
-          "source_id": "ru_vl_frus",
-          "repository": "Office of the Historian, US Department of State",
-          "url": "https://history.state.gov/historicaldocuments/frus1919Russia/d602",
-          "title": "The Consul at Vladivostok (Macgowan) to the Secretary of State",
-          "record_identifier": "Papers Relating to the Foreign Relations of the United States, 1919, Russia, d602",
-          "document_date": "1919-11-18",
-          "language": "en",
-          "evidence_type": "government_document",
-          "supports": "Ночь и утро 18 ноября",
-          "is_primary": true,
-          "claim_coverage": "partial",
-          "reviewed_content": true,
-          "verification_status": "verified",
-          "accessed": "2026-12-27",
-          "rights": "Права на воспроизведение не установлены. Только факты в пересказе.",
-          "access_conditions": "Открыто без регистрации. ",
-          "locator": "№ 602, с. 547"
         }
       ],
       "verification_status": "verified",
@@ -1327,7 +1327,7 @@
           "verification_status": "verified",
           "accessed": "2026-12-27",
           "rights": "Права на воспроизведение не установлены. Только факты в пересказе.",
-          "access_conditions": "Открыто без регистрации. Подписанная ссылка на лист, адрес издания и номер листа в record_identifier.",
+          "access_conditions": "Лист открыт и прочитан 27 декабря 2026 года. При повторном обращении 28 декабря подписанная ссылка вернула HTTP 403. Адрес выпуска и лист указаны в record_identifier.",
           "locator": "№ 135, с. 3, слева вверху, рубрика «Новый быт»"
         }
       ],
@@ -3040,7 +3040,7 @@
       "title": "Ветки на проводах",
       "title_en": "Branches on the wires",
       "start_date": "2020-11-19",
-      "end_date": "2020-11-29",
+      "end_date": null,
       "date_precision": "day",
       "approximate": false,
       "country_codes": [
@@ -3052,8 +3052,8 @@
       ],
       "category": "disaster",
       "subcategory": "ice",
-      "historical_summary": "19 ноября 2020 года во Владивостоке обледенели дороги, а упавшие на провода ветки остановили трамваи. Вагоны вернулись на линию в то же утро, но ещё 29 ноября в части домов на Русском острове и Эгершельде не было света.",
-      "historical_summary_en": "On 19 November 2020 roads iced over in Vladivostok and branches falling on overhead wires stopped the trams. The trams were running again that morning, but on 29 November some homes on Russky Island and Egersheld still had no electricity.",
+      "historical_summary": "Утром 19 ноября 2020 года во Владивостоке обледенели дороги, а упавшие на провода ветки остановили трамваи. Вагоны вернулись на линию в то же утро.",
+      "historical_summary_en": "On the morning of 19 November 2020 roads iced over in Vladivostok and branches falling on overhead wires brought trams to a halt. The trams were running again later that morning.",
       "affected_groups": [
         "urban_residents",
         "commuters"
@@ -3083,7 +3083,717 @@
           "rights": "Права на воспроизведение не установлены. Только факты в пересказе.",
           "access_conditions": "Открыто без регистрации. ",
           "locator": "Оперативная хроника, сообщение диспетчера и обновление 10:02"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "ru-vladivostok-1919-evacuation-train",
+      "title": "Из поезда под обстрелом",
+      "title_en": "Taken to safety from a train",
+      "start_date": "1919-11-18",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "RU"
+      ],
+      "geographic_scope": "municipal",
+      "location_ids": [
+        "ru-vladivostok"
+      ],
+      "category": "war_conflict",
+      "subcategory": "evacuation_train",
+      "historical_summary": "В ночь на 18 ноября у владивостокского вокзала из-под обстрела вывели мирных людей, в том числе семью, остававшуюся в поезде. По донесению консула США, за людьми несколько раз ходил через линию огня американский майор Джонсон.",
+      "historical_summary_en": "On the night of 17–18 November civilians were led to safety near Vladivostok station, including a family still on a train under fire. The US consul reported that an American major named Johnson crossed the line of fire several times to reach them.",
+      "affected_groups": [
+        "passengers",
+        "families"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": true,
+      "source_ids": [
+        "ru_vl_frus"
+      ],
+      "evidence": [
+        {
+          "source_id": "ru_vl_frus",
+          "repository": "Office of the Historian, US Department of State",
+          "url": "https://history.state.gov/historicaldocuments/frus1919Russia/d602",
+          "title": "The Consul at Vladivostok (Macgowan) to the Secretary of State",
+          "record_identifier": "Papers Relating to the Foreign Relations of the United States, 1919, Russia, d602",
+          "document_date": "1919-11-18",
+          "language": "en",
+          "evidence_type": "government_document",
+          "supports": "Место, ночь боя и вывод гражданских из зоны обстрела.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-28",
+          "rights": "Права на воспроизведение не установлены. Только факты в пересказе.",
+          "access_conditions": "Открыто без регистрации. ",
+          "locator": "С. 547, телеграмма 602, абзац о Джонсоне и пассажирах поезда"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "ru-vladivostok-1920-oriental-institute",
+      "title": "Восточный институт стал факультетом",
+      "title_en": "The Oriental Institute becomes a faculty",
+      "start_date": "1920-04-17",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "RU"
+      ],
+      "geographic_scope": "municipal",
+      "location_ids": [
+        "ru-vladivostok"
+      ],
+      "category": "education",
+      "subcategory": "oriental_institute",
+      "historical_summary": "Восточный институт во Владивостоке стал факультетом нового Государственного Дальневосточного университета. 17 апреля земское правительство приняло постановление об открытии университета.",
+      "historical_summary_en": "Vladivostok’s Oriental Institute became a faculty of the new State Far Eastern University. On 17 April the zemstvo government issued the resolution establishing the university.",
+      "affected_groups": [
+        "students",
+        "teachers"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "source_ids": [
+        "ru_vl_guide"
+      ],
+      "evidence": [
+        {
+          "source_id": "ru_vl_guide",
+          "repository": "ГАПК",
+          "url": "https://www.arhiv-25.ru/references/guide/files/funds_guide_vol_01.pdf#page=384",
+          "title": "Путеводитель по фондам Государственного архива Приморского края",
+          "record_identifier": "funds_guide_vol_01.pdf#page=384",
+          "document_date": "2009",
+          "language": "ru",
+          "evidence_type": "institutional_history",
+          "supports": "Дата постановления и преобразование института.",
+          "is_primary": false,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-28",
+          "rights": "Права на воспроизведение не установлены. Только факты в пересказе.",
+          "access_conditions": "Открыто без регистрации. ",
+          "locator": "Т. 1, с. 383, раздел о Восточном институте, примечание 3"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "medium",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "ru-vladivostok-1927-fuel",
+      "title": "Уголь по льду",
+      "title_en": "Coal across the ice",
+      "start_date": "1927",
+      "end_date": null,
+      "date_precision": "year",
+      "approximate": false,
+      "country_codes": [
+        "RU"
+      ],
+      "geographic_scope": "municipal",
+      "location_ids": [
+        "ru-vladivostok"
+      ],
+      "category": "local_economy",
+      "subcategory": "fuel",
+      "historical_summary": "Во Владивостоке начались перебои с углём после того, как из-за наводнения на месяц встали копи. По отчёту горсовета, положение облегчили доставкой тавричанского угля по льду.",
+      "historical_summary_en": "Vladivostok faced coal shortages after flooding halted mining for a month. The city council reported that bringing coal from Tavrichanka across the ice eased the shortage.",
+      "affected_groups": [
+        "residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": true,
+      "source_ids": [
+        "ru_vl_pg"
+      ],
+      "evidence": [
+        {
+          "source_id": "ru_vl_pg",
+          "repository": "ПКПБ им. А. М. Горького",
+          "url": "https://pgpb.ru/digitization/document/data/eyJkb2NfaWQiOjU2OTQsInJlbW90ZSI6IjEyNy4wLjAuMSIsInBhZ2VfaWQiOjE4fQ:1xhwiY:oluGmdDNZcDIMLRgbTDVheYJkYI",
+          "title": "Отчёт о работе Владивостокского горсовета за 1927 год",
+          "record_identifier": "https://pgpb.ru/digitization/document/5694/ стр. 19",
+          "document_date": "1928",
+          "language": "ru",
+          "evidence_type": "municipal_record",
+          "supports": "Перерыв в добыче и доставка угля по льду.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-27",
+          "rights": "Права на воспроизведение не установлены. Только факты в пересказе.",
+          "access_conditions": "Открыто без регистрации. Подписанная ссылка на лист, адрес издания и номер листа в record_identifier.",
+          "locator": "С. 17, пункт «б», снабжение города углём"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "ru-vladivostok-1927-jobless",
+      "title": "Работа через биржу труда",
+      "title_en": "Work through the labour exchange",
+      "start_date": "1927",
+      "end_date": null,
+      "date_precision": "year",
+      "approximate": false,
+      "country_codes": [
+        "RU"
+      ],
+      "geographic_scope": "municipal",
+      "location_ids": [
+        "ru-vladivostok"
+      ],
+      "category": "local_economy",
+      "subcategory": "jobless",
+      "historical_summary": "Во Владивостоке для безработных женщин организовали трудовые коллективы. По сведениям горсовета, работу в них получили больше трёхсот женщин.",
+      "historical_summary_en": "Work groups were set up for unemployed women in Vladivostok. The city council reported that more than three hundred women found work in them.",
+      "affected_groups": [
+        "women",
+        "unemployed"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "source_ids": [
+        "ru_vl_pg"
+      ],
+      "evidence": [
+        {
+          "source_id": "ru_vl_pg",
+          "repository": "ПКПБ им. А. М. Горького",
+          "url": "https://pgpb.ru/digitization/document/data/eyJkb2NfaWQiOjU2OTQsInJlbW90ZSI6IjEyNy4wLjAuMSIsInBhZ2VfaWQiOjIwfQ:1xhwip:sHAIPzGK6h3tk_5F4g--PpJ5isE",
+          "title": "Отчёт о работе Владивостокского горсовета за 1927 год",
+          "record_identifier": "https://pgpb.ru/digitization/document/5694/ стр. 21",
+          "document_date": "1928",
+          "language": "ru",
+          "evidence_type": "municipal_record",
+          "supports": "Создание коллективов для женщин и их охват.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-27",
+          "rights": "Права на воспроизведение не установлены. Только факты в пересказе.",
+          "access_conditions": "Открыто без регистрации. Подписанная ссылка на лист, адрес издания и номер листа в record_identifier.",
+          "locator": "С. 19, перед разделом 6, абзац о помощи безработным женщинам"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "ru-vladivostok-1927-workshops",
+      "title": "Мастерские при школах",
+      "title_en": "Workshops at schools",
+      "start_date": "1927",
+      "end_date": null,
+      "date_precision": "year",
+      "approximate": false,
+      "country_codes": [
+        "RU"
+      ],
+      "geographic_scope": "municipal",
+      "location_ids": [
+        "ru-vladivostok"
+      ],
+      "category": "education",
+      "subcategory": "workshops",
+      "historical_summary": "Во Владивостоке для беспризорных детей открыли мастерские при школах на Первой Речке и в Рабочей слободке. При педагогическом музее вместе с мастерскими устроили интернат.",
+      "historical_summary_en": "Vladivostok opened workshops for homeless children at schools in Pervaya Rechka and Rabochaya Slobodka. The pedagogical museum provided boarding facilities alongside its workshops.",
+      "affected_groups": [
+        "children"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "source_ids": [
+        "ru_vl_pg"
+      ],
+      "evidence": [
+        {
+          "source_id": "ru_vl_pg",
+          "repository": "ПКПБ им. А. М. Горького",
+          "url": "https://pgpb.ru/digitization/document/data/eyJkb2NfaWQiOjU2OTQsInJlbW90ZSI6IjEyNy4wLjAuMSIsInBhZ2VfaWQiOjIxfQ:1xhwj1:hE4tZSescd364dole-HSLj5mArY",
+          "title": "Отчёт о работе Владивостокского горсовета за 1927 год",
+          "record_identifier": "https://pgpb.ru/digitization/document/5694/ стр. 22",
+          "document_date": "1928",
+          "language": "ru",
+          "evidence_type": "municipal_record",
+          "supports": "Места мастерских, интернат при педмузее.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-27",
+          "rights": "Права на воспроизведение не установлены. Только факты в пересказе.",
+          "access_conditions": "Открыто без регистрации. Подписанная ссылка на лист, адрес издания и номер листа в record_identifier.",
+          "locator": "С. 20, раздел 6, последний абзац"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "ru-vladivostok-1937-millionka",
+      "title": "Облава на Миллионке",
+      "title_en": "Raid in Millionka",
+      "start_date": "1937-12-29",
+      "end_date": "1937-12-30",
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "RU"
+      ],
+      "geographic_scope": "municipal",
+      "location_ids": [
+        "ru-vladivostok"
+      ],
+      "category": "repression",
+      "subcategory": "millionka",
+      "historical_summary": "В ночь на 30 декабря милиция перекрыла выходы из владивостокской Миллионки. Во время операции НКВД в квартале прошли массовые аресты китайских жителей.",
+      "historical_summary_en": "On the night of 29–30 December police blocked the exits from Vladivostok’s Millionka district. During the operation the NKVD carried out mass arrests of Chinese residents there.",
+      "affected_groups": [
+        "residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": true,
+      "source_ids": [
+        "ru_vl_pm"
+      ],
+      "evidence": [
+        {
+          "source_id": "ru_vl_pm",
+          "repository": "PrimaMedia",
+          "url": "https://primamedia.ru/news/1261330/",
+          "title": "Китайский Владивосток: как появилась и исчезла легендарная Миллионка - PrimaMedia.ru",
+          "record_identifier": "1261330",
+          "document_date": "2022-03-31",
+          "language": "ru",
+          "evidence_type": "modern_news",
+          "supports": "Район, участники и аресты по историческому очерку.",
+          "is_primary": false,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-27",
+          "rights": "Права на воспроизведение не установлены. Только факты в пересказе.",
+          "access_conditions": "Открыто без регистрации. ",
+          "locator": "Абзац об операции в ночь с 29 на 30 декабря 1937 года"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "medium",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "ru-vladivostok-1974-concerts",
+      "title": "Концерты между выпусками новостей",
+      "title_en": "Concerts between news reports",
+      "start_date": "1974-11",
+      "end_date": null,
+      "date_precision": "month",
+      "approximate": false,
+      "country_codes": [
+        "RU"
+      ],
+      "geographic_scope": "municipal",
+      "location_ids": [
+        "ru-vladivostok"
+      ],
+      "category": "media_communication",
+      "subcategory": "concerts",
+      "historical_summary": "Во Владивостоке между сюжетами о встрече Брежнева с Фордом передавали концерты. Елена Щедрина вспоминала, как в музыкальной редакции заранее составляли программы, а плёнку с переговоров ещё предстояло проявить и смонтировать.",
+      "historical_summary_en": "In Vladivostok concerts aired between reports on the Brezhnev–Ford meeting. Yelena Shchedrina recalled how the music staff prepared the programmes in advance while film of the talks still had to be developed and edited.",
+      "affected_groups": [
+        "residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "source_ids": [
+        "ru_vl_pm",
+        "ru_vl_frus"
+      ],
+      "evidence": [
+        {
+          "source_id": "ru_vl_pm",
+          "repository": "PrimaMedia",
+          "url": "https://primamedia.ru/news/466575/",
+          "title": "Закрытый на 40 лет Владивосток: штамп \"ЗП\" в паспорте, фарцовка и фальшивые портовики - PrimaMedia.ru",
+          "record_identifier": "466575",
+          "document_date": "2023-10-20",
+          "language": "ru",
+          "evidence_type": "oral_testimony",
+          "supports": "Личный рассказ об организации передач.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-27",
+          "rights": "Права на воспроизведение не установлены. Только факты в пересказе.",
+          "access_conditions": "Открыто без регистрации. ",
+          "locator": "Прямая речь Елены Щедриной о работе в музыкальной редакции в 1974 году"
         },
+        {
+          "source_id": "ru_vl_frus",
+          "repository": "Office of the Historian, US Department of State",
+          "url": "https://history.state.gov/historicaldocuments/frus1969-76v16/d90",
+          "title": "Memorandum of Conversation",
+          "record_identifier": "Foreign Relations of the United States, 1969–1976, Volume XVI, Soviet Union, August 1974–December 1976, d90",
+          "document_date": "1974-11-23",
+          "language": "en",
+          "evidence_type": "government_document",
+          "supports": "Месяц и участники встречи.",
+          "is_primary": true,
+          "claim_coverage": "partial",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-27",
+          "rights": "Права на воспроизведение не установлены. Только факты в пересказе.",
+          "access_conditions": "Открыто без регистрации. ",
+          "locator": "Заголовок и датировка записи беседы"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "ru-vladivostok-2020-bus-fifteen",
+      "title": "Пятнадцатый автобус минует фуникулёр",
+      "title_en": "Bus 15 bypasses the funicular",
+      "start_date": "2020-09",
+      "end_date": null,
+      "date_precision": "month",
+      "approximate": false,
+      "country_codes": [
+        "RU"
+      ],
+      "geographic_scope": "municipal",
+      "location_ids": [
+        "ru-vladivostok"
+      ],
+      "category": "infrastructure_transport",
+      "subcategory": "bus_fifteen",
+      "historical_summary": "В сентябре 2020 года автобус № 15 на Русский остров перестал заезжать к фуникулёру. По сообщению VL.ru, студентам из общежитий на Державина приходилось идти пешком две остановки, чтобы сесть на автобус до кампуса.",
+      "historical_summary_en": "In September 2020 bus 15 to Russky Island stopped calling at the funicular. VL.ru reported that students from the dormitories on Derzhavina Street had to walk two stops to catch a bus to campus.",
+      "affected_groups": [
+        "students",
+        "residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "source_ids": [
+        "ru_vl_vl"
+      ],
+      "evidence": [
+        {
+          "source_id": "ru_vl_vl",
+          "repository": "VL.ru",
+          "url": "https://www.newsvl.ru/vlad/2020/09/17/193156/",
+          "title": "Давка в автобусах, несогласованное расписание и исчезнувшие остановки: во Владивостоке частично заработала новая маршрутная сеть (ОПРОС) – Новости Владивостока на VL.ru",
+          "record_identifier": "193156",
+          "document_date": "2020-09-17",
+          "language": "ru",
+          "evidence_type": "contemporary_newspaper",
+          "supports": "Изменение маршрута и пеший участок по состоянию на 17 сентября.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-28",
+          "rights": "Права на воспроизведение не установлены. Только факты в пересказе.",
+          "access_conditions": "Открыто без регистрации. ",
+          "locator": "Абзац об автобусе № 15 и общежитиях на Державина"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "ru-vladivostok-1998-port-blackout",
+      "title": "На пункте пропуска отключили свет",
+      "title_en": "Power cut at the port checkpoint",
+      "start_date": "1998-07",
+      "end_date": null,
+      "date_precision": "month",
+      "approximate": false,
+      "country_codes": [
+        "RU"
+      ],
+      "geographic_scope": "municipal",
+      "location_ids": [
+        "ru-vladivostok"
+      ],
+      "category": "infrastructure_transport",
+      "subcategory": "port_blackout",
+      "historical_summary": "В июле 1998 года отключение электричества на сутки остановило работу пограничников и таможенников на пункте пропуска «Владивосток». Через него оформляли пассажирские лайнеры, грузовые и промысловые суда.",
+      "historical_summary_en": "In July 1998 a power cut halted border and customs work at the Vladivostok checkpoint for a day. It handled passenger liners, cargo ships and fishing vessels.",
+      "affected_groups": [
+        "passengers",
+        "sailors",
+        "port_workers"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "source_ids": [
+        "ru_vl_kom"
+      ],
+      "evidence": [
+        {
+          "source_id": "ru_vl_kom",
+          "repository": "Издательский дом «Коммерсантъ»",
+          "url": "https://www.kommersant.ru/doc/201414",
+          "title": "Приморье - Коммерсантъ",
+          "record_identifier": "201414",
+          "document_date": "1998-07-08",
+          "language": "ru",
+          "evidence_type": "contemporary_newspaper",
+          "supports": "Длительность остановки и обслуживаемые суда.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-28",
+          "rights": "Права на воспроизведение не установлены. Только факты в пересказе.",
+          "access_conditions": "Открыто без регистрации. ",
+          "locator": "№ 121, с. 4, абзац о пункте пропуска «Владивосток»"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "ru-vladivostok-2001-headlights",
+      "title": "Ближний свет среди дня",
+      "title_en": "Headlights in daylight",
+      "start_date": "2001-11",
+      "end_date": null,
+      "date_precision": "month",
+      "approximate": false,
+      "country_codes": [
+        "RU"
+      ],
+      "geographic_scope": "municipal",
+      "location_ids": [
+        "ru-vladivostok"
+      ],
+      "category": "local_economy",
+      "subcategory": "headlights",
+      "historical_summary": "В ноябре 2001 года участники владивостокского автомобильного форума предложили водителям на весь день 28 ноября включить ближний свет. Так они хотели выразить протест против возможного повышения пошлин на подержанные иномарки.",
+      "historical_summary_en": "In November 2001 members of a Vladivostok motoring forum asked drivers to keep their dipped headlights on all day on 28 November. They intended to protest against a possible rise in duties on used foreign cars.",
+      "affected_groups": [
+        "motorists"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "source_ids": [
+        "ru_vl_kom"
+      ],
+      "evidence": [
+        {
+          "source_id": "ru_vl_kom",
+          "repository": "Издательский дом «Коммерсантъ»",
+          "url": "https://www.kommersant.ru/doc/296558",
+          "title": "Владивосток засветил свой протест - Коммерсантъ",
+          "record_identifier": "296558",
+          "document_date": "2001-11-29",
+          "language": "ru",
+          "evidence_type": "contemporary_newspaper",
+          "supports": "Решение участников форума о форме протеста и назначенный день, без оценки числа участников.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-28",
+          "rights": "Права на воспроизведение не установлены. Только факты в пересказе.",
+          "access_conditions": "Открыто без регистрации. ",
+          "locator": "№ 219, с. 9, заключительный абзац о форуме auto.vl.ru"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "ru-vladivostok-2011-gas-boilers",
+      "title": "Газ на второй ТЭЦ",
+      "title_en": "Natural gas at the second power plant",
+      "start_date": "2011-10",
+      "end_date": null,
+      "date_precision": "month",
+      "approximate": false,
+      "country_codes": [
+        "RU"
+      ],
+      "geographic_scope": "municipal",
+      "location_ids": [
+        "ru-vladivostok"
+      ],
+      "category": "infrastructure_transport",
+      "subcategory": "gas_boilers",
+      "historical_summary": "К концу октября на Владивостокской ТЭЦ-2 четыре котла первой очереди уже перевели на природный газ. Энергетики сообщили об этом на совещании 25 и 26 октября.",
+      "historical_summary_en": "By late October four boilers in the first section of Vladivostok’s CHP Plant No. 2 had been converted to natural gas. Power company representatives reported the change at a meeting on 25 and 26 October.",
+      "affected_groups": [
+        "residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false,
+      "source_ids": [
+        "ru_vl_gas"
+      ],
+      "evidence": [
+        {
+          "source_id": "ru_vl_gas",
+          "repository": "RusCable.Ru",
+          "url": "https://www.ruscable.ru/news/2011/10/27/Gazifikatsiya_Vladivostokskoj_TETS-2_budet_prodolz/",
+          "title": "Газификация Владивостокской ТЭЦ-2 будет продолжена",
+          "record_identifier": "Gazifikatsiya_Vladivostokskoj_TETS-2_budet_prodolz",
+          "document_date": "2011-10-27",
+          "language": "ru",
+          "evidence_type": "contemporary_newspaper",
+          "supports": "Число уже переведённых котлов и дата совещания.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-27",
+          "rights": "Права на воспроизведение не установлены. Только факты в пересказе.",
+          "access_conditions": "Открыто без регистрации. ",
+          "locator": "Сообщение Дальневосточной генерирующей компании, первые два абзаца"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "ru-vladivostok-2020-childcare",
+      "title": "Дежурные группы в детских садах",
+      "title_en": "Standby groups in kindergartens",
+      "start_date": "2020-03-27",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "RU"
+      ],
+      "geographic_scope": "municipal",
+      "location_ids": [
+        "ru-vladivostok"
+      ],
+      "category": "education",
+      "subcategory": "childcare",
+      "historical_summary": "27 марта во Владивостоке родителям сообщили, что на следующей неделе детей смогут принять шесть детских садов. С 30 марта по 3 апреля городское управление образования обещало открыть четырнадцать дежурных групп.",
+      "historical_summary_en": "On 27 March parents in Vladivostok were told that six kindergartens would be able to take children the following week. The city education office announced plans for fourteen standby groups from 30 March to 3 April.",
+      "affected_groups": [
+        "parents",
+        "children"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": true,
+      "source_ids": [
+        "ru_vl_vl"
+      ],
+      "evidence": [
+        {
+          "source_id": "ru_vl_vl",
+          "repository": "VL.ru",
+          "url": "https://www.newsvl.ru/covid19/2020/03/27/",
+          "title": "Коронавирус, лента VL.ru за 27 марта 2020 года. Дежурные группы будут работать в шести детских садах Владивостока",
+          "record_identifier": "27",
+          "document_date": "2020-03-27",
+          "language": "ru",
+          "evidence_type": "contemporary_newspaper",
+          "supports": "Сообщение о планах в самой ленте издания. Отдельная статья недоступна, исполнение не подтверждено.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-27",
+          "rights": "Права на воспроизведение не установлены. Только факты в пересказе.",
+          "access_conditions": "Открыто без регистрации. ",
+          "locator": "Выпуск 27 марта, 14 часов 33 минуты, сообщение управления образования"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "ru-vladivostok-2020-power-restored",
+      "title": "Свет вернулся на Лукоморье",
+      "title_en": "Power returns to Lukomorye Street",
+      "start_date": "2020-11-28",
+      "end_date": "2020-11-29",
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "RU"
+      ],
+      "geographic_scope": "municipal",
+      "location_ids": [
+        "ru-vladivostok"
+      ],
+      "category": "disaster",
+      "subcategory": "power_restored",
+      "historical_summary": "28 ноября электричество вернули в большую часть частных домов на Эгершельде, в том числе на улице Лукоморье. На следующий день в нескольких посёлках Русского острова дома ещё оставались без света.",
+      "historical_summary_en": "On 28 November power was restored to most private houses in Egersheld, including homes on Lukomorye Street. The next day some homes in several settlements on Russky Island still had no electricity.",
+      "affected_groups": [
+        "residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": true,
+      "source_ids": [
+        "ru_vl_vl"
+      ],
+      "evidence": [
         {
           "source_id": "ru_vl_vl",
           "repository": "VL.ru",
@@ -3093,15 +3803,69 @@
           "document_date": "2020-11-29",
           "language": "ru",
           "evidence_type": "contemporary_newspaper",
-          "supports": "Дома без света на 29 ноября, без утверждения о непрерывном отключении",
+          "supports": "Вчерашнее подключение на Эгершельде и остающиеся отключения на 29 ноября.",
           "is_primary": true,
-          "claim_coverage": "partial",
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-28",
+          "rights": "Права на воспроизведение не установлены. Только факты в пересказе.",
+          "access_conditions": "Открыто без регистрации. ",
+          "locator": "Абзацы об Эгершельде и посёлках Русского острова"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1"
+    },
+    {
+      "id": "ru-vladivostok-2020-medics",
+      "title": "На смену морем",
+      "title_en": "By sea to work",
+      "start_date": "2020-11-30",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "RU"
+      ],
+      "geographic_scope": "municipal",
+      "location_ids": [
+        "ru-vladivostok"
+      ],
+      "category": "infrastructure_transport",
+      "subcategory": "medics",
+      "historical_summary": "С 30 ноября врачей медицинского центра ДВФУ на Русском острове возили на работу теплоходом «Доброфлота». Пока мост был закрыт, на паром выстраивалась длинная очередь, а теплоход подходил прямо к университетской набережной.",
+      "historical_summary_en": "From 30 November a vessel operated by Dobroflot carried doctors to work at the Far Eastern Federal University medical centre on Russky Island. While the bridge was closed long queues formed for the ferry, and the vessel docked right at the university waterfront.",
+      "affected_groups": [
+        "healthcare_workers"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": true,
+      "source_ids": [
+        "ru_vl_vl"
+      ],
+      "evidence": [
+        {
+          "source_id": "ru_vl_vl",
+          "repository": "VL.ru",
+          "url": "https://www.newsvl.ru/vlad/2020/12/01/195076/",
+          "title": "Врачей медцентра ДВФУ доставляют на Русский остров теплоходом дальневосточной рыболовной компании (ФОТО) – Новости Владивостока на VL.ru",
+          "record_identifier": "195076",
+          "document_date": "2020-12-01",
+          "language": "ru",
+          "evidence_type": "contemporary_newspaper",
+          "supports": "Дата начала рейсов, пассажиры и место высадки.",
+          "is_primary": true,
+          "claim_coverage": "direct",
           "reviewed_content": true,
           "verification_status": "verified",
           "accessed": "2026-12-27",
           "rights": "Права на воспроизведение не установлены. Только факты в пересказе.",
           "access_conditions": "Открыто без регистрации. ",
-          "locator": "Первые два абзаца"
+          "locator": "Начало статьи, сообщения работников медцентра и капитана"
         }
       ],
       "verification_status": "verified",

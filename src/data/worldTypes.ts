@@ -22,6 +22,8 @@ export interface WorldLocation {
   legacyIds: string[];
   /** Registered research locations remain unavailable for generated moves until their pack passes review. */
   researchOnly?: boolean;
+  /** A reviewed later destination can receive residents without being a birthplace. */
+  migrationFromYear?: number;
   /** Periods when the city was divided; a resident lives in one of `into` (absent in packs before world-1.2). */
   partitions?: { from: PartialDate; to: PartialDate; into: string[] }[];
   /** Periods when the unit did not exist and was later restored (GDR Länder 1952–1990). */

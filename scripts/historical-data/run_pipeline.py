@@ -1,6 +1,7 @@
 """Run the offline pipeline: validate → normalise (SQLite) → export (static packs + reports).
 
-  python3 scripts/historical-data/run_pipeline.py            # uses cached Wikidata entities
+  python3 scripts/historical-data/run_pipeline.py --expansion12  # 12-country journal and preservation audit
+  python3 scripts/historical-data/run_pipeline.py            # original six-country journal
   python3 scripts/historical-data/run_pipeline.py --collect  # first refresh missing Wikidata entities (network)
 """
 from __future__ import annotations
@@ -33,5 +34,8 @@ if __name__ == "__main__":
     step(str(HERE / "validate" / "validate.py"), "--quiet-warnings", "--report", "docs/VALIDATION_REPORT.md")
     step(str(HERE / "normalize" / "build_sqlite.py"))
     step(str(HERE / "export" / "export.py"))
-    if (HERE.parents[1] / "research_progress" / "tasks.json").exists():
+    if "--expansion12" in sys.argv:
+        step(str(HERE.parents[0] / "research" / "checkpoint12.py"))
+        step(str(HERE.parents[0] / "research" / "coverage12.py"), "--write")
+    elif (HERE.parents[1] / "research_progress" / "tasks.json").exists():
         step(str(HERE.parents[0] / "research" / "export_checkpoint.py"))

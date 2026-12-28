@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>История бабушки · Двенадцать стран</title>
+<style>
+:root{--ink:#252d32;--muted:#545e64;--accent:#185d56;--fine:#d8d9d3;--paper:#fcfbf7;--pale:#eaf1ed}
+*{box-sizing:border-box}
+body{margin:0 auto;background:var(--paper);color:var(--ink);font:17px/1.53 system-ui,sans-serif;overflow-wrap:anywhere}
+main,header,footer,.filters{width:min(68rem,92%);margin:auto}
+header{padding:3rem 0 1.6rem}
+h1,h2{font:normal clamp(2.4rem,5vw,4.7rem)/1.07 Georgia,serif;letter-spacing:-.03em;margin:.45em 0}
+h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:0}
+h3{font-size:1.04rem;letter-spacing:.015em;color:var(--accent);margin-top:1.65rem}
+h4{margin:1rem 0 .4rem}
+p{margin:.5rem 0 1.1rem;max-width:76ch}
+a,time{color:var(--accent)}
+a:focus-visible,summary:focus-visible,.scroll:focus-visible,select:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #995036;outline-offset:3px}
+small,.meta,label,output,li,.intro{font-size:.92rem;color:var(--muted)}
+small{display:block;font-weight:400;margin:.2rem 0 0}
+.eyebrow{letter-spacing:.09em;text-transform:uppercase;font-size:.81rem;color:var(--accent);font-weight:650}
+.intro{margin-top:1rem;max-width:82ch}
+.intro p{margin:1rem 0}
+.scroll{overflow:auto}
+table{width:100%;border-collapse:collapse;font-size:.86rem;text-align:left}
+th,td{padding:.62rem .52rem;border-bottom:1px solid var(--fine);overflow-wrap:normal;vertical-align:top}
+th{font-weight:550;color:var(--accent);background:var(--pale)}
+td:first-child{font-weight:600}
+nav{position:sticky;top:0;background:var(--pale);border-block:1px solid #c4d6ce;z-index:1}
+.filters{display:grid;grid-template-columns:1fr 1.72fr 1.5fr auto;align-items:end;gap:.45rem 1rem;padding:.7rem 0}
+input,select,button{width:100%;border:1px solid #99aaa3;background:white;color:var(--ink);padding:.55rem .6rem;border-radius:.32rem;font:1rem/1.25 system-ui,sans-serif;min-height:44px}
+input,select{margin-top:.25rem}
+label{min-width:0}
+button{color:white;background:var(--accent);cursor:pointer}
+output{grid-column:1/-1}
+section{padding:1.2rem 0 2.2rem}
+summary{cursor:pointer;min-height:44px;padding:.7rem 0;color:var(--accent);font-weight:550}
+.sources{margin:.7rem 0 1rem;font-size:.95rem}
+ul{padding:0 0 0 1.2rem}
+li{margin-bottom:.55rem;max-width:86ch}
+.card{border-top:1px solid var(--fine)}
+.card>summary{display:grid;grid-template-columns:4rem 1fr 1.25rem;gap:.6rem;align-items:baseline;color:var(--ink);font-size:1.1rem;padding:1rem .5rem}
+.card>summary::-webkit-details-marker{display:none}
+.card>summary::after{content:'+';color:var(--accent);font-size:1.25rem}
+.card[open]>summary::after{content:'−'}
+.card[open]>summary,.card>summary:hover{background:#edf1ed}
+.body{max-width:52rem;margin:0 auto;padding:0 1rem 2rem}
+dt{font-size:.86rem;color:var(--accent);font-weight:550}
+dd{font:1.23rem/1.5 Georgia,serif;margin:0 0 1.2rem}
+.record{border-left:2px solid #c6d5cd;padding-left:1rem;font-size:1rem}
+.record small{font-family:monospace;font-size:.8rem;margin-bottom:.6rem}
+footer{padding:2rem 0}
+[hidden]{display:none!important}
+@media(max-width:850px){
+.filters{grid-template-columns:1fr 1fr;gap:.35rem .5rem}
+nav{position:static}
+header{padding:1.5rem 0 .8rem}
+.card>summary{grid-template-columns:2.6rem 1fr .85rem;font-size:1rem;padding:.9rem 0}
+.body{padding:.25rem .25rem 1.25rem}
+.scroll{overflow:visible}
+table,tbody,tr,td{display:block}
+thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+td{display:grid;grid-template-columns:45% 1fr;gap:.5rem;padding:.28rem .4rem;overflow-wrap:anywhere}
+td:before{content:attr(data-caption);color:var(--muted)}
+td:first-child{background:var(--pale);margin-top:.65rem}
+}
+@media print{nav,footer{display:none}.card{break-inside:avoid}header{padding:0}.scroll{overflow:visible}table{font-size:9pt}}
+</style>
+</head>
+<body>
+<header id="top">
+<div class="eyebrow">История бабушки · 1900–2020</div>
+<h1>Двенадцать стран</h1>
+<p>Материалы для чтения и редакторской проверки. В каждом разделе можно сопоставить то, что говорит бабушка, с тем, что известно по документам. Все реплики сочинены для игры.</p>
+<p><strong>35 городов для начала истории.</strong> Из {{events}} событий расширения у {{primary}} есть прямое подтверждение первичным документом ({{percentage}}%). Записей о повседневной жизни — {{contexts}}. Годы рождения в игре — с 1900 по 1940.</p>
+<details class="intro"><summary>Как читать реплики и оценивать источники</summary>
+<p>Начните с чувствительных вех. В полной подборке есть и общая история России и СССР до 2020 года. Всего вех — {{milestones}}. Первый фильтр включает отмеченные в базе чувствительные вехи и вехи о войнах, оккупации, революциях, репрессиях и бедствиях. Записей расширения с пометкой о чувствительной теме — {{sensitive}}. В одну веху могут входить сразу несколько событий. У одной записи могут быть разные реплики.</p>
+<p>Варианты для разных возрастов показаны рядом для сравнения. В игре прозвучит только подходящий вариант. Дополнительный ответ зависит от вопроса игрока. Для ЮАР отдельные фразы заменяют общую версию в зависимости от выбранной семьи.</p>
+<p>Проверьте, могла ли она это помнить сама, не превратилось ли общее событие в придуманную боль её семьи и не говорит ли она за всех соседей. Под каждой записью есть её код для пометок.</p>
+<p>Фильтр «Сверить» показывает приблизительные даты, неполные доказательства, ошибки доступа 403, сниженную уверенность и записи расширения без прямого первичного документа. Это повод вернуться к источнику. Отдельно в начале каждого раздела перечислены редакторские вопросы.</p>
+<p>Файл работает без сети. Ссылки на документы откроются в браузере при подключении. Доступ отражён на момент исследования. Часть архивов может позднее ограничить просмотр.</p>
+</details>
+<details class="intro"><summary>Покрытие, пробелы и результаты проверок</summary>
+<p>Долю для города считаем по уникальным местным событиям. В числитель попадают события, для которых в реестре отмечено изучение самого документа и прямое подтверждение факта. Региональные и национальные события считаются отдельно. Порог 55% пройден во всех стартовых городах и странах, ориентир 70% достигнут не везде.</p>
+<p>Семь периодов — {{periods}}. Во всех стартовых городах есть хотя бы одна запись в каждом периоде. В таблице приведены годы начала десятилетий, в которых нет местных событий. За 2020-е учтён только 2020 год. Ориентиры на город составляют 40 местных событий, 25 региональных и 25 записей о быте. В последнем столбце указано, где нужны дополнительные материалы.</p>
+<p>Выпуск {{release}} от 28.12.2026 прошёл проверку. Успешных игровых тестов — {{tests}}, исследовательских — {{researchTests}}. Две проверки вне расширения пропущены, для Бразилии и Конго нет пакетов. Сборка для GitHub Pages и проверка контрольных сумм пакетов прошли. Для каждого стартового города проверены обе ветви, сохранение, место жительства, перевод диалогов и путь на карте для пяти годов рождения.</p>
+<p>В Chrome пройдены пять историй с клавиатуры на экранах шириной от 360 до 1280 пикселей. В Томске проверено продолжение после перезагрузки без сети. Новая Абуджа доступна для переезда, проверка старта к ней не относится. Старая Абуджа и новая столица учитываются раздельно.</p>
+<p>Для предыдущего расширения на шесть стран остался отдельный журнал с прежними контрольными суммами. Для этого выпуска сверили 295 исходных файлов данных с версией до начала работы над двенадцатью странами. Историческая точность спорных трактовок и тон реплик требуют чтения редактором.</p>
+</details>
+</header>
+<nav aria-label="Отбор материалов">
+<div class="filters">
+<label>Страна<select id="country"><option value="">Все страны</option>{{options}}</select></label>
+<label>Что читать<select id="mode">
+<option value="first">Чувствительные вехи</option>
+<option value="milestone">Все вехи</option>
+<option value="sensitive">Все чувствительные записи</option>
+<option value="check">Сверить с источником</option>
+<option value="voice">Все реплики в подборке</option>
+<option value="">Вся подборка</option>
+</select></label>
+<label>Поиск в выбранных материалах<input type="search" id="query" placeholder="Город, слово, год или код"></label>
+<button type="button" id="fold">Раскрыть</button>
+<output id="result" aria-live="polite"></output>
+</div>
+</nav>
+<main>{{sections}}</main>
+<footer><a href="#top">В начало</a></footer>
+<script>
+const country = document.querySelector('#country'), mode = document.querySelector('#mode');
+const query = document.querySelector('#query'), result = document.querySelector('#result');
+const fold = document.querySelector('#fold');
+const normalize = s => s.toLowerCase().replaceAll('ё','е').trim();
+const groups = Array.from(document.querySelectorAll('section'), section => {
+  const name = section.querySelector('h2').textContent;
+  const items = Array.from(section.querySelectorAll('.card'), node => {
+    const tags = node.dataset.tags.split(' ');
+    if (tags.includes('milestone') && (tags.includes('sensitive') || tags.includes('editor'))) tags.push('first');
+    return {node, tags, text:normalize(name+' '+node.textContent)};
+  });
+  return {section,items};
+});
+let visible = [], expanded = false;
+function filter(){
+  visible = [];
+  const words = normalize(query.value).split(/\s+/).filter(Boolean);
+  for (const {section,items} of groups) {
+    const selected = !country.value || country.value===section.id;
+    let count = 0;
+    for(const {node,tags,text} of items) {
+      node.hidden = !selected || (mode.value && !tags.includes(mode.value)) || !words.every(w=>text.includes(w));
+      if(!node.hidden) { visible.push(node); count++; }
+    }
+    section.hidden = !selected || (!count && words.length>0);
+  }
+  fold.disabled = !visible.length;
+  expanded = visible.length>0 && visible.every(n=>n.open);
+  fold.textContent = expanded ? 'Свернуть' : 'Раскрыть';
+  result.textContent = visible.length ? 'Показано материалов — '+visible.length : 'Совпадений нет. Измените запрос или выберите всю подборку.';
+}
+function apply(){
+  filter();
+  const bar = document.querySelector('nav');
+  if (bar.getBoundingClientRect().top<=0) window.scrollTo(0,document.querySelector('header').offsetHeight);
+}
+country.onchange = mode.onchange = query.oninput = apply;
+fold.onclick = () => {
+  expanded = !expanded;
+  for (const node of visible) node.open = expanded;
+  fold.textContent = expanded ? 'Свернуть' : 'Раскрыть';
+};
+filter();
+</script>
+</body>
+</html>

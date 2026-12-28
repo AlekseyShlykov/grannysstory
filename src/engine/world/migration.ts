@@ -20,6 +20,9 @@ export function checkMove(world: WorldData, fromId: string, toId: string, year: 
   const to = getLocation(world, toId);
   if (!from || !to) return { ok: false, reason: "unknown place" };
   if (to.researchOnly) return { ok: false, reason: "destination pack is still under research" };
+  if (to.migrationFromYear !== undefined && year < to.migrationFromYear) {
+    return { ok: false, reason: "destination was not yet ready for residents" };
+  }
   if (from.id === to.id) return { ok: false, reason: "same place" };
   if (!existsAt(to, day) || !isSettlement(to)) return { ok: false, reason: "destination is not a settlement that year" };
   if (partitionPartIds(world).has(to.id)) return { ok: false, reason: "part of a divided city; the city itself is the destination" };

@@ -113,12 +113,21 @@ def main():
     data = Dataset().load()
     manifest_path = ROOT / 'public/data/world/manifest.json'
     manifest = json.loads(manifest_path.read_text()).get('coverage', {}) if manifest_path.exists() else {}
-    lines = ['# Расширение на 12 стран и 35 городов: покрытие', '',
-             f'Сгенерирован `scripts/research/coverage12.py --write` {dt.date.today().isoformat()}. Период 1900–2020. '
-             'Доля первичных документов = проверенные местные события, у которых прочитан документ своей эпохи, / все проверенные местные события города; '
-             'унаследованные национальные события в неё не входят. Минимум 55%, цель 70%. '
-             f'Ориентиры на город: {TARGET["local"]} местных событий, {TARGET["regional"]} региональных, {TARGET["contexts"]} записей о повседневности. '
-             'Это ориентиры, а не квоты: недобор показан как есть.', '']
+    lines = ['# Покрытие расширения на 12 стран и 35 городов', '',
+             f'Отчёт собран {dt.date.today().isoformat()} командой `python3 scripts/research/coverage12.py --write`. '
+             'В [едином файле для чтения](EXPANSION_12_REVIEW.html) есть ограничения доступа по странам, '
+             'оставшиеся задачи для городов, реплики и ссылки на документы. '
+             'Результаты тестов приведены в [журнале выпуска](../research_progress/expansion12/STATUS.md).', '',
+             'Местные события считаются по уникальным записям. Доля показывает, для скольких из них '
+             'в реестре отмечено прямое подтверждение прочитанным первичным документом. '
+             'В городскую долю не входят унаследованные события. Минимум 55%, цель 70%. '
+             f'Ориентиры на город составляют {TARGET["local"]} местных событий, {TARGET["regional"]} региональных '
+             f'и {TARGET["contexts"]} записей о повседневности.', '',
+             'Периоды по дате начала события — ' + ', '.join(period_name(i) for i in range(len(PERIODS))) + '. '
+             'Последнее десятилетие содержит только 2020 год. При подсчёте региональных записей учитываются '
+             'границы на даты событий. В последнем столбце указана готовность пакета. Для старой Абуджи '
+             'выбирают `ng-suleja`, новая столица `ng-abuja` доступна только для переезда. '
+             'Для России общенациональные вехи прежних выпусков в долю расширения не входят.', '']
     everything = {}
     for code, (name, cities) in PLAN.items():
         if args.country and code != args.country.upper():
@@ -126,7 +135,7 @@ def main():
         total = country_share(data, code)
         everything.update({event['id']: event for event in data.events if code in event.get('country_codes', []) and applies(event)
                            and (code != 'RU' or event.get('research_standard') == STANDARD)})
-        lines += [f'## {name}', '', f'По стране: {total["verified"]} событий, первичные документы {total["primary"]} ({total["percentage"]}%).', '',
+        lines += [f'## {name}', '', f'Всего событий — {total["verified"]}. С первичными документами — {total["primary"]} ({total["percentage"]}%).', '',
                   '| Город | Местных | Первичных | Доля | Региональных | Повседневность | Нет периодов | Нет местных десятилетий | Десятилетия с <2 событиями | На проверке | Состояние |',
                   '|---|---|---|---|---|---|---|---|---|---|---|']
         for city in cities:
@@ -143,7 +152,7 @@ def main():
         lines.append('')
     if not args.country:
         total = share(everything.values(), data.sources)
-        lines += ['## Всё расширение', '', f'{total["verified"]} событий, первичные документы {total["primary"]} ({total["percentage"]}%).', '']
+        lines += ['## Всё расширение', '', f'Всего событий — {total["verified"]}. С первичными документами — {total["primary"]} ({total["percentage"]}%).', '']
     text = '\n'.join(lines)
     if args.write and not args.country:
         (ROOT / 'docs/EXPANSION_12_COVERAGE.md').write_text(text, encoding='utf-8')

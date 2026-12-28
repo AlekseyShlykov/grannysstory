@@ -9788,7 +9788,8 @@
       "legacyIds": [],
       "partitions": [],
       "abolished": [],
-      "researchOnly": true
+      "migrationFromYear": 1982,
+      "researchOnly": false
     },
     {
       "id": "ng-abuja-emirate",
@@ -12668,6 +12669,12 @@
           "name": "Приморская область",
           "locative": "в Приморской области",
           "from": null,
+          "to": "1922-11-05"
+        },
+        {
+          "name": "Приморская губерния",
+          "locative": "в Приморской губернии",
+          "from": "1922-11-06",
           "to": "1922-11-14"
         }
       ],
@@ -12955,7 +12962,8 @@
       "validTo": null,
       "legacyIds": [],
       "partitions": [],
-      "abolished": []
+      "abolished": [],
+      "researchOnly": false
     },
     {
       "id": "ru-tomsk-oblast",
@@ -13238,7 +13246,8 @@
       "validTo": null,
       "legacyIds": [],
       "partitions": [],
-      "abolished": []
+      "abolished": [],
+      "researchOnly": false
     },
     {
       "id": "ru-west-siberian-krai",

@@ -13,6 +13,7 @@ import { parseSave, serializeSave } from "../src/engine/persistence";
 import { menuRegions, validateSelection, worldRegionOptions } from "../src/engine/setup";
 import { getLocation, historyChainAt, sovereignAt, worldNameAt } from "../src/engine/world/geography";
 import { relevantEvents } from "../src/engine/world/events";
+import { historyPlaceIds } from "../src/engine/world/historyLoading";
 import { checkMove, plausibleDestinations } from "../src/engine/world/migration";
 import { branchCatalog } from "../content/scenes/branchCatalog";
 import { occupations } from "../content/scenes/occupations";
@@ -545,9 +546,23 @@ describe("what is told about Nigeria", () => {
   });
   it("does not send anyone to the new Abuja before there was a city to live in", () => {
     const world = loadWholeWorld();
-    for (const year of [1930, 1960, 1975]) for (const from of ["ng-lagos", "ng-ibadan", "ng-suleja"]) {
+    for (const year of [1930, 1960, 1975, 1976, 1981]) for (const from of ["ng-lagos", "ng-ibadan", "ng-suleja"]) {
       expect(plausibleDestinations(world, from, year).some((place) => place.id === "ng-abuja"), `${from}/${year}`).toBe(false);
     }
+  });
+  it("preloads the new capital and preserves a late move there without merging the two cities", () => {
+    const start = generateSession(selection("ng-suleja", 1940, "new-town-1"), packFor("ng-suleja"));
+    expect(checkMove(world, "ng-lagos", "ng-abuja", 1982).ok).toBe(true);
+    expect(historyPlaceIds(start, world)).toContain("ng-abuja");
+    const ended = play(parseSave(serializeSave(start))!, "pathA");
+    const saved = parseSave(serializeSave(ended))!;
+    expect(saved.biography.residenceHistory.map(({ placeId, fromYear }) => [placeId, fromYear])).toEqual([
+      ["ng-suleja", 1940], ["ng-lagos", 1962], ["ng-abuja", 1982]
+    ]);
+    expect(atlasRoute(saved).points.map((point) => point.placeId)).toEqual(["ng-suleja", "ng-lagos", "ng-abuja"]);
+    expect(biographyIssues(saved)).toEqual([]);
+    const alternative = play(start, "pathB");
+    expect(alternative.biography.residenceHistory.some((place) => place.placeId === "ng-abuja")).toBe(false);
   });
   it("calls Nigeria independent only from October 1960 and tells the move of the capital everywhere", () => {
     const milestones = countryContent.find((entry) => entry.country === "NG")!.milestones;
