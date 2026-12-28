@@ -18,7 +18,7 @@ import { originChoice } from "../engine/origin";
 import { allowedYears, interviewYearForBirthYear, menuRegions, regionOption } from "../engine/setup";
 import { useI18n, yearsLabel } from "../i18n";
 import { LanguageSwitch } from "./LanguageSwitch";
-import { phrase } from "../i18n/languages";
+import { isAutomatic, machineNotice, phrase } from "../i18n/languages";
 import { storyAudio } from "./audio";
 import { eventFeedbackId, loadEventVotes, recordEventVote, syncEventFeedback, type EventVote } from "./eventFeedback";
 import { reportProgress } from "./progressReport";
@@ -95,6 +95,7 @@ function cryptoIndex(length: number): number {
 
 function StartScreen({ onStart }: { onStart: (selection: StartSelection) => Promise<void> }) {
   const { locale, t } = useI18n();
+  const notice = isAutomatic(locale) ? machineNotice[locale] : null;
   const regions = menuRegions();
   const years = allowedYears();
   const [saved] = useState(() => loadGame());
@@ -208,9 +209,10 @@ function StartScreen({ onStart }: { onStart: (selection: StartSelection) => Prom
             </fieldset>
           )}
         </div>
+        {notice && <p id="translation-note" role="note">{notice}</p>}
         <div className="start-actions">
-          <button className="primary" type="button" onClick={startChosen} disabled={loading}>{t(loading ? "Загружаем местный пакет…" : "Начать с выбранными данными")}</button>
-          <button className="secondary" type="button" onClick={startRandom} disabled={loading}>{t("Случайная история")}</button>
+          <button className="primary" type="button" onClick={startChosen} disabled={loading} aria-describedby={notice ? "translation-note" : undefined}>{t(loading ? "Загружаем местный пакет…" : "Начать с выбранными данными")}</button>
+          <button className="secondary" type="button" onClick={startRandom} disabled={loading} aria-describedby={notice ? "translation-note" : undefined}>{t("Случайная история")}</button>
         </div>
         <footer className="start-footer">
           <section className="archive-note" aria-labelledby="archive-note-title">

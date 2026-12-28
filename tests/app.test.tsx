@@ -46,7 +46,7 @@ describe("accessible vertical slice", () => {
     fireEvent.change(screen.getByLabelText("Where was she born?"), { target: { value: "es-madrid" } });
     const disclosure = screen.getByText("Archives and official sources: Spain").closest("details")!;
     expect(disclosure.querySelectorAll("a[href]")).toHaveLength(3);
-    fireEvent.click(screen.getByRole("button", { name: "RU" }));
+    fireEvent.click(screen.getByRole("button", { name: "Русский" }));
     expect(screen.getByRole("group", { name: "Испания" })).toContainElement(screen.getByRole("option", { name: "Мадрид" }));
     expect(screen.getByText("Архивы и официальные источники: Испания")).toBeInTheDocument();
   });
@@ -66,7 +66,7 @@ describe("accessible vertical slice", () => {
 
   it("switches between Russian and English from the fixed menu and remembers the choice", () => {
     const view = render(<I18nProvider><App /></I18nProvider>);
-    const english = screen.getByRole("button", { name: "EN" });
+    const english = screen.getByRole("button", { name: "English" });
     expect(english).toHaveAttribute("aria-pressed", "true");
     expect(screen.getByRole("heading", { name: "Granny's Story" })).toBeInTheDocument();
     expect(screen.getByLabelText("Where was she born?")).toBeInTheDocument();
@@ -74,14 +74,14 @@ describe("accessible vertical slice", () => {
     expect(document.documentElement.lang).toBe("en");
     expect(localStorage.getItem("babushka.locale")).toBe("en");
 
-    fireEvent.click(screen.getByRole("button", { name: "RU" }));
+    fireEvent.click(screen.getByRole("button", { name: "Русский" }));
     expect(screen.getByRole("heading", { name: "История бабушки" })).toBeInTheDocument();
     expect(localStorage.getItem("babushka.locale")).toBe("ru");
 
     view.unmount();
     render(<I18nProvider><App /></I18nProvider>);
     expect(screen.getByRole("heading", { name: "История бабушки" })).toBeInTheDocument();
-    fireEvent.click(screen.getByRole("button", { name: "EN" }));
+    fireEvent.click(screen.getByRole("button", { name: "English" }));
     expect(screen.getByRole("heading", { name: "Granny's Story" })).toBeInTheDocument();
   });
 
@@ -111,7 +111,7 @@ describe("accessible vertical slice", () => {
     await waitFor(() => expect(screen.getByRole("group", { name: "Что спросить" })).toBeInTheDocument());
 
     const firstQuestion = screen.getByRole("group", { name: "Что спросить" }).querySelector("button")?.textContent ?? "";
-    fireEvent.click(screen.getByRole("button", { name: "EN" }));
+    fireEvent.click(screen.getByRole("button", { name: "English" }));
     const translatedGroup = screen.getByRole("group", { name: "What to ask" });
     expect(translatedGroup).toBeInTheDocument();
     expect(translatedGroup.textContent).not.toContain(firstQuestion);

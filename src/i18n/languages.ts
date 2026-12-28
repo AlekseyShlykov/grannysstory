@@ -2,7 +2,8 @@ import phrases from "./phrases.json";
 
 export const automaticLocales = ["fr", "es", "de", "ja", "zh"] as const;
 export type AutomaticLocale = typeof automaticLocales[number];
-export type Locale = "ru" | "en" | AutomaticLocale;
+export const locales = ["ru", "en", ...automaticLocales] as const;
+export type Locale = typeof locales[number];
 export const languageNames: Record<Locale, string> = {
   ru: "Русский", en: "English", fr: "Français", es: "Español", de: "Deutsch", ja: "日本語", zh: "简体中文"
 };
@@ -15,9 +16,7 @@ export function languageTag(locale: Locale): string {
   return locale === "zh" ? "zh-Hans" : locale;
 }
 
-export const machineNotice: Record<Locale, string> = {
-  ru: "Автоперевод с помощью LLM",
-  en: "Automatic translation using an LLM",
+export const machineNotice: Record<AutomaticLocale, string> = {
   fr: "Traduction automatique par LLM",
   es: "Traducción automática con un LLM",
   de: "Automatische Übersetzung mit einem LLM",

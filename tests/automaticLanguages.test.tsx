@@ -16,19 +16,18 @@ const examples = {
 } as const;
 
 describe("additional language editions", () => {
-  it("only describes the five automatic versions as LLM translations and returns focus on Escape", () => {
+  it("lists all seven languages together without a notice and returns focus on Escape", () => {
     localStorage.setItem("babushka.locale", "ru");
     render(<I18nProvider><App /></I18nProvider>);
     const trigger = screen.getByRole("button", { name: /Язык · Русский/ });
     fireEvent.click(trigger);
     const group = screen.getByRole("group", { name: "Язык" });
-    expect(within(group).getAllByRole("button")).toHaveLength(7);
-    for (const locale of automaticLocales) {
-      expect(within(group).getByRole("button", { name: languageNames[locale] })).toHaveAccessibleDescription(machineNotice.ru);
-    }
-    for (const name of ["Русский", "English"]) {
-      expect(within(group).getByRole("button", { name })).not.toHaveAttribute("aria-describedby");
-    }
+    const buttons = within(group).getAllByRole("button");
+    expect(buttons.map(button => button.getAttribute("aria-label"))).toEqual([
+      "Русский", "English", "Français", "Español", "Deutsch", "日本語", "简体中文"
+    ]);
+    expect(group.children).toHaveLength(buttons.length);
+    expect(screen.queryByText(/LLM/)).toBeNull();
     fireEvent.keyDown(group, { key: "Escape" });
     expect(trigger).toHaveAttribute("aria-expanded", "false");
     expect(trigger).toHaveFocus();
@@ -53,7 +52,7 @@ describe("additional language editions", () => {
     render(<I18nProvider><App /></I18nProvider>);
     fireEvent.click(screen.getByRole("button", { name: "Español" }));
     expect(screen.getByRole("status")).toHaveTextContent("Cargando idioma");
-    fireEvent.click(screen.getByRole("button", { name: "RU" }));
+    fireEvent.click(screen.getByRole("button", { name: "Русский" }));
     finish();
     await delayed;
     expect(screen.queryByRole("status")).toBeNull();
@@ -102,13 +101,21 @@ describe("additional language editions", () => {
     expect(region).toHaveValue("es-madrid");
     expect(year).toHaveValue("1932");
     expect(screen.getByRole("group", { name: country }).querySelectorAll("option")).toHaveLength(4);
-    expect(screen.getByText(machineNotice[locale])).toBeInTheDocument();
+    const notice = screen.getByText(machineNotice[locale]);
+    expect(screen.getByRole("main")).toContainElement(notice);
+    const actions = notice.nextElementSibling as HTMLElement;
+    const startButtons = within(actions).getAllByRole("button");
+    expect(startButtons).toHaveLength(2);
+    for (const button of startButtons) expect(button).toHaveAccessibleDescription(machineNotice[locale]);
     expect(localStorage.getItem("babushka.locale")).toBe(locale);
     expect(yearsLabel(24, locale)).toBe(age);
     expect(translateText("Где и когда ты родилась?", locale)).toContain(question);
     view.unmount();
     render(<I18nProvider><App /></I18nProvider>);
     expect(screen.getByRole("heading", { name: title })).toBeVisible();
+    expect(screen.getByText(machineNotice[locale])).toBeVisible();
+    fireEvent.click(screen.getByRole("button", { name: "English" }));
+    expect(screen.queryByText(/LLM/)).toBeNull();
   });
 
   it.each(automaticLocales)("translates the spoken story, optional text, memories and dates in %s", async locale => {

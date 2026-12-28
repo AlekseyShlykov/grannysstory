@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { useI18n, type Locale } from "../i18n";
-import { automaticLocales, isAutomatic, languageNames, languageTag, machineNotice, phrase } from "../i18n/languages";
+import { languageNames, languageTag, locales, phrase } from "../i18n/languages";
 
 export function LanguageSwitch() {
   const { locale, setLocale, pending, languageError } = useI18n();
@@ -30,12 +30,11 @@ export function LanguageSwitch() {
   function option(code: Locale) {
     return (
       <button key={code} type="button" className={locale === code ? "active" : ""}
-        aria-label={open || isAutomatic(code) ? languageNames[code] : code.toUpperCase()}
+        lang={languageTag(code)} aria-label={languageNames[code]}
         aria-pressed={locale === code} title={languageNames[code]}
-        aria-describedby={isAutomatic(code) ? "translation-note" : undefined}
         onClick={() => { setLocale(code); if (open) close(); }}>
         <span className="language-code">{code.toUpperCase()}</span>
-        <span className="language-name" lang={languageTag(code)}>{languageNames[code]}</span>
+        <span className="language-name">{languageNames[code]}</span>
       </button>
     );
   }
@@ -53,9 +52,7 @@ export function LanguageSwitch() {
         </svg>
       </button>
       <div id="language-switch" className={`language-switch${open ? " open" : ""}`} role="group" aria-label={label}>
-        {option("ru")}{option("en")}
-        <span id="translation-note">{machineNotice[locale]}</span>
-        {automaticLocales.map(option)}
+        {locales.map(option)}
       </div>
       {pending && <span className="language-status" role="status" lang={languageTag(pending)}>{phrase(pending, "Loading language…")}</span>}
       {languageError && <span className="language-status" role="alert">{locale === "ru"
