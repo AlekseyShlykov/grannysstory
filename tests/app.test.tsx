@@ -35,6 +35,22 @@ beforeEach(() => {
 });
 
 describe("accessible vertical slice", () => {
+  it("groups all four Spanish cities under Spain and keeps the country label when switching language", () => {
+    localStorage.setItem("babushka.locale", "en");
+    render(<I18nProvider><App /></I18nProvider>);
+    const group = screen.getByRole("group", { name: "Spain" });
+    expect([...group.querySelectorAll("option")].map((option) => option.value).sort()).toEqual([
+      "es-barcelona", "es-madrid", "es-malaga", "es-oviedo"
+    ]);
+    expect(screen.queryByRole("group", { name: "Other places" })).toBeNull();
+    fireEvent.change(screen.getByLabelText("Where was she born?"), { target: { value: "es-madrid" } });
+    const disclosure = screen.getByText("Archives and official sources: Spain").closest("details")!;
+    expect(disclosure.querySelectorAll("a[href]")).toHaveLength(3);
+    fireEvent.click(screen.getByRole("button", { name: "RU" }));
+    expect(screen.getByRole("group", { name: "Испания" })).toContainElement(screen.getByRole("option", { name: "Мадрид" }));
+    expect(screen.getByText("Архивы и официальные источники: Испания")).toBeInTheDocument();
+  });
+
   it("offers the four Japanese cities under Japan and shows their document links", () => {
     render(<App />);
     const group = screen.getByRole("group", { name: "Япония" });
