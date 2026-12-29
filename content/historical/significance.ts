@@ -39,6 +39,20 @@ const categoryWeight: Record<string, number> = {
 
 // Hand-checked weights for records whose category says little (legacy national records are all political_change).
 const overrides: Record<string, number> = {
+  // New Zealand. Local memories have a voice, earthquakes stay in the historical record.
+  "nz-auckland-games": 3,
+  "nz-auckland-bridge": 3,
+  "nz-auckland-tv": 3,
+  "nz-auckland-britomart": 3,
+  "nz-wellington-station": 3,
+  "nz-wellington-centennial": 3,
+  "nz-wellington-te-papa": 3,
+  "nz-wellington-hospital": 3,
+  "nz-christchurch-oamaru": 3,
+  "nz-christchurch-television": 3,
+  "nz-christchurch-games": 3,
+  "nz-christchurch-interchange": 3,
+
   // Canada. Keep sensitive incidents in the atlas. Give everyday local changes a voice.
   "ca-montreal-metro-1966": 3,
   "ca-montreal-theatre-1960": 3,

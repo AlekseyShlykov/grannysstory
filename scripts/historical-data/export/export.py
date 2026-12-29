@@ -266,7 +266,7 @@ def report(data: Dataset, all_events: list, exported: list, contexts: list, cove
         f"Для {', '.join(sorted(PRIMARY_COUNTRIES))} и отдельных записей с отметкой `{PRIMARY_STANDARD}` отдельно считается доля прямых первичных документов. "
         "Официальный современный пересказ и документ, подтверждающий лишь часть более широкого утверждения, "
         "не дают первичную опору записи. В таблице ниже учтены все официальные ссылки. "
-        "См. [первое расширение](EXPANSION_COVERAGE.md), [12 стран](../research_progress/expansion12/STATUS.md) и [Канаду](../research_progress/expansion30/ca/coverage.md).",
+        "См. [первое расширение](EXPANSION_COVERAGE.md), [12 стран](../research_progress/expansion12/STATUS.md) и [очередь из 30 мест](../research_progress/expansion30/STATUS.md).",
         "",
         "## Страны",
         "",
@@ -446,7 +446,7 @@ def is_batch_place(data: Dataset, location: dict) -> bool:
 
 
 BATCH_COUNTRIES = {"RS", "HR", "SI", "BA", "ME", "GR", "AT", "HU", "CZ", "SK", "PT", "IE", "ES", "AR", "CL", "BR", "CU",
-                   "CA", "AU", "ZA", "CD", "NG", "EG", "MA", "JP", "TH", "VN", "SG", "IN", "IR", "PH"}
+                   "CA", "NZ", "AU", "ZA", "CD", "NG", "EG", "MA", "JP", "TH", "VN", "SG", "IN", "IR", "PH"}
 
 
 def strict_place(location: dict) -> bool:
@@ -529,7 +529,7 @@ def archive_quality_report(data: Dataset, events: list, contexts: list, ready: d
         f"Для {', '.join(sorted(PRIMARY_COUNTRIES))} и отдельных записей с отметкой `{PRIMARY_STANDARD}` "
         "в числитель входят только непосредственно подтверждающие утверждение первичные документы с проверенным содержанием и полной метаинформацией. "
         "Современная официальная справка или частично относящаяся фотография не увеличивает эту долю. "
-        "Общий итог ниже смешивает прежнюю и новую методики и не является общей долей первичных источников. См. [первое расширение](EXPANSION_COVERAGE.md), [12 стран](../research_progress/expansion12/STATUS.md) и [Канаду](../research_progress/expansion30/ca/coverage.md).",
+        "Общий итог ниже смешивает прежнюю и новую методики и не является общей долей первичных источников. См. [первое расширение](EXPANSION_COVERAGE.md), [12 стран](../research_progress/expansion12/STATUS.md) и [очередь из 30 мест](../research_progress/expansion30/STATUS.md).",
         "",
         "## Страны",
         "",

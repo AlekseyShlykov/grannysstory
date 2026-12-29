@@ -1,5 +1,9 @@
 {
   "countries": {
+    "new-zealand": {
+      "label": "Новая Зеландия",
+      "sourceIds": ["nz_y1907", "nz_y1990", "nz_teara"]
+    },
     "canada": {
       "label": "Канада",
       "sourceIds": ["ca_cy1945p801", "ca_cy1956p1233"]
@@ -10,6 +14,9 @@
     }
   },
   "regions": {
+    "nz-auckland": ["nz_ac", "nz_b4"],
+    "nz-wellington": ["nz_b3", "nz_b8"],
+    "nz-christchurch": ["nz_b11", "nz_b5"],
     "ca-montreal": ["ca_lois", "ca_stm"],
     "ca-toronto": ["ca_king"],
     "ca-vancouver": ["ca_library"],

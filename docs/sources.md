@@ -15,3 +15,7 @@
 ## Канада, 29 декабря 2026 года
 
 [Канадский реестр](../data/sources/ca.json) включает 72 записи. В [событиях](../data/historical/canada) и [контекстах](../data/contexts/canada/reviewed.json) для каждого документа приведены реквизиты, условия доступа, права и границы подтверждаемого утверждения. Для 81 из 114 событий есть прямой первичный документ. Отдельные городские доли и оставшиеся пробелы перечислены в [отчёте](../research_progress/expansion30/ca/coverage.md). В игре используются пересказы. Координаты трёх городов взяты из GeoNames по [лицензии CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+## Новая Зеландия, 29 декабря 2026 года
+
+В [реестре](../data/sources/nz.json) 38 записей. Реквизиты, адреса, язык, границы подтверждения и условия использования указаны в [событиях](../data/historical/new-zealand) и [бытовых контекстах](../data/contexts/new-zealand/reviewed.json). Для координат использованы данные [GeoNames](https://www.geonames.org/NZ/largest-cities-in-new-zealand.html) по [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Опубликованы собственные краткие пересказы с атрибуцией. Материалы Te Ara на языке маори учтены как вторичное описание. [Отчёт и ограничения](../research_progress/expansion30/nz/README.md) и [подсчёт по городам](../research_progress/expansion30/nz/coverage.md).

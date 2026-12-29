@@ -14,8 +14,9 @@ PROGRESS = ROOT / "research_progress/expansion30"
 WORLD = ROOT / "public/data/world"
 PLAN = json.loads((PROGRESS / "plan.json").read_text())
 # Only admit a country to this audit once all its authors' files are in the release tree.
-RELEASES = {"CA": "Канада"}
-CITIES = {"ca-montreal": "Монреаль", "ca-toronto": "Торонто", "ca-vancouver": "Ванкувер"}
+RELEASES = {"CA": "Канада", "NZ": "Новая Зеландия"}
+CITIES = {"ca-montreal": "Монреаль", "ca-toronto": "Торонто", "ca-vancouver": "Ванкувер",
+          "nz-auckland": "Окленд", "nz-wellington": "Веллингтон", "nz-christchurch": "Крайстчерч"}
 
 
 def require(ok, message):
@@ -66,7 +67,7 @@ def verify_rows(rows, sources, exported, table):
 
 
 def coverage(data, events, contexts, city, gate):
-    own = [e for e in events if city in e["location_ids"]]
+    own = [e for e in events if e["geographic_scope"] == "municipal" and city in e["location_ids"]]
     result = share(own, data.sources)
     years = {event_span(e)[0].year for e in own if e["verification_status"] == "verified"}
     local = [c for c in contexts if c["location_id"] == city]
@@ -115,17 +116,18 @@ def main():
                        unverified=[e["id"] for e in events + contexts if e["verification_status"] != "verified"])
         path = PROGRESS / code.lower()
         atomic_write(path / "checkpoint.json", summary)
+        area = "Провинция" if code == "CA" else "Регион"
         lines = [f"# {RELEASES[code]} · 1900–2020", "",
                  f"Событий {len(summary['verified_event_ids'])}, в том числе общегосударственных {summary['national']}. "
                  f"Прямые первичные документы у {countries[code]['primary']} ({countries[code]['percentage']}%). "
                  f"Записей быта {len(summary['verified_context_ids'])}. Непроверенных записей {len(summary['unverified'])}.", "",
-                 "| Город | Местные | Из них первичные | Доля | Провинция | Местный быт | Периоды из 7 | Нет местных событий в десятилетиях | Непроверено | Статус пакета |",
+                 f"| Город | Местные | Из них первичные | Доля | {area} | Местный быт | Периоды из 7 | Нет местных событий в десятилетиях | Непроверено | Статус пакета |",
                  "|---|---:|---:|---:|---:|---:|---:|---|---:|---|"]
         for city in cities:
             x = jobs[city]
             gaps = ", ".join(str(y) for y in x["missingLocalDecades"]) or "—"
             lines.append(f"| {CITIES[city]} | {x['verified']} | {x['primary']} | {x['percentage']}% | {x['regional']} | {x['contexts']} | {len(x['eras'])} | {gaps} | {len(x['unverified'])} | {x['state']} |")
-        lines += ["", "Городская доля учитывает уникальные местные события. В региональном столбце указаны события провинции. "
+        lines += ["", "Городская доля учитывает уникальные местные события. В региональном столбце указаны события соответствующего региона на дату события. "
                   "Контексты и унаследованные события в городскую долю не входят. Последнее десятилетие ограничено 2020 годом.",
                   "", "[Периоды, пробелы, ID источников и событий](checkpoint.json) · [Проверки, ограничения и следующие задачи](README.md)", ""]
         atomic_write(path / "coverage.md", "\n".join(lines))

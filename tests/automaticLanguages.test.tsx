@@ -9,6 +9,8 @@ import { birthStatements } from "../content/scenes/birthVoice";
 import type { WorldPack } from "../src/data/worldTypes";
 import { content } from "../content/scenes/countries/ca";
 import english from "../src/i18n/en/ca.json";
+import { content as nzContent } from "../content/scenes/countries/nz";
+import nzEnglish from "../src/i18n/en/nz.json";
 
 const examples = {
   fr: ["L’histoire de Mamie", "Espagne", "24 ans", "Où et quand"],
@@ -167,32 +169,46 @@ describe("additional language editions", () => {
     expect(translateText("Польша стала членом НАТО.", locale)).not.toMatch(/[А-Яа-яЁё]|\b(Poland|became)\b/u);
   });
 
-  it("translates the Canadian story, archive and menu in each automatic edition", async () => {
-    const lines = new Set(Object.values(english.exact));
+  it.each([
+    { code: "ca", story: content, translation: english, cities: ["в Монреале", "в Ванкувере", "в Торонто"] },
+    { code: "nz", story: nzContent, translation: nzEnglish, cities: ["в Окленде", "в Веллингтоне", "в Крайстчерче"] }
+  ])("translates the $code story, archive and menu in each automatic edition", async ({code, story, translation, cities}) => {
+    const lines = new Set<string>(Object.values(translation.exact));
     const packs = import.meta.glob<WorldPack>(
-      ["../public/data/world/packs/ca.json", "../public/data/world/packs/ca-*.json"],
+      ["../public/data/world/packs/ca.json", "../public/data/world/packs/ca-*.json",
+        "../public/data/world/packs/nz.json", "../public/data/world/packs/nz-*.json"],
       { eager: true, import: "default" }
     );
-    expect(Object.keys(packs)).toHaveLength(7);
-    for (const pack of Object.values(packs)) {
+    const local = Object.values(packs).filter(p => p.locationId === code || p.locationId.startsWith(code + "-"));
+    expect(local.length).toBeGreaterThanOrEqual(7);
+    for (const pack of local) {
       for (const item of Object.values(pack.translations ?? {})) lines.add(item);
     }
-    expect(lines.size).toBeGreaterThan(400);
+    expect(lines.size).toBeGreaterThan(code === 'ca' ? 400 : 275);
     for (const locale of automaticLocales) {
       await loadLanguage(locale);
       expect([...lines].filter(line => !languages.localizedLine(locale, line)), locale).toEqual([]);
-      for (const place of ["в Монреале", "в Ванкувере", "в Торонто"]) {
+      if (code === "nz") {
+        // The game can prepend a personal memory or append her age to a job vignette.
+        const job = "В Окленде меня взяли в переплётную мастерскую. Первое время я складывала листы, а глазами всё пыталась прочесть, чем кончится.";
+        const translated = translateText(job, locale);
+        const extended = translateText(job + " Мне тогда было 18 лет.", locale);
+        expect(extended).toContain(translated);
+        expect(extended).toContain("18");
+        expect(translateText("Забота не обязана быть безотказной. Я это поняла поздно, зато на всю жизнь.", locale)).not.toContain("Caring");
+      }
+      for (const place of cities) {
         for (const statement of birthStatements) {
           const birth = translateText(statement(1932, place), locale);
           expect(birth).toContain("1932");
           expect(birth).not.toMatch(/[А-Яа-яЁё]|でで|在在/);
         }
       }
-      for (const narrative of Object.values(content.regionNarratives)) {
+      for (const narrative of Object.values(story.regionNarratives)) {
         const line = translateText(narrative.openingText, locale);
         expect(line).not.toMatch(/[А-Яа-яЁё]/);
         expect(line).not.toEqual(translateText(narrative.openingText, "en"));
-        expect(translateText("Родилась в Торонто, в 1932 году. " + narrative.openingText, locale)).toContain(line);
+        expect(translateText(`Родилась ${cities[0]}, в 1932 году. ` + narrative.openingText, locale)).toContain(line);
       }
     }
   });

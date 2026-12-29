@@ -521,6 +521,14 @@ export function commitBranch(state: GameSessionState, outcomeId: "pathA" | "path
         { placeId, fromYear: active.year, toYear: state.selection.conversationYear }
       ], state.selection.runSeed)
     : state.biography.residenceHistory;
+  // These two household events are generated before any move, with a provisional birthplace.
+  // Leave already told stories and events tied to a specific historical place untouched.
+  const lifeEvents = residenceHistory === state.biography.residenceHistory ? state.biography.lifeEvents
+    : state.biography.lifeEvents.map(event => {
+      if (event.known || event.year < active.year ||
+          (event.id !== "life:family-connection" && event.id !== "life:ordinary")) return event;
+      return { ...event, placeId: placeAtYear(residenceHistory, event.year) ?? event.placeId };
+    });
   const work = active.type === "profession" ? workAfterProfessionChoice(state, placeId, active.year, outcomeId) : state.biography.work;
   const flags = [...state.biography.flags];
   if (active.type === "marriage") flags.push(outcomeId === "pathA" ? "married" : "chose_not_to_marry");
@@ -534,7 +542,7 @@ export function commitBranch(state: GameSessionState, outcomeId: "pathA" | "path
       branches: state.biography.branches.map((branch) => branch.id === active.id
         ? { ...branch, ...(moves ? { destinationPlaceId: destination } : {}), resolved: true, outcome: { id: outcomeId, committedAtStep: state.dialogue.step } }
         : branch),
-      lifeEvents: [...state.biography.lifeEvents, branchEvent, consequenceEvent]
+      lifeEvents: [...lifeEvents, branchEvent, consequenceEvent]
     },
     memories: [
       ...state.memories,

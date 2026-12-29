@@ -10587,6 +10587,313 @@
       "abolished": []
     },
     {
+      "id": "nz",
+      "type": "state",
+      "level": "national",
+      "country": "NZ",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Новая Зеландия",
+          "locative": "в Новой Зеландии",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "world",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "nz-auckland",
+      "type": "city",
+      "level": "municipal",
+      "country": "NZ",
+      "settlementClass": "large_city",
+      "wikidata": null,
+      "coordinates": {
+        "lat": -36.849,
+        "lon": 174.763
+      },
+      "names": [
+        {
+          "name": "Окленд",
+          "locative": "в Окленде",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "nz",
+          "from": null,
+          "to": "1962-12-31"
+        },
+        {
+          "id": "nz-auckland-region-early",
+          "from": "1963",
+          "to": "1989-10-31"
+        },
+        {
+          "id": "nz-auckland-region",
+          "from": "1989-11-01",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
+      "id": "nz-auckland-region",
+      "type": "region",
+      "level": "regional",
+      "country": "NZ",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Оклендский регион",
+          "locative": "в Оклендском регионе",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "nz",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1989-11-01",
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "nz-auckland-region-early",
+      "type": "region",
+      "level": "regional",
+      "country": "NZ",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Оклендский регион",
+          "locative": "в Оклендском регионе",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "nz",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1963",
+      "validTo": "1989-10-31",
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "nz-canterbury-region",
+      "type": "region",
+      "level": "regional",
+      "country": "NZ",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Кентербери",
+          "locative": "в Кентербери",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "nz",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1989-11-01",
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "nz-christchurch",
+      "type": "city",
+      "level": "municipal",
+      "country": "NZ",
+      "settlementClass": "large_city",
+      "wikidata": null,
+      "coordinates": {
+        "lat": -43.533,
+        "lon": 172.633
+      },
+      "names": [
+        {
+          "name": "Крайстчерч",
+          "locative": "в Крайстчерче",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "nz",
+          "from": null,
+          "to": "1989-10-31"
+        },
+        {
+          "id": "nz-canterbury-region",
+          "from": "1989-11-01",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
+      "id": "nz-wellington",
+      "type": "city",
+      "level": "municipal",
+      "country": "NZ",
+      "settlementClass": "capital",
+      "wikidata": null,
+      "coordinates": {
+        "lat": -41.287,
+        "lon": 174.776
+      },
+      "names": [
+        {
+          "name": "Веллингтон",
+          "locative": "в Веллингтоне",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "nz",
+          "from": null,
+          "to": "1979-12-31"
+        },
+        {
+          "id": "nz-wellington-region-early",
+          "from": "1980",
+          "to": "1989-10-31"
+        },
+        {
+          "id": "nz-wellington-region",
+          "from": "1989-11-01",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
+      "id": "nz-wellington-region",
+      "type": "region",
+      "level": "regional",
+      "country": "NZ",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Веллингтонский регион",
+          "locative": "в Веллингтонском регионе",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "nz",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1989-11-01",
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "nz-wellington-region-early",
+      "type": "region",
+      "level": "regional",
+      "country": "NZ",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Веллингтонский регион",
+          "locative": "в Веллингтонском регионе",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "nz",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1980",
+      "validTo": "1989-10-31",
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
       "id": "ph",
       "type": "state",
       "level": "national",

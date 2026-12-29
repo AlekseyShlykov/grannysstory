@@ -1,0 +1,455 @@
+{
+  "locations": [
+    {
+      "id": "nz",
+      "type": "state",
+      "country": "NZ",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Colony of New Zealand",
+          "lang": "en",
+          "from": null,
+          "to": "1907-09-25"
+        },
+        {
+          "name": "Dominion of New Zealand",
+          "lang": "en",
+          "from": "1907-09-26",
+          "to": "1947-11-24"
+        },
+        {
+          "name": "New Zealand",
+          "lang": "en",
+          "from": "1947-11-25",
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Новая Зеландия",
+          "name_en": "New Zealand",
+          "locative": "в Новой Зеландии",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "world",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "nz_dom",
+        "nz_y1907"
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "Единая шкала для новозеландских событий. До 26.09.1907 самоуправляющаяся британская колония, затем доминион Британской империи. Смена названия не означала независимости. Принятие Вестминстерского статута 25.11.1947 ограничило законодательные полномочия Вестминстера, последние положения отменены Конституционным актом 1986 года. Имя страны после 1947 года дано в краткой форме, не как дата отмены титула доминиона."
+    },
+    {
+      "id": "nz-auckland-region-early",
+      "type": "region",
+      "country": "NZ",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Auckland Regional Authority",
+          "lang": "en",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Оклендский регион",
+          "name_en": "Auckland Regional Authority",
+          "locative": "в Оклендском регионе",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "nz",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "nz_y1990"
+      ],
+      "valid_from": "1963",
+      "valid_to": "1989-10-31",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "Auckland Regional Authority до реформы местной власти. Год учреждения в официальном справочнике указан без дня."
+    },
+    {
+      "id": "nz-auckland-region",
+      "type": "region",
+      "country": "NZ",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Auckland Region",
+          "lang": "en",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Оклендский регион",
+          "name_en": "Auckland Region",
+          "locative": "в Оклендском регионе",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "nz",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "nz_y1990",
+        "nz_ac"
+      ],
+      "valid_from": "1989-11-01",
+      "valid_to": null,
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "Регион с 1 ноября 1989 года по таблице 3.14. С 1 ноября 2010 года местный и региональный уровень объединены в Auckland Council. Контуры региона на карте не восстанавливаются."
+    },
+    {
+      "id": "nz-auckland",
+      "type": "city",
+      "country": "NZ",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Auckland",
+          "lang": "en",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Окленд",
+          "name_en": "Auckland",
+          "locative": "в Окленде",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": {
+        "lat": -36.849,
+        "lon": 174.763,
+        "source_id": "nz_geo"
+      },
+      "parents": [
+        {
+          "id": "nz",
+          "from": null,
+          "to": "1962-12-31"
+        },
+        {
+          "id": "nz-auckland-region-early",
+          "from": "1963",
+          "to": "1989-10-31"
+        },
+        {
+          "id": "nz-auckland-region",
+          "from": "1989-11-01",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "nz_geo",
+        "nz_y1990",
+        "nz_ac"
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "Точка города по GeoNames. Ветвь регионального управления добавлена с 1963 года. Более ранний город показан непосредственно в стране. Не моделируются старые округа специального назначения и изменения границ пригородов.",
+      "settlement_class": "large_city",
+      "coordinate_evidence_url": "https://www.geonames.org/NZ/largest-cities-in-new-zealand.html",
+      "narrative_review": "verified"
+    },
+    {
+      "id": "nz-wellington-region-early",
+      "type": "region",
+      "country": "NZ",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Wellington Regional Council",
+          "lang": "en",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Веллингтонский регион",
+          "name_en": "Wellington Regional Council",
+          "locative": "в Веллингтонском регионе",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "nz",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "nz_y1990"
+      ],
+      "valid_from": "1980",
+      "valid_to": "1989-10-31",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "Wellington Regional Council до реформы местной власти. Год учреждения в официальном справочнике указан без дня."
+    },
+    {
+      "id": "nz-wellington-region",
+      "type": "region",
+      "country": "NZ",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Wellington Region",
+          "lang": "en",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Веллингтонский регион",
+          "name_en": "Wellington Region",
+          "locative": "в Веллингтонском регионе",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "nz",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "nz_y1990"
+      ],
+      "valid_from": "1989-11-01",
+      "valid_to": null,
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "Регион с 1 ноября 1989 года по таблице 3.14."
+    },
+    {
+      "id": "nz-wellington",
+      "type": "city",
+      "country": "NZ",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Wellington",
+          "lang": "en",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Веллингтон",
+          "name_en": "Wellington",
+          "locative": "в Веллингтоне",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": {
+        "lat": -41.287,
+        "lon": 174.776,
+        "source_id": "nz_geo"
+      },
+      "parents": [
+        {
+          "id": "nz",
+          "from": null,
+          "to": "1979-12-31"
+        },
+        {
+          "id": "nz-wellington-region-early",
+          "from": "1980",
+          "to": "1989-10-31"
+        },
+        {
+          "id": "nz-wellington-region",
+          "from": "1989-11-01",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "nz_geo",
+        "nz_y1990"
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "Точка города по GeoNames. Ветвь регионального управления добавлена с 1980 года. Более ранний город показан непосредственно в стране. Не моделируются старые округа специального назначения и изменения границ пригородов.",
+      "settlement_class": "capital",
+      "coordinate_evidence_url": "https://www.geonames.org/NZ/largest-cities-in-new-zealand.html",
+      "narrative_review": "verified"
+    },
+    {
+      "id": "nz-canterbury-region",
+      "type": "region",
+      "country": "NZ",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Canterbury Region",
+          "lang": "en",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Кентербери",
+          "name_en": "Canterbury Region",
+          "locative": "в Кентербери",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "nz",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "nz_y1990"
+      ],
+      "valid_from": "1989-11-01",
+      "valid_to": null,
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "Регион с 1 ноября 1989 года по таблице 3.14."
+    },
+    {
+      "id": "nz-christchurch",
+      "type": "city",
+      "country": "NZ",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Christchurch",
+          "lang": "en",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Крайстчерч",
+          "name_en": "Christchurch",
+          "locative": "в Крайстчерче",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": {
+        "lat": -43.533,
+        "lon": 172.633,
+        "source_id": "nz_geo"
+      },
+      "parents": [
+        {
+          "id": "nz",
+          "from": null,
+          "to": "1989-10-31"
+        },
+        {
+          "id": "nz-canterbury-region",
+          "from": "1989-11-01",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "nz_geo",
+        "nz_y1990"
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "Точка города по GeoNames. Ветвь регионального управления добавлена с 1989 года. Более ранний город показан непосредственно в стране. Не моделируются старые округа специального назначения и изменения границ пригородов.",
+      "settlement_class": "large_city",
+      "coordinate_evidence_url": "https://www.geonames.org/NZ/largest-cities-in-new-zealand.html",
+      "narrative_review": "verified"
+    }
+  ]
+}

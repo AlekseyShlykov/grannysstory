@@ -4926,6 +4926,139 @@
       "valid_from": "1976-02-05",
       "valid_to": null
     },
+    "nz": {
+      "parents": [
+        {
+          "id": "world",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "nz-auckland-region-early": {
+      "parents": [
+        {
+          "id": "nz",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1963",
+      "valid_to": "1989-10-31"
+    },
+    "nz-auckland-region": {
+      "parents": [
+        {
+          "id": "nz",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1989-11-01",
+      "valid_to": null
+    },
+    "nz-auckland": {
+      "parents": [
+        {
+          "id": "nz",
+          "from": null,
+          "to": "1962-12-31"
+        },
+        {
+          "id": "nz-auckland-region-early",
+          "from": "1963",
+          "to": "1989-10-31"
+        },
+        {
+          "id": "nz-auckland-region",
+          "from": "1989-11-01",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "nz-wellington-region-early": {
+      "parents": [
+        {
+          "id": "nz",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1980",
+      "valid_to": "1989-10-31"
+    },
+    "nz-wellington-region": {
+      "parents": [
+        {
+          "id": "nz",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1989-11-01",
+      "valid_to": null
+    },
+    "nz-wellington": {
+      "parents": [
+        {
+          "id": "nz",
+          "from": null,
+          "to": "1979-12-31"
+        },
+        {
+          "id": "nz-wellington-region-early",
+          "from": "1980",
+          "to": "1989-10-31"
+        },
+        {
+          "id": "nz-wellington-region",
+          "from": "1989-11-01",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "nz-canterbury-region": {
+      "parents": [
+        {
+          "id": "nz",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1989-11-01",
+      "valid_to": null
+    },
+    "nz-christchurch": {
+      "parents": [
+        {
+          "id": "nz",
+          "from": null,
+          "to": "1989-10-31"
+        },
+        {
+          "id": "nz-canterbury-region",
+          "from": "1989-11-01",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
     "ph-colony": {
       "parents": [
         {
