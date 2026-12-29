@@ -631,6 +631,90 @@
       "valid_from": null,
       "valid_to": null
     },
+    "ca": {
+      "parents": [
+        {
+          "id": "world",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "ca-quebec": {
+      "parents": [
+        {
+          "id": "ca",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "ca-ontario": {
+      "parents": [
+        {
+          "id": "ca",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "ca-bc": {
+      "parents": [
+        {
+          "id": "ca",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "ca-montreal": {
+      "parents": [
+        {
+          "id": "ca-quebec",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "ca-toronto": {
+      "parents": [
+        {
+          "id": "ca-ontario",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "ca-vancouver": {
+      "parents": [
+        {
+          "id": "ca-bc",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
     "cl": {
       "parents": [
         {

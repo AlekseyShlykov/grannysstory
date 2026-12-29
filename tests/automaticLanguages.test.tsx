@@ -6,6 +6,9 @@ import { automaticLocales, languageNames, languageTag, loadLanguage, machineNoti
 import * as languages from "../src/i18n/languages";
 import phrases from "../src/i18n/phrases.json";
 import { birthStatements } from "../content/scenes/birthVoice";
+import type { WorldPack } from "../src/data/worldTypes";
+import { content } from "../content/scenes/countries/ca";
+import english from "../src/i18n/en/ca.json";
 
 const examples = {
   fr: ["L’histoire de Mamie", "Espagne", "24 ans", "Où et quand"],
@@ -162,5 +165,35 @@ describe("additional language editions", () => {
     expect(translateText(reply, locale)).toContain(translateText(memory, locale));
     expect(translateText("Муниципальное метро Киото открылось участком Китаодзи–Киото.", locale)).not.toMatch(/[А-Яа-яЁё]|Kyoto Municipal Subway/u);
     expect(translateText("Польша стала членом НАТО.", locale)).not.toMatch(/[А-Яа-яЁё]|\b(Poland|became)\b/u);
+  });
+
+  it("translates the Canadian story, archive and menu in each automatic edition", async () => {
+    const lines = new Set(Object.values(english.exact));
+    const packs = import.meta.glob<WorldPack>(
+      ["../public/data/world/packs/ca.json", "../public/data/world/packs/ca-*.json"],
+      { eager: true, import: "default" }
+    );
+    expect(Object.keys(packs)).toHaveLength(7);
+    for (const pack of Object.values(packs)) {
+      for (const item of Object.values(pack.translations ?? {})) lines.add(item);
+    }
+    expect(lines.size).toBeGreaterThan(400);
+    for (const locale of automaticLocales) {
+      await loadLanguage(locale);
+      expect([...lines].filter(line => !languages.localizedLine(locale, line)), locale).toEqual([]);
+      for (const place of ["в Монреале", "в Ванкувере", "в Торонто"]) {
+        for (const statement of birthStatements) {
+          const birth = translateText(statement(1932, place), locale);
+          expect(birth).toContain("1932");
+          expect(birth).not.toMatch(/[А-Яа-яЁё]|でで|在在/);
+        }
+      }
+      for (const narrative of Object.values(content.regionNarratives)) {
+        const line = translateText(narrative.openingText, locale);
+        expect(line).not.toMatch(/[А-Яа-яЁё]/);
+        expect(line).not.toEqual(translateText(narrative.openingText, "en"));
+        expect(translateText("Родилась в Торонто, в 1932 году. " + narrative.openingText, locale)).toContain(line);
+      }
+    }
   });
 });

@@ -39,6 +39,36 @@ const categoryWeight: Record<string, number> = {
 
 // Hand-checked weights for records whose category says little (legacy national records are all political_change).
 const overrides: Record<string, number> = {
+  // Canada. Keep sensitive incidents in the atlas. Give everyday local changes a voice.
+  "ca-montreal-metro-1966": 3,
+  "ca-montreal-theatre-1960": 3,
+  "ca-montreal-games-1976": 3,
+  "ca-montreal-books-2020": 3,
+  "ca-quebec-vote-1940": 3,
+  "ca-quebec-school-strike-1967": 3,
+  "ca-quebec-french-1977": 3,
+  "ca-toronto-streetcars-1921": 3,
+  "ca-toronto-subway-1954": 3,
+  "ca-toronto-orchestra-1960": 3,
+  "ca-toronto-king-2017": 3,
+  "ca-vancouver-election-1918": 3,
+  "ca-vancouver-flight-1955": 3,
+  "ca-vancouver-games-1954": 3,
+  "ca-vancouver-expo-1986": 3,
+  "ca-vancouver-burrard-2009": 3,
+  "ca-postage-1926": 3,
+  "ca-trains-1955": 3,
+  "ca-colour-1966": 3,
+  "ca-polymer-2011": 3,
+  "ca-toronto-carpet-1902": 4,
+  "ca-vancouver-komagata-1914": 1,
+  "ca-montreal-ice-1998": 1,
+  "ca-toronto-fire-1904": 1,
+  "ca-toronto-emergency-2020": 1,
+  "ca-immigration-1966": 1,
+  "ca-crisis-2008": 1,
+  "ca-pandemic-2020": 1,
+
   // Tomsk and Vladivostok. Everyday city memories with their own voices.
   "ru-tomsk-first-steamboat-outing-1903": 3,
   "ru-tomsk-higher-womens-courses-opened-1910": 3,

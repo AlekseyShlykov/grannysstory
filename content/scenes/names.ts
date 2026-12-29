@@ -18,6 +18,17 @@ export interface NamePalette {
 }
 
 export const namePalettes: Record<string, NamePalette> = {
+  // Fictional families. A local palette does not determine citizenship or the language spoken at home.
+  CA: {
+    firstNames: ["Клара", "Эдит", "Грейс", "Мари", "Элси", "Лилиан", "Рут", "Дороти", "Кэтлин", "Хелен"],
+    surnames: ["Миллер", "Хьюз", "Мартин", "Кларк", "Грин", "Ли", "Чен", "Фрейзер", "Уилсон", "Тейлор"],
+    byPlace: {
+      "ca-montreal": {
+        firstNames: ["Люсьенна", "Жанна", "Мадлен", "Симона", "Ивонна", "Эдит", "Роза", "Мари", "Грейс", "Клара"],
+        surnames: ["Трамбле", "Лавуа", "Бушар", "Ганьон", "Руа", "Морен", "Картье", "Кларк", "Мартин", "Хьюз"]
+      }
+    }
+  },
   // Common girls' names of New South Wales registers of 1900–1940 (secondary retellings, see research notes) with
   // ordinary English-language surnames; says nothing about families that came from elsewhere or were always there.
   AU: {

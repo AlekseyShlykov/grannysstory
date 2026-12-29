@@ -1,0 +1,336 @@
+{
+  "locations": [
+    {
+      "id": "ca",
+      "type": "state",
+      "country": "CA",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Canada",
+          "lang": "en",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Канада",
+          "name_en": "Canada",
+          "locative": "в Канаде",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "world",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "ca_cy1921p108",
+        "ca_cy1954p1261",
+        "ca_westminster"
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "На всём отрезке три провинции входят в Канаду. Статус доминиона и расширение законодательной самостоятельности в 1931 году не означают смены страны проживания. Правила из Великобритании напрямую не наследуются."
+    },
+    {
+      "id": "ca-quebec",
+      "type": "province",
+      "country": "CA",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Québec",
+          "lang": "fr",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Квебек",
+          "name_en": "Quebec",
+          "locative": "в Квебеке",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "ca",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "ca_cy1921p108",
+        "ca_cy1946p43",
+        "ca_geo_m"
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "Провинция, не город Квебек. Расширение границ в 1912 году не переводит Монреаль в другую провинцию."
+    },
+    {
+      "id": "ca-ontario",
+      "type": "province",
+      "country": "CA",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Ontario",
+          "lang": "en",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Онтарио",
+          "name_en": "Ontario",
+          "locative": "в Онтарио",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "ca",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "ca_cy1921p108",
+        "ca_cy1946p43",
+        "ca_geo_t"
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "Расширение провинции в 1912 году не меняет принадлежности Торонто."
+    },
+    {
+      "id": "ca-bc",
+      "type": "province",
+      "country": "CA",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "British Columbia",
+          "lang": "en",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Британская Колумбия",
+          "name_en": "British Columbia",
+          "locative": "в Британской Колумбии",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "ca",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "ca_cy1921p108",
+        "ca_geo_v"
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "Тихоокеанская провинция Канады. Ванкувер на материке и остров Ванкувер различаются."
+    },
+    {
+      "id": "ca-montreal",
+      "type": "city",
+      "country": "CA",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Montréal",
+          "lang": "fr",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Монреаль",
+          "name_en": "Montreal",
+          "locative": "в Монреале",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": {
+        "lat": 45.50884,
+        "lon": -73.58781,
+        "source_id": "ca_geo_m"
+      },
+      "parents": [
+        {
+          "id": "ca-quebec",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "ca_geo_m",
+        "ca_cy1921p108"
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "Город в Квебеке, без автоматического включения остальных муниципалитетов острова. Данные 1921 года относятся к тогдашнему городу.",
+      "settlement_class": "large_city",
+      "coordinate_evidence_url": "https://www.geonames.org/6077243/montreal.html",
+      "narrative_review": "verified"
+    },
+    {
+      "id": "ca-toronto",
+      "type": "city",
+      "country": "CA",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Toronto",
+          "lang": "en",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Торонто",
+          "name_en": "Toronto",
+          "locative": "в Торонто",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": {
+        "lat": 43.65333,
+        "lon": -79.38389,
+        "source_id": "ca_geo_t"
+      },
+      "parents": [
+        {
+          "id": "ca-ontario",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "ca_geo_t",
+        "ca_cy1921p108"
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "Город в Онтарио. Точка привязана к городу, численность 1921 года не включает всю современную агломерацию.",
+      "settlement_class": "large_city",
+      "coordinate_evidence_url": "https://www.geonames.org/6167865/toronto.html",
+      "narrative_review": "verified"
+    },
+    {
+      "id": "ca-vancouver",
+      "type": "city",
+      "country": "CA",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Vancouver",
+          "lang": "en",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Ванкувер",
+          "name_en": "Vancouver",
+          "locative": "в Ванкувере",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": {
+        "lat": 49.24966,
+        "lon": -123.11934,
+        "source_id": "ca_geo_v"
+      },
+      "parents": [
+        {
+          "id": "ca-bc",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "ca_geo_v",
+        "ca_cy1921p108"
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "Город в Британской Колумбии. В данных 1921 года учитывается старый муниципалитет, а не вся агломерация.",
+      "settlement_class": "large_city",
+      "coordinate_evidence_url": "https://www.geonames.org/6173331/vancouver.html",
+      "narrative_review": "verified"
+    }
+  ]
+}

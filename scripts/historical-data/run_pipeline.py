@@ -34,7 +34,9 @@ if __name__ == "__main__":
     step(str(HERE / "validate" / "validate.py"), "--quiet-warnings", "--report", "docs/VALIDATION_REPORT.md")
     step(str(HERE / "normalize" / "build_sqlite.py"))
     step(str(HERE / "export" / "export.py"))
-    if "--expansion12" in sys.argv:
+    if "--expansion30" in sys.argv:
+        step(str(HERE.parents[0] / "research" / "checkpoint30.py"))
+    elif "--expansion12" in sys.argv:
         step(str(HERE.parents[0] / "research" / "checkpoint12.py"))
         step(str(HERE.parents[0] / "research" / "coverage12.py"), "--write")
     elif (HERE.parents[1] / "research_progress" / "tasks.json").exists():
