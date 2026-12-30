@@ -11101,6 +11101,228 @@
       "abolished": []
     },
     {
+      "id": "nl",
+      "type": "state",
+      "level": "national",
+      "country": "NL",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Нидерланды",
+          "locative": "в Нидерландах",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "world",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "nl-amsterdam",
+      "type": "city",
+      "level": "municipal",
+      "country": "NL",
+      "settlementClass": "capital",
+      "wikidata": null,
+      "coordinates": {
+        "lat": 52.374,
+        "lon": 4.89
+      },
+      "names": [
+        {
+          "name": "Амстердам",
+          "locative": "в Амстердаме",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "nl-north-holland",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
+      "id": "nl-north-holland",
+      "type": "region",
+      "level": "regional",
+      "country": "NL",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Северная Голландия",
+          "locative": "в Северной Голландии",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "nl",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "nl-rotterdam",
+      "type": "city",
+      "level": "municipal",
+      "country": "NL",
+      "settlementClass": "large_city",
+      "wikidata": null,
+      "coordinates": {
+        "lat": 51.922,
+        "lon": 4.479
+      },
+      "names": [
+        {
+          "name": "Роттердам",
+          "locative": "в Роттердаме",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "nl-south-holland",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
+      "id": "nl-south-holland",
+      "type": "region",
+      "level": "regional",
+      "country": "NL",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Южная Голландия",
+          "locative": "в Южной Голландии",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "nl",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "nl-utrecht",
+      "type": "city",
+      "level": "municipal",
+      "country": "NL",
+      "settlementClass": "large_city",
+      "wikidata": null,
+      "coordinates": {
+        "lat": 52.091,
+        "lon": 5.122
+      },
+      "names": [
+        {
+          "name": "Утрехт",
+          "locative": "в Утрехте",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "nl-utrecht-province",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
+      "id": "nl-utrecht-province",
+      "type": "region",
+      "level": "regional",
+      "country": "NL",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Провинция Утрехт",
+          "locative": "в провинции Утрехт",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "nl",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
       "id": "nz",
       "type": "state",
       "level": "national",

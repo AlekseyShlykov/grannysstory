@@ -1,0 +1,114 @@
+{
+  "records": [
+    {
+      "id": "nl-south-holland-municipalities",
+      "title": "Границы в Южной Голландии",
+      "title_en": "Boundaries in South Holland",
+      "source_ids": [
+        "nl_nstat5"
+      ],
+      "evidence": [
+        {
+          "source_id": "nl_nstat5",
+          "url": "https://www.cbs.nl/-/media/imported/documents/2004/11/2004-k1-b-15-p056-art.pdf",
+          "title": "Ontwikkeling van het aantal gemeenten sinds 1900",
+          "record_identifier": "Ontwikkeling van het aantal gemeenten sinds 1900 · Staat 1 · Zuid-Holland, 1960 en 1970",
+          "repository": "CBS",
+          "document_date": "2004",
+          "language": "nl",
+          "evidence_type": "statistical_yearbook",
+          "supports": "За десять лет в провинции стало на шестнадцать общин меньше.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-30",
+          "rights": "Доступ к публикации открыт. Разрешение на перепечатку не установлено. Без цитат и иллюстраций.",
+          "access_conditions": "Просмотр опубликованной записи. Оригинал не воспроизводится.",
+          "locator": "Staat 1 · Zuid-Holland, 1960 en 1970"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "title_original": "Ontwikkeling van het aantal gemeenten sinds 1900",
+      "start_date": "1970-01-01",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "NL"
+      ],
+      "geographic_scope": "regional",
+      "location_ids": [
+        "nl-south-holland"
+      ],
+      "category": "border_administrative",
+      "subcategory": null,
+      "historical_summary": "За десять лет в провинции стало на шестнадцать общин меньше.",
+      "historical_summary_en": "The province had sixteen fewer municipalities than ten years earlier.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false
+    },
+    {
+      "id": "nl-south-holland-population",
+      "title": "Население Южной Голландии",
+      "title_en": "Population of South Holland",
+      "source_ids": [
+        "nl_nstat7"
+      ],
+      "evidence": [
+        {
+          "source_id": "nl_nstat7",
+          "url": "https://www.cbs.nl/-/media/imported/documents/1999/22/a-1-99-22.pdf?sc_lang=nl-nl",
+          "title": "Bevolking per provincie resp. in de vier grote gemeenten, 1 januari 1999",
+          "record_identifier": "Bevolking per provincie resp. in de vier grote gemeenten, 1 januari 1999 · Tabel 2 · Zuid-Holland",
+          "repository": "CBS",
+          "document_date": "1999",
+          "language": "nl",
+          "evidence_type": "administrative_report",
+          "supports": "В Южной Голландии жило почти три миллиона четыреста тысяч человек.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-30",
+          "rights": "Доступ к публикации открыт. Разрешение на перепечатку не установлено. Без цитат и иллюстраций.",
+          "access_conditions": "Просмотр опубликованной записи. Оригинал не воспроизводится.",
+          "locator": "Tabel 2 · Zuid-Holland"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "title_original": "Bevolking per provincie resp. in de vier grote gemeenten, 1 januari 1999",
+      "start_date": "1999-01-01",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "NL"
+      ],
+      "geographic_scope": "regional",
+      "location_ids": [
+        "nl-south-holland"
+      ],
+      "category": "everyday_life",
+      "subcategory": null,
+      "historical_summary": "В Южной Голландии жило почти три миллиона четыреста тысяч человек.",
+      "historical_summary_en": "Nearly 3.4 million people lived in South Holland.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false
+    }
+  ]
+}

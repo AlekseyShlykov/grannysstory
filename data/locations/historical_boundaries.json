@@ -5128,6 +5128,90 @@
       "valid_from": "1976-02-05",
       "valid_to": null
     },
+    "nl": {
+      "parents": [
+        {
+          "id": "world",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "nl-north-holland": {
+      "parents": [
+        {
+          "id": "nl",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "nl-south-holland": {
+      "parents": [
+        {
+          "id": "nl",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "nl-utrecht-province": {
+      "parents": [
+        {
+          "id": "nl",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "nl-amsterdam": {
+      "parents": [
+        {
+          "id": "nl-north-holland",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "nl-rotterdam": {
+      "parents": [
+        {
+          "id": "nl-south-holland",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "nl-utrecht": {
+      "parents": [
+        {
+          "id": "nl-utrecht-province",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
     "nz": {
       "parents": [
         {

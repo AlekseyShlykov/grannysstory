@@ -1,0 +1,340 @@
+{
+  "locations": [
+    {
+      "id": "nl",
+      "type": "state",
+      "country": "NL",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Nederland",
+          "lang": "nl",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Нидерланды",
+          "name_en": "Netherlands",
+          "locative": "в Нидерландах",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "world",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "nl_nnat",
+        "nl_nlv",
+        "nl_nlo",
+        "nl_nl49"
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "Провинция Утрехт и одноимённый город различаются. Включение территории соседней общины не меняет идентификатор города и не создаёт переезд. Места в европейской части Нидерландов. Оккупация отражена событиями, без смены суверенитета."
+    },
+    {
+      "id": "nl-north-holland",
+      "type": "region",
+      "country": "NL",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Noord-Holland",
+          "lang": "nl",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Северная Голландия",
+          "name_en": "North Holland",
+          "locative": "в Северной Голландии",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "nl",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "nl_nstat5",
+        "nl_nstat7"
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "Даты административной привязки указаны для исторического контекста. Контуры застройки и почтовые границы не моделируются."
+    },
+    {
+      "id": "nl-south-holland",
+      "type": "region",
+      "country": "NL",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Zuid-Holland",
+          "lang": "nl",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Южная Голландия",
+          "name_en": "South Holland",
+          "locative": "в Южной Голландии",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "nl",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "nl_nstat5",
+        "nl_nstat7"
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "Даты административной привязки указаны для исторического контекста. Контуры застройки и почтовые границы не моделируются."
+    },
+    {
+      "id": "nl-utrecht-province",
+      "type": "region",
+      "country": "NL",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Provincie Utrecht",
+          "lang": "nl",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Провинция Утрехт",
+          "name_en": "Province of Utrecht",
+          "locative": "в провинции Утрехт",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "nl",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "nl_nstat5",
+        "nl_nstat7",
+        "nl_n52"
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "Даты административной привязки указаны для исторического контекста. Контуры застройки и почтовые границы не моделируются."
+    },
+    {
+      "id": "nl-amsterdam",
+      "type": "city",
+      "country": "NL",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Amsterdam",
+          "lang": "nl",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Амстердам",
+          "name_en": "Amsterdam",
+          "locative": "в Амстердаме",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": {
+        "lat": 52.374,
+        "lon": 4.89,
+        "source_id": "nl_ngeo"
+      },
+      "parents": [
+        {
+          "id": "nl-north-holland",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "nl_ngeo",
+        "nl_na1",
+        "nl_nac"
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "Даты административной привязки указаны для исторического контекста. Контуры застройки и почтовые границы не моделируются.",
+      "settlement_class": "capital",
+      "coordinate_evidence_url": "https://www.geonames.org/NL/largest-cities-in-netherlands.html",
+      "narrative_review": "verified"
+    },
+    {
+      "id": "nl-rotterdam",
+      "type": "city",
+      "country": "NL",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Rotterdam",
+          "lang": "nl",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Роттердам",
+          "name_en": "Rotterdam",
+          "locative": "в Роттердаме",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": {
+        "lat": 51.922,
+        "lon": 4.479,
+        "source_id": "nl_ngeo"
+      },
+      "parents": [
+        {
+          "id": "nl-south-holland",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "nl_ngeo",
+        "nl_nr1",
+        "nl_nrr"
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "Даты административной привязки указаны для исторического контекста. Контуры застройки и почтовые границы не моделируются.",
+      "settlement_class": "large_city",
+      "coordinate_evidence_url": "https://www.geonames.org/NL/largest-cities-in-netherlands.html",
+      "narrative_review": "verified"
+    },
+    {
+      "id": "nl-utrecht",
+      "type": "city",
+      "country": "NL",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Utrecht",
+          "lang": "nl",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Утрехт",
+          "name_en": "Utrecht",
+          "locative": "в Утрехте",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": {
+        "lat": 52.091,
+        "lon": 5.122,
+        "source_id": "nl_ngeo"
+      },
+      "parents": [
+        {
+          "id": "nl-utrecht-province",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "nl_ngeo",
+        "nl_n52",
+        "nl_npi",
+        "nl_nuu"
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "Даты административной привязки указаны для исторического контекста. Контуры застройки и почтовые границы не моделируются.",
+      "settlement_class": "large_city",
+      "coordinate_evidence_url": "https://www.geonames.org/NL/largest-cities-in-netherlands.html",
+      "narrative_review": "verified"
+    }
+  ]
+}

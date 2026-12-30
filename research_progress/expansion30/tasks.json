@@ -347,13 +347,120 @@
       "state": "supported"
     },
     "nl-amsterdam": {
-      "next": "Проверить авторские файлы и зарегистрировать географию при запуске этой страны."
+      "verified": 17,
+      "primary": 12,
+      "primaryIds": [
+        "nl-amsterdam-almere",
+        "nl-amsterdam-canals",
+        "nl-amsterdam-city",
+        "nl-amsterdam-cycling",
+        "nl-amsterdam-growth",
+        "nl-amsterdam-homes",
+        "nl-amsterdam-housing",
+        "nl-amsterdam-kalverstraat",
+        "nl-amsterdam-newbuild",
+        "nl-amsterdam-population",
+        "nl-amsterdam-stock",
+        "nl-amsterdam-work"
+      ],
+      "percentage": 70.59,
+      "meets55Percent": true,
+      "regional": 2,
+      "contexts": 5,
+      "unverified": [],
+      "eras": [
+        "1900–1919",
+        "1920–1939",
+        "1940–1959",
+        "1960–1979",
+        "1980–1999",
+        "2000–2009",
+        "2010–2020"
+      ],
+      "missingLocalDecades": [
+        1910,
+        1930,
+        1950
+      ],
+      "missingInheritedDecades": [],
+      "state": "supported"
     },
     "nl-rotterdam": {
-      "next": "Проверить авторские файлы и зарегистрировать географию при запуске этой страны."
+      "verified": 17,
+      "primary": 12,
+      "primaryIds": [
+        "nl-rotterdam-boulevard",
+        "nl-rotterdam-census",
+        "nl-rotterdam-city",
+        "nl-rotterdam-factory",
+        "nl-rotterdam-growth",
+        "nl-rotterdam-homes",
+        "nl-rotterdam-housing",
+        "nl-rotterdam-port",
+        "nl-rotterdam-rozenburg",
+        "nl-rotterdam-stock",
+        "nl-rotterdam-terminals",
+        "nl-rotterdam-work"
+      ],
+      "percentage": 70.59,
+      "meets55Percent": true,
+      "regional": 2,
+      "contexts": 5,
+      "unverified": [],
+      "eras": [
+        "1900–1919",
+        "1920–1939",
+        "1940–1959",
+        "1960–1979",
+        "1980–1999",
+        "2000–2009",
+        "2010–2020"
+      ],
+      "missingLocalDecades": [
+        1920,
+        2020
+      ],
+      "missingInheritedDecades": [],
+      "state": "supported"
     },
     "nl-utrecht": {
-      "next": "Проверить авторские файлы и зарегистрировать географию при запуске этой страны."
+      "verified": 15,
+      "primary": 11,
+      "primaryIds": [
+        "nl-utrecht-bikes",
+        "nl-utrecht-census",
+        "nl-utrecht-city",
+        "nl-utrecht-expansion",
+        "nl-utrecht-growth",
+        "nl-utrecht-house",
+        "nl-utrecht-houses",
+        "nl-utrecht-jobs",
+        "nl-utrecht-merger",
+        "nl-utrecht-station",
+        "nl-utrecht-students"
+      ],
+      "percentage": 73.33,
+      "meets55Percent": true,
+      "regional": 2,
+      "contexts": 4,
+      "unverified": [],
+      "eras": [
+        "1900–1919",
+        "1920–1939",
+        "1940–1959",
+        "1960–1979",
+        "1980–1999",
+        "2000–2009",
+        "2010–2020"
+      ],
+      "missingLocalDecades": [
+        1930,
+        1940,
+        1970,
+        2020
+      ],
+      "missingInheritedDecades": [],
+      "state": "supported"
     },
     "nz-auckland": {
       "verified": 13,
@@ -476,10 +583,25 @@
     "us-honolulu": {
       "next": "Проверить авторские файлы и зарегистрировать географию при запуске этой страны."
     },
-    "us-hilo": {
+    "us-new-orleans": {
       "next": "Проверить авторские файлы и зарегистрировать географию при запуске этой страны."
     },
-    "us-lahaina": {
+    "us-los-angeles": {
+      "next": "Проверить авторские файлы и зарегистрировать географию при запуске этой страны."
+    },
+    "us-seattle": {
+      "next": "Проверить авторские файлы и зарегистрировать географию при запуске этой страны."
+    },
+    "us-denver": {
+      "next": "Проверить авторские файлы и зарегистрировать географию при запуске этой страны."
+    },
+    "us-las-vegas": {
+      "next": "Проверить авторские файлы и зарегистрировать географию при запуске этой страны."
+    },
+    "us-dallas": {
+      "next": "Проверить авторские файлы и зарегистрировать географию при запуске этой страны."
+    },
+    "us-miami": {
       "next": "Проверить авторские файлы и зарегистрировать географию при запуске этой страны."
     },
     "ke-nairobi": {
@@ -743,6 +865,78 @@
       "percentage": 75.0,
       "meets55Percent": true
     },
+    "NL": {
+      "verified": 93,
+      "primary": 64,
+      "primaryIds": [
+        "nl-age",
+        "nl-amsterdam-almere",
+        "nl-amsterdam-canals",
+        "nl-amsterdam-city",
+        "nl-amsterdam-cycling",
+        "nl-amsterdam-growth",
+        "nl-amsterdam-homes",
+        "nl-amsterdam-housing",
+        "nl-amsterdam-kalverstraat",
+        "nl-amsterdam-newbuild",
+        "nl-amsterdam-population",
+        "nl-amsterdam-stock",
+        "nl-amsterdam-work",
+        "nl-building",
+        "nl-care",
+        "nl-coast",
+        "nl-crisis",
+        "nl-employment",
+        "nl-energy",
+        "nl-equal",
+        "nl-euro",
+        "nl-food",
+        "nl-jobs",
+        "nl-marriage",
+        "nl-masks",
+        "nl-mobilisation",
+        "nl-neutral",
+        "nl-north-holland-municipalities",
+        "nl-north-holland-population",
+        "nl-part-time",
+        "nl-programme",
+        "nl-proposal",
+        "nl-rebuild",
+        "nl-recovery",
+        "nl-rotterdam-boulevard",
+        "nl-rotterdam-census",
+        "nl-rotterdam-city",
+        "nl-rotterdam-factory",
+        "nl-rotterdam-growth",
+        "nl-rotterdam-homes",
+        "nl-rotterdam-housing",
+        "nl-rotterdam-port",
+        "nl-rotterdam-rozenburg",
+        "nl-rotterdam-stock",
+        "nl-rotterdam-terminals",
+        "nl-rotterdam-work",
+        "nl-school-closure",
+        "nl-south-holland-municipalities",
+        "nl-south-holland-population",
+        "nl-utrecht-bikes",
+        "nl-utrecht-census",
+        "nl-utrecht-city",
+        "nl-utrecht-expansion",
+        "nl-utrecht-growth",
+        "nl-utrecht-house",
+        "nl-utrecht-houses",
+        "nl-utrecht-jobs",
+        "nl-utrecht-merger",
+        "nl-utrecht-province-municipalities",
+        "nl-utrecht-province-population",
+        "nl-utrecht-station",
+        "nl-utrecht-students",
+        "nl-wages",
+        "nl-youth"
+      ],
+      "percentage": 68.82,
+      "meets55Percent": true
+    },
     "NZ": {
       "verified": 86,
       "primary": 65,
@@ -818,8 +1012,8 @@
     }
   },
   "combined": {
-    "verified": 356,
-    "primary": 264,
+    "verified": 449,
+    "primary": 328,
     "primaryIds": [
       "be-absinthe",
       "be-aid",
@@ -1020,6 +1214,70 @@
       "mx-urban",
       "mx-war",
       "mx-workers",
+      "nl-age",
+      "nl-amsterdam-almere",
+      "nl-amsterdam-canals",
+      "nl-amsterdam-city",
+      "nl-amsterdam-cycling",
+      "nl-amsterdam-growth",
+      "nl-amsterdam-homes",
+      "nl-amsterdam-housing",
+      "nl-amsterdam-kalverstraat",
+      "nl-amsterdam-newbuild",
+      "nl-amsterdam-population",
+      "nl-amsterdam-stock",
+      "nl-amsterdam-work",
+      "nl-building",
+      "nl-care",
+      "nl-coast",
+      "nl-crisis",
+      "nl-employment",
+      "nl-energy",
+      "nl-equal",
+      "nl-euro",
+      "nl-food",
+      "nl-jobs",
+      "nl-marriage",
+      "nl-masks",
+      "nl-mobilisation",
+      "nl-neutral",
+      "nl-north-holland-municipalities",
+      "nl-north-holland-population",
+      "nl-part-time",
+      "nl-programme",
+      "nl-proposal",
+      "nl-rebuild",
+      "nl-recovery",
+      "nl-rotterdam-boulevard",
+      "nl-rotterdam-census",
+      "nl-rotterdam-city",
+      "nl-rotterdam-factory",
+      "nl-rotterdam-growth",
+      "nl-rotterdam-homes",
+      "nl-rotterdam-housing",
+      "nl-rotterdam-port",
+      "nl-rotterdam-rozenburg",
+      "nl-rotterdam-stock",
+      "nl-rotterdam-terminals",
+      "nl-rotterdam-work",
+      "nl-school-closure",
+      "nl-south-holland-municipalities",
+      "nl-south-holland-population",
+      "nl-utrecht-bikes",
+      "nl-utrecht-census",
+      "nl-utrecht-city",
+      "nl-utrecht-expansion",
+      "nl-utrecht-growth",
+      "nl-utrecht-house",
+      "nl-utrecht-houses",
+      "nl-utrecht-jobs",
+      "nl-utrecht-merger",
+      "nl-utrecht-province-municipalities",
+      "nl-utrecht-province-population",
+      "nl-utrecht-station",
+      "nl-utrecht-students",
+      "nl-wages",
+      "nl-youth",
       "nz-armistice",
       "nz-auckland-blackout",
       "nz-auckland-bridge",
@@ -1086,8 +1344,8 @@
       "nz-wellington-troopships",
       "nz-workers-homes"
     ],
-    "percentage": 74.16,
+    "percentage": 73.05,
     "meets55Percent": true
   },
-  "manifest": "cc9bda87696033482c579a87624deb01cec9ad65ee21528b07e6ab8b3fb9873c"
+  "manifest": "3170c982143c9c5e75b082dd75d44eaa63ca92a8d4dafcfd2502d4909d743509"
 }

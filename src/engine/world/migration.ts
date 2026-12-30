@@ -52,7 +52,7 @@ export function checkMove(world: WorldData, fromId: string, toId: string, year: 
  * Countries whose menu cities are few and reviewed together: an unresolved domestic move is recalculated when an
  * earlier choice has already taken her to the planned destination.
  */
-const RECALCULATED_ROUTES = new Set(["BE", "MX", "NZ", "CA", "ES", "JP", "AU", "NG", "TH", "MA", "AR", "ZA", "HU", "AT", "CL", "IR", "PH"]);
+const RECALCULATED_ROUTES = new Set(["NL", "BE", "MX", "NZ", "CA", "ES", "JP", "AU", "NG", "TH", "MA", "AR", "ZA", "HU", "AT", "CL", "IR", "PH"]);
 
 export function recalculatesRoutes(world: WorldData, placeId: string): boolean {
   if (placeId === "ru-tomsk" || placeId === "ru-vladivostok") return true;

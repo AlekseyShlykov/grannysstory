@@ -446,7 +446,7 @@ def is_batch_place(data: Dataset, location: dict) -> bool:
 
 
 BATCH_COUNTRIES = {"RS", "HR", "SI", "BA", "ME", "GR", "AT", "HU", "CZ", "SK", "PT", "IE", "ES", "AR", "CL", "BR", "CU",
-                   "CA", "NZ", "BE", "MX", "AU", "ZA", "CD", "NG", "EG", "MA", "JP", "TH", "VN", "SG", "IN", "IR", "PH"}
+                   "CA", "NZ", "NL", "BE", "MX", "AU", "ZA", "CD", "NG", "EG", "MA", "JP", "TH", "VN", "SG", "IN", "IR", "PH"}
 
 
 def strict_place(location: dict) -> bool:

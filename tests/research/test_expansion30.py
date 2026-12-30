@@ -71,3 +71,28 @@ class BelgiumArchiveTests(ExpansionEvidence, unittest.TestCase):
         for city, fr, nl in zip(self.cities, ['Bruxelles', 'Anvers', 'Gand'], ['Brussel', 'Antwerpen', 'Gent']):
             row = next(item for item in rows if item['id'] == city)
             self.assertEqual({name['lang']: name['name'] for name in row['names']}, {'fr': fr, 'nl': nl})
+
+
+class CityPlanTests(unittest.TestCase):
+    def test_revised_us_scope(self):
+        plan = json.loads((ROOT / 'research_progress/expansion30/plan.json').read_text())
+        self.assertCountEqual(plan['US'], [
+            'us-honolulu', 'us-new-orleans', 'us-los-angeles', 'us-seattle',
+            'us-denver', 'us-las-vegas', 'us-dallas', 'us-miami',
+        ])
+        self.assertEqual(len({city for group in plan.values() for city in group}), 35)
+
+
+class NetherlandsArchiveTests(ExpansionEvidence, unittest.TestCase):
+    code = 'nl'
+    cities = ['nl-amsterdam', 'nl-rotterdam', 'nl-utrecht']
+
+    def test_city_limits_preserve_the_city(self):
+        for event_id, city, day in [('nl-utrecht-expansion', 'nl-utrecht', '1954-01-01'),
+                                    ('nl-utrecht-merger', 'nl-utrecht', '2001-01-01'),
+                                    ('nl-rotterdam-rozenburg', 'nl-rotterdam', '2010-03-18')]:
+            row = next(event for event in self.events if event['id'] == event_id)
+            self.assertEqual(row['location_ids'], [city])
+            self.assertEqual(row['start_date'], day)
+            self.assertEqual(row['category'], 'border_administrative')
+            self.assertEqual(share([row], self.data.sources)['primary'], 1)

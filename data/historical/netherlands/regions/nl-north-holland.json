@@ -1,0 +1,114 @@
+{
+  "records": [
+    {
+      "id": "nl-north-holland-municipalities",
+      "title": "Общины Северной Голландии",
+      "title_en": "Municipalities of North Holland",
+      "source_ids": [
+        "nl_nstat5"
+      ],
+      "evidence": [
+        {
+          "source_id": "nl_nstat5",
+          "url": "https://www.cbs.nl/-/media/imported/documents/2004/11/2004-k1-b-15-p056-art.pdf",
+          "title": "Ontwikkeling van het aantal gemeenten sinds 1900",
+          "record_identifier": "Ontwikkeling van het aantal gemeenten sinds 1900 · Staat 1 · Noord-Holland, 1920 en 1930",
+          "repository": "CBS",
+          "document_date": "2004",
+          "language": "nl",
+          "evidence_type": "statistical_yearbook",
+          "supports": "За десятилетие число общин в Северной Голландии сократилось со ста тридцати четырёх до ста двадцати шести.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-30",
+          "rights": "Доступ к публикации открыт. Разрешение на перепечатку не установлено. Без цитат и иллюстраций.",
+          "access_conditions": "Просмотр опубликованной записи. Оригинал не воспроизводится.",
+          "locator": "Staat 1 · Noord-Holland, 1920 en 1930"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "title_original": "Ontwikkeling van het aantal gemeenten sinds 1900",
+      "start_date": "1930-01-01",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "NL"
+      ],
+      "geographic_scope": "regional",
+      "location_ids": [
+        "nl-north-holland"
+      ],
+      "category": "border_administrative",
+      "subcategory": null,
+      "historical_summary": "За десятилетие число общин в Северной Голландии сократилось со ста тридцати четырёх до ста двадцати шести.",
+      "historical_summary_en": "In a decade the number of municipalities in North Holland fell from 134 to 126.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false
+    },
+    {
+      "id": "nl-north-holland-population",
+      "title": "Население Северной Голландии",
+      "title_en": "Population of North Holland",
+      "source_ids": [
+        "nl_nstat7"
+      ],
+      "evidence": [
+        {
+          "source_id": "nl_nstat7",
+          "url": "https://www.cbs.nl/-/media/imported/documents/1999/22/a-1-99-22.pdf?sc_lang=nl-nl",
+          "title": "Bevolking per provincie resp. in de vier grote gemeenten, 1 januari 1999",
+          "record_identifier": "Bevolking per provincie resp. in de vier grote gemeenten, 1 januari 1999 · Tabel 2 · Noord-Holland",
+          "repository": "CBS",
+          "document_date": "1999",
+          "language": "nl",
+          "evidence_type": "administrative_report",
+          "supports": "В Северной Голландии насчитали чуть больше двух с половиной миллионов жителей.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-30",
+          "rights": "Доступ к публикации открыт. Разрешение на перепечатку не установлено. Без цитат и иллюстраций.",
+          "access_conditions": "Просмотр опубликованной записи. Оригинал не воспроизводится.",
+          "locator": "Tabel 2 · Noord-Holland"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "title_original": "Bevolking per provincie resp. in de vier grote gemeenten, 1 januari 1999",
+      "start_date": "1999-01-01",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "NL"
+      ],
+      "geographic_scope": "regional",
+      "location_ids": [
+        "nl-north-holland"
+      ],
+      "category": "everyday_life",
+      "subcategory": null,
+      "historical_summary": "В Северной Голландии насчитали чуть больше двух с половиной миллионов жителей.",
+      "historical_summary_en": "North Holland had just over two and a half million residents.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false
+    }
+  ]
+}

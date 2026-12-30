@@ -1,5 +1,9 @@
 {
   "countries": {
+    "netherlands": {
+      "label": "Нидерланды",
+      "sourceIds": ["nl_nnat", "nl_nlv", "nl_nlo", "nl_nl49"]
+    },
     "belgium": {
       "label": "Бельгия",
       "sourceIds": ["be_bdoc", "be_b80", "be_bbr89", "be_barr"]
@@ -22,6 +26,9 @@
     }
   },
   "regions": {
+    "nl-amsterdam": ["nl_na1", "nl_nac"],
+    "nl-rotterdam": ["nl_nr1", "nl_nrr"],
+    "nl-utrecht": ["nl_n52", "nl_npi", "nl_nuu"],
     "be-brussels": ["be_b191", "be_bbr89", "be_b60"],
     "be-antwerp": ["be_banc", "be_bpoa", "be_bger"],
     "be-ghent": ["be_bgh", "be_bgtext", "be_bpoa"],

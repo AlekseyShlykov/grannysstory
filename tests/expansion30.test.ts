@@ -16,6 +16,14 @@ import { countryContent } from "../content/scenes/countries";
 
 const releases = [
   {
+    code: "nl", country: "netherlands", day: "1954-01-01", previous: "1953-12-31",
+    places: [
+      ["nl-amsterdam", "nl-north-holland", "nl-north-holland", 52.374, 4.89, "nl-amsterdam-games"],
+      ["nl-rotterdam", "nl-south-holland", "nl-south-holland", 51.922, 4.479, "nl-rotterdam-shops"],
+      ["nl-utrecht", "nl-utrecht-province", "nl-utrecht-province", 52.091, 5.122, "nl-utrecht-tram"]
+    ]
+  },
+  {
     code: "be", country: "belgium", day: "1989-01-01", previous: "1988-12-31",
     places: [
       ["be-brussels", "be-brabant", "be-brussels-capital", 50.85, 4.349, "be-brussels-metro"],

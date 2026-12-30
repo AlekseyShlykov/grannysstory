@@ -14,8 +14,9 @@ PROGRESS = ROOT / "research_progress/expansion30"
 WORLD = ROOT / "public/data/world"
 PLAN = json.loads((PROGRESS / "plan.json").read_text())
 # Only admit a country to this audit once all its authors' files are in the release tree.
-RELEASES = {"BE": "Бельгия", "MX": "Мексика", "CA": "Канада", "NZ": "Новая Зеландия"}
-CITIES = {"be-brussels": "Брюссель", "be-antwerp": "Антверпен", "be-ghent": "Гент",
+RELEASES = {"NL": "Нидерланды", "BE": "Бельгия", "MX": "Мексика", "CA": "Канада", "NZ": "Новая Зеландия"}
+CITIES = {"nl-amsterdam": "Амстердам", "nl-rotterdam": "Роттердам", "nl-utrecht": "Утрехт",
+          "be-brussels": "Брюссель", "be-antwerp": "Антверпен", "be-ghent": "Гент",
           "mx-mexico-city": "Мехико", "mx-guadalajara": "Гвадалахара", "mx-monterrey": "Монтеррей",
           "ca-montreal": "Монреаль", "ca-toronto": "Торонто", "ca-vancouver": "Ванкувер",
           "nz-auckland": "Окленд", "nz-wellington": "Веллингтон", "nz-christchurch": "Крайстчерч"}
@@ -91,7 +92,10 @@ def coverage(data, events, contexts, city, gate):
 def main():
     data = Dataset.load()
     world, exported = verify_export()
-    require(len(set(sum(PLAN.values(), []))) == 30, "Plan has duplicate locations")
+    planned = [city for cities in PLAN.values() for city in cities]
+    require(len(planned) == len(set(planned)), "Plan has duplicate locations")
+    require(all(city.startswith(code.lower() + "-") for code, cities in PLAN.items() for city in cities),
+            "City ID does not match its country")
     jobs = {}
     total = []
     countries = {}
@@ -137,7 +141,7 @@ def main():
     require(combined["meets55Percent"], "Primary evidence below 55%")
     atomic_write(PROGRESS / "tasks.json", dict(cities=jobs, countries=countries, combined=combined,
                                                 manifest=digest((WORLD / "manifest.json").read_bytes())))
-    print("Expansion 30:", len(RELEASES), "country packages,", combined["verified"], "events,", combined["percentage"], "% primary")
+    print(f"Expansion ({len(planned)} cities):", len(RELEASES), "country packages,", combined["verified"], "events,", combined["percentage"], "% primary")
 
 
 if __name__ == "__main__":
