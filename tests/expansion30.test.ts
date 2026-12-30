@@ -16,6 +16,14 @@ import { countryContent } from "../content/scenes/countries";
 
 const releases = [
   {
+    code: "be", country: "belgium", day: "1989-01-01", previous: "1988-12-31",
+    places: [
+      ["be-brussels", "be-brabant", "be-brussels-capital", 50.85, 4.349, "be-brussels-metro"],
+      ["be-antwerp", "be-antwerp-province", "be-antwerp-province", 51.22, 4.4, "be-antwerp-shipping"],
+      ["be-ghent", "be-east-flanders", "be-east-flanders", 51.05, 3.717, "be-ghent-closure"]
+    ]
+  },
+  {
     code: "mx", country: "mexico", day: "2016-01-30", previous: "2016-01-29",
     places: [
       ["mx-mexico-city", "mx-federal-district", "mx-capital", 19.428, -99.128, "mx-mexico-city-metro"],

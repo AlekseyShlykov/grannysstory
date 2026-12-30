@@ -1339,6 +1339,263 @@
       "abolished": []
     },
     {
+      "id": "be",
+      "type": "state",
+      "level": "national",
+      "country": "BE",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Бельгия",
+          "locative": "в Бельгии",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "world",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "be-antwerp",
+      "type": "city",
+      "level": "municipal",
+      "country": "BE",
+      "settlementClass": "large_city",
+      "wikidata": null,
+      "coordinates": {
+        "lat": 51.22,
+        "lon": 4.4
+      },
+      "names": [
+        {
+          "name": "Антверпен",
+          "locative": "в Антверпене",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "be-antwerp-province",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
+      "id": "be-antwerp-province",
+      "type": "region",
+      "level": "regional",
+      "country": "BE",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Провинция Антверпен",
+          "locative": "в провинции Антверпен",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "be",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "be-brabant",
+      "type": "region",
+      "level": "regional",
+      "country": "BE",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Брабант",
+          "locative": "в Брабанте",
+          "from": null,
+          "to": "1994-12-31"
+        }
+      ],
+      "parents": [
+        {
+          "id": "be",
+          "from": null,
+          "to": "1994-12-31"
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": "1994-12-31",
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "be-brussels",
+      "type": "city",
+      "level": "municipal",
+      "country": "BE",
+      "settlementClass": "capital",
+      "wikidata": null,
+      "coordinates": {
+        "lat": 50.85,
+        "lon": 4.349
+      },
+      "names": [
+        {
+          "name": "Брюссель",
+          "locative": "в Брюсселе",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "be-brabant",
+          "from": null,
+          "to": "1988-12-31"
+        },
+        {
+          "id": "be-brussels-capital",
+          "from": "1989-01-01",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
+      "id": "be-brussels-capital",
+      "type": "region",
+      "level": "regional",
+      "country": "BE",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Брюссельский столичный регион",
+          "locative": "в Брюссельском столичном регионе",
+          "from": "1989-01-01",
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "be",
+          "from": "1989-01-01",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": "1989-01-01",
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "be-east-flanders",
+      "type": "region",
+      "level": "regional",
+      "country": "BE",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Восточная Фландрия",
+          "locative": "в Восточной Фландрии",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "be",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "be-ghent",
+      "type": "city",
+      "level": "municipal",
+      "country": "BE",
+      "settlementClass": "large_city",
+      "wikidata": null,
+      "coordinates": {
+        "lat": 51.05,
+        "lon": 3.717
+      },
+      "names": [
+        {
+          "name": "Гент",
+          "locative": "в Генте",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "be-east-flanders",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
       "id": "ca",
       "type": "state",
       "level": "national",

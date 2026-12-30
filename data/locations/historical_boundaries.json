@@ -631,6 +631,107 @@
       "valid_from": null,
       "valid_to": null
     },
+    "be": {
+      "parents": [
+        {
+          "id": "world",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "be-brabant": {
+      "parents": [
+        {
+          "id": "be",
+          "from": null,
+          "to": "1994-12-31"
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": "1994-12-31"
+    },
+    "be-brussels-capital": {
+      "parents": [
+        {
+          "id": "be",
+          "from": "1989-01-01",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": "1989-01-01",
+      "valid_to": null
+    },
+    "be-antwerp-province": {
+      "parents": [
+        {
+          "id": "be",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "be-east-flanders": {
+      "parents": [
+        {
+          "id": "be",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "be-brussels": {
+      "parents": [
+        {
+          "id": "be-brabant",
+          "from": null,
+          "to": "1988-12-31"
+        },
+        {
+          "id": "be-brussels-capital",
+          "from": "1989-01-01",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "be-antwerp": {
+      "parents": [
+        {
+          "id": "be-antwerp-province",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "be-ghent": {
+      "parents": [
+        {
+          "id": "be-east-flanders",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
     "ca": {
       "parents": [
         {

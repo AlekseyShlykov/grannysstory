@@ -11,6 +11,8 @@ import { content } from "../content/scenes/countries/ca";
 import english from "../src/i18n/en/ca.json";
 import { content as mxContent } from "../content/scenes/countries/mx";
 import mxEnglish from "../src/i18n/en/mx.json";
+import { content as beContent } from "../content/scenes/countries/be";
+import beEnglish from "../src/i18n/en/be.json";
 import { content as nzContent } from "../content/scenes/countries/nz";
 import nzEnglish from "../src/i18n/en/nz.json";
 
@@ -174,12 +176,14 @@ describe("additional language editions", () => {
   it.each([
     { code: "ca", story: content, translation: english, cities: ["в Монреале", "в Ванкувере", "в Торонто"] },
     { code: "mx", story: mxContent, translation: mxEnglish, cities: ["в Мехико","в Гвадалахаре","в Монтеррее"] },
+    { code: "be", story: beContent, translation: beEnglish, cities: ["в Брюсселе","в Антверпене","в Генте"] },
     { code: "nz", story: nzContent, translation: nzEnglish, cities: ["в Окленде", "в Веллингтоне", "в Крайстчерче"] }
   ])("translates the $code story, archive and menu in each automatic edition", async ({code, story, translation, cities}) => {
     const lines = new Set<string>(Object.values(translation.exact));
     const packs = import.meta.glob<WorldPack>(
       ["../public/data/world/packs/ca.json", "../public/data/world/packs/ca-*.json",
         "../public/data/world/packs/mx.json", "../public/data/world/packs/mx-*.json",
+        "../public/data/world/packs/be.json", "../public/data/world/packs/be-*.json",
         "../public/data/world/packs/nz.json", "../public/data/world/packs/nz-*.json"],
       { eager: true, import: "default" }
     );

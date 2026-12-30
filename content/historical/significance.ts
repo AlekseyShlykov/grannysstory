@@ -39,6 +39,16 @@ const categoryWeight: Record<string, number> = {
 
 // Hand-checked weights for records whose category says little (legacy national records are all political_change).
 const overrides: Record<string, number> = {
+  // Belgium: local events with an original voice.
+  "be-brussels-expo": 3,
+  "be-brussels-metro": 3,
+  "be-brussels-square": 3,
+  "be-antwerp-shipping": 3,
+  "be-antwerp-arrivals": 3,
+  "be-antwerp-printing": 3,
+  "be-ghent-dutch": 3,
+  "be-ghent-closure": 3,
+  "be-ghent-library": 3,
   // Mexico: local events with an original voice.
   "mx-mexico-city-post": 3,
   "mx-mexico-city-metro": 3,

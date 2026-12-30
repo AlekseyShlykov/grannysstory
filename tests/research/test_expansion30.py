@@ -60,3 +60,14 @@ class ExpansionEvidence:
 class MexicoArchiveTests(ExpansionEvidence, unittest.TestCase):
     code = 'mx'
     cities = ['mx-mexico-city', 'mx-guadalajara', 'mx-monterrey']
+
+
+class BelgiumArchiveTests(ExpansionEvidence, unittest.TestCase):
+    code = 'be'
+    cities = ['be-brussels', 'be-antwerp', 'be-ghent']
+
+    def test_parallel_names(self):
+        rows = json.loads((ROOT / 'data/locations/be.json').read_text())['locations']
+        for city, fr, nl in zip(self.cities, ['Bruxelles', 'Anvers', 'Gand'], ['Brussel', 'Antwerpen', 'Gent']):
+            row = next(item for item in rows if item['id'] == city)
+            self.assertEqual({name['lang']: name['name'] for name in row['names']}, {'fr': fr, 'nl': nl})

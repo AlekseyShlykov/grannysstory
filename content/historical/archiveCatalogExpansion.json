@@ -1,5 +1,9 @@
 {
   "countries": {
+    "belgium": {
+      "label": "Бельгия",
+      "sourceIds": ["be_bdoc", "be_b80", "be_bbr89", "be_barr"]
+    },
     "mexico": {
       "label": "Мексика",
       "sourceIds": ["mx_con", "mx_mf", "mx_mxt"]
@@ -18,6 +22,9 @@
     }
   },
   "regions": {
+    "be-brussels": ["be_b191", "be_bbr89", "be_b60"],
+    "be-antwerp": ["be_banc", "be_bpoa", "be_bger"],
+    "be-ghent": ["be_bgh", "be_bgtext", "be_bpoa"],
     "mx-mexico-city": ["mx_mx1910", "mx_d85"],
     "mx-guadalajara": ["mx_gu", "mx_g1"],
     "mx-monterrey": ["mx_me", "mx_mgo"],

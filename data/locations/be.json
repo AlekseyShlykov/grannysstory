@@ -1,0 +1,439 @@
+{
+  "locations": [
+    {
+      "id": "be",
+      "type": "state",
+      "country": "BE",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Belgique",
+          "lang": "fr",
+          "from": null,
+          "to": null
+        },
+        {
+          "name": "België",
+          "lang": "nl",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Бельгия",
+          "name_en": "Belgium",
+          "locative": "в Бельгии",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "world",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "be_bdoc",
+        "be_b80",
+        "be_bbr89",
+        "be_barr"
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "Одна цепочка для выбора событий. Брюссель до 1989 года наследует историю Брабанта, с 1 января 1989 года — отдельного столичного региона по дате действия специального закона 12 января. Сама провинция существовала до конца 1994 года. Для Антверпена и Гента сохранён провинциальный уровень. Фламандский регион, сообщества и языковые области не подменяют провинции. Французские и нидерландские названия параллельны и не определяют домашний язык."
+    },
+    {
+      "id": "be-brabant",
+      "type": "region",
+      "country": "BE",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Brabant",
+          "lang": "fr",
+          "from": null,
+          "to": "1994-12-31"
+        },
+        {
+          "name": "Brabant",
+          "lang": "nl",
+          "from": null,
+          "to": "1994-12-31"
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Брабант",
+          "name_en": "Brabant",
+          "locative": "в Брабанте",
+          "from": null,
+          "to": "1994-12-31"
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "be",
+          "from": null,
+          "to": "1994-12-31"
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "be_bpoa",
+        "be_barr",
+        "be_bbr89"
+      ],
+      "valid_from": null,
+      "valid_to": "1994-12-31",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "Даты административной привязки указаны для исторического контекста. Контуры застройки и почтовые границы не моделируются."
+    },
+    {
+      "id": "be-brussels-capital",
+      "type": "region",
+      "country": "BE",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Région de Bruxelles-Capitale",
+          "lang": "fr",
+          "from": "1989-01-01",
+          "to": null
+        },
+        {
+          "name": "Brussels Hoofdstedelijk Gewest",
+          "lang": "nl",
+          "from": "1989-01-01",
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Брюссельский столичный регион",
+          "name_en": "Brussels-Capital Region",
+          "locative": "в Брюссельском столичном регионе",
+          "from": "1989-01-01",
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "be",
+          "from": "1989-01-01",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "be_bbr89",
+        "be_bdoc"
+      ],
+      "valid_from": "1989-01-01",
+      "valid_to": null,
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "Даты административной привязки указаны для исторического контекста. Контуры застройки и почтовые границы не моделируются."
+    },
+    {
+      "id": "be-antwerp-province",
+      "type": "region",
+      "country": "BE",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Province d’Anvers",
+          "lang": "fr",
+          "from": null,
+          "to": null
+        },
+        {
+          "name": "Provincie Antwerpen",
+          "lang": "nl",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Провинция Антверпен",
+          "name_en": "Province of Antwerp",
+          "locative": "в провинции Антверпен",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "be",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "be_bpoa",
+        "be_bdoc"
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "Даты административной привязки указаны для исторического контекста. Контуры застройки и почтовые границы не моделируются."
+    },
+    {
+      "id": "be-east-flanders",
+      "type": "region",
+      "country": "BE",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Flandre orientale",
+          "lang": "fr",
+          "from": null,
+          "to": null
+        },
+        {
+          "name": "Oost-Vlaanderen",
+          "lang": "nl",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Восточная Фландрия",
+          "name_en": "East Flanders",
+          "locative": "в Восточной Фландрии",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "be",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "be_bpoa",
+        "be_bdoc"
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "Даты административной привязки указаны для исторического контекста. Контуры застройки и почтовые границы не моделируются."
+    },
+    {
+      "id": "be-brussels",
+      "type": "city",
+      "country": "BE",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Bruxelles",
+          "lang": "fr",
+          "from": null,
+          "to": null
+        },
+        {
+          "name": "Brussel",
+          "lang": "nl",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Брюссель",
+          "name_en": "Brussels",
+          "locative": "в Брюсселе",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": {
+        "lat": 50.85,
+        "lon": 4.349,
+        "source_id": "be_bgeo"
+      },
+      "parents": [
+        {
+          "id": "be-brabant",
+          "from": null,
+          "to": "1988-12-31"
+        },
+        {
+          "id": "be-brussels-capital",
+          "from": "1989-01-01",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "be_bgeo",
+        "be_b191",
+        "be_bbr89",
+        "be_b60"
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "Даты административной привязки указаны для исторического контекста. Контуры застройки и почтовые границы не моделируются.",
+      "settlement_class": "capital",
+      "coordinate_evidence_url": "https://www.geonames.org/BE/largest-cities-in-belgium.html",
+      "narrative_review": "verified"
+    },
+    {
+      "id": "be-antwerp",
+      "type": "city",
+      "country": "BE",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Anvers",
+          "lang": "fr",
+          "from": null,
+          "to": null
+        },
+        {
+          "name": "Antwerpen",
+          "lang": "nl",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Антверпен",
+          "name_en": "Antwerp",
+          "locative": "в Антверпене",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": {
+        "lat": 51.22,
+        "lon": 4.4,
+        "source_id": "be_bgeo"
+      },
+      "parents": [
+        {
+          "id": "be-antwerp-province",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "be_bgeo",
+        "be_banc",
+        "be_bpoa",
+        "be_bger"
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "Даты административной привязки указаны для исторического контекста. Контуры застройки и почтовые границы не моделируются.",
+      "settlement_class": "large_city",
+      "coordinate_evidence_url": "https://www.geonames.org/BE/largest-cities-in-belgium.html",
+      "narrative_review": "verified"
+    },
+    {
+      "id": "be-ghent",
+      "type": "city",
+      "country": "BE",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Gand",
+          "lang": "fr",
+          "from": null,
+          "to": null
+        },
+        {
+          "name": "Gent",
+          "lang": "nl",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Гент",
+          "name_en": "Ghent",
+          "locative": "в Генте",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": {
+        "lat": 51.05,
+        "lon": 3.717,
+        "source_id": "be_bgeo"
+      },
+      "parents": [
+        {
+          "id": "be-east-flanders",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "be_bgeo",
+        "be_bgh",
+        "be_bgtext",
+        "be_bpoa"
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "Даты административной привязки указаны для исторического контекста. Контуры застройки и почтовые границы не моделируются.",
+      "settlement_class": "large_city",
+      "coordinate_evidence_url": "https://www.geonames.org/BE/largest-cities-in-belgium.html",
+      "narrative_review": "verified"
+    }
+  ]
+}

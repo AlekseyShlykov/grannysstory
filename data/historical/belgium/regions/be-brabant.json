@@ -1,0 +1,59 @@
+{
+  "records": [
+    {
+      "id": "be-brabant-census",
+      "title": "Население Брабанта",
+      "title_en": "The population of Brabant",
+      "source_ids": [
+        "be_bpoa"
+      ],
+      "evidence": [
+        {
+          "source_id": "be_bpoa",
+          "url": "https://doc.statbel.fgov.be/publications/S210.A8/S210.A8F_Recensement_1947_Tome_I.pdf",
+          "title": "Recensement général de la population de 1947 · Tome I",
+          "record_identifier": "Recensement général de la population de 1947 · Tome I · Importance relative du nombre d’habitants · Brabant",
+          "repository": "Institut national de statistique · Statbel",
+          "document_date": "1947",
+          "language": "fr",
+          "evidence_type": "census",
+          "supports": "Перепись показала, что доля жителей Брабанта в населении Бельгии продолжала расти.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-30",
+          "rights": "Доступ к публикации открыт. Разрешение на перепечатку не установлено. Без цитат и иллюстраций.",
+          "access_conditions": "Просмотр опубликованной записи. Оригинал не воспроизводится.",
+          "locator": "Importance relative du nombre d’habitants · Brabant"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "title_original": "Recensement général de la population de 1947 · Tome I",
+      "start_date": "1947",
+      "end_date": null,
+      "date_precision": "year",
+      "approximate": false,
+      "country_codes": [
+        "BE"
+      ],
+      "geographic_scope": "regional",
+      "location_ids": [
+        "be-brabant"
+      ],
+      "category": "everyday_life",
+      "subcategory": null,
+      "historical_summary": "Перепись показала, что доля жителей Брабанта в населении Бельгии продолжала расти.",
+      "historical_summary_en": "The census showed that Brabant's share of the Belgian population continued to grow.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false
+    }
+  ]
+}

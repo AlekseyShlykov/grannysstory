@@ -14,8 +14,9 @@ PROGRESS = ROOT / "research_progress/expansion30"
 WORLD = ROOT / "public/data/world"
 PLAN = json.loads((PROGRESS / "plan.json").read_text())
 # Only admit a country to this audit once all its authors' files are in the release tree.
-RELEASES = {"MX": "Мексика", "CA": "Канада", "NZ": "Новая Зеландия"}
-CITIES = {"mx-mexico-city": "Мехико", "mx-guadalajara": "Гвадалахара", "mx-monterrey": "Монтеррей",
+RELEASES = {"BE": "Бельгия", "MX": "Мексика", "CA": "Канада", "NZ": "Новая Зеландия"}
+CITIES = {"be-brussels": "Брюссель", "be-antwerp": "Антверпен", "be-ghent": "Гент",
+          "mx-mexico-city": "Мехико", "mx-guadalajara": "Гвадалахара", "mx-monterrey": "Монтеррей",
           "ca-montreal": "Монреаль", "ca-toronto": "Торонто", "ca-vancouver": "Ванкувер",
           "nz-auckland": "Окленд", "nz-wellington": "Веллингтон", "nz-christchurch": "Крайстчерч"}
 

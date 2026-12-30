@@ -1,0 +1,59 @@
+{
+  "records": [
+    {
+      "id": "be-east-flanders-census",
+      "title": "Рождаемость в Восточной Фландрии",
+      "title_en": "Births in East Flanders",
+      "source_ids": [
+        "be_bpoa"
+      ],
+      "evidence": [
+        {
+          "source_id": "be_bpoa",
+          "url": "https://doc.statbel.fgov.be/publications/S210.A8/S210.A8F_Recensement_1947_Tome_I.pdf",
+          "title": "Recensement général de la population de 1947 · Tome I",
+          "record_identifier": "Recensement général de la population de 1947 · Tome I · Influence des naissances · 1931–1947",
+          "repository": "Institut national de statistique · Statbel",
+          "document_date": "1947",
+          "language": "fr",
+          "evidence_type": "census",
+          "supports": "По итогам переписи с 1931 года в провинции родилось почти на девяносто тысяч человек больше, чем умерло.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-30",
+          "rights": "Доступ к публикации открыт. Разрешение на перепечатку не установлено. Без цитат и иллюстраций.",
+          "access_conditions": "Просмотр опубликованной записи. Оригинал не воспроизводится.",
+          "locator": "Influence des naissances · 1931–1947"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "title_original": "Recensement général de la population de 1947 · Tome I",
+      "start_date": "1947",
+      "end_date": null,
+      "date_precision": "year",
+      "approximate": false,
+      "country_codes": [
+        "BE"
+      ],
+      "geographic_scope": "regional",
+      "location_ids": [
+        "be-east-flanders"
+      ],
+      "category": "everyday_life",
+      "subcategory": null,
+      "historical_summary": "По итогам переписи с 1931 года в провинции родилось почти на девяносто тысяч человек больше, чем умерло.",
+      "historical_summary_en": "The census recorded almost ninety thousand more births than deaths in the province since 1931.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false
+    }
+  ]
+}
