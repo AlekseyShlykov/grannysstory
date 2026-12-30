@@ -8,6 +8,14 @@ import { loadWholeWorld } from "./worldHelpers";
 
 const hasCyrillic = (value: string) => /[А-Яа-яЁё]/u.test(value);
 
+/**
+ * Her own mother lives until she is at least 28, her father may die in her childhood. After these years more than one life
+ * in ten has already lost that parent, so a grown-up line about the event cannot show them alive.
+ */
+const PARENT_LINES = [{ parent: /(?<![а-яё])мама(?![а-яё])/iu, until: 1938 }, { parent: /(?<![а-яё])(?:папа|отец)(?![а-яё])/iu, until: 1928 }];
+/** Somebody else's parent, a nickname, the Pope, a museum. */
+const OTHER_PARENTS = /«Мама, там же никто не увидит»|Мама Тойин|что мама живёт теперь далеко|Папа [Рр]имский|Те-Папа|пересказал отцу лекцию, и отец/gu;
+
 function strings(value: unknown): string[] {
   if (typeof value === "string") return [value];
   if (Array.isArray(value)) return value.flatMap(strings);
@@ -31,7 +39,7 @@ describe("milestone registry", () => {
 });
 
 describe("country content of world-1.2 and world-1.3", () => {
-  let verified = new Map<string, { countries: string[] }>();
+  let verified = new Map<string, { countries: string[]; start: string }>();
   beforeAll(() => {
     const world = loadWholeWorld();
     verified = new Map([...world.packs.values()].flatMap((pack) => pack.events.map((event) => [event.id, event] as const)));
@@ -77,6 +85,23 @@ describe("country content of world-1.2 and world-1.3", () => {
         expect(jobs.some((job) => !job.trained)).toBe(true);
         expect(content.retirementAge.age).toBeGreaterThanOrEqual(45);
         expect(content.retirementAge.age).toBeLessThanOrEqual(67);
+      });
+
+      it("does not show her parents alive in years when many lives have lost them", () => {
+        const late: string[] = [];
+        for (const book of [content, ...(content.origins?.options ?? [])]) {
+          const told = [
+            ...book.milestones.map(({ id, eventIds, voice }) => ({ id, eventIds, lines: [voice.lived, voice.change, voice.deeper] })),
+            ...Object.entries(book.historicalVoice).map(([id, voice]) => ({ id, eventIds: [id], lines: [voice.lived] }))
+          ];
+          for (const { id, eventIds, lines } of told) {
+            const year = Math.max(...eventIds.flatMap((eventId) => Number(verified.get(eventId)?.start.slice(0, 4) ?? 0)));
+            for (const line of lines) for (const { parent, until } of PARENT_LINES) {
+              if (year > until && parent.test((line ?? "").replace(OTHER_PARENTS, ""))) late.push(`${id} (${year}): ${line}`);
+            }
+          }
+        }
+        expect(late).toEqual([]);
       });
 
       it("has English for every Russian line", () => {
