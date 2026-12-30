@@ -20,7 +20,7 @@ COUNTRY_DIRS = {"FR": "france", "US": "usa", "GB": "england", "PL": "poland", "R
                 # world-1.3 (1900–2020, strict primary-source rules for records marked "batch": "world-1.3")
                 "RS": "serbia", "HR": "croatia", "SI": "slovenia", "BA": "bosnia", "ME": "montenegro", "GR": "greece",
                 "AT": "austria", "HU": "hungary", "CZ": "czechia", "SK": "slovakia", "PT": "portugal", "IE": "ireland",
-                "ES": "spain", "AR": "argentina", "CL": "chile", "BR": "brazil", "CU": "cuba", "CA": "canada", "NZ": "new-zealand",
+                "ES": "spain", "AR": "argentina", "CL": "chile", "BR": "brazil", "CU": "cuba", "CA": "canada", "NZ": "new-zealand", "MX": "mexico",
                 "AU": "australia", "ZA": "south-africa", "CD": "congo-kinshasa", "NG": "nigeria", "EG": "egypt",
                 "MA": "morocco", "JP": "japan", "TH": "thailand", "VN": "vietnam", "SG": "singapore", "IN": "india",
                 # 12-country expansion (docs/EXPANSION_12_COVERAGE.md); the others of the twelve are listed above

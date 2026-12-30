@@ -39,6 +39,16 @@ const categoryWeight: Record<string, number> = {
 
 // Hand-checked weights for records whose category says little (legacy national records are all political_change).
 const overrides: Record<string, number> = {
+  // Mexico: local events with an original voice.
+  "mx-mexico-city-post": 3,
+  "mx-mexico-city-metro": 3,
+  "mx-mexico-city-exhibition": 3,
+  "mx-guadalajara-university": 3,
+  "mx-guadalajara-terminal": 3,
+  "mx-guadalajara-film": 3,
+  "mx-monterrey-station": 3,
+  "mx-monterrey-closure": 3,
+  "mx-monterrey-civil": 3,
   // New Zealand. Local memories have a voice, earthquakes stay in the historical record.
   "nz-auckland-games": 3,
   "nz-auckland-bridge": 3,

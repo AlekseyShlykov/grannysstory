@@ -9949,6 +9949,263 @@
       "abolished": []
     },
     {
+      "id": "mx",
+      "type": "state",
+      "level": "national",
+      "country": "MX",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Мексика",
+          "locative": "в Мексике",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "world",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "mx-capital",
+      "type": "region",
+      "level": "regional",
+      "country": "MX",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Мехико, субъект федерации",
+          "locative": "в Мехико",
+          "from": "2016-01-30",
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "mx",
+          "from": "2016-01-30",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": "2016-01-30",
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "mx-federal-district",
+      "type": "region",
+      "level": "regional",
+      "country": "MX",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Федеральный округ",
+          "locative": "в Федеральном округе",
+          "from": null,
+          "to": "2016-01-29"
+        }
+      ],
+      "parents": [
+        {
+          "id": "mx",
+          "from": null,
+          "to": "2016-01-29"
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": "2016-01-29",
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "mx-guadalajara",
+      "type": "city",
+      "level": "municipal",
+      "country": "MX",
+      "settlementClass": "large_city",
+      "wikidata": null,
+      "coordinates": {
+        "lat": 20.677,
+        "lon": -103.347
+      },
+      "names": [
+        {
+          "name": "Гвадалахара",
+          "locative": "в Гвадалахаре",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "mx-jalisco",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
+      "id": "mx-jalisco",
+      "type": "region",
+      "level": "regional",
+      "country": "MX",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Халиско",
+          "locative": "в штате Халиско",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "mx",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "mx-mexico-city",
+      "type": "city",
+      "level": "municipal",
+      "country": "MX",
+      "settlementClass": "capital",
+      "wikidata": null,
+      "coordinates": {
+        "lat": 19.428,
+        "lon": -99.128
+      },
+      "names": [
+        {
+          "name": "Мехико",
+          "locative": "в Мехико",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "mx-federal-district",
+          "from": null,
+          "to": "2016-01-29"
+        },
+        {
+          "id": "mx-capital",
+          "from": "2016-01-30",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
+      "id": "mx-monterrey",
+      "type": "city",
+      "level": "municipal",
+      "country": "MX",
+      "settlementClass": "large_city",
+      "wikidata": null,
+      "coordinates": {
+        "lat": 25.67507,
+        "lon": -100.31847
+      },
+      "names": [
+        {
+          "name": "Монтеррей",
+          "locative": "в Монтеррее",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "mx-nuevo-leon",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
+      "id": "mx-nuevo-leon",
+      "type": "region",
+      "level": "regional",
+      "country": "MX",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Нуэво-Леон",
+          "locative": "в штате Нуэво-Леон",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "mx",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
       "id": "ng",
       "type": "state",
       "level": "national",

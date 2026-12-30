@@ -4647,6 +4647,107 @@
       "valid_from": null,
       "valid_to": null
     },
+    "mx": {
+      "parents": [
+        {
+          "id": "world",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "mx-federal-district": {
+      "parents": [
+        {
+          "id": "mx",
+          "from": null,
+          "to": "2016-01-29"
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": "2016-01-29"
+    },
+    "mx-capital": {
+      "parents": [
+        {
+          "id": "mx",
+          "from": "2016-01-30",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": "2016-01-30",
+      "valid_to": null
+    },
+    "mx-jalisco": {
+      "parents": [
+        {
+          "id": "mx",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "mx-nuevo-leon": {
+      "parents": [
+        {
+          "id": "mx",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "mx-mexico-city": {
+      "parents": [
+        {
+          "id": "mx-federal-district",
+          "from": null,
+          "to": "2016-01-29"
+        },
+        {
+          "id": "mx-capital",
+          "from": "2016-01-30",
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "mx-guadalajara": {
+      "parents": [
+        {
+          "id": "mx-jalisco",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
+    "mx-monterrey": {
+      "parents": [
+        {
+          "id": "mx-nuevo-leon",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "valid_from": null,
+      "valid_to": null
+    },
     "ng-lagos-colony": {
       "parents": [
         {

@@ -2,7 +2,7 @@
 // told with another small thing. Whole lines, so each has its own English in src/i18n/en/dialogue.json.
 
 /** Countries of the 2026 expansion whose menu cities know no snowy winter; earlier countries keep their published voice. */
-export const mildWinterCountries: ReadonlySet<string> = new Set(["NZ", "AU", "NG", "TH", "MA", "AR", "ZA", "CL", "IR", "PH"]);
+export const mildWinterCountries: ReadonlySet<string> = new Set(["MX", "NZ", "AU", "NG", "TH", "MA", "AR", "ZA", "CL", "IR", "PH"]);
 
 /** Childhood objects that make sense only in the cold. */
 export const coldClimateThreadIds: ReadonlySet<string> = new Set(["red-scarf"]);

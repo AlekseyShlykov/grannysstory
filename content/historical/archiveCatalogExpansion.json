@@ -1,5 +1,9 @@
 {
   "countries": {
+    "mexico": {
+      "label": "Мексика",
+      "sourceIds": ["mx_con", "mx_mf", "mx_mxt"]
+    },
     "new-zealand": {
       "label": "Новая Зеландия",
       "sourceIds": ["nz_y1907", "nz_y1990", "nz_teara"]
@@ -14,6 +18,9 @@
     }
   },
   "regions": {
+    "mx-mexico-city": ["mx_mx1910", "mx_d85"],
+    "mx-guadalajara": ["mx_gu", "mx_g1"],
+    "mx-monterrey": ["mx_me", "mx_mgo"],
     "nz-auckland": ["nz_ac", "nz_b4"],
     "nz-wellington": ["nz_b3", "nz_b8"],
     "nz-christchurch": ["nz_b11", "nz_b5"],

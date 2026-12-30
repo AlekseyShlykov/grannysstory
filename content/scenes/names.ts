@@ -19,6 +19,10 @@ export interface NamePalette {
 
 export const namePalettes: Record<string, NamePalette> = {
   // Fictional families. A local palette does not determine citizenship or the language spoken at home.
+  MX: {
+    firstNames: ["Ана", "Мария", "Роса", "Кармен", "Тереса", "Исабель", "Элена", "Лусия", "Хулия"],
+    surnames: ["Гарсия", "Мартинес", "Лопес", "Рамирес", "Родригес", "Крус", "Моралес", "Фернандес"]
+  },
   NZ: {
     firstNames: ["Эдит", "Элси", "Рут", "Хелен", "Грейс", "Лилиан", "Дороти", "Кэтлин", "Клара"],
     surnames: ["Уилсон", "Тейлор", "Мартин", "Фрейзер", "Кларк", "Миллер", "Хьюз", "Ли", "Грин"]
