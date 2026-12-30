@@ -26,6 +26,14 @@
     }
   },
   "regions": {
+    "us-honolulu": ["us_uhact", "us_uhc"],
+    "us-new-orleans": ["us_uscen", "us_uns"],
+    "us-los-angeles": ["us_uscen", "us_ula"],
+    "us-seattle": ["us_uscen", "us_usrail"],
+    "us-denver": ["us_uscen", "us_udlib"],
+    "us-las-vegas": ["us_uvr", "us_uvhist", "us_uvpop"],
+    "us-dallas": ["us_utfair", "us_uscen"],
+    "us-miami": ["us_umhist", "us_uscen"],
     "nl-amsterdam": ["nl_na1", "nl_nac"],
     "nl-rotterdam": ["nl_nr1", "nl_nrr"],
     "nl-utrecht": ["nl_n52", "nl_npi", "nl_nuu"],

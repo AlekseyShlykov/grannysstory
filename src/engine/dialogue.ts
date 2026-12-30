@@ -196,7 +196,7 @@ function birthAnswer(state: GameSessionState, angle: ReflectionAngle): string {
   const placeId = state.biography.residenceHistory[0]?.placeId ?? "tver";
   const where = placeLocativeAt(placeId, year) ?? placeLocative(placeNameAt(placeId, year));
   const random = seededRandom(`${state.selection.runSeed}:birth-voice`);
-  const statements = birthStatementsForCountry(getLocation(worldData(), placeId)?.country ?? null);
+  const statements = birthStatementsForCountry(getLocation(worldData(), placeId)?.country ?? null, placeId);
   const base = random.int(0, statements.length - 1);
   const offset = Math.max(birthAngles.indexOf(angle), 0) * 5;
   const statement = statements[(base + offset) % statements.length]!(year, where);

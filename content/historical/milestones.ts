@@ -871,6 +871,18 @@ const baseMilestones: MilestoneDefinition[] = [
     }
   },
   {
+    id: "us-mobile-phones",
+    country: "US",
+    eventIds: ["us-nat-1983-first-cellular-service"],
+    kind: "social_transformation",
+    voice: {
+      heard: "Мне рассказывали, как в Америке появилась сотовая связь.",
+      young: "Когда заговорили о сотовых телефонах, я всё думала, куда у них девается провод.",
+      lived: "В Америке появилась сотовая связь. Я тогда ещё держала у телефона карандаш на верёвочке.",
+      deeper: "Карандаш я привязала, чтобы не терялся. А бумажку всё равно приходилось искать по всей кухне."
+    }
+  },
+  {
     id: "us-september-11",
     country: "US",
     eventIds: ["us-nat-2001-september-11"],

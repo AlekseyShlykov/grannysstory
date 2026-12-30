@@ -1,4 +1,5 @@
 import type { RegionId } from "../../src/data/types";
+import { usCities } from "./usCities";
 import { countryContent } from "./countries";
 
 export interface RegionNarrative {
@@ -210,6 +211,7 @@ export const regionNarratives: Record<RegionId, RegionNarrative | undefined> = {
     destinationPlaceId: "us-chicago",
     destinationText: "Чикаго"
   },
+  ...usCities.regionNarratives,
   // Countries added in world-1.2 keep their texts in content/scenes/countries/<cc>.ts.
   ...Object.fromEntries(countryContent.flatMap((country) => Object.entries(country.regionNarratives)))
 };

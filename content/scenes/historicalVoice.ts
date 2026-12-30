@@ -2,6 +2,7 @@
 // The date and fact come from content/historical; only the phrasing is fiction.
 // `heard` is used when she was too small to remember the event herself.
 
+import { usCities } from "./usCities";
 import { countryContent } from "./countries";
 
 export interface HistoricalVoice {
@@ -293,6 +294,7 @@ const baseHistoricalVoice: Record<string, HistoricalVoice> = {
 
 // Countries added in world-1.2 keep their lines in content/scenes/countries/<cc>.ts.
 export const historicalVoice: Record<string, HistoricalVoice> = {
+  ...usCities.historicalVoice,
   ...baseHistoricalVoice,
   ...Object.assign({}, ...countryContent.map((country) => country.historicalVoice))
 };

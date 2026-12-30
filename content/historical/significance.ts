@@ -39,6 +39,26 @@ const categoryWeight: Record<string, number> = {
 
 // Hand-checked weights for records whose category says little (legacy national records are all political_change).
 const overrides: Record<string, number> = {
+  // United States: local events with an original voice.
+  "us-honolulu-tower": 3,
+  "us-honolulu-jet": 3,
+  "us-honolulu-sign": 3,
+  "us-new-orleans-band": 3,
+  "us-new-orleans-streetcar": 3,
+  "us-los-angeles-games": 3,
+  "us-los-angeles-blue": 3,
+  "us-los-angeles-expo": 3,
+  "us-seattle-fair": 3,
+  "us-seattle-vote": 3,
+  "us-seattle-link": 3,
+  "us-denver-books": 3,
+  "us-denver-train": 3,
+  "us-las-vegas-lights": 3,
+  "us-las-vegas-canopy": 3,
+  "us-dallas-fair": 3,
+  "us-dallas-car": 3,
+  "us-miami-metro": 3,
+  "us-miami-orange": 3,
   // Netherlands: local events with an original voice.
   "nl-amsterdam-games": 3,
   "nl-amsterdam-cycling": 3,

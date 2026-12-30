@@ -1,0 +1,821 @@
+{
+  "locations": [
+    {
+      "id": "us-hi",
+      "type": "region",
+      "country": "US",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Hawaii",
+          "lang": "en",
+          "from": null,
+          "to": "1900-06-13"
+        },
+        {
+          "name": "Territory of Hawaii",
+          "lang": "en",
+          "from": "1900-06-14",
+          "to": "1959-08-20"
+        },
+        {
+          "name": "State of Hawaii",
+          "lang": "en",
+          "from": "1959-08-21",
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Гавайи",
+          "name_en": "Hawaii",
+          "locative": "на Гавайях",
+          "locative_en": "in Hawaii",
+          "from": null,
+          "to": "1900-06-13"
+        },
+        {
+          "name": "Территория Гавайи",
+          "name_en": "Territory of Hawaii",
+          "locative": "на территории Гавайи",
+          "locative_en": "in the Territory of Hawaii",
+          "from": "1900-06-14",
+          "to": "1959-08-20"
+        },
+        {
+          "name": "штат Гавайи",
+          "name_en": "State of Hawaii",
+          "locative": "в штате Гавайи",
+          "locative_en": "in the State of Hawaii",
+          "from": "1959-08-21",
+          "to": null
+        }
+      ],
+      "alt_names": [
+        "Hawaiʻi"
+      ],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "us",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "us_uhcensus",
+        "us_uhleg",
+        "us_uh92",
+        "us_uh20"
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "Аннексия 1898 года предшествует игре. Органический акт вступил в силу 14 июня 1900 года. Штат с 21 августа 1959 года. Внутренний статус меняется при сохранении привязки к США."
+    },
+    {
+      "id": "us-la",
+      "type": "us_state",
+      "country": "US",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Louisiana",
+          "lang": "en",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Луизиана",
+          "name_en": "Louisiana",
+          "locative": "в Луизиане",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "us",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "us_unflood",
+        "us_uh20"
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "Даты административной привязки указаны для исторического контекста. Контуры застройки и почтовые границы не моделируются."
+    },
+    {
+      "id": "us-ca",
+      "type": "us_state",
+      "country": "US",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "California",
+          "lang": "en",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Калифорния",
+          "name_en": "California",
+          "locative": "в Калифорнии",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "us",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "us_ulca",
+        "us_uh20"
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "Даты административной привязки указаны для исторического контекста. Контуры застройки и почтовые границы не моделируются."
+    },
+    {
+      "id": "us-wa",
+      "type": "us_state",
+      "country": "US",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Washington State",
+          "lang": "en",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "штат Вашингтон",
+          "name_en": "Washington State",
+          "locative": "в штате Вашингтон",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "us",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "us_ulwa",
+        "us_uh20"
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "Даты административной привязки указаны для исторического контекста. Контуры застройки и почтовые границы не моделируются."
+    },
+    {
+      "id": "us-co",
+      "type": "us_state",
+      "country": "US",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Colorado",
+          "lang": "en",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Колорадо",
+          "name_en": "Colorado",
+          "locative": "в Колорадо",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "us",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "us_udlud",
+        "us_uh20"
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "Даты административной привязки указаны для исторического контекста. Контуры застройки и почтовые границы не моделируются."
+    },
+    {
+      "id": "us-nv",
+      "type": "us_state",
+      "country": "US",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Nevada",
+          "lang": "en",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Невада",
+          "name_en": "Nevada",
+          "locative": "в Неваде",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "us",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "us_uv193",
+        "us_uh20"
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "Даты административной привязки указаны для исторического контекста. Контуры застройки и почтовые границы не моделируются."
+    },
+    {
+      "id": "us-tx",
+      "type": "us_state",
+      "country": "US",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Texas",
+          "lang": "en",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Техас",
+          "name_en": "Texas",
+          "locative": "в Техасе",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "us",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "us_utx",
+        "us_uh20"
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "Даты административной привязки указаны для исторического контекста. Контуры застройки и почтовые границы не моделируются."
+    },
+    {
+      "id": "us-fl",
+      "type": "us_state",
+      "country": "US",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Florida",
+          "lang": "en",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Флорида",
+          "name_en": "Florida",
+          "locative": "во Флориде",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": null,
+      "parents": [
+        {
+          "id": "us",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "us_umfl",
+        "us_uh20"
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "Даты административной привязки указаны для исторического контекста. Контуры застройки и почтовые границы не моделируются."
+    },
+    {
+      "id": "us-honolulu",
+      "type": "city",
+      "country": "US",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Honolulu",
+          "lang": "en",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Гонолулу",
+          "name_en": "Honolulu",
+          "locative": "в Гонолулу",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": {
+        "lat": 21.30694,
+        "lon": -157.85833,
+        "source_id": "us_usgb"
+      },
+      "parents": [
+        {
+          "id": "us-hi",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "us_usgb",
+        "us_uhact",
+        "us_uhc"
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "Гонолулу на острове Оаху. Координата относится к городу. Исторический статистический район Гонолулу и весь городской округ имеют разное население.",
+      "settlement_class": "large_city",
+      "coordinate_evidence_url": "https://www.geonames.org/5856195",
+      "narrative_review": "verified"
+    },
+    {
+      "id": "us-new-orleans",
+      "type": "city",
+      "country": "US",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "New Orleans",
+          "lang": "en",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Новый Орлеан",
+          "name_en": "New Orleans",
+          "locative": "в Новом Орлеане",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": {
+        "lat": 29.95465,
+        "lon": -90.07507,
+        "source_id": "us_usgn"
+      },
+      "parents": [
+        {
+          "id": "us-la",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "us_usgn",
+        "us_uscen",
+        "us_uns"
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "Даты административной привязки указаны для исторического контекста. Контуры застройки и почтовые границы не моделируются.",
+      "settlement_class": "large_city",
+      "coordinate_evidence_url": "https://www.geonames.org/4335045",
+      "narrative_review": "verified"
+    },
+    {
+      "id": "us-los-angeles",
+      "type": "city",
+      "country": "US",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Los Angeles",
+          "lang": "en",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Лос-Анджелес",
+          "name_en": "Los Angeles",
+          "locative": "в Лос-Анджелесе",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": {
+        "lat": 34.05223,
+        "lon": -118.24368,
+        "source_id": "us_usgl"
+      },
+      "parents": [
+        {
+          "id": "us-ca",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "us_usgl",
+        "us_uscen",
+        "us_ula"
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "Даты административной привязки указаны для исторического контекста. Контуры застройки и почтовые границы не моделируются.",
+      "settlement_class": "large_city",
+      "coordinate_evidence_url": "https://www.geonames.org/5368361/Los_Angeles.html",
+      "narrative_review": "verified"
+    },
+    {
+      "id": "us-seattle",
+      "type": "city",
+      "country": "US",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Seattle",
+          "lang": "en",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Сиэтл",
+          "name_en": "Seattle",
+          "locative": "в Сиэтле",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": {
+        "lat": 47.60621,
+        "lon": -122.33207,
+        "source_id": "us_usgs"
+      },
+      "parents": [
+        {
+          "id": "us-wa",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "us_usgs",
+        "us_uscen",
+        "us_usrail"
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "Даты административной привязки указаны для исторического контекста. Контуры застройки и почтовые границы не моделируются.",
+      "settlement_class": "large_city",
+      "coordinate_evidence_url": "https://www.geonames.org/5809844/seattle.html",
+      "narrative_review": "verified"
+    },
+    {
+      "id": "us-denver",
+      "type": "city",
+      "country": "US",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Denver",
+          "lang": "en",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Денвер",
+          "name_en": "Denver",
+          "locative": "в Денвере",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": {
+        "lat": 39.73915,
+        "lon": -104.9847,
+        "source_id": "us_usgd"
+      },
+      "parents": [
+        {
+          "id": "us-co",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "us_usgd",
+        "us_uscen",
+        "us_udlib"
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "Даты административной привязки указаны для исторического контекста. Контуры застройки и почтовые границы не моделируются.",
+      "settlement_class": "large_city",
+      "coordinate_evidence_url": "https://www.geonames.org/5419384/denver.html",
+      "narrative_review": "verified"
+    },
+    {
+      "id": "us-las-vegas",
+      "type": "city",
+      "country": "US",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Las Vegas Valley",
+          "lang": "en",
+          "from": null,
+          "to": "1905-05-14"
+        },
+        {
+          "name": "Las Vegas",
+          "lang": "en",
+          "from": "1905-05-15",
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "долина Лас-Вегас",
+          "name_en": "Las Vegas Valley",
+          "locative": "в долине Лас-Вегас",
+          "locative_en": "in Las Vegas Valley",
+          "from": null,
+          "to": "1905-05-14"
+        },
+        {
+          "name": "Лас-Вегас",
+          "name_en": "Las Vegas",
+          "locative": "в Лас-Вегасе",
+          "locative_en": "in Las Vegas",
+          "from": "1905-05-15",
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": {
+        "lat": 36.17497,
+        "lon": -115.13722,
+        "source_id": "us_usgv"
+      },
+      "parents": [
+        {
+          "id": "us-nv",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "us_usgv",
+        "us_uvr",
+        "us_uvhist",
+        "us_uvpop"
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "Ранний ориентир — обитаемая долина вокруг ранчо Стюарт, а не современный город. Отсчёт городского поселения по аукциону участков с 15 мая 1905 года. Муниципалитет с 1 июня 1911 года. Соседние населённые пункты в данные о городе не входят.",
+      "settlement_class": "large_city",
+      "coordinate_evidence_url": "https://www.geonames.org/5506956/las-vegas.html",
+      "narrative_review": "verified"
+    },
+    {
+      "id": "us-dallas",
+      "type": "city",
+      "country": "US",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Dallas",
+          "lang": "en",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Даллас",
+          "name_en": "Dallas",
+          "locative": "в Далласе",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": {
+        "lat": 32.78306,
+        "lon": -96.80667,
+        "source_id": "us_usgt"
+      },
+      "parents": [
+        {
+          "id": "us-tx",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "us_usgt",
+        "us_utfair",
+        "us_uscen"
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "Даты административной привязки указаны для исторического контекста. Контуры застройки и почтовые границы не моделируются.",
+      "settlement_class": "large_city",
+      "coordinate_evidence_url": "https://www.geonames.org/4684888/dallas.html",
+      "narrative_review": "verified"
+    },
+    {
+      "id": "us-miami",
+      "type": "city",
+      "country": "US",
+      "wikidata": null,
+      "codes": {},
+      "names": [
+        {
+          "name": "Miami",
+          "lang": "en",
+          "from": null,
+          "to": null
+        }
+      ],
+      "names_ru": [
+        {
+          "name": "Майами",
+          "name_en": "Miami",
+          "locative": "в Майами",
+          "from": null,
+          "to": null
+        }
+      ],
+      "alt_names": [],
+      "coordinates": {
+        "lat": 25.77427,
+        "lon": -80.19366,
+        "source_id": "us_usgm"
+      },
+      "parents": [
+        {
+          "id": "us-fl",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "source_ids": [
+        "us_usgm",
+        "us_umhist",
+        "us_uscen"
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "geography_review": "verified",
+      "geography_note": "Даты административной привязки указаны для исторического контекста. Контуры застройки и почтовые границы не моделируются.",
+      "settlement_class": "large_city",
+      "coordinate_evidence_url": "https://www.geonames.org/4164138",
+      "narrative_review": "verified"
+    }
+  ]
+}

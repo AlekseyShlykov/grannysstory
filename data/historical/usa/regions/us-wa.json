@@ -1,0 +1,114 @@
+{
+  "records": [
+    {
+      "id": "us-wa-ballot",
+      "title": "Голосование в штате Вашингтон",
+      "title_en": "Voting in Washington State",
+      "source_ids": [
+        "us_ulwa"
+      ],
+      "evidence": [
+        {
+          "source_id": "us_ulwa",
+          "url": "https://www.sos.wa.gov/sites/default/files/2025-05/SL_voterspamphlet_1990_ed7.pdf",
+          "title": "1990 Voters Pamphlet · Women’s suffrage",
+          "record_identifier": "1990 Voters Pamphlet · Women’s suffrage · Women and the vote · 1910",
+          "repository": "Washington Secretary of State",
+          "document_date": "1990",
+          "language": "en",
+          "evidence_type": "historical_summary",
+          "supports": "В штате Вашингтон женщины добились права голоса.",
+          "is_primary": false,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-30",
+          "rights": "Доступ к публикации открыт. Разрешение на перепечатку не установлено. Без цитат и иллюстраций.",
+          "access_conditions": "Просмотр опубликованной записи. Оригинал не воспроизводится.",
+          "locator": "Women and the vote · 1910"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "title_original": "1990 Voters Pamphlet · Women’s suffrage",
+      "start_date": "1910",
+      "end_date": null,
+      "date_precision": "year",
+      "approximate": false,
+      "country_codes": [
+        "US"
+      ],
+      "geographic_scope": "regional",
+      "location_ids": [
+        "us-wa"
+      ],
+      "category": "women_rights",
+      "subcategory": null,
+      "historical_summary": "В штате Вашингтон женщины добились права голоса.",
+      "historical_summary_en": "Women won the vote in Washington State.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false
+    },
+    {
+      "id": "us-wa-population",
+      "title": "Перепись населения штата",
+      "title_en": "State census count",
+      "source_ids": [
+        "us_uh20"
+      ],
+      "evidence": [
+        {
+          "source_id": "us_uh20",
+          "url": "https://www2.census.gov/programs-surveys/decennial/2020/data/apportionment/apportionment-2020-table02.pdf",
+          "title": "2020 Census · Resident population by state, Table 2",
+          "record_identifier": "2020 Census · Resident population by state, Table 2 · Table 2 · Washington",
+          "repository": "U.S. Census Bureau",
+          "document_date": "2020",
+          "language": "en",
+          "evidence_type": "census",
+          "supports": "Численность населения штата Вашингтон по данным переписи составила 7 705 281 человек.",
+          "is_primary": true,
+          "claim_coverage": "direct",
+          "reviewed_content": true,
+          "verification_status": "verified",
+          "accessed": "2026-12-30",
+          "rights": "Доступ к публикации открыт. Разрешение на перепечатку не установлено. Без цитат и иллюстраций.",
+          "access_conditions": "Просмотр опубликованной записи. Оригинал не воспроизводится.",
+          "locator": "Table 2 · Washington"
+        }
+      ],
+      "verification_status": "verified",
+      "confidence": "high",
+      "batch": "world-1.3",
+      "research_standard": "primary-archive-v1",
+      "title_original": "2020 Census · Resident population by state, Table 2",
+      "start_date": "2020-04-01",
+      "end_date": null,
+      "date_precision": "day",
+      "approximate": false,
+      "country_codes": [
+        "US"
+      ],
+      "geographic_scope": "regional",
+      "location_ids": [
+        "us-wa"
+      ],
+      "category": "housing_urban",
+      "subcategory": null,
+      "historical_summary": "Численность населения штата Вашингтон по данным переписи составила 7 705 281 человек.",
+      "historical_summary_en": "The census counted 7,705,281 residents in the state of Washington.",
+      "affected_groups": [
+        "all_residents"
+      ],
+      "potential_impacts": [],
+      "narrative_hooks": [],
+      "sensitive": false
+    }
+  ]
+}

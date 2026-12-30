@@ -4,6 +4,11 @@
 /** Countries of the 2026 expansion whose menu cities know no snowy winter; earlier countries keep their published voice. */
 export const mildWinterCountries: ReadonlySet<string> = new Set(["MX", "NZ", "AU", "NG", "TH", "MA", "AR", "ZA", "CL", "IR", "PH"]);
 
+// Winter varies within the US. Keep the existing northern cities on their original palette.
+export const mildWinterPlaces: ReadonlySet<string> = new Set([
+  "us-honolulu", "us-new-orleans", "us-miami", "us-los-angeles", "us-las-vegas"
+]);
+
 /** Childhood objects that make sense only in the cold. */
 export const coldClimateThreadIds: ReadonlySet<string> = new Set(["red-scarf"]);
 

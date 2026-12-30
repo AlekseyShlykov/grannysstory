@@ -307,7 +307,7 @@ function initialBiography(selection: StartSelection, pack: RegionPack): Biograph
   const birthPlaceId = random.pick(pack.birthPlaces);
   const country = getLocation(worldData(), birthPlaceId)?.country ?? "RU";
   const origin = originOf(selection);
-  const earlyThread = earlyLifeThreadForSeed(selection.runSeed, country, origin);
+  const earlyThread = earlyLifeThreadForSeed(selection.runSeed, country, origin, birthPlaceId);
   const family = createFamily(selection, random, country);
   const people = [...family.people, ...childhoodFamily(selection, family.relationship, family.people)];
   const branch = random.pick(branchCatalog);
@@ -321,7 +321,9 @@ function initialBiography(selection: StartSelection, pack: RegionPack): Biograph
   const birthEvent: LifeEvent = {
     id: "life:birth",
     year: selection.birthYear,
-    title: `Родилась в городе ${placeNameAt(birthPlaceId, selection.birthYear)}`,
+    title: birthPlaceId === "us-las-vegas" && selection.birthYear < 1905
+      ? "Родилась в долине Лас-Вегас"
+      : `Родилась в городе ${placeNameAt(birthPlaceId, selection.birthYear)}`,
     text: `Начало этой сгенерированной жизни. Персонаж художественный; место и историческое название проверяются по справочнику.`,
     placeId: birthPlaceId,
     peopleIds: ["grandmother"],

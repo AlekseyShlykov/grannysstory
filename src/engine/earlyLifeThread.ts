@@ -7,8 +7,8 @@ import type { GameSessionState } from "../data/types";
 import { hasMildWinters } from "./sharedLines";
 import { seededRandom } from "./random";
 
-export function earlyLifeThreadForSeed(runSeed: string, birthCountry?: string | null, origin?: CountryOrigin | null): EarlyLifeThread {
-  const threads = earlyLifeThreads.filter((thread) => !(hasMildWinters(birthCountry) && coldClimateThreadIds.has(thread.id))
+export function earlyLifeThreadForSeed(runSeed: string, birthCountry?: string | null, origin?: CountryOrigin | null, placeId = ""): EarlyLifeThread {
+  const threads = earlyLifeThreads.filter((thread) => !(hasMildWinters(birthCountry, placeId) && coldClimateThreadIds.has(thread.id))
     && !(birthCountry && riceTableCountries.has(birthCountry) && breadThreadIds.has(thread.id))
     && !origin?.silentThreadIds.includes(thread.id));
   return threads[seededRandom(`${runSeed}:early-life-thread`).int(0, threads.length - 1)]!;

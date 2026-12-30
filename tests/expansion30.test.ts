@@ -2,7 +2,7 @@ import { beforeAll, describe, expect, it } from "vitest";
 import { loadWholeWorld, packFor, playToEnd } from "./worldHelpers";
 import { selection } from "./helpers";
 import { packIdsFor, worldManifest } from "../src/data/worldStore";
-import { historyChainAt, getLocation } from "../src/engine/world/geography";
+import { historyChainAt, getLocation, worldNameAt } from "../src/engine/world/geography";
 import { relevantEvents } from "../src/engine/world/events";
 import { checkMove } from "../src/engine/world/migration";
 import { biographyIssues, generateSession } from "../src/engine/biography";
@@ -13,8 +13,23 @@ import { parseSave, serializeSave } from "../src/engine/persistence";
 import { timelineBackgrounds } from "../src/engine/lifeTimeline";
 import { translateText } from "../src/i18n";
 import { countryContent } from "../content/scenes/countries";
+import { usCities } from "../content/scenes/usCities";
+import { hasMildWinters } from "../src/engine/sharedLines";
 
 const releases = [
+  {
+    code: "us", country: "united-states", day: "1959-08-21", previous: "1959-08-20",
+    places: [
+      ["us-honolulu", "us-hi", "us-hi", 21.30694, -157.85833, "us-honolulu-tower"],
+      ["us-new-orleans", "us-la", "us-la", 29.95465, -90.07507, "us-new-orleans-band"],
+      ["us-los-angeles", "us-ca", "us-ca", 34.05223, -118.24368, "us-los-angeles-games"],
+      ["us-seattle", "us-wa", "us-wa", 47.60621, -122.33207, "us-seattle-fair"],
+      ["us-denver", "us-co", "us-co", 39.73915, -104.9847, "us-denver-library"],
+      ["us-las-vegas", "us-nv", "us-nv", 36.17497, -115.13722, "us-las-vegas-lights"],
+      ["us-dallas", "us-tx", "us-tx", 32.78306, -96.80667, "us-dallas-fair"],
+      ["us-miami", "us-fl", "us-fl", 25.77427, -80.19366, "us-miami-metro"]
+    ]
+  },
   {
     code: "nl", country: "netherlands", day: "1954-01-01", previous: "1953-12-31",
     places: [
@@ -48,7 +63,8 @@ for (const { code, country, places, previous, day } of releases) describe(countr
 
   it("uses the dated administrative chain without moving the player", () => {
     const menu = worldRegionOptions().filter(region => region.countryId === country);
-    expect(menu.map(region => region.id).sort()).toEqual([...cities].sort());
+    const existing = code === "us" ? ["us-chicago", "us-detroit", "us-new-york-city"] : [];
+    expect(menu.map(region => region.id).sort()).toEqual([...existing, ...cities].sort());
     for (const [city, old, current, lat, lon] of places) {
       expect(worldManifest.coverage[city]?.readiness).toBe("supported");
       const location = getLocation(world, city)!;
@@ -64,7 +80,7 @@ for (const { code, country, places, previous, day } of releases) describe(countr
 
   it("keeps local records and work distinct for the same birth year and seed", () => {
     const localIds = places.map(p => p[5]);
-    const written = countryContent.find(item => item.country === code.toUpperCase())!;
+    const written = code === "us" ? { ...usCities, milestones: [] } : countryContent.find(item => item.country === code.toUpperCase())!;
     const national = new Set(world.packs.get(code)!.events.map(e => e.title));
     for (const [city, , , , , eventId] of places) {
       const session = generateSession(selection(city, 1900, "same-family-seed"), packFor(city));
@@ -89,7 +105,7 @@ for (const { code, country, places, previous, day } of releases) describe(countr
       const session = generateSession(start, packFor(city));
       expect(biographyIssues(session)).toEqual([]);
       expect(generateSession(start, packFor(city)).biography).toEqual(session.biography);
-      if (year % 10 !== 0) continue;
+      if (year % 10 !== 0 && !(city === "us-honolulu" && year >= 1914 && year <= 1926)) continue;
       for (const branch of ["pathA", "pathB"] as const) {
         const game = playToEnd(parseSave(serializeSave(session))!, branch);
         expect(game.screen).toBe("atlas");
@@ -119,5 +135,31 @@ for (const { code, country, places, previous, day } of releases) describe(countr
     expect(total).toBeGreaterThan(300);
     expect(local / total).toBeGreaterThan(0.06);
     expect(local / total).toBeLessThan(0.14);
+  });
+});
+
+describe("US territories and domestic travel", () => {
+  it("uses the historical names without adding a residence", () => {
+    expect(worldNameAt(world, "us-hi", "1900-06-13")).toBe("Гавайи");
+    expect(worldNameAt(world, "us-hi", "1900-06-14")).toBe("Территория Гавайи");
+    expect(worldNameAt(world, "us-hi", "1959-08-20")).toBe("Территория Гавайи");
+    expect(worldNameAt(world, "us-hi", "1959-08-21")).toBe("штат Гавайи");
+    expect(worldNameAt(world, "us-las-vegas", "1905-05-14")).toBe("долина Лас-Вегас");
+    expect(worldNameAt(world, "us-las-vegas", "1905-05-15")).toBe("Лас-Вегас");
+    const start = generateSession(selection("us-las-vegas", 1904, "valley"), packFor("us-las-vegas"));
+    expect(start.biography.lifeEvents.find(event => event.id === "life:birth")?.title).toBe("Родилась в долине Лас-Вегас");
+  });
+
+  it("keeps the island passage out of wartime moves and leaves mainland journeys available", () => {
+    for (const year of [1940, 1941, 1944, 1945, 1946]) {
+      const open = year < 1941 || year > 1945;
+      expect(checkMove(world, "us-honolulu", "us-los-angeles", year).ok).toBe(open);
+      expect(checkMove(world, "us-seattle", "us-honolulu", year).ok).toBe(open);
+      expect(checkMove(world, "us-seattle", "us-denver", year).ok).toBe(true);
+    }
+    expect(hasMildWinters("US", "us-honolulu")).toBe(true);
+    expect(hasMildWinters("US", "us-miami")).toBe(true);
+    expect(hasMildWinters("US", "us-denver")).toBe(false);
+    expect(hasMildWinters("US", "us-chicago")).toBe(false);
   });
 });

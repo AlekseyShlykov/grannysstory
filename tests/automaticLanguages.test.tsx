@@ -15,6 +15,8 @@ import { content as beContent } from "../content/scenes/countries/be";
 import beEnglish from "../src/i18n/en/be.json";
 import { content as nlContent } from "../content/scenes/countries/nl";
 import nlEnglish from "../src/i18n/en/nl.json";
+import { usCities as usContent } from "../content/scenes/usCities";
+import usEnglish from "../src/i18n/en/us.json";
 import { content as nzContent } from "../content/scenes/countries/nz";
 import nzEnglish from "../src/i18n/en/nz.json";
 
@@ -180,6 +182,7 @@ describe("additional language editions", () => {
     { code: "mx", story: mxContent, translation: mxEnglish, cities: ["в Мехико","в Гвадалахаре","в Монтеррее"] },
     { code: "be", story: beContent, translation: beEnglish, cities: ["в Брюсселе","в Антверпене","в Генте"] },
     { code: "nl", story: nlContent, translation: nlEnglish, cities: ["в Амстердаме","в Роттердаме","в Утрехте"] },
+    { code: "us", story: usContent, translation: usEnglish, cities: ["в Гонолулу","в Новом Орлеане","в Лос-Анджелесе","в Сиэтле","в Денвере","в Лас-Вегасе","в Далласе","в Майами","в долине Лас-Вегас"] },
     { code: "nz", story: nzContent, translation: nzEnglish, cities: ["в Окленде", "в Веллингтоне", "в Крайстчерче"] }
   ])("translates the $code story, archive and menu in each automatic edition", async ({code, story, translation, cities}) => {
     const lines = new Set<string>(Object.values(translation.exact));
@@ -188,6 +191,7 @@ describe("additional language editions", () => {
         "../public/data/world/packs/mx.json", "../public/data/world/packs/mx-*.json",
         "../public/data/world/packs/be.json", "../public/data/world/packs/be-*.json",
         "../public/data/world/packs/nl.json", "../public/data/world/packs/nl-*.json",
+        "../public/data/world/packs/us.json", "../public/data/world/packs/us-*.json",
         "../public/data/world/packs/nz.json", "../public/data/world/packs/nz-*.json"],
       { eager: true, import: "default" }
     );

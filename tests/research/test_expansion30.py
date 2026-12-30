@@ -38,7 +38,7 @@ class ExpansionEvidence:
         self.assertEqual(len({e['id'] for e in verified}), len(verified))
         self.assertEqual(share(verified, self.data.sources), self.report['country'])
         self.assertTrue(self.report['country']['meets55Percent'])
-        for place in [self.code, *self.cities]:
+        for place in (self.cities if self.code == "us" else [self.code, *self.cities]):
             rows = [e for e in verified if e['location_ids'] == [place]]
             years = [event_span(e)[0].year for e in rows]
             for start, end in PERIODS:
@@ -96,3 +96,23 @@ class NetherlandsArchiveTests(ExpansionEvidence, unittest.TestCase):
             self.assertEqual(row['start_date'], day)
             self.assertEqual(row['category'], 'border_administrative')
             self.assertEqual(share([row], self.data.sources)['primary'], 1)
+
+
+class UnitedStatesCityTests(ExpansionEvidence, unittest.TestCase):
+    code = "us"
+    cities = json.loads((ROOT / "research_progress/expansion30/plan.json").read_text())["US"]
+
+    @classmethod
+    def setUpClass(cls):
+        super().setUpClass()
+        # The older national and regional files predate the new evidence schema.
+        cls.events = [e for e in cls.events if e.get("research_standard") == STANDARD]
+        cls.contexts = [c for c in cls.contexts if c.get("research_standard") == STANDARD]
+
+    def test_only_new_cities_and_their_parents(self):
+        self.assertEqual(self.report["national"], 0)
+        self.assertEqual({e["location_ids"][0] for e in self.events if e["geographic_scope"] == "municipal"},
+                         set(self.cities))
+        for city in self.cities:
+            self.assertGreater(self.report["coverage"][city]["regional"], 0)
+            self.assertEqual(self.report["coverage"][city]["state"], "supported")

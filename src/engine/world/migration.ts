@@ -4,6 +4,7 @@ import { existsAt, getLocation, governedTerritoryAt, inPeriod, isoDay, isSettlem
 import { partitionPartIds } from "./partition";
 import type { ResidencePeriod } from "./events";
 import type { MigrationCorridor } from "../../../content/historical/migrationCorridors";
+import { usCities } from "../../../content/scenes/usCities";
 import { localMigrationWindows, unreviewedMigrationWindows } from "../../../content/historical/migrationLimits";
 
 const CLASS_ORDER: SettlementClass[] = ["capital", "large_city", "medium_city", "small_town", "rural"];
@@ -55,6 +56,7 @@ export function checkMove(world: WorldData, fromId: string, toId: string, year: 
 const RECALCULATED_ROUTES = new Set(["NL", "BE", "MX", "NZ", "CA", "ES", "JP", "AU", "NG", "TH", "MA", "AR", "ZA", "HU", "AT", "CL", "IR", "PH"]);
 
 export function recalculatesRoutes(world: WorldData, placeId: string): boolean {
+  if (Object.prototype.hasOwnProperty.call(usCities.regionNarratives, placeId)) return true;
   if (placeId === "ru-tomsk" || placeId === "ru-vladivostok") return true;
   return RECALCULATED_ROUTES.has(getLocation(world, placeId)?.country ?? "");
 }

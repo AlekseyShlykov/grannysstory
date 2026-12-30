@@ -161,14 +161,28 @@ export function languageReady(locale: Locale): boolean {
   return !isAutomatic(locale) || dictionaries.has(locale);
 }
 
+// A player can pick a language before the first service worker takes control.
+// Replay just that hashed chunk through its normal fetch handler once it does.
+function cacheEarlyLanguage(locale: AutomaticLocale): void {
+  const prefix = new URL(`${import.meta.env.BASE_URL}assets/${locale}-`, document.baseURI).href;
+  const resource = performance.getEntriesByType?.("resource")
+    .find(({ name }) => name.startsWith(prefix) && name.endsWith(".js"));
+  if (!resource) return;
+  const warm = () => { void fetch(resource.name, { cache: "force-cache" }).catch(() => undefined); };
+  if (navigator.serviceWorker.controller) warm();
+  else navigator.serviceWorker.addEventListener("controllerchange", warm, { once: true });
+}
+
 export async function loadLanguage(locale: Locale): Promise<void> {
   if (!isAutomatic(locale) || dictionaries.has(locale)) return;
   const load = loaders[`./machine/${locale}.json`];
   if (!load) throw new Error("Missing language pack");
+  const early = import.meta.env.PROD && "serviceWorker" in navigator && !navigator.serviceWorker.controller;
   const entries = await load();
   if (!entries || typeof entries !== "object" || Array.isArray(entries) || !Object.keys(entries).length
     || Object.values(entries).some(text => typeof text !== "string" || !text.trim())) throw new Error("Invalid language pack");
   dictionaries.set(locale, entries);
+  if (early) cacheEarlyLanguage(locale);
 }
 
 export function localizedLine(locale: Locale, english: string): string | undefined {

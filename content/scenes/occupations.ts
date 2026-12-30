@@ -9,6 +9,7 @@
 // Workplaces are named only where those records place them; elsewhere the workplace is generic.
 // `from`/`to` bound the year she could START the job there; lines are first person, original fiction.
 
+import { usCities } from "./usCities";
 import { countryContent } from "./countries";
 import type { CountryOrigin } from "./countries/types";
 
@@ -473,6 +474,7 @@ export const occupations: readonly Occupation[] = [
     const extra = countryContent.filter((country) => country.sharedGenericJobIds.includes(occupation.id)).map((country) => country.country);
     return extra.length ? { ...occupation, countries: [...occupation.countries, ...extra] } : occupation;
   }),
+  ...usCities.occupations,
   ...countryContent.flatMap((country) => country.occupations)
 ];
 

@@ -16754,6 +16754,36 @@
       "abolished": []
     },
     {
+      "id": "us-ca",
+      "type": "us_state",
+      "level": "regional",
+      "country": "US",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Калифорния",
+          "locative": "в Калифорнии",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "us",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
       "id": "us-chicago",
       "type": "city",
       "level": "municipal",
@@ -16787,6 +16817,104 @@
       "abolished": []
     },
     {
+      "id": "us-co",
+      "type": "us_state",
+      "level": "regional",
+      "country": "US",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Колорадо",
+          "locative": "в Колорадо",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "us",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "us-dallas",
+      "type": "city",
+      "level": "municipal",
+      "country": "US",
+      "settlementClass": "large_city",
+      "wikidata": null,
+      "coordinates": {
+        "lat": 32.78306,
+        "lon": -96.80667
+      },
+      "names": [
+        {
+          "name": "Даллас",
+          "locative": "в Далласе",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "us-tx",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
+      "id": "us-denver",
+      "type": "city",
+      "level": "municipal",
+      "country": "US",
+      "settlementClass": "large_city",
+      "wikidata": null,
+      "coordinates": {
+        "lat": 39.73915,
+        "lon": -104.9847
+      },
+      "names": [
+        {
+          "name": "Денвер",
+          "locative": "в Денвере",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "us-co",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
       "id": "us-detroit",
       "type": "city",
       "level": "municipal",
@@ -16808,6 +16936,78 @@
       "parents": [
         {
           "id": "us-mi-wayne",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "us-fl",
+      "type": "us_state",
+      "level": "regional",
+      "country": "US",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Флорида",
+          "locative": "во Флориде",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "us",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "us-hi",
+      "type": "region",
+      "level": "regional",
+      "country": "US",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Гавайи",
+          "locative": "на Гавайях",
+          "from": null,
+          "to": "1900-06-13"
+        },
+        {
+          "name": "Территория Гавайи",
+          "locative": "на территории Гавайи",
+          "from": "1900-06-14",
+          "to": "1959-08-20"
+        },
+        {
+          "name": "штат Гавайи",
+          "locative": "в штате Гавайи",
+          "from": "1959-08-21",
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "us",
           "from": null,
           "to": null
         }
@@ -16851,6 +17051,40 @@
       "legacyIds": [],
       "partitions": [],
       "abolished": []
+    },
+    {
+      "id": "us-honolulu",
+      "type": "city",
+      "level": "municipal",
+      "country": "US",
+      "settlementClass": "large_city",
+      "wikidata": null,
+      "coordinates": {
+        "lat": 21.30694,
+        "lon": -157.85833
+      },
+      "names": [
+        {
+          "name": "Гонолулу",
+          "locative": "в Гонолулу",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "us-hi",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
     },
     {
       "id": "us-il",
@@ -16917,6 +17151,110 @@
       "legacyIds": [],
       "partitions": [],
       "abolished": []
+    },
+    {
+      "id": "us-la",
+      "type": "us_state",
+      "level": "regional",
+      "country": "US",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Луизиана",
+          "locative": "в Луизиане",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "us",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "us-las-vegas",
+      "type": "city",
+      "level": "municipal",
+      "country": "US",
+      "settlementClass": "large_city",
+      "wikidata": null,
+      "coordinates": {
+        "lat": 36.17497,
+        "lon": -115.13722
+      },
+      "names": [
+        {
+          "name": "долина Лас-Вегас",
+          "locative": "в долине Лас-Вегас",
+          "from": null,
+          "to": "1905-05-14"
+        },
+        {
+          "name": "Лас-Вегас",
+          "locative": "в Лас-Вегасе",
+          "from": "1905-05-15",
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "us-nv",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
+      "id": "us-los-angeles",
+      "type": "city",
+      "level": "municipal",
+      "country": "US",
+      "settlementClass": "large_city",
+      "wikidata": null,
+      "coordinates": {
+        "lat": 34.05223,
+        "lon": -118.24368
+      },
+      "names": [
+        {
+          "name": "Лос-Анджелес",
+          "locative": "в Лос-Анджелесе",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "us-ca",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
     },
     {
       "id": "us-marietta",
@@ -17018,6 +17356,74 @@
       "abolished": []
     },
     {
+      "id": "us-miami",
+      "type": "city",
+      "level": "municipal",
+      "country": "US",
+      "settlementClass": "large_city",
+      "wikidata": null,
+      "coordinates": {
+        "lat": 25.77427,
+        "lon": -80.19366
+      },
+      "names": [
+        {
+          "name": "Майами",
+          "locative": "в Майами",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "us-fl",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
+      "id": "us-new-orleans",
+      "type": "city",
+      "level": "municipal",
+      "country": "US",
+      "settlementClass": "large_city",
+      "wikidata": null,
+      "coordinates": {
+        "lat": 29.95465,
+        "lon": -90.07507
+      },
+      "names": [
+        {
+          "name": "Новый Орлеан",
+          "locative": "в Новом Орлеане",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "us-la",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
       "id": "us-new-york-city",
       "type": "city",
       "level": "municipal",
@@ -17039,6 +17445,36 @@
       "parents": [
         {
           "id": "us-ny",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "us-nv",
+      "type": "us_state",
+      "level": "regional",
+      "country": "US",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Невада",
+          "locative": "в Неваде",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "us",
           "from": null,
           "to": null
         }
@@ -17171,6 +17607,100 @@
       "parents": [
         {
           "id": "us-oh",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "us-seattle",
+      "type": "city",
+      "level": "municipal",
+      "country": "US",
+      "settlementClass": "large_city",
+      "wikidata": null,
+      "coordinates": {
+        "lat": 47.60621,
+        "lon": -122.33207
+      },
+      "names": [
+        {
+          "name": "Сиэтл",
+          "locative": "в Сиэтле",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "us-wa",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": [],
+      "researchOnly": false
+    },
+    {
+      "id": "us-tx",
+      "type": "us_state",
+      "level": "regional",
+      "country": "US",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "Техас",
+          "locative": "в Техасе",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "us",
+          "from": null,
+          "to": null
+        }
+      ],
+      "occupations": [],
+      "validFrom": null,
+      "validTo": null,
+      "legacyIds": [],
+      "partitions": [],
+      "abolished": []
+    },
+    {
+      "id": "us-wa",
+      "type": "us_state",
+      "level": "regional",
+      "country": "US",
+      "settlementClass": null,
+      "wikidata": null,
+      "coordinates": null,
+      "names": [
+        {
+          "name": "штат Вашингтон",
+          "locative": "в штате Вашингтон",
+          "from": null,
+          "to": null
+        }
+      ],
+      "parents": [
+        {
+          "id": "us",
           "from": null,
           "to": null
         }

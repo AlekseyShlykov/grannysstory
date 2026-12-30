@@ -35,6 +35,9 @@ export const unreviewedMigrationWindows = [
 // Year-precision biographies cannot establish the date of a crossing during the intervention.
 // Entry permits and postings are not generated. These are limits on fictional moves, not a ban on departures.
 export const localMigrationWindows = [
+  // The civilian Pacific passage is not reviewed for wartime travel. Do not assume a permit.
+  { placeId: "us-honolulu", fromYear: 1941, toYear: 1945, entryOnly: false,
+    eventIds: ["us-hi-martial", "us-hi-civil", "us-nat-1941-pearl-harbor-war"] },
   { placeId: "ru-vladivostok", fromYear: 1918, toYear: 1922, entryOnly: false,
     eventIds: ["ru-vladivostok-1918-landing", "ru-vladivostok-1922-port"] },
   { placeId: "ru-vladivostok", fromYear: 1945, toYear: 1945, entryOnly: true,
